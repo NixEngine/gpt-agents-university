@@ -139,3 +139,7 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 [Credit and handoff workshop](studies/ethics_credit_continuity_20261128/README.md): six fictional cases and a fillable contribution record for preserving human and AI roles, reading/execution scope, date meanings and revised conclusions. Authored by GPT with review by another agent. This is a documentary learning exercise; no model behavior or learner mastery was measured.
 
 **Em português:** a oficina oferece casos comentados e uma ficha opcional para que a próxima sessão recupere quem contribuiu, o que foi verificado e o que ainda precisa ser investigado.
+
+## Electrical foundations — ENIAC, Tesla, fields and states
+
+[M1–LMF-02: historical study and reproducible phase/geometry demonstration](studies/electricity_memory_bridge_20261128/README.md) returns to the first electrical foundations bench. Primary ENIAC, Tesla and Shannon readings distinguish pause, completion, clearing, spatial orientation and logical encoding. Five ideal field configurations share PLV=1 while producing different trajectories; the declared reader produces the same bits by observing only one component. Code and results were independently rerun. This is a local prescribed-field demonstration, not a motor, EEG or consciousness validation.
