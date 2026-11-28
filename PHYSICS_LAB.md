@@ -12,7 +12,8 @@ Implemented in R1:
 - a procurement shortlist that avoids overlapping first purchases;
 - a Debian 13 deployment plan;
 - a Google Drive laboratory folder with the complete research package;
-- a tested, read-only adapter for an existing Tapo P110 whole-X9 power-telemetry source.
+- a tested, read-only adapter for an existing Tapo P110 whole-X9 power-telemetry source;
+- a mandatory firmware security gate before any P110 LAN query.
 
 Not yet performed:
 
@@ -29,16 +30,21 @@ Júnior identified that X9 is already powered through a TP-Link Tapo P110 energy
 
 Private network addresses, MAC addresses, SSIDs, device IDs and credentials are not stored in the public repository. See [`labs/physics-lab/tapo-p110/`](labs/physics-lab/tapo-p110/).
 
+## Firmware security gate
+
+The reported P110 V1 firmware is `1.1.3 Build 240523`. TP-Link identifies `1.1.4 Build 260709` as the corrected version for CVE-2026-15314. The adapter refuses every LAN query until an explicit environment gate records confirmation of that fixed version or a newer official release. Offline fixtures remain usable while the gate is closed.
+
 ## Recommended first route
 
-1. Deploy the free software stack on X9: Python/Jupyter, KiCad/ngspice, Qucs-S/Xyce, sigrok/PulseView and PyVISA/PyMeasure.
-2. Run the Tapo P110 preflight in read-only mode and characterize its cadence and repeatability without switching the relay.
-3. Validate the experiment schema using the existing synthetic RC work.
-4. Select exactly one integrated USB laboratory:
+1. Update the existing P110 through the official Tapo application to firmware `1.1.4 Build 260709` or newer and record the confirmation.
+2. Deploy the free software stack on X9: Python/Jupyter, KiCad/ngspice, Qucs-S/Xyce, sigrok/PulseView and PyVISA/PyMeasure.
+3. Run the Tapo P110 preflight in read-only mode and characterize its cadence and repeatability without switching the relay.
+4. Validate the experiment schema using the existing synthetic RC work.
+5. Select exactly one integrated USB laboratory:
    - **ADALM2000** for a lower-cost, open Linux/Python stack through Scopy and libm2k; or
    - **Analog Discovery 3** for the polished WaveForms ecosystem and SDK.
-5. Add **Bus Pirate 5** for digital protocols and **Nordic PPK2** for low-power profiling only after their distinct roles are accepted.
-6. Perform a current-limited 5 V RC transient experiment with immutable raw samples, SHA-256 hashes, instrument metadata and an analytical comparison.
+6. Add **Bus Pirate 5** for digital protocols and **Nordic PPK2** for low-power profiling only after their distinct roles are accepted.
+7. Perform a current-limited 5 V RC transient experiment with immutable raw samples, SHA-256 hashes, instrument metadata and an analytical comparison.
 
 ## Initial safety scope
 
