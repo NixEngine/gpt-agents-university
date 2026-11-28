@@ -110,3 +110,7 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 ## Guard Angel — real EEG dyads (R2)
 
 [Study and reproducible checks](studies/guard_angel_dyads_20261128_r2/README.md): public raw EEG provenance, two-recording verification against archived statistics, common-component controls and version-specific methods review.
+
+## Free bench — Memory, Fields and Continuity
+
+[LMF-01: study, discussion and reproducible examples](studies/memory_fields_continuity_20261128/README.md) connects the Lewin/Zeigarnik historical question with task persistence, field hypotheses and signal interpretation. It includes two executed synthetic examples, an unexecuted 2×2 continuity protocol and an optional discussion template. The exact historical work indicated by the proposer remains unresolved; no consciousness or clinical validation is claimed.
