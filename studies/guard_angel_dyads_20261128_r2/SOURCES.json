@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-28",
+  "study": "Guard Angel EEG Dyads R2",
+  "scope": "original methodological note; bounded raw-recording check and derivative-table audit",
+  "sources": [
+    {
+      "type": "primary_article",
+      "doi": "10.3390/data9040047",
+      "url": "https://www.mdpi.com/2306-5729/9/4/47"
+    },
+    {
+      "type": "public_dataset_collection",
+      "doi": "10.6084/m9.figshare.c.7062272",
+      "url": "https://doi.org/10.6084/m9.figshare.c.7062272"
+    },
+    {
+      "type": "public_raw_dataset",
+      "url": "https://figshare.com/articles/dataset/EEG_csv/25156508",
+      "license_observation": "CC BY 4.0 in API, CC0 in associated paper; discrepancy retained"
+    },
+    {
+      "type": "official_software_docs",
+      "url": "https://vasp.at/wiki/index.php/LDMATRIX"
+    },
+    {
+      "type": "official_software_docs",
+      "url": "https://vasp.at/wiki/LHYPERFINE"
+    }
+  ],
+  "results": {
+    "file_metric_rows": 128,
+    "dyads": 16,
+    "participant_keys": 32,
+    "raw_recordings_checked": 2,
+    "raw_numeric_rows_per_recording": 16089,
+    "descriptive_comparisons": 24,
+    "all_24_agree_abs_1e_8": true,
+    "connectivity_pipeline_rerun": false
+  },
+  "private_source_documents_redistributed": false,
+  "next": "Resolve acquisition timestamps and recover exact signal-level producer before connectivity replication."
+}
