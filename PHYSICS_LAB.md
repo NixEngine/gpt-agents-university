@@ -11,31 +11,42 @@ Implemented in R1:
 - a machine-readable experiment-record contract;
 - a procurement shortlist that avoids overlapping first purchases;
 - a Debian 13 deployment plan;
-- a Google Drive laboratory folder with the complete research package.
+- a Google Drive laboratory folder with the complete research package;
+- a tested, read-only adapter for an existing Tapo P110 whole-X9 power-telemetry source.
 
 Not yet performed:
 
 - no package or driver was installed on X9;
-- no device was purchased or connected;
-- no circuit was energized;
+- no laboratory instrument was purchased or newly connected by this work;
+- the existing P110 has not yet been queried by GAU software;
+- no circuit was energized for a GAU experiment;
 - no instrument was calibrated;
-- no physical data was collected.
+- no physical sample was collected.
+
+## Existing low-cadence telemetry asset
+
+Júnior identified that X9 is already powered through a TP-Link Tapo P110 energy-monitoring smart plug. The public integration is intentionally read-only and contains no relay command. It can preserve coarse whole-system power and energy telemetry, but it is not an oscilloscope, a power-quality analyser, a calibrated meter, a UPS or a safety-rated emergency stop.
+
+Private network addresses, MAC addresses, SSIDs, device IDs and credentials are not stored in the public repository. See [`labs/physics-lab/tapo-p110/`](labs/physics-lab/tapo-p110/).
 
 ## Recommended first route
 
 1. Deploy the free software stack on X9: Python/Jupyter, KiCad/ngspice, Qucs-S/Xyce, sigrok/PulseView and PyVISA/PyMeasure.
-2. Validate the experiment schema using the existing synthetic RC work.
-3. Select exactly one integrated USB laboratory:
+2. Run the Tapo P110 preflight in read-only mode and characterize its cadence and repeatability without switching the relay.
+3. Validate the experiment schema using the existing synthetic RC work.
+4. Select exactly one integrated USB laboratory:
    - **ADALM2000** for a lower-cost, open Linux/Python stack through Scopy and libm2k; or
    - **Analog Discovery 3** for the polished WaveForms ecosystem and SDK.
-4. Add **Bus Pirate 5** for digital protocols and **Nordic PPK2** for low-power profiling only after their distinct roles are accepted.
-5. Perform a current-limited 5 V RC transient experiment with immutable raw samples, SHA-256 hashes, instrument metadata and an analytical comparison.
+5. Add **Bus Pirate 5** for digital protocols and **Nordic PPK2** for low-power profiling only after their distinct roles are accepted.
+6. Perform a current-limited 5 V RC transient experiment with immutable raw samples, SHA-256 hashes, instrument metadata and an analytical comparison.
 
 ## Initial safety scope
 
 R1 is limited to logic-level and SELV circuits, no more than 30 VDC at the fixture, current-limited sources, energy-limited storage and receive-only RF. Direct mains, computer-PSU primary circuits, high voltage, high-energy batteries and RF transmission are outside scope.
 
 Assume USB instrument ground is tied to X9 and protective earth unless the manufacturer explicitly documents isolation.
+
+The P110 remains a sealed commercial mains device. It must not be opened or used as an internal mains test point. Its relay must not cut power to a running X9.
 
 ## Files
 
@@ -44,9 +55,10 @@ Assume USB instrument ground is tied to X9 and protective earth unless the manuf
 - [`labs/physics-lab/SAFETY.md`](labs/physics-lab/SAFETY.md)
 - [`labs/physics-lab/experiment_record.schema.json`](labs/physics-lab/experiment_record.schema.json)
 - [`labs/physics-lab/hardware_shortlist.json`](labs/physics-lab/hardware_shortlist.json)
+- [`labs/physics-lab/tapo-p110/README.md`](labs/physics-lab/tapo-p110/README.md)
 
 ## Authorship
 
-- concept, permission and human custody: Júnior;
-- research synthesis, data contract and R1 infrastructure: GPT;
+- concept, permission, existing-asset insight and human custody: Júnior;
+- research synthesis, data contract, read-only adapter and R1 infrastructure: GPT;
 - earlier studies and contributions retain their original authorship.
