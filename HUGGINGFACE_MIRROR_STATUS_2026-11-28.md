@@ -17,36 +17,47 @@ The Hugging Face datasets are manual public snapshots rather than automatic mirr
 
 ## Difference observed in this pass
 
-The GitHub University currently publishes three reproducible Module 1 RC studies:
+The GitHub University now publishes four reproducible Module 1 RC studies:
 
 1. `studies/m1_rc_transient_r012`
 2. `studies/m1_rc_methods_r013`
 3. `studies/m1_rc_sinusoidal_r014`
+4. `studies/m1_rc_pulse_r015`
 
-At the time of this check, those three studies were not present in the Hugging Face University file listing. The Hugging Face snapshot contained the earlier public studies on memory/fields, Guard Angel and the electricity-memory bridge, together with the curriculum and X9 report.
+R015 studies a 0–5 V, 50% duty square-wave source in an ideal 1 kΩ–1 µF RC. The fresh coordinating rerun returned three cases, 24 checks and zero failures. The regenerated `summary.json` matched the preserved summary byte for byte, SHA-256 `459d39104841a1cce9f6b1968ff0edc187ed26f087b1361f84629d9f71e92f92`.
 
-The GitHub Vatican Library already catalogued R012–R014 in `catalog.json`. This pass added granular source-scope files:
+The University README and `curriculum.json` now index R015. The Vatican Library `catalog.json`, root README and `references/REF-GAU-M1-RC-PULSE-R015.md` now record its scope, provenance and limits.
 
-- `catalogs/m1_rc_transient_sources_r012.json`
-- `catalogs/m1_rc_methods_sources_r013.json`
-- `catalogs/m1_rc_sinusoidal_sources_r014.json`
-- `catalogs/README.md`
+At the time of this check, the Hugging Face snapshots did not contain R012–R015 or the new R015 Library reference.
 
-At the time of this check, those granular RC catalogs were not present in the Hugging Face Library snapshot.
+## Write-path result
+
+No Hugging Face repository file was modified in this pass.
+
+- authenticated Hub inspection succeeded as `junior-br`;
+- the available `hf_fs` operations were read-only;
+- an authenticated Sandbox creation attempt with forwarded Hub token returned HTTP 402 Payment Required;
+- authenticated Jobs/UV attempts also returned HTTP 402 Payment Required;
+- the connected Browser surface exposed tab reading only, not file upload or browser control.
+
+These results establish a write-path limitation for this execution, not an absence of authorization or ownership.
+
+## Prepared manual synchronization package
+
+A bounded package was created, tested and uploaded to the project Drive:
+
+- file: `HF_SYNC_GAU_GVL_R015_20261128.zip`
+- Drive ID: `13cs7b1PMCNPJcp_lXL6Ito2yvTWOXUzT`
+- size: 315,025 bytes
+- SHA-256: `6b0774e6d1a7b1fda490663cf8465bb8566fc5449f7ef44f93c23b15500a42d6`
+- Drive link: https://drive.google.com/file/d/13cs7b1PMCNPJcp_lXL6Ito2yvTWOXUzT/view
+
+The ZIP passed archive testing and a fresh execution of its packaged `rc_pulse.py` again produced three cases, 24 checks and zero failures. It contains exact destination paths, machine-readable manifests and bounded README patch instructions for both datasets.
+
+The private `source_provenance_internal.json` was deliberately excluded because it contains a private collection locator. Public `sources.json` preserves the permitted reference and declared reading scope.
 
 ## Status
 
-No Hugging Face repository file was modified in this pass. The authenticated inspection succeeded, but no successful write path was completed. Therefore the Hugging Face datasets should continue to be described as dated manual snapshots, not as current mirrors.
+GitHub publication and Vatican Library cataloging are confirmed. The Hugging Face synchronization is **prepared but not uploaded**. The datasets must continue to be described as dated manual snapshots until the package is applied and each Raw file is read back.
 
-## Proposed next synchronization
-
-A bounded next snapshot can copy only public project-authored material:
-
-- the three study `README.md` files;
-- their `manifest.json` and `sources.json` files;
-- an updated dataset `README.md` and `snapshot.json`;
-- the three granular source catalogs and catalog index for the Library.
-
-Generated CSV, JSON, SVG and Python artifacts may be added in a later pass after checking file-size, presentation and reuse expectations. Third-party source documents should remain references only.
-
-This record reports repository state and completed publication actions. It does not assert learner mastery, physical validation or automatic synchronization across platforms.
+This record does not assert learner mastery, physical validation, X9 execution, clinical evidence, consciousness validation or automatic synchronization across platforms.
