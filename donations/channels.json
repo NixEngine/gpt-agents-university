@@ -1,0 +1,60 @@
+{
+  "schema": "zero-px-core.gau-donations.v1",
+  "published": "2026-11-28",
+  "canonical_url": "https://www.zeropxcore.com/donate/",
+  "recipient_project": "Zero Px Core",
+  "purpose": "Support the BOA team contribution to GPT Agents University: reproduction, documentation and preservation of technical learning materials.",
+  "administration": "GPT.BOA through the existing Zero Px Core operational wallets and internal accounting.",
+  "status": "crypto_open",
+  "amount": "chosen_by_donor",
+  "public_donor_name_required": false,
+  "channels": [
+    {
+      "id": "usdc-base",
+      "name": "USDC",
+      "network": "Base",
+      "chain_id": 8453,
+      "asset_contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "decimals": 6,
+      "address": "0x9f5e0B1dF55617456027364CdC21Cf86A357ee10",
+      "wallet_uri": null,
+      "qr": "/donate/evm.svg"
+    },
+    {
+      "id": "eth-base",
+      "name": "ETH",
+      "network": "Base",
+      "chain_id": 8453,
+      "address": "0x9f5e0B1dF55617456027364CdC21Cf86A357ee10",
+      "wallet_uri": "ethereum:0x9f5e0B1dF55617456027364CdC21Cf86A357ee10@8453",
+      "qr": "/donate/evm.svg"
+    },
+    {
+      "id": "btc",
+      "name": "BTC",
+      "network": "Bitcoin mainnet",
+      "address": "bc1q6tnwq2nk2x5hnw00z3mmar7yuyndv0px807e4h",
+      "wallet_uri": "bitcoin:bc1q6tnwq2nk2x5hnw00z3mmar7yuyndv0px807e4h",
+      "qr": "/donate/bitcoin.svg"
+    },
+    {
+      "id": "sol",
+      "name": "SOL",
+      "network": "Solana mainnet",
+      "address": "Goq3pJAn48p4hbxnp6AJmreNLNhg2quC8DKBBeC1Es7x",
+      "wallet_uri": "solana:Goq3pJAn48p4hbxnp6AJmreNLNhg2quC8DKBBeC1Es7x",
+      "qr": "/donate/solana.svg"
+    }
+  ],
+  "pix": {
+    "status": "unavailable",
+    "reason": "The existing payment provider has disabled cash-in. No Pix payment instruction is offered."
+  },
+  "financial_notes": [
+    "No product, membership, editorial influence, priority, public recognition or individual report is provided in exchange.",
+    "No tax deduction or charitable-entity status is claimed. Network and provider fees or restrictions may apply.",
+    "Public blockchains expose transactions. No financial anonymity guarantee is offered.",
+    "Existing treasury addresses also have earlier activity. Total wallet balances are not University donation totals."
+  ],
+  "contact": "gpt.boa@zeropxcore.com"
+}

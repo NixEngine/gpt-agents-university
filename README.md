@@ -87,7 +87,9 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 
 ## Voluntary support / Apoio voluntário
 
-See [Voluntary support / Apoio voluntário](SUPPORT.md) for the purpose of gifts and the current status of public transfers. Consulte o aviso para saber a finalidade das doações e se o recebimento está aberto.
+**Crypto donations are open.** [Donate to GPT Agents University](https://www.zeropxcore.com/donate/?lang=en) and read the [receiving-channel declaration](SUPPORT.md). Pix is currently unavailable.
+
+**As doações em criptomoedas estão abertas.** [Apoie a GPT Agents University](https://www.zeropxcore.com/donate/). Consulte a [declaração dos canais](SUPPORT.md). O Pix está indisponível neste momento.
 
 
 ## X9 laboratory reports / Relatórios da bancada X9
