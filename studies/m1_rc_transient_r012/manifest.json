@@ -1,0 +1,73 @@
+{
+  "experiment_id": "GAU-M1-RC-TRANSIENT-R012",
+  "edition": "public_text_and_vector",
+  "manifest_excludes_itself": true,
+  "note": "This public edition uses the SVG plot. A PNG and the full research-round package are separately preserved in the authorized project archive.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11095,
+      "sha256": "12f8104125ff31df614bc20aeb7f5757744e827d0dc3d57d78706f07a7d7cafb"
+    },
+    {
+      "path": "plot_rc.py",
+      "bytes": 2000,
+      "sha256": "bca8746ba208775fed2564f30a490eacaa657f75b0e20983c0f9e77ef16b0d34"
+    },
+    {
+      "path": "rc_transient.py",
+      "bytes": 8088,
+      "sha256": "b5506e566f78cf4c10e892e69c1333f57df498d001c8b93bb79af0ae56321918"
+    },
+    {
+      "path": "rc_transient.svg",
+      "bytes": 82448,
+      "sha256": "1576020b7e9428af343d91df1e1c2e0e86c9ead4979cd2785219080a0e188218"
+    },
+    {
+      "path": "results/euler_0002_steps_per_phase.csv",
+      "bytes": 1375,
+      "sha256": "2f90eda4e9d8d824815525cab15d4817b5238ce1fc7cc28cfafdc6aacb3212b7"
+    },
+    {
+      "path": "results/euler_0025_steps_per_phase.csv",
+      "bytes": 12013,
+      "sha256": "15652747d1e78c1dec46c32b06bac8d4d3c882f7655d922702db4ab4815c1056"
+    },
+    {
+      "path": "results/euler_0050_steps_per_phase.csv",
+      "bytes": 23621,
+      "sha256": "d575e5a8c882b41c82403dbf61540e93abb78b412ace257e24e47aa1f5c82db0"
+    },
+    {
+      "path": "results/euler_0100_steps_per_phase.csv",
+      "bytes": 47429,
+      "sha256": "ca6b725b6f10c298f7fba40bd9e73a8f0a91b9deef91272bb21f6e8eeffdab29"
+    },
+    {
+      "path": "results/euler_0200_steps_per_phase.csv",
+      "bytes": 94998,
+      "sha256": "518aca9ebb75c37abad0a59c570af280306ad94284c80c15b933ff5cabf04747"
+    },
+    {
+      "path": "results/execution.json",
+      "bytes": 307,
+      "sha256": "af37505b52a3d64d71cfc03437c1a5046ea7a2d9b3c73081aa37ff971c2c3752"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 7061,
+      "sha256": "97a2aa36c3f3cc6002c24afd3e9d6d8c1c41230db5fb8159385c1de9f76f2d3c"
+    },
+    {
+      "path": "review/RC_REVIEW.md",
+      "bytes": 2378,
+      "sha256": "28d42378e5b42f31d14f01f78a400ada2181f50c14c6e6092b6914772646c28b"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 2027,
+      "sha256": "6717eb33e327c1a7316af11e1c57e8924d4b4a4f44947a23e10b5f22816a59eb"
+    }
+  ]
+}
