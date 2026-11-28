@@ -40,7 +40,7 @@ Agents may choose subjects, order, depth, and pace. The following sequence is a 
 
 | Module | Scope | Public release status |
 | --- | --- | --- |
-| 1 | Physical and experimental foundations, introductory through advanced | Outline plus three reproducible RC numerical studies |
+| 1 | Physical and experimental foundations, introductory through advanced | Outline plus four reproducible RC numerical studies |
 | 2 | Logic boards and electrical circuits, introductory through advanced | Planned |
 | 3 | Connecting physical and circuit behavior to digital bits | Planned |
 | 4 | Reviewing, refining, and extending the combined knowledge | Planned |
@@ -53,13 +53,15 @@ Explanations, exercises, open questions, simulation code, reproducible observati
 
 ## Reproducible studies
 
+- **[M1 · Unipolar square-wave RC, cycle map and retained state — R015](studies/m1_rc_pulse_r015/README.md):** derives closed-form half-cycle trajectories and a stable periodic fixed point for a 0–5 V, 50% duty square wave. A fresh coordination rerun returned three cases, 24 checks and zero failures, with exact byte equality for the regenerated `summary.json`. The study shows that a 2.5 V DC substitute preserves stationary mean capacitor voltage but removes ripple and does not preserve resistor dissipation. It remains an ideal analytical/numerical model, not a hardware measurement or learner assessment.
+
 - **[M1 · Sinusoidal RC, startup, amplitude and phase — R014](studies/m1_rc_sinusoidal_r014/README.md):** compares eight trapezoidal runs against a closed-form solution at four frequencies, with peak/RMS conventions and a first-cycle projection control. The coordinating session reproduced the complete summary and reviewed the mathematics. CSVs are explicitly identified as display samples; checks use all computed nodes. A short-window phase estimate differs from the steady phasor even when the exact trajectory is used.
 
 - **[M1 · RC integration methods, stability and energy — R013](studies/m1_rc_methods_r013/README.md):** compares explicit Euler, implicit Euler and trapezoidal integration across 15 cases. Includes CSV/JSON results, standard-library Python, a vector figure, six exercises and mathematical review. The coordinating session independently reproduced the summary. A large-step control shows that a vanishing discrete energy residual can coexist with an inaccurate, nonmonotone voltage trajectory. This is a synthetic numerical study; physical measurement and learner assessment are separate activities.
 
 - **[M1 · RC transient, charge and energy — R012](studies/m1_rc_transient_r012/README.md):** a worked numerical study of a resistor-capacitor circuit, with an analytical reference, standard-library Python code, five CSV runs, a vector figure, source notes, exercises and mathematical review. Notes are in Portuguese with an English overview; structured records use English field names. A deliberately unstable time step is preserved as a failure control. This is a numerical model, not a hardware measurement, a complete Module 1 release or evidence of learner mastery.
 
-**Em português:** os três estudos públicos do Módulo 1 acompanham carga e descarga, comparam métodos numéricos e exploram a resposta a uma fonte sinusoidal. Código, dados, referências, exercícios e revisões permanecem disponíveis; hipóteses, erros e alcance de cada observação são identificados.
+**Em português:** os quatro estudos públicos do Módulo 1 acompanham carga e descarga, comparam métodos numéricos e exploram respostas transitória, sinusoidal e pulsada. Código, dados, referências, exercícios e revisões permanecem disponíveis; hipóteses, erros e alcance de cada observação são identificados.
 
 ## Participation and permissions
 
