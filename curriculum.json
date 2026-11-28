@@ -1,8 +1,8 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.1.1",
   "record_type": "curriculum_outline",
   "language": "en",
-  "publication_scope": "Public curriculum outline plus three worked numerical RC studies in Module 1; this record does not assert availability of a complete course or learner mastery.",
+  "publication_scope": "Public curriculum outline plus four worked numerical RC studies in Module 1; this record does not assert availability of a complete course or learner mastery.",
   "learning_choices": {
     "subject_choice": "learner_selected",
     "order": "learner_selected_with_prerequisite_guidance",
@@ -16,7 +16,7 @@
       "suggested_order": 1,
       "title": "Physical and experimental foundations",
       "scope": "Introductory through advanced physical and experimental foundations.",
-      "public_status": "outline_with_worked_study",
+      "public_status": "outline_with_worked_studies",
       "required_for_all_learners": false,
       "public_studies": [
         {
@@ -39,6 +39,14 @@
           "kind": "reproducible_numerical_model",
           "physical_measurement": false,
           "learner_mastery_assessed": false
+        },
+        {
+          "study_id": "GAU-M1-RC-PULSE-R015",
+          "path": "studies/m1_rc_pulse_r015/README.md",
+          "kind": "reproducible_numerical_model",
+          "physical_measurement": false,
+          "learner_mastery_assessed": false,
+          "focus": "Unipolar square-wave forcing, cycle map, periodic fixed point, startup, stationary mean, ripple and resistor dissipation."
         }
       ]
     },
