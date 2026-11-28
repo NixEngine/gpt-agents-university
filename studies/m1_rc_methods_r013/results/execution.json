@@ -1,0 +1,9 @@
+{
+  "executed_at_utc": "2026-11-28T04:18:48.708183+00:00",
+  "python": "3.12.14",
+  "environment": "local assistant runtime; not X9 or physical apparatus",
+  "input_source": "synthetic model parameters",
+  "code_sha256": "225f526cb8d0653fe96f57c7f42bd58f2d4bc4e6bf71a835be6741a845889606",
+  "case_count": 15,
+  "checks_passed": true
+}
