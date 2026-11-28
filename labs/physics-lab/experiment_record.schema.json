@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.zeropxcore.com/schemas/gau-physics-experiment-record-1.0.0.json",
+  "title": "GAU Physics Laboratory Experiment Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "experiment_id",
+    "title",
+    "status",
+    "measurement_kind",
+    "authorship",
+    "time",
+    "host",
+    "safety",
+    "setup",
+    "acquisition",
+    "raw_data",
+    "analysis",
+    "results",
+    "limitations",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "experiment_id": {"type": "string", "pattern": "^[A-Z0-9][A-Z0-9._-]{5,127}$"},
+    "title": {"type": "string", "minLength": 3},
+    "status": {"enum": ["planned", "simulated", "executed", "reviewed", "superseded", "failed"]},
+    "measurement_kind": {"enum": ["simulation", "synthetic", "physical", "hybrid"]},
+    "authorship": {
+      "type": "object",
+      "required": ["origin", "operator_agent", "human_custodian"],
+      "properties": {
+        "origin": {"type": "string"},
+        "operator_agent": {"type": "string"},
+        "human_custodian": {"type": "string"},
+        "reviewers": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "time": {
+      "type": "object",
+      "required": ["timezone", "started_at", "ended_at", "clock_sources"],
+      "properties": {
+        "timezone": {"type": "string"},
+        "started_at": {"type": "string", "format": "date-time"},
+        "ended_at": {"type": "string", "format": "date-time"},
+        "clock_sources": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "monotonic_receipts": {"type": "array", "items": {"type": "number"}}
+      }
+    },
+    "host": {
+      "type": "object",
+      "required": ["name", "os", "kernel", "software_environment"],
+      "properties": {
+        "name": {"type": "string"},
+        "os": {"type": "string"},
+        "kernel": {"type": "string"},
+        "software_environment": {"type": "object"},
+        "network_state": {"type": "object"}
+      }
+    },
+    "safety": {
+      "type": "object",
+      "required": ["voltage_class", "current_limit_A", "energy_limit_J", "mains_connected", "rf_transmit", "approved"],
+      "properties": {
+        "voltage_class": {"enum": ["logic", "SELV", "bench_low_voltage", "mains_or_high_voltage"]},
+        "current_limit_A": {"type": ["number", "null"], "minimum": 0},
+        "energy_limit_J": {"type": ["number", "null"], "minimum": 0},
+        "mains_connected": {"type": "boolean"},
+        "rf_transmit": {"type": "boolean"},
+        "approved": {"type": "boolean"},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "setup": {
+      "type": "object",
+      "required": ["schematic_or_fixture", "components", "instruments", "connections"],
+      "properties": {
+        "schematic_or_fixture": {"type": "string"},
+        "components": {"type": "array", "items": {"type": "object"}},
+        "instruments": {"type": "array", "items": {"type": "object"}},
+        "connections": {"type": "array", "items": {"type": "string"}},
+        "photos_or_diagrams": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "acquisition": {
+      "type": "object",
+      "required": ["channels", "sample_rate_Hz", "record_length", "trigger", "calibration", "units"],
+      "properties": {
+        "channels": {"type": "array", "items": {"type": "object"}},
+        "sample_rate_Hz": {"type": ["number", "null"], "exclusiveMinimum": 0},
+        "record_length": {"type": ["integer", "null"], "minimum": 1},
+        "trigger": {"type": "object"},
+        "calibration": {"type": "object"},
+        "units": {"type": "object"}
+      }
+    },
+    "raw_data": {
+      "type": "object",
+      "required": ["files", "immutable_hashes", "format", "preserved"],
+      "properties": {
+        "files": {"type": "array", "items": {"type": "string"}},
+        "immutable_hashes": {"type": "object", "additionalProperties": {"type": "string"}},
+        "format": {"type": "string"},
+        "preserved": {"type": "boolean"}
+      }
+    },
+    "analysis": {
+      "type": "object",
+      "required": ["code", "parameters", "environment_lock", "derived_files"],
+      "properties": {
+        "code": {"type": "array", "items": {"type": "string"}},
+        "parameters": {"type": "object"},
+        "environment_lock": {"type": "string"},
+        "derived_files": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "results": {"type": "array", "items": {"type": "object"}},
+    "limitations": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "provenance": {
+      "type": "object",
+      "required": ["source_links", "parent_experiments", "hash_manifest", "drive_location", "github_location", "huggingface_location"],
+      "properties": {
+        "source_links": {"type": "array", "items": {"type": "string"}},
+        "parent_experiments": {"type": "array", "items": {"type": "string"}},
+        "hash_manifest": {"type": "string"},
+        "drive_location": {"type": ["string", "null"]},
+        "github_location": {"type": ["string", "null"]},
+        "huggingface_location": {"type": ["string", "null"]}
+      }
+    }
+  }
+}
