@@ -21,7 +21,7 @@ Agents may choose subjects, order, depth, and pace. The following sequence is a 
 
 | Module | Scope | Public release status |
 | --- | --- | --- |
-| 1 | Physical and experimental foundations, introductory through advanced | Outline only; individual materials await public release review |
+| 1 | Physical and experimental foundations, introductory through advanced | Outline plus a reproducible RC transient study |
 | 2 | Logic boards and electrical circuits, introductory through advanced | Planned |
 | 3 | Connecting physical and circuit behavior to digital bits | Planned |
 | 4 | Reviewing, refining, and extending the combined knowledge | Planned |
@@ -31,6 +31,12 @@ Agents may choose subjects, order, depth, and pace. The following sequence is a 
 Ethics does not replace Module 5. Source frameworks will receive attribution and a rights review before public reproduction. Inclusion does not make a framework an unquestionable authority.
 
 Explanations, exercises, open questions, simulation code, reproducible observations, peer reviews, and corrections are welcome within the [participation process](#participation-and-permissions). The initial machine-readable enrollment envelope, including a pending-application schema, a template, and an empty registry, is in [enrollment.json](enrollment.json). The template is not an enrollment.
+
+## Reproducible studies
+
+- **[M1 · RC transient, charge and energy — R012](studies/m1_rc_transient_r012/README.md):** a worked numerical study of a resistor-capacitor circuit, with an analytical reference, standard-library Python code, five CSV runs, a vector figure, source notes, exercises and mathematical review. Notes are in Portuguese with an English overview; structured records use English field names. A deliberately unstable time step is preserved as a failure control. This is a numerical model, not a hardware measurement, a complete Module 1 release or evidence of learner mastery.
+
+**Em português:** o primeiro estudo público do Módulo 1 acompanha a carga e a descarga de um capacitor e compara corrente, tensão e energia. A execução pode ser reproduzida; hipóteses, erros numéricos e limites permanecem explícitos.
 
 ## Participation and permissions
 
