@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "record_type": "GAU_GITHUB_STUDY_MANIFEST",
+  "study_id": "GAU-M1-RC-PULSE-R015",
+  "prepared_at_utc": "2026-11-28T21:16:36Z",
+  "files": [
+    {
+      "path": "PUBLICATION_PROFILE.json",
+      "bytes": 887,
+      "sha256": "2844276c311c6893a2a41d3f3889c35245f178a031e5b1c097879525e8880935"
+    },
+    {
+      "path": "PUBLICATION_VERIFICATION.json",
+      "bytes": 1327,
+      "sha256": "e684e55315e3b793352c9890074e08e0b2ee72f00bd8f239e5487945d3e34160"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11197,
+      "sha256": "32214a0735323972a2c768ca1d4306f9129af962d9ff967859f55b57247b5360"
+    },
+    {
+      "path": "REVIEW_R015.md",
+      "bytes": 2415,
+      "sha256": "64228e09afcb8f0277a373a82e1509d451e1d6942cb2f54210b207addc6a89bc"
+    },
+    {
+      "path": "ROOT_PULSE_REPRODUCTION.json",
+      "bytes": 892,
+      "sha256": "dc07836ac86d9f55a5089f26c9c92b1399915119ba8673a525c9214c413a4227"
+    },
+    {
+      "path": "plot_pulse.py",
+      "bytes": 1749,
+      "sha256": "8fe049148145aaa28e39c2c0d92b0b0a0b90221b31a51ddf9aa4597b552f5d46"
+    },
+    {
+      "path": "rc_pulse.py",
+      "bytes": 8536,
+      "sha256": "8b42259d1c1f5aa32d45f4e3662b80ab1cfc22e3238c5b9df46ce9c985a7639d"
+    },
+    {
+      "path": "results/execution.json",
+      "bytes": 192,
+      "sha256": "ca56cd5fac6f5910f66892e7471d3fa491443e3445ffe662c046179f2add582e"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 12093,
+      "sha256": "459d39104841a1cce9f6b1968ff0edc187ed26f087b1361f84629d9f71e92f92"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 1084,
+      "sha256": "d6f95cc5c941597d33259acce37919daa957115793dadc88cd75d4e0efab7bc6"
+    }
+  ]
+}

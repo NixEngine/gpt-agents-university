@@ -1,0 +1,361 @@
+{
+  "study": "GAU-M1-R015-ideal-RC-unipolar-square-wave",
+  "parameters": {
+    "R_ohm": 1000.0,
+    "C_F": 1e-06,
+    "tau_s": 0.001,
+    "high_V": 5.0,
+    "low_V": 0.0,
+    "duty_fraction": 0.5,
+    "initial_capacitor_V": 0.0
+  },
+  "calculation": "Closed-form segments, exact cycle map, sampled comparisons of equivalent representations of the same ideal model; IEEE754 binary64 arithmetic. No independent ODE solver.",
+  "case_count": 3,
+  "check_count": 24,
+  "all_passed": true,
+  "cases": [
+    {
+      "period_s": 0.0005,
+      "frequency_Hz": 2000.0,
+      "half_period_over_tau": 0.25,
+      "a": 0.7788007830714049,
+      "cycle_contraction": 0.6065306597126334,
+      "stationary_min_V": 2.1891174955710095,
+      "stationary_max_V": 2.8108825044289905,
+      "stationary_ripple_pp_V": 0.6217650088579809,
+      "stationary_mean_V": 2.5,
+      "stationary_max_error_from_DC_mean_V": 0.31088250442899046,
+      "first_startup_cycle_mean_V": 0.7772987664122857,
+      "stationary_high_charge_C": 6.21765008857981e-07,
+      "stationary_low_charge_C": -6.21765008857981e-07,
+      "stationary_net_charge_C": 0.0,
+      "stationary_resistor_power_exact_W": 0.006217650088579808,
+      "DC_substitute_stationary_resistor_power_W": 0.0,
+      "startup_cycles_examined": 24,
+      "startup_cycle_records": [
+        {
+          "cycle_index": 0,
+          "start_V": 0.0,
+          "peak_V": 1.1059960846429755,
+          "next_start_V": 0.8613506167938572
+        },
+        {
+          "cycle_index": 1,
+          "start_V": 0.8613506167938572,
+          "peak_V": 1.7768166195010688,
+          "next_start_V": 1.3837861746417188
+        },
+        {
+          "cycle_index": 2,
+          "start_V": 1.3837861746417188,
+          "peak_V": 2.1836898410573298,
+          "next_start_V": 1.70065935820052
+        },
+        {
+          "cycle_index": 3,
+          "start_V": 1.70065935820052,
+          "peak_V": 2.430470924547253,
+          "next_start_V": 1.8928526592696822
+        },
+        {
+          "cycle_index": 4,
+          "start_V": 1.8928526592696822,
+          "peak_V": 2.580151217920995,
+          "next_start_V": 2.0094237889595097
+        },
+        {
+          "cycle_index": 5,
+          "start_V": 2.0094237889595097,
+          "peak_V": 2.6709369050069514,
+          "next_start_V": 2.0801277531537283
+        },
+        {
+          "cycle_index": 6,
+          "start_V": 2.0801277531537283,
+          "peak_V": 2.7260012076876614,
+          "next_start_V": 2.123011875200746
+        },
+        {
+          "cycle_index": 7,
+          "start_V": 2.123011875200746,
+          "peak_V": 2.759399395519208,
+          "next_start_V": 2.1490224100371207
+        },
+        {
+          "cycle_index": 8,
+          "start_V": 2.1490224100371207,
+          "peak_V": 2.779656420417883,
+          "next_start_V": 2.1647985968909054
+        },
+        {
+          "cycle_index": 9,
+          "start_V": 2.1647985968909054,
+          "peak_V": 2.7919429270934915,
+          "next_start_V": 2.1743673379110815
+        },
+        {
+          "cycle_index": 10,
+          "start_V": 2.1743673379110815,
+          "peak_V": 2.799395070093012,
+          "next_start_V": 2.180171072714668
+        },
+        {
+          "cycle_index": 11,
+          "start_V": 2.180171072714668,
+          "peak_V": 2.803915023302784,
+          "next_start_V": 2.1836912158138846
+        },
+        {
+          "cycle_index": 12,
+          "start_V": 2.1836912158138846,
+          "peak_V": 2.806656513504977,
+          "next_start_V": 2.185826290530135
+        },
+        {
+          "cycle_index": 13,
+          "start_V": 2.185826290530135,
+          "peak_V": 2.808319311365909,
+          "next_start_V": 2.1871212788063183
+        },
+        {
+          "cycle_index": 14,
+          "start_V": 2.1871212788063183,
+          "peak_V": 2.8093278492494687,
+          "next_start_V": 2.187906728899792
+        },
+        {
+          "cycle_index": 15,
+          "start_V": 2.187906728899792,
+          "peak_V": 2.8099395583973297,
+          "next_start_V": 2.188383128463158
+        },
+        {
+          "cycle_index": 16,
+          "start_V": 2.188383128463158,
+          "peak_V": 2.8103105787503337,
+          "next_start_V": 2.188672079404613
+        },
+        {
+          "cycle_index": 17,
+          "start_V": 2.188672079404613,
+          "peak_V": 2.810535613969808,
+          "next_start_V": 2.1888473370097583
+        },
+        {
+          "cycle_index": 18,
+          "start_V": 2.1888473370097583,
+          "peak_V": 2.810672104729935,
+          "next_start_V": 2.188953636120627
+        },
+        {
+          "cycle_index": 19,
+          "start_V": 2.188953636120627,
+          "peak_V": 2.810754890560719,
+          "next_start_V": 2.189018109790469
+        },
+        {
+          "cycle_index": 20,
+          "start_V": 2.189018109790469,
+          "peak_V": 2.8108051027052796,
+          "next_start_V": 2.1890572150479723
+        },
+        {
+          "cycle_index": 21,
+          "start_V": 2.1890572150479723,
+          "peak_V": 2.8108355579104454,
+          "next_start_V": 2.189080933585604
+        },
+        {
+          "cycle_index": 22,
+          "start_V": 2.189080933585604,
+          "peak_V": 2.810854029926126,
+          "next_start_V": 2.189095319605881
+        },
+        {
+          "cycle_index": 23,
+          "start_V": 2.189095319605881,
+          "peak_V": 2.810865233769983,
+          "next_start_V": 2.1891040451682504
+        }
+      ],
+      "startup_max_map_error_V": 6.661338147750939e-16,
+      "startup_max_sample_error_V": 1.3322676295501878e-15,
+      "startup_terminal_residual_V": 1.3450402759174309e-05,
+      "complete_cycles_until_error_le_1mV": 16,
+      "quadrature_coarse": {
+        "points_per_half": 1024,
+        "mean_voltage_V": 2.5,
+        "net_charge_C": 0.0,
+        "resistor_mean_power_W": 0.006217650026813007
+      },
+      "quadrature_fine": {
+        "points_per_half": 2048,
+        "mean_voltage_V": 2.5,
+        "net_charge_C": 0.0,
+        "resistor_mean_power_W": 0.006217650073138109
+      },
+      "checks": {
+        "fixed_point_and_extrema": true,
+        "map_matches_closed_cycle_start": true,
+        "piecewise_samples_match_periodic_plus_transient": true,
+        "initial_voltage_is_zero": true,
+        "charge_integrals_match_state_change": true,
+        "sampled_net_charge_and_mean": true,
+        "startup_residual_matches_exponential": true,
+        "power_quadrature_refines": true
+      },
+      "passed": true
+    },
+    {
+      "period_s": 0.002,
+      "frequency_Hz": 500.0,
+      "half_period_over_tau": 1.0,
+      "a": 0.36787944117144233,
+      "cycle_contraction": 0.1353352832366127,
+      "stationary_min_V": 1.3447071068499756,
+      "stationary_max_V": 3.6552928931500244,
+      "stationary_ripple_pp_V": 2.3105857863000487,
+      "stationary_mean_V": 2.5,
+      "stationary_max_error_from_DC_mean_V": 1.1552928931500244,
+      "first_startup_cycle_mean_V": 1.9186396051629258,
+      "stationary_high_charge_C": 2.310585786300049e-06,
+      "stationary_low_charge_C": -2.310585786300049e-06,
+      "stationary_net_charge_C": 0.0,
+      "stationary_resistor_power_exact_W": 0.005776464465750121,
+      "DC_substitute_stationary_resistor_power_W": 0.0,
+      "startup_cycles_examined": 6,
+      "startup_cycle_records": [
+        {
+          "cycle_index": 0,
+          "start_V": 0.0,
+          "peak_V": 3.1606027941427883,
+          "next_start_V": 1.1627207896741483
+        },
+        {
+          "cycle_index": 1,
+          "start_V": 1.1627207896741483,
+          "peak_V": 3.5883438684865325,
+          "next_start_V": 1.3200779370697973
+        },
+        {
+          "cycle_index": 2,
+          "start_V": 1.3200779370697973,
+          "peak_V": 3.6462323279347757,
+          "next_start_V": 1.3413739111818925
+        },
+        {
+          "cycle_index": 3,
+          "start_V": 1.3413739111818925,
+          "peak_V": 3.654066678990335,
+          "next_start_V": 1.3442560078701526
+        },
+        {
+          "cycle_index": 4,
+          "start_V": 1.3442560078701526,
+          "peak_V": 3.6551269431094138,
+          "next_start_V": 1.3446460572417733
+        },
+        {
+          "cycle_index": 5,
+          "start_V": 1.3446460572417733,
+          "peak_V": 3.655270434254275,
+          "next_start_V": 1.344698844683958
+        }
+      ],
+      "startup_max_map_error_V": 2.220446049250313e-16,
+      "startup_max_sample_error_V": 8.881784197001252e-16,
+      "startup_terminal_residual_V": 8.262166017515858e-06,
+      "complete_cycles_until_error_le_1mV": 4,
+      "quadrature_coarse": {
+        "points_per_half": 1024,
+        "mean_voltage_V": 2.5,
+        "net_charge_C": -2.7528570785764763e-24,
+        "resistor_mean_power_W": 0.005776463547605924
+      },
+      "quadrature_fine": {
+        "points_per_half": 2048,
+        "mean_voltage_V": 2.5,
+        "net_charge_C": -7.411538288475128e-25,
+        "resistor_mean_power_W": 0.005776464236214053
+      },
+      "checks": {
+        "fixed_point_and_extrema": true,
+        "map_matches_closed_cycle_start": true,
+        "piecewise_samples_match_periodic_plus_transient": true,
+        "initial_voltage_is_zero": true,
+        "charge_integrals_match_state_change": true,
+        "sampled_net_charge_and_mean": true,
+        "startup_residual_matches_exponential": true,
+        "power_quadrature_refines": true
+      },
+      "passed": true
+    },
+    {
+      "period_s": 0.01,
+      "frequency_Hz": 100.0,
+      "half_period_over_tau": 5.0,
+      "a": 0.006737946999085467,
+      "cycle_contraction": 4.539992976248485e-05,
+      "stationary_min_V": 0.033464254621424286,
+      "stationary_max_V": 4.966535745378576,
+      "stationary_ripple_pp_V": 4.933071490757152,
+      "stationary_mean_V": 2.5,
+      "stationary_max_error_from_DC_mean_V": 2.466535745378576,
+      "first_startup_cycle_mean_V": 2.4966537264653383,
+      "stationary_high_charge_C": 4.933071490757152e-06,
+      "stationary_low_charge_C": -4.933071490757152e-06,
+      "stationary_net_charge_C": 0.0,
+      "stationary_resistor_power_exact_W": 0.002466535745378576,
+      "DC_substitute_stationary_resistor_power_W": 0.0,
+      "startup_cycles_examined": 3,
+      "startup_cycle_records": [
+        {
+          "cycle_index": 0,
+          "start_V": 0.0,
+          "peak_V": 4.966310265004573,
+          "next_start_V": 0.03346273534661491
+        },
+        {
+          "cycle_index": 1,
+          "start_V": 0.03346273534661491,
+          "peak_V": 4.9665357351417825,
+          "next_start_V": 0.03346425455244931
+        },
+        {
+          "cycle_index": 2,
+          "start_V": 0.03346425455244931,
+          "peak_V": 4.966535745378111,
+          "next_start_V": 0.03346425462142114
+        }
+      ],
+      "startup_max_map_error_V": 6.938893903907228e-18,
+      "startup_max_sample_error_V": 1.5543122344752192e-15,
+      "startup_terminal_residual_V": 3.1314587768055587e-15,
+      "complete_cycles_until_error_le_1mV": 1,
+      "quadrature_coarse": {
+        "points_per_half": 1024,
+        "mean_voltage_V": 2.5,
+        "net_charge_C": -2.0183206946293877e-23,
+        "resistor_mean_power_W": 0.0024665259442733763
+      },
+      "quadrature_fine": {
+        "points_per_half": 2048,
+        "mean_voltage_V": 2.5,
+        "net_charge_C": 4.036641389258775e-24,
+        "resistor_mean_power_W": 0.0024665332950971645
+      },
+      "checks": {
+        "fixed_point_and_extrema": true,
+        "map_matches_closed_cycle_start": true,
+        "piecewise_samples_match_periodic_plus_transient": true,
+        "initial_voltage_is_zero": true,
+        "charge_integrals_match_state_change": true,
+        "sampled_net_charge_and_mean": true,
+        "startup_residual_matches_exponential": true,
+        "power_quadrature_refines": true
+      },
+      "passed": true
+    }
+  ],
+  "sample_scope": "Display CSV: first three startup cycles and one stationary cycle, 128 intervals per half. Endpoint pairs intentionally retain phase-side identity. Summary checks use separate stated trajectories and quadrature."
+}

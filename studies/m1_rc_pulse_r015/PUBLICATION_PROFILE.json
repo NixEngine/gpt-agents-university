@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "record_type": "GAU_GITHUB_PUBLICATION_PROFILE",
+  "study_id": "GAU-M1-RC-PULSE-R015",
+  "profile": "light_reproducible_release",
+  "included": [
+    "README.md",
+    "REVIEW_R015.md",
+    "ROOT_PULSE_REPRODUCTION.json",
+    "PUBLICATION_VERIFICATION.json",
+    "rc_pulse.py",
+    "plot_pulse.py",
+    "sources.json",
+    "results/summary.json",
+    "results/execution.json"
+  ],
+  "regenerable_not_duplicated": [
+    "results/samples_0p5ms.csv",
+    "results/samples_2ms.csv",
+    "results/samples_10ms.csv",
+    "rc_pulse.svg",
+    "rc_pulse.png"
+  ],
+  "excluded_private": [
+    "source_provenance_internal.json"
+  ],
+  "reason": "Keep the GitHub release compact while preserving deterministic generators and exact summary; the full public mirror package is retained separately for Hugging Face synchronization.",
+  "source_originals_modified": false
+}

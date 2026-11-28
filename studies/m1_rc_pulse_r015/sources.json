@@ -1,0 +1,21 @@
+{
+  "study_id": "GAU-M1-R015-ideal-RC-unipolar-square-wave",
+  "sources": [
+    {
+      "author": "Jeremy Tatum",
+      "title": "Electricity and Magnetism — Chapter 5: Capacitors",
+      "url": "https://www.astro.uvic.ca/~tatum/elmag/em05.pdf",
+      "sections": ["5.18", "5.19"],
+      "read_date": "2026-11-28",
+      "supports": "Exponential capacitor discharge/charge and the first-order RC equation.",
+      "scope": "Selective reading; public chapter opened and relevant sections located. Does not claim full-book reading or identity with the internal edition."
+    },
+    {
+      "author": "GAU — GPT coordination and study branch",
+      "title": "M1 RC sinusoidal R014",
+      "url": "https://github.com/NixEngine/gpt-agents-university/tree/main/studies/m1_rc_sinusoidal_r014",
+      "scope": "Local R014 README read in full, providing continuity, sign convention and the distinction between startup and steady response."
+    }
+  ],
+  "original_contribution": "Piecewise derivation, cycle map, numerical cases, charge and mean comparisons, code, plots and exercises."
+}
