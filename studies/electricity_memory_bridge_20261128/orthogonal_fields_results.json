@@ -1,0 +1,181 @@
+{
+  "study_id": "GAU-ELECTRICITY-BRIDGE-20261128",
+  "model": "Prescribed ideal local orthogonal components, not a field solver or hardware validation.",
+  "definitions": {
+    "Bx": "B0*cos(2*pi*f*t)",
+    "By": "B0*cos(2*pi*f*t+phi)",
+    "geometry": "orthogonal unit basis ex, ey; separate collinear comparison is (Bx+By)*ex",
+    "orientation": "x right, y up; positive signed area = counterclockwise",
+    "signed_area_continuum": "-pi*B0**2*sin(phi)",
+    "norm_squared": "B0**2*(1+cos(phi)*cos(2*theta+phi))",
+    "iCoh": "imaginary part of coherency using X*conj(Y), unit complex coefficients exp(i*theta), exp(i*(theta+phi))",
+    "raw_wPLI": "abs(mean(imag(cross)))/mean(abs(imag(cross))); null below denominator tolerance",
+    "coefficient_warning": "Ideal coefficient identities; not an EEG pipeline or spectral estimator applied to raw waveforms."
+  },
+  "parameters": {
+    "B0_tesla": 0.001,
+    "frequency_hz": 50.0,
+    "samples_per_cycle": 4096,
+    "endpoint_included": false
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "code_sha256": "0beceb81258ac89e6260bdaf8132da30b26ce1ee029b5200b9caf2e0d1cf5ed0",
+  "cases": [
+    {
+      "case": "in_phase",
+      "phase_rad": 0.0,
+      "phase_deg": 0.0,
+      "orientation_xy": "none_line",
+      "norm_min_B0": 8.659560562354933e-17,
+      "norm_max_B0": 1.4142135623730951,
+      "norm_min_expected_B0": 0.0,
+      "norm_max_expected_B0": 1.4142135623730951,
+      "mean_squared_norm_B0_squared": 1.0,
+      "signed_area_polygon_B0_squared": 0.0,
+      "signed_area_continuum_B0_squared": -0.0,
+      "signed_area_polygon_formula_error": 0.0,
+      "norm_squared_formula_max_error": 6.661338147750939e-16,
+      "collinear_sum_rms_B0": 1.4142135623730951,
+      "collinear_sum_rms_expected_B0": 1.4142135623730951,
+      "ideal_coefficient_PLV": 1.0,
+      "ideal_coefficient_iCoh_signed": 0.0,
+      "ideal_coefficient_raw_wPLI": null,
+      "wPLI_denominator_tolerance": 1e-12
+    },
+    {
+      "case": "antiphase",
+      "phase_rad": 3.141592653589793,
+      "phase_deg": 180.0,
+      "orientation_xy": "none_line",
+      "norm_min_B0": 1.9363366072701935e-16,
+      "norm_max_B0": 1.4142135623730951,
+      "norm_min_expected_B0": 0.0,
+      "norm_max_expected_B0": 1.4142135623730951,
+      "mean_squared_norm_B0_squared": 1.0,
+      "signed_area_polygon_B0_squared": -1.6984764527378644e-15,
+      "signed_area_continuum_B0_squared": -3.8473413874435795e-16,
+      "signed_area_polygon_formula_error": 1.313742464879617e-15,
+      "norm_squared_formula_max_error": 1.1102230246251565e-15,
+      "collinear_sum_rms_B0": 2.6540545099231384e-16,
+      "collinear_sum_rms_expected_B0": 0.0,
+      "ideal_coefficient_PLV": 1.0,
+      "ideal_coefficient_iCoh_signed": 0.0,
+      "ideal_coefficient_raw_wPLI": null,
+      "wPLI_denominator_tolerance": 1e-12
+    },
+    {
+      "case": "ccw_quadrature",
+      "phase_rad": -1.5707963267948966,
+      "phase_deg": -90.0,
+      "orientation_xy": "counterclockwise",
+      "norm_min_B0": 0.9999999999999999,
+      "norm_max_B0": 1.0000000000000002,
+      "norm_min_expected_B0": 0.9999999999999999,
+      "norm_max_expected_B0": 1.0,
+      "mean_squared_norm_B0_squared": 1.0,
+      "signed_area_polygon_B0_squared": 3.1415914215112006,
+      "signed_area_continuum_B0_squared": 3.141592653589793,
+      "signed_area_polygon_formula_error": 8.881784197001252e-16,
+      "norm_squared_formula_max_error": 4.440892098500626e-16,
+      "collinear_sum_rms_B0": 1.0,
+      "collinear_sum_rms_expected_B0": 1.0,
+      "ideal_coefficient_PLV": 1.0,
+      "ideal_coefficient_iCoh_signed": 1.0,
+      "ideal_coefficient_raw_wPLI": 1.0,
+      "wPLI_denominator_tolerance": 1e-12
+    },
+    {
+      "case": "cw_quadrature",
+      "phase_rad": 1.5707963267948966,
+      "phase_deg": 90.0,
+      "orientation_xy": "clockwise",
+      "norm_min_B0": 0.9999999999999997,
+      "norm_max_B0": 1.0000000000000002,
+      "norm_min_expected_B0": 0.9999999999999999,
+      "norm_max_expected_B0": 1.0,
+      "mean_squared_norm_B0_squared": 1.0,
+      "signed_area_polygon_B0_squared": -3.1415914215112006,
+      "signed_area_continuum_B0_squared": -3.141592653589793,
+      "signed_area_polygon_formula_error": 8.881784197001252e-16,
+      "norm_squared_formula_max_error": 5.551115123125783e-16,
+      "collinear_sum_rms_B0": 1.0,
+      "collinear_sum_rms_expected_B0": 1.0,
+      "ideal_coefficient_PLV": 1.0,
+      "ideal_coefficient_iCoh_signed": -1.0,
+      "ideal_coefficient_raw_wPLI": 1.0,
+      "wPLI_denominator_tolerance": 1e-12
+    },
+    {
+      "case": "elliptic",
+      "phase_rad": -0.7853981633974483,
+      "phase_deg": -45.0,
+      "orientation_xy": "counterclockwise",
+      "norm_min_B0": 0.541196100146197,
+      "norm_max_B0": 1.3065629648763766,
+      "norm_min_expected_B0": 0.5411961001461969,
+      "norm_max_expected_B0": 1.3065629648763766,
+      "mean_squared_norm_B0_squared": 1.0,
+      "signed_area_polygon_B0_squared": 2.221440597868054,
+      "signed_area_continuum_B0_squared": 2.221441469079183,
+      "signed_area_polygon_formula_error": 4.440892098500626e-16,
+      "norm_squared_formula_max_error": 8.881784197001252e-16,
+      "collinear_sum_rms_B0": 1.3065629648763766,
+      "collinear_sum_rms_expected_B0": 1.3065629648763766,
+      "ideal_coefficient_PLV": 1.0000000000000002,
+      "ideal_coefficient_iCoh_signed": 0.7071067811865477,
+      "ideal_coefficient_raw_wPLI": 1.0,
+      "wPLI_denominator_tolerance": 1e-12
+    }
+  ],
+  "near_zero_direction_edge": {
+    "true_field_normalized": [
+      0.0,
+      0.0
+    ],
+    "interpretation": "At the exact zero vector, field direction is undefined; a small measurement perturbation can set any apparent direction.",
+    "perturbations_normalized": [
+      [
+        0.0,
+        1e-09
+      ],
+      [
+        0.0,
+        -1e-09
+      ]
+    ],
+    "reported_angles_deg": [
+      90.0,
+      -90.0
+    ],
+    "perturbation_size_B0": 1e-09,
+    "stochastic_noise_model": false,
+    "conclusion": "Do not infer stable orientation from angle at near-zero magnitude; use signed area or explicitly reject low-magnitude samples."
+  },
+  "logical_encoding_example": {
+    "rule": "bit=1 if Bx/B0>0.1; bit=0 if Bx/B0<-0.1; undefined otherwise",
+    "guard_interval_normalized": [
+      -0.1,
+      0.1
+    ],
+    "all_five_sequences_identical": true,
+    "undefined_samples_per_cycle": 262,
+    "one_samples_per_cycle": 1917,
+    "zero_samples_per_cycle": 1917,
+    "scope": "Chosen combinational decoding only; no latch, memory, cognitive state or semantic equivalence beyond this decoding contract is established."
+  },
+  "verified": {
+    "norm_formula": true,
+    "mean_squared_norm": true,
+    "extrema": true,
+    "signed_polygon_area_formula": true,
+    "collinear_rms": true,
+    "PLV_all_cases_one": true,
+    "bounded_perturbation_angles": true,
+    "chosen_decoding_all_cases_equal": true
+  },
+  "scope": "Algebraic demonstration of phase/geometry/association. No claim about subjective experience, physiology, or a built Tesla motor."
+}
