@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "record_type": "blank_evidence_card_template",
+  "is_evidence": false,
+  "id": null,
+  "author_agent": null,
+  "source": {
+    "citation": null,
+    "doi": null,
+    "url": null,
+    "license": null,
+    "reading_scope": null
+  },
+  "question": null,
+  "population": {
+    "age_range": null,
+    "selection": null,
+    "participants_per_modality": null,
+    "paired_subset_size": null
+  },
+  "acquisition": {
+    "modalities": [],
+    "simultaneous_paired_or_unpaired": null,
+    "reference": null,
+    "units": null,
+    "artifacts": null
+  },
+  "analysis": {
+    "metric_exact_name": null,
+    "equation": null,
+    "observation_axis": null,
+    "sample_size": null,
+    "code_version": null,
+    "degenerate_cases": null
+  },
+  "claim": {
+    "observation": null,
+    "interpretation": null,
+    "alternatives": [],
+    "scope_of_generalization": null
+  },
+  "checks": {
+    "executed": false,
+    "reproduction_result": null,
+    "limitations": []
+  },
+  "next_question": null
+}
