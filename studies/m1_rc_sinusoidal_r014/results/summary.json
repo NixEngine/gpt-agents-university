@@ -1,0 +1,494 @@
+{
+  "experiment_id": "GAU-M1-RC-SINUSOIDAL-R014",
+  "model": {
+    "R_ohm": 1000.0,
+    "C_F": 1e-06,
+    "tau_s": 0.001,
+    "source_peak_V": 5.0,
+    "source_rms_V": 3.5355339059327373,
+    "initial_capacitor_V": 0,
+    "source": "Vm*sin(2*pi*f*t), t>=0; zero before t=0",
+    "method": "trapezoidal with both source endpoints"
+  },
+  "cases": [
+    {
+      "frequency_Hz": 10.0,
+      "refinement": 1,
+      "period_s": 0.1,
+      "step_s": 0.0001,
+      "steps_per_cycle": 1000,
+      "cycles": 3,
+      "total_steps": 3000,
+      "fit_window_start_s": 0.2,
+      "fit_window_end_exclusive_s": 0.3,
+      "fit_window_start_over_tau": 200.0,
+      "max_node_voltage_error_V": 9.668799135283124e-05,
+      "analytic_ode_residual_max_V": 1.7763568394002505e-15,
+      "theory": {
+        "gain": 0.9980319045036448,
+        "capacitor_phase_vs_source_deg": -3.5952737798681755,
+        "capacitor_peak_V": 4.990159522518224,
+        "capacitor_rms_V": 3.5285756375752597,
+        "current_peak_A": 0.0003135409699236881,
+        "current_rms_A": 0.00022170694601284717,
+        "current_phase_vs_source_deg": 86.40472622013182,
+        "resistor_average_power_W": 4.9153969910343536e-05
+      },
+      "numeric_late_cycle_projection": {
+        "sine_coefficient_V": 4.980338283175794,
+        "cosine_coefficient_V": -0.3129249127387175,
+        "amplitude_V": 4.990159457961132,
+        "gain": 0.9980318915922265,
+        "phase_deg": -3.595285576867373,
+        "rms_V": 3.5285755919265034,
+        "mean_V": 1.1425051443109124e-17
+      },
+      "analytic_late_cycle_projection": {
+        "sine_coefficient_V": 4.980338412035864,
+        "cosine_coefficient_V": -0.31292389135285853,
+        "amplitude_V": 4.990159522518225,
+        "gain": 0.9980319045036451,
+        "phase_deg": -3.5952737798681755,
+        "rms_V": 3.528575637575261,
+        "mean_V": -1.4918079792314298e-17
+      },
+      "gain_error": -1.2911418267869124e-08,
+      "phase_error_deg": -1.1796999197510871e-05,
+      "numeric_late_cycle_mean_source_power_W": 4.915429206051507e-05,
+      "numeric_late_cycle_mean_resistor_power_W": 4.915429206050461e-05,
+      "numeric_cycle_power_difference_W": 1.0462550964485118e-17
+    },
+    {
+      "frequency_Hz": 10.0,
+      "refinement": 2,
+      "period_s": 0.1,
+      "step_s": 5e-05,
+      "steps_per_cycle": 2000,
+      "cycles": 3,
+      "total_steps": 6000,
+      "fit_window_start_s": 0.2,
+      "fit_window_end_exclusive_s": 0.3,
+      "fit_window_start_over_tau": 200.0,
+      "max_node_voltage_error_V": 2.415241762061815e-05,
+      "analytic_ode_residual_max_V": 1.7763568394002505e-15,
+      "theory": {
+        "gain": 0.9980319045036448,
+        "capacitor_phase_vs_source_deg": -3.5952737798681755,
+        "capacitor_peak_V": 4.990159522518224,
+        "capacitor_rms_V": 3.5285756375752597,
+        "current_peak_A": 0.0003135409699236881,
+        "current_rms_A": 0.00022170694601284717,
+        "current_phase_vs_source_deg": 86.40472622013182,
+        "resistor_average_power_W": 4.9153969910343536e-05
+      },
+      "numeric_late_cycle_projection": {
+        "sine_coefficient_V": 4.980338379820988,
+        "cosine_coefficient_V": -0.31292414669857566,
+        "amplitude_V": 4.990159506379027,
+        "gain": 0.9980319012758054,
+        "phase_deg": -3.595276729109277,
+        "rms_V": 3.5285756261631245,
+        "mean_V": -3.648931200597727e-17
+      },
+      "analytic_late_cycle_projection": {
+        "sine_coefficient_V": 4.980338412035864,
+        "cosine_coefficient_V": -0.3129238913528586,
+        "amplitude_V": 4.990159522518225,
+        "gain": 0.9980319045036451,
+        "phase_deg": -3.5952737798681764,
+        "rms_V": 3.528575637575261,
+        "mean_V": 2.6908271617831492e-18
+      },
+      "gain_error": -3.227839329156268e-09,
+      "phase_error_deg": -2.949241101557476e-06,
+      "numeric_late_cycle_mean_source_power_W": 4.915405044753082e-05,
+      "numeric_late_cycle_mean_resistor_power_W": 4.9154050447547694e-05,
+      "numeric_cycle_power_difference_W": -1.6872896309305663e-17,
+      "display_samples_file": "samples_10Hz.csv",
+      "display_sample_count": 401,
+      "display_sampling_stride": 15
+    },
+    {
+      "frequency_Hz": 100.0,
+      "refinement": 1,
+      "period_s": 0.01,
+      "step_s": 7.8125e-05,
+      "steps_per_cycle": 128,
+      "cycles": 4,
+      "total_steps": 512,
+      "fit_window_start_s": 0.03,
+      "fit_window_end_exclusive_s": 0.04,
+      "fit_window_start_over_tau": 30.0,
+      "max_node_voltage_error_V": 0.0007865172012109234,
+      "analytic_ode_residual_max_V": 1.7763568394002505e-15,
+      "theory": {
+        "gain": 0.8467330159648304,
+        "capacitor_phase_vs_source_deg": -32.14190763534206,
+        "capacitor_peak_V": 4.233665079824152,
+        "capacitor_rms_V": 2.9936532872163437,
+        "current_peak_A": 0.00266009022250704,
+        "current_rms_A": 0.0018809678349027599,
+        "current_phase_vs_source_deg": 57.85809236465794,
+        "resistor_average_power_W": 0.003538039995938777
+      },
+      "numeric_late_cycle_projection": {
+        "sine_coefficient_V": 3.584376430736815,
+        "cosine_coefficient_V": -2.252582463853961,
+        "amplitude_V": 4.233424400374237,
+        "gain": 0.8466848800748474,
+        "phase_deg": -32.14709126553049,
+        "rms_V": 2.993483101145217,
+        "mean_V": 2.1308150556509364e-14
+      },
+      "analytic_late_cycle_projection": {
+        "sine_coefficient_V": 3.5847840016245076,
+        "cosine_coefficient_V": -2.252386216841911,
+        "amplitude_V": 4.233665079824151,
+        "gain": 0.8467330159648302,
+        "phase_deg": -32.14190763534155,
+        "rms_V": 2.9936532872163433,
+        "mean_V": 2.1317149434540994e-14
+      },
+      "gain_error": -4.8135889982980906e-05,
+      "phase_error_deg": -0.005183630188433597,
+      "numeric_late_cycle_mean_source_power_W": 0.003539058923157963,
+      "numeric_late_cycle_mean_resistor_power_W": 0.0035390589231579107,
+      "numeric_cycle_power_difference_W": 5.2475385148298415e-17
+    },
+    {
+      "frequency_Hz": 100.0,
+      "refinement": 2,
+      "period_s": 0.01,
+      "step_s": 3.90625e-05,
+      "steps_per_cycle": 256,
+      "cycles": 4,
+      "total_steps": 1024,
+      "fit_window_start_s": 0.03,
+      "fit_window_end_exclusive_s": 0.04,
+      "fit_window_start_over_tau": 30.0,
+      "max_node_voltage_error_V": 0.0001965681113018647,
+      "analytic_ode_residual_max_V": 1.7763568394002505e-15,
+      "theory": {
+        "gain": 0.8467330159648304,
+        "capacitor_phase_vs_source_deg": -32.14190763534206,
+        "capacitor_peak_V": 4.233665079824152,
+        "capacitor_rms_V": 2.9936532872163437,
+        "current_peak_A": 0.00266009022250704,
+        "current_rms_A": 0.0018809678349027599,
+        "current_phase_vs_source_deg": 57.85809236465794,
+        "resistor_average_power_W": 0.003538039995938777
+      },
+      "numeric_late_cycle_projection": {
+        "sine_coefficient_V": 3.5846821263024253,
+        "cosine_coefficient_V": -2.252435278732765,
+        "amplitude_V": 4.233604921519252,
+        "gain": 0.8467209843038503,
+        "phase_deg": -32.1432033639285,
+        "rms_V": 2.993610748871004,
+        "mean_V": 2.0465833888705376e-14
+      },
+      "analytic_late_cycle_projection": {
+        "sine_coefficient_V": 3.584784001624507,
+        "cosine_coefficient_V": -2.252386216841912,
+        "amplitude_V": 4.233665079824151,
+        "gain": 0.8467330159648302,
+        "phase_deg": -32.14190763534157,
+        "rms_V": 2.9936532872163433,
+        "mean_V": 2.1192283225588554e-14
+      },
+      "gain_error": -1.2031660980071912e-05,
+      "phase_error_deg": -0.001295728586441669,
+      "numeric_late_cycle_mean_source_power_W": 0.0035382946842439362,
+      "numeric_late_cycle_mean_resistor_power_W": 0.0035382946842438864,
+      "numeric_cycle_power_difference_W": 4.9873299934333204e-17,
+      "display_samples_file": "samples_100Hz.csv",
+      "display_sample_count": 343,
+      "display_sampling_stride": 3
+    },
+    {
+      "frequency_Hz": 159.15494309189532,
+      "refinement": 1,
+      "period_s": 0.0062831853071795875,
+      "step_s": 4.908738521234053e-05,
+      "steps_per_cycle": 128,
+      "cycles": 4,
+      "total_steps": 512,
+      "fit_window_start_s": 0.018849555921538762,
+      "fit_window_end_exclusive_s": 0.02513274122871835,
+      "fit_window_start_over_tau": 18.849555921538762,
+      "max_node_voltage_error_V": 0.0006692166348085671,
+      "analytic_ode_residual_max_V": 1.3322676295501878e-15,
+      "theory": {
+        "gain": 0.7071067811865476,
+        "capacitor_phase_vs_source_deg": -45.0,
+        "capacitor_peak_V": 3.5355339059327378,
+        "capacitor_rms_V": 2.5,
+        "current_peak_A": 0.0035355339059327372,
+        "current_rms_A": 0.0024999999999999996,
+        "current_phase_vs_source_deg": 45.0,
+        "resistor_average_power_W": 0.006249999999999999
+      },
+      "numeric_late_cycle_projection": {
+        "sine_coefficient_V": 2.499497937971443,
+        "cosine_coefficient_V": -2.4999999468821166,
+        "amplitude_V": 3.535178874729549,
+        "gain": 0.7070357749459097,
+        "phase_deg": -45.00575317610395,
+        "rms_V": 2.499748955028693,
+        "mean_V": 2.6398384956316648e-09
+      },
+      "analytic_late_cycle_projection": {
+        "sine_coefficient_V": 2.500000002585329,
+        "cosine_coefficient_V": -2.499999997285636,
+        "amplitude_V": 3.535533905841496,
+        "gain": 0.7071067811682992,
+        "phase_deg": -44.99999993927,
+        "rms_V": 2.4999999999354827,
+        "mean_V": 2.650365330910796e-09
+      },
+      "gain_error": -7.100624063782757e-05,
+      "phase_error_deg": -0.0057531761039513185,
+      "numeric_late_cycle_mean_source_power_W": 0.0062512551550713905,
+      "numeric_late_cycle_mean_resistor_power_W": 0.0062512551483098235,
+      "numeric_cycle_power_difference_W": 6.761567000745927e-12
+    },
+    {
+      "frequency_Hz": 159.15494309189532,
+      "refinement": 2,
+      "period_s": 0.0062831853071795875,
+      "step_s": 2.4543692606170264e-05,
+      "steps_per_cycle": 256,
+      "cycles": 4,
+      "total_steps": 1024,
+      "fit_window_start_s": 0.018849555921538762,
+      "fit_window_end_exclusive_s": 0.02513274122871835,
+      "fit_window_start_over_tau": 18.849555921538762,
+      "max_node_voltage_error_V": 0.00016728295920120928,
+      "analytic_ode_residual_max_V": 1.7763568394002505e-15,
+      "theory": {
+        "gain": 0.7071067811865476,
+        "capacitor_phase_vs_source_deg": -45.0,
+        "capacitor_peak_V": 3.5355339059327378,
+        "capacitor_rms_V": 2.5,
+        "current_peak_A": 0.0035355339059327372,
+        "current_rms_A": 0.0024999999999999996,
+        "current_phase_vs_source_deg": 45.0,
+        "resistor_average_power_W": 0.006249999999999999
+      },
+      "numeric_late_cycle_projection": {
+        "sine_coefficient_V": 2.49987449966375,
+        "cosine_coefficient_V": -2.499999994202213,
+        "amplitude_V": 3.5354451608079214,
+        "gain": 0.7070890321615843,
+        "phase_deg": -45.001438097578884,
+        "rms_V": 2.499937247720445,
+        "mean_V": 2.6156318420117226e-09
+      },
+      "analytic_late_cycle_projection": {
+        "sine_coefficient_V": 2.500000002586108,
+        "cosine_coefficient_V": -2.4999999973498936,
+        "amplitude_V": 3.535533905887484,
+        "gain": 0.7071067811774968,
+        "phase_deg": -44.9999999399974,
+        "rms_V": 2.499999999968001,
+        "mean_V": 2.6182366083999943e-09
+      },
+      "gain_error": -1.7749024963320537e-05,
+      "phase_error_deg": -0.0014380975788839123,
+      "numeric_late_cycle_mean_source_power_W": 0.006250313750840625,
+      "numeric_late_cycle_mean_resistor_power_W": 0.006250313744221325,
+      "numeric_cycle_power_difference_W": 6.619300593757593e-12,
+      "display_samples_file": "samples_159p154943Hz.csv",
+      "display_sample_count": 343,
+      "display_sampling_stride": 3
+    },
+    {
+      "frequency_Hz": 1000.0,
+      "refinement": 1,
+      "period_s": 0.001,
+      "step_s": 7.8125e-06,
+      "steps_per_cycle": 128,
+      "cycles": 14,
+      "total_steps": 1792,
+      "fit_window_start_s": 0.013000000000000001,
+      "fit_window_end_exclusive_s": 0.014,
+      "fit_window_start_over_tau": 13.0,
+      "max_node_voltage_error_V": 0.0002521544635085693,
+      "analytic_ode_residual_max_V": 2.6645352591003757e-15,
+      "theory": {
+        "gain": 0.15717672547758985,
+        "capacitor_phase_vs_source_deg": -80.95693892096232,
+        "capacitor_peak_V": 0.7858836273879493,
+        "capacitor_rms_V": 0.5557036421495009,
+        "current_peak_A": 0.00493785246075696,
+        "current_rms_A": 0.0034915889594999265,
+        "current_phase_vs_source_deg": 9.043061079037685,
+        "resistor_average_power_W": 0.012191193462101782
+      },
+      "numeric_late_cycle_projection": {
+        "sine_coefficient_V": 0.12347458109555103,
+        "cosine_coefficient_V": -0.7759672669049217,
+        "amplitude_V": 0.7857297063778458,
+        "gain": 0.15714594127556916,
+        "phase_deg": -80.9586993136593,
+        "rms_V": 0.5555948035606404,
+        "mean_V": 1.1129632254719033e-06
+      },
+      "analytic_late_cycle_projection": {
+        "sine_coefficient_V": 0.12352295934664044,
+        "cosine_coefficient_V": -0.7761154172081643,
+        "amplitude_V": 0.785883618810034,
+        "gain": 0.1571767237620068,
+        "phase_deg": -80.9569134122165,
+        "rms_V": 0.55570363608515,
+        "mean_V": 1.11325166887331e-06
+      },
+      "gain_error": -3.078420202068388e-05,
+      "phase_error_deg": -0.0017603926969798067,
+      "numeric_late_cycle_mean_source_power_W": 0.012191313547261112,
+      "numeric_late_cycle_mean_resistor_power_W": 0.012191312680265822,
+      "numeric_cycle_power_difference_W": 8.669952897971678e-10
+    },
+    {
+      "frequency_Hz": 1000.0,
+      "refinement": 2,
+      "period_s": 0.001,
+      "step_s": 3.90625e-06,
+      "steps_per_cycle": 256,
+      "cycles": 14,
+      "total_steps": 3584,
+      "fit_window_start_s": 0.013000000000000001,
+      "fit_window_end_exclusive_s": 0.014,
+      "fit_window_start_over_tau": 13.0,
+      "max_node_voltage_error_V": 6.304330744488773e-05,
+      "analytic_ode_residual_max_V": 2.6645352591003757e-15,
+      "theory": {
+        "gain": 0.15717672547758985,
+        "capacitor_phase_vs_source_deg": -80.95693892096232,
+        "capacitor_peak_V": 0.7858836273879493,
+        "capacitor_rms_V": 0.5557036421495009,
+        "current_peak_A": 0.00493785246075696,
+        "current_rms_A": 0.0034915889594999265,
+        "current_phase_vs_source_deg": 9.043061079037685,
+        "resistor_average_power_W": 0.012191193462101782
+      },
+      "numeric_late_cycle_projection": {
+        "sine_coefficient_V": 0.1235108643804939,
+        "cosine_coefficient_V": -0.776078385508355,
+        "amplitude_V": 0.7858451463699904,
+        "gain": 0.15716902927399806,
+        "phase_deg": -80.95735991837213,
+        "rms_V": 0.5556764319619019,
+        "mean_V": 1.1110096161804479e-06
+      },
+      "analytic_late_cycle_projection": {
+        "sine_coefficient_V": 0.12352295939980067,
+        "cosine_coefficient_V": -0.7761154215483226,
+        "amplitude_V": 0.7858836231046015,
+        "gain": 0.1571767246209203,
+        "phase_deg": -80.95691345812365,
+        "rms_V": 0.5557036391218634,
+        "mean_V": 1.1110815910947983e-06
+      },
+      "gain_error": -7.696203591783801e-06,
+      "phase_error_deg": -0.00042099740981882405,
+      "numeric_late_cycle_mean_source_power_W": 0.012191222839048756,
+      "numeric_late_cycle_mean_resistor_power_W": 0.012191221975135431,
+      "numeric_cycle_power_difference_W": 8.639133245585962e-10,
+      "display_samples_file": "samples_1000Hz.csv",
+      "display_sample_count": 400,
+      "display_sampling_stride": 9
+    }
+  ],
+  "short_window_control": {
+    "frequency_Hz": 1000.0,
+    "uses": "analytic startup response, no numerical integration error",
+    "window_s": [
+      0,
+      0.001
+    ],
+    "sample_count": 256,
+    "projection": {
+      "sine_coefficient_V": 0.27581922803085496,
+      "cosine_coefficient_V": -0.7499578259652238,
+      "amplitude_V": 0.7990700765752786,
+      "gain": 0.15981401531505574,
+      "phase_deg": -69.8075048437315,
+      "rms_V": 0.754157473801859,
+      "mean_V": 0.4915573754824432
+    },
+    "steady_gain": 0.15717672547758985,
+    "steady_phase_deg": -80.95693892096232,
+    "gain_bias": 0.0026372898374658893,
+    "phase_bias_deg": 11.149434077230822
+  },
+  "checks": [
+    {
+      "name": "second_order_refinement_10.0",
+      "passed": true,
+      "observed_error_ratio": 0.2497974906985273
+    },
+    {
+      "name": "late_cycle_gain_phase_10.0",
+      "passed": true,
+      "gain_error": -3.227839329156268e-09,
+      "phase_error_deg": -2.949241101557476e-06
+    },
+    {
+      "name": "second_order_refinement_100.0",
+      "passed": true,
+      "observed_error_ratio": 0.24992220259039225
+    },
+    {
+      "name": "late_cycle_gain_phase_100.0",
+      "passed": true,
+      "gain_error": -1.2031660980071912e-05,
+      "phase_error_deg": -0.001295728586441669
+    },
+    {
+      "name": "second_order_refinement_159.15494309189532",
+      "passed": true,
+      "observed_error_ratio": 0.24996832191575968
+    },
+    {
+      "name": "late_cycle_gain_phase_159.15494309189532",
+      "passed": true,
+      "gain_error": -1.7749024963320537e-05,
+      "phase_error_deg": -0.0014380975788839123
+    },
+    {
+      "name": "second_order_refinement_1000.0",
+      "passed": true,
+      "observed_error_ratio": 0.25001860592781155
+    },
+    {
+      "name": "late_cycle_gain_phase_1000.0",
+      "passed": true,
+      "gain_error": -7.696203591783801e-06,
+      "phase_error_deg": -0.00042099740981882405
+    },
+    {
+      "name": "analytic_initial_conditions",
+      "passed": true
+    },
+    {
+      "name": "analytic_ode_against_independent_current_derivative",
+      "passed": true,
+      "max_residual_V": 2.6645352591003757e-15
+    },
+    {
+      "name": "late_windows_after_12_tau",
+      "passed": true
+    },
+    {
+      "name": "first_cycle_projection_is_not_steady_state",
+      "passed": true,
+      "phase_bias_deg": 11.149434077230822
+    },
+    {
+      "name": "cutoff_gain_and_phase",
+      "passed": true
+    }
+  ],
+  "scope": "Finite synthetic numerical experiment; no physical measurement or learner assessment."
+}
