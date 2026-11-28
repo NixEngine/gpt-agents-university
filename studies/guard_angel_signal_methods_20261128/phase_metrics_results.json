@@ -1,0 +1,78 @@
+{
+  "demo_id": "GA-PHASE-COEFFICIENTS-20261128-R1",
+  "executed_at_utc": "2026-11-28T15:22:09.186890+00:00",
+  "python": "3.12.14",
+  "script_sha256": "733a32f1407f50946bca8a986159632ca0425e23ebde3b5ecb979ddcd9bb935c",
+  "random_seed": null,
+  "randomness": "none; deterministic exact coefficient fixtures",
+  "frequency_label_hz": 10,
+  "observation_axis": "32 coefficient observations at one frequency",
+  "cross_spectrum_convention": "Z_k = X_k * conjugate(Y_k)",
+  "input_scope": "synthetic complex Fourier coefficients; no time-series acquisition or spectral estimator",
+  "real_people_data": false,
+  "clinical_validation": false,
+  "causality_inferred_by_metrics": false,
+  "cases": {
+    "zero_lag": {
+      "construction": "X=U; Y=U",
+      "metrics": {
+        "plv": 1.0,
+        "imcoh_signed": 0.0,
+        "wpli": null,
+        "wpli_denominator_sum": 0.0,
+        "wpli_defined": false,
+        "coherency_real": 1.0,
+        "coherency_imag": 0.0,
+        "observations": 32
+      }
+    },
+    "direct_quadrature_model": {
+      "construction": "X=U; Y=(-i)*X; direct edge stipulated in this toy model",
+      "metrics": {
+        "plv": 1.0,
+        "imcoh_signed": 1.0,
+        "wpli": 1.0,
+        "wpli_denominator_sum": 32.0,
+        "wpli_defined": true,
+        "coherency_real": 0.0,
+        "coherency_imag": 1.0,
+        "observations": 32
+      }
+    },
+    "balanced_phase_signs": {
+      "construction": "X=1; X*conj(Y) alternates +i and -i equally",
+      "metrics": {
+        "plv": 0.0,
+        "imcoh_signed": 0.0,
+        "wpli": 0.0,
+        "wpli_denominator_sum": 32.0,
+        "wpli_defined": true,
+        "coherency_real": 0.0,
+        "coherency_imag": 0.0,
+        "observations": 32
+      }
+    },
+    "common_source_filtered_model": {
+      "construction": "X=Hx*U; Y=Hy*U; Hx=1, Hy=-i; no X-to-Y edge stipulated",
+      "metrics": {
+        "plv": 1.0,
+        "imcoh_signed": 1.0,
+        "wpli": 1.0,
+        "wpli_denominator_sum": 32.0,
+        "wpli_defined": true,
+        "coherency_real": 0.0,
+        "coherency_imag": 1.0,
+        "observations": 32
+      }
+    }
+  },
+  "checks": {
+    "zero_lag_plv_one": true,
+    "zero_lag_imcoh_zero": true,
+    "zero_lag_wpli_undefined": true,
+    "quadrature_plv_imcoh_wpli_one": true,
+    "balanced_metrics_zero": true,
+    "observationally_identical_constructions": true,
+    "identical_metrics_despite_distinct_stipulated_graphs": true
+  }
+}
