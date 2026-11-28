@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-28T18:58:00-03:00",
+  "status": "inventory_planning_only",
+  "authorship": {
+    "asset_disclosure_and_permission": "Júnior",
+    "classification_and_plan": "GPT"
+  },
+  "assets": [
+    {
+      "asset_id": "GAU-MAINS-TONGOU-SY1-WT-01",
+      "model": "Tongou TO-Q-SY1-WT",
+      "ownership": "already_owned_unused",
+      "rated_marking": "63A, 90-240V AC, 50/60Hz, 1P+N",
+      "metering": false,
+      "switching": true,
+      "manufacturer_protection": {
+        "circuit_protection": false,
+        "over_current_under_over_voltage": false,
+        "temperature_protection": false
+      },
+      "recommended_role": "optional actuator/control channel only",
+      "priority": "low",
+      "installation_gate": "qualified electrician, upstream certified protection, enclosure, conductor and torque verification"
+    },
+    {
+      "asset_id": "GAU-MAINS-TONGOU-SY1-JWT-01",
+      "model": "Tongou TO-Q-SY1-JWT",
+      "ownership": "already_owned_unused",
+      "rated_marking": "63A, 90-240V AC, 50/60Hz, 1P+N",
+      "metering": true,
+      "metering_claim": "real-time voltage/current/power, energy consumption, Class 2.0",
+      "switching": true,
+      "manufacturer_protection": {
+        "circuit_protection": false,
+        "over_current_under_over_voltage": false,
+        "temperature_protection": false
+      },
+      "recommended_role": "DIN-rail comparative energy meter behind independent protection",
+      "priority": "medium",
+      "installation_gate": "qualified electrician, upstream certified protection, enclosure, conductor and torque verification"
+    },
+    {
+      "asset_id": "GAU-MAINS-SONOFF-POWR320D-01",
+      "model": "SONOFF POW Elite POWR320D",
+      "ownership": "already_owned_unused",
+      "rated_marking": "100-240V AC, 50/60Hz, 20A max",
+      "metering": true,
+      "metering_claim": "voltage, current, active power, cumulative energy and app history/export",
+      "switching": true,
+      "manufacturer_protection": {
+        "configurable_thresholds": ["power", "voltage", "current"],
+        "external_preliminary_protection_required": "maximum C20A circuit breaker"
+      },
+      "recommended_role": "preferred dedicated monitored branch or sequential comparison meter",
+      "priority": "high",
+      "installation_gate": "professional electrician, enclosed terminals, upstream max C20A breaker, wiring cross-section review"
+    },
+    {
+      "asset_id": "GAU-MAINS-SONOFF-S31-01",
+      "model": "SONOFF S31",
+      "ownership": "already_owned_unused",
+      "rated_marking": "120V AC, 60Hz, 15A max, 1800W max",
+      "metering": true,
+      "metering_claim": "real-time voltage/current/power and energy history",
+      "switching": true,
+      "recommended_role": "plug-in comparison channel for verified 127V, low-to-moderate, factory-enclosed loads",
+      "priority": "medium",
+      "installation_gate": "verify outlet voltage, plug/adapter rating, grounding and load current before use"
+    }
+  ],
+  "procurement_effect": {
+    "do_not_buy_now": [
+      "additional household smart plugs",
+      "additional household inline energy switches"
+    ],
+    "continue_prioritizing": [
+      "ADALM2000 or Analog Discovery 3",
+      "low-voltage components",
+      "reference DMM when justified"
+    ]
+  }
+}
