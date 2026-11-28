@@ -1,0 +1,73 @@
+{
+  "record_id": "GA-METHODS-20261128-R1",
+  "accessed_at_utc": "2026-11-28T15:19:38.894229+00:00",
+  "primary_sources_only": true,
+  "sources": [
+    {
+      "id": "M01",
+      "authors": "Lachaux et al.",
+      "year": 1999,
+      "topic": "Phase-locking statistics",
+      "doi": "10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10619414/",
+      "reading_scope": "Abstract and indexed original-article content; PMC direct opening returned browser challenge."
+    },
+    {
+      "id": "M02",
+      "authors": "Nolte et al.",
+      "year": 2004,
+      "topic": "Imaginary part of coherency",
+      "doi": "10.1016/j.clinph.2004.04.029",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15351371/",
+      "reading_scope": "Abstract and indexed introduction; complete article not reviewed."
+    },
+    {
+      "id": "M03",
+      "authors": "Vinck et al.",
+      "year": 2011,
+      "topic": "Weighted phase lag index and estimator bias",
+      "doi": "10.1016/j.neuroimage.2011.01.055",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21276857/",
+      "reading_scope": "PubMed abstract read; full publisher text opening returned 403."
+    },
+    {
+      "id": "M04",
+      "authors": "Pascual-Marqui et al.",
+      "year": 2014,
+      "topic": "Isolated effective coherence, distinct from imaginary coherency",
+      "doi": "10.3389/fnhum.2014.00448",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2014.00448/full",
+      "reading_scope": "Abstract and methods sections examined; not a full article review."
+    },
+    {
+      "id": "M05",
+      "authors": "MNE-Connectivity maintainers",
+      "year": 2026,
+      "topic": "Official spectral_connectivity_epochs documentation",
+      "url": "https://mne.tools/mne-connectivity/stable/generated/mne_connectivity.spectral_connectivity_epochs.html",
+      "displayed_version": "0.9.0",
+      "reading_scope": "Methods, definitions and input axes examined; library not installed or executed in this demo."
+    },
+    {
+      "id": "M06",
+      "authors": "Mash et al.",
+      "year": 2020,
+      "topic": "EEG/fMRI study-design and paired-sample interpretation",
+      "doi": "10.1089/brain.2019.0693",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31884804/",
+      "reading_scope": "Primary record, abstract and selected indexed passages; no complete full-text or raw-data replication."
+    }
+  ],
+  "interpretation_notes": [
+    "iCoh cannot be presumed synonymous with ImC. Check source equations.",
+    "The complex-coefficient fixture is original didactic material, not an EEG pipeline.",
+    "No real-person data, no clinical or consciousness inference."
+  ],
+  "execution": {
+    "script": "phase_metrics_demo.py",
+    "results": "phase_metrics_results.json",
+    "executed": true,
+    "checks_passed": 7,
+    "test_cases": 4
+  }
+}
