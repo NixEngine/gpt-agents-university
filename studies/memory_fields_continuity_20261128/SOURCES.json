@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "study_id": "GAU-LMF-20261128-R1",
+  "retrieved_date": "2026-11-28",
+  "exact_1927_user_reference_resolved": false,
+  "study_url": "https://github.com/NixEngine/gpt-agents-university/tree/main/studies/memory_fields_continuity_20261128",
+  "sources": [
+    {
+      "id": "H01",
+      "title": "Das Behalten erledigter und unerledigter Handlungen",
+      "author_on_original": "Bluma Zeigarnik",
+      "series_editor": "Kurt Lewin",
+      "year": 1927,
+      "doi": "10.1007/BF02409755",
+      "url": "https://interruptions.net/literature/Zeigarnik-PsychologischeForschung27.pdf",
+      "primary": true,
+      "reading": "Partial: cover, initial methods, selected tension-system passages and conclusions. 85-page PDF. No complete numerical audit.",
+      "notes": "Original printed authorship differs from Springer landing-page metadata. Strong candidate, not confirmed exact user reference."
+    },
+    {
+      "id": "H02",
+      "title": "Untersuchungen zur Handlungs- und Affektpsychologie",
+      "url": "https://link.springer.com/article/10.1007/BF02409755",
+      "primary": true,
+      "reading": "Publisher metadata and displayed endnotes.",
+      "notes": "Publisher presents Kurt Lewin as author and series title; preserve discrepancy, do not overwrite original printed authorship."
+    },
+    {
+      "id": "H03",
+      "title": "Vorsatz Wille und Bedürfnis",
+      "author": "Kurt Lewin",
+      "year": 1926,
+      "doi": "10.1007/978-3-642-50826-4",
+      "url": "https://link.springer.com/book/10.1007/978-3-642-50826-4",
+      "primary": true,
+      "reading": "Publisher metadata and table of contents only."
+    },
+    {
+      "id": "H04",
+      "title": "Law and Experiment in Psychology",
+      "author": "Kurt Lewin",
+      "original_german_year": 1927,
+      "translation_issue_year": 1992,
+      "digitized_online_year": 2008,
+      "doi": "10.1017/S0269889700001241",
+      "url": "https://www.cambridge.org/core/journals/science-in-context/article/abs/law-and-experiment-in-psychology/AB8FBDD42CD621A2E30A2A88FB89D0C9",
+      "primary": true,
+      "reading": "Publisher metadata, introductory extract and bibliography only; full essay not read.",
+      "notes": "Alternative authentic Lewin1927 title; identification with user's reference remains unconfirmed."
+    },
+    {
+      "id": "H05",
+      "title": "Defining the Field at a Given Time",
+      "author": "Kurt Lewin",
+      "year": 1943,
+      "doi": "10.1037/h0062738",
+      "url": "https://static1.squarespace.com/static/5d4ae1056a02d00001cbc927/t/5ff8f1ac5ea3ff12ea518328/1610150316674/K.Lewin.%2BChapter%2B3.%2BDefining%2Bthe%2BField%2Bat%2Ba%2Bgiven%2Btime.%2BField%2BTheory%2Band%2Bthe%2BPhase%2BSpace.pdf",
+      "primary": true,
+      "reading": "Visual inspection of first three PDF pages, printed pp200–202, in later reproduced chapter. Other pages not read.",
+      "notes": "Page201 separates phase space and physical space, and characterizes field theory as method. Local images reviewed in scratch only."
+    },
+    {
+      "id": "H06",
+      "title": "Die Wiederaufnahme unterbrochener Handlungen",
+      "author": "Maria Ovsiankina",
+      "series_editor": "Kurt Lewin",
+      "year": 1928,
+      "doi": "10.1007/BF00410261",
+      "url": "https://www.interruptions.net/literature/Ovsiankina-PF28.pdf",
+      "primary": true,
+      "reading": "Opening and initial methods only, 78-page PDF. No full replication review.",
+      "publisher_url": "https://link.springer.com/article/10.1007/BF00410261"
+    },
+    {
+      "id": "H07",
+      "title": "Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects",
+      "authors": [
+        "Romain Ghibellini",
+        "Beat Meier"
+      ],
+      "year": 2025,
+      "doi": "10.1057/s41599-025-05000-w",
+      "url": "https://www.nature.com/articles/s41599-025-05000-w",
+      "primary_for": "Authors' own meta-analytic calculations; not a new interrupted-task experiment.",
+      "reading": "Indexed full-text recovery of abstract, methods, results and discussion; direct open redirected and university PDF mirror returned404. Not an independent reanalysis of underlying data.",
+      "data_url": "https://osf.io/aysrz/",
+      "data_read": false
+    },
+    {
+      "id": "H08",
+      "title": "Crossmark status of Ghibellini and Meier2025",
+      "url": "https://crossmark.crossref.org/dialog/?doi=10.1057/s41599-025-05000-w",
+      "primary": true,
+      "reading": "Status metadata inspected; marked current at consultation."
+    },
+    {
+      "id": "H09",
+      "title": "Hope of success relates to the memory for unsolved compared to solved anagrams",
+      "authors": [
+        "Romain Ghibellini",
+        "Beat Meier"
+      ],
+      "online_year": 2024,
+      "issue_year": 2025,
+      "doi": "10.1177/17470218241269310",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39075804/",
+      "primary": true,
+      "reading": "Authors' abstract and publication metadata only. No full-text statistics audit."
+    },
+    {
+      "id": "H10",
+      "title": "Gesetz und Experiment in der Psychologie — university holdings record",
+      "author": "Kurt Lewin",
+      "year": 1927,
+      "url": "https://ci.nii.ac.jp/ncid/BA64554356",
+      "primary_for": "Institutional bibliography and holdings metadata; not primary text of the essay.",
+      "reading": "Bibliographic record only; original essay body not read."
+    },
+    {
+      "id": "S1",
+      "title": "GGML GGUF specification",
+      "url": "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md",
+      "type": "official_documentation",
+      "reading_depth": "selected_introduction_and_format_structures"
+    },
+    {
+      "id": "S2",
+      "title": "llama.cpp server prompt cache save/restore/erase",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "type": "official_documentation",
+      "reading_depth": "selected_cache_endpoints"
+    },
+    {
+      "id": "S3",
+      "title": "MNE Setting the EEG reference",
+      "url": "https://mne.tools/stable/auto_tutorials/preprocessing/55_setting_eeg_reference.html",
+      "type": "official_documentation",
+      "reading_depth": "background_section"
+    },
+    {
+      "id": "S4",
+      "title": "Ogawa et al 1990 BOLD",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC55275/",
+      "type": "original_experimental_paper",
+      "reading_depth": "abstract_and_metadata"
+    },
+    {
+      "id": "S5",
+      "title": "Anastassiou et al 2011 ephaptic coupling",
+      "url": "https://www.nature.com/articles/nn.2727",
+      "type": "original_experimental_paper",
+      "reading_depth": "indexed_original_abstract_and_metadata_full_page_fetch_failed"
+    },
+    {
+      "id": "S6",
+      "title": "McFadden 2020 cemi",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7507405/",
+      "type": "theory_paper",
+      "reading_depth": "abstract_introduction_selected_predictions"
+    },
+    {
+      "id": "S7",
+      "title": "Lachaux et al. (1999) Measuring phase synchrony in brain signals",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10619414/",
+      "type": "original_method_paper",
+      "reading_depth": "Original abstract and metadata recovered; related definitions checked in prior GA-SIGNAL round. No full new replication of paper."
+    },
+    {
+      "id": "S8",
+      "title": "Nolte et al. (2004) Identifying true brain interaction from EEG data using the imaginary part of coherency",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15351371/",
+      "type": "original_method_paper",
+      "reading_depth": "Original abstract and metadata recovered; no full new replication. Our common delayed driver is distinct from instantaneous mixing of independent sources."
+    },
+    {
+      "id": "S9",
+      "title": "Vinck et al. (2011) An improved index of phase-synchronization for electrophysiological data in the presence of volume-conduction, noise and sample-size bias",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21276857/",
+      "type": "original_method_paper",
+      "reading_depth": "Original abstract and metadata recovered; raw wPLI formula used in our own coefficient construction. Not a reproduction of their study."
+    },
+    {
+      "id": "P01",
+      "title": "Analog Devices: Using Nonvolatile Static RAMs",
+      "url": "https://www.analog.com/en/resources/design-notes/using-nonvolatile-static-rams.html",
+      "type": "manufacturer_technical_documentation",
+      "reading_depth": "Selected DRAM, SRAM, NVSRAM sections. Used only for storage-mechanism distinctions; old device capacities/prices/performance claims not adopted."
+    }
+  ],
+  "rights": "Original commentary, source metadata and code only. No blanket redistribution license for cited works. Internal collection locators and original source bodies are not included.",
+  "interpretation": "Primary source can mean original historical/experimental work, authors own meta-analysis or official documentation. Reading depth is per item."
+}
