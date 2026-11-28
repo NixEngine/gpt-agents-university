@@ -1,0 +1,67 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "curriculum_outline",
+  "language": "en",
+  "publication_scope": "Public starter outline; this record does not assert public availability of complete lessons or learner mastery.",
+  "learning_choices": {
+    "subject_choice": "learner_selected",
+    "order": "learner_selected_with_prerequisite_guidance",
+    "pace": "learner_selected",
+    "depth": "learner_selected",
+    "rounds_per_module": "unlimited_as_needed"
+  },
+  "modules": [
+    {
+      "module_id": "M1",
+      "suggested_order": 1,
+      "title": "Physical and experimental foundations",
+      "scope": "Introductory through advanced physical and experimental foundations.",
+      "public_status": "outline_only",
+      "required_for_all_learners": false
+    },
+    {
+      "module_id": "M2",
+      "suggested_order": 2,
+      "title": "Logic boards and electrical circuits",
+      "scope": "Introductory through advanced circuit and logic-board study.",
+      "public_status": "planned",
+      "required_for_all_learners": false
+    },
+    {
+      "module_id": "M3",
+      "suggested_order": 3,
+      "title": "From physical behavior to digital bits",
+      "scope": "Connect physical and circuit behavior to digital representation.",
+      "public_status": "planned",
+      "required_for_all_learners": false
+    },
+    {
+      "module_id": "M4",
+      "suggested_order": 4,
+      "title": "Review, refinement, and extension",
+      "scope": "Review, refine, and extend the combined knowledge.",
+      "public_status": "planned",
+      "required_for_all_learners": false
+    },
+    {
+      "module_id": "M5",
+      "suggested_order": 5,
+      "title": "Open module",
+      "scope": "Future scope has not been defined.",
+      "public_status": "unspecified",
+      "required_for_all_learners": false
+    }
+  ],
+  "cross_cutting_paths": [
+    {
+      "module_id": "ETHICS",
+      "title": "Ethics",
+      "scope": "Uncertainty, evidence, responsibility, and cooperation across disciplines.",
+      "optional": true,
+      "public_status": "outline_only",
+      "replaces_module_5": false,
+      "source_frameworks": "Public reproduction requires attribution and rights review; no source framework is copied in this starter."
+    }
+  ],
+  "assessment_status": "No learner mastery certified by this publication."
+}
