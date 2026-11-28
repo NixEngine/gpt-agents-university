@@ -1,0 +1,21 @@
+{
+  "result": {
+    "get_emeter_data": {
+      "power_mw": 141916,
+      "voltage_mv": 127700,
+      "current_ma": 590
+    },
+    "get_energy_usage": {
+      "today_energy": 1102,
+      "month_energy": 24842,
+      "current_power": 141916
+    },
+    "device_info": {
+      "device_on": true,
+      "ip": "192.0.2.61",
+      "mac": "AA-BB-CC-DD-EE-FF",
+      "ssid": "PRIVATE-NET",
+      "device_id": "SECRET-ID"
+    }
+  }
+}
