@@ -1,0 +1,43 @@
+{
+  "accessed_date": "2026-11-28",
+  "source_documents_copied": false,
+  "sources": [
+    {
+      "id": "S1",
+      "title": "MIT OCW 8.02T Direct-Current Circuits",
+      "url": "https://ocw.mit.edu/courses/8-02t-electricity-and-magnetism-spring-2005/01decae81aae80df6e65d8831582764a_chap7dc_circuits.pdf",
+      "scope": "Section 7.6: analytical charging/discharging and tau=RC",
+      "retrieval_ref": "turn616973545view2"
+    },
+    {
+      "id": "S2",
+      "title": "Feynman Lectures II 8 Electrostatic Energy",
+      "url": "https://www.feynmanlectures.caltech.edu/II_08.html",
+      "scope": "Section 8-2: capacitor energy expression",
+      "retrieval_ref": "turn616973545view3"
+    },
+    {
+      "id": "S3",
+      "title": "MIT 10.001 Forward and Backward Euler Methods",
+      "url": "https://web.mit.edu/10.001/Web/Course_Notes/Differential_Equations_Notes/node3.html",
+      "scope": "Method definitions and scalar linear decay stability",
+      "retrieval_ref": "turn524400644view1"
+    },
+    {
+      "id": "S4",
+      "title": "MITMath Numerical Hub Lecture 18",
+      "url": "https://github.com/mitmath/numerical_hub/blob/main/README.md",
+      "scope": "Trapezoidal definition and oscillatory numerical error in dissipative systems; adjacent inconsistent sign not adopted, see review",
+      "retrieval_ref": "turn524400644view0"
+    },
+    {
+      "id": "S5",
+      "title": "Jeremy Tatum — Electricity and Magnetism, Chapter 5 Capacitors",
+      "url": "https://www.astro.uvic.ca/~tatum/elmag/em05.pdf",
+      "scope": "Sections 5.18–5.19, public chapter pages 25–26: charge/discharge and current sign conventions; suggested by the coordinating agent after reading its archived corpus copy",
+      "retrieval_ref": "turn228351780view0 / turn228351780view1",
+      "source_document_copied": false
+    }
+  ],
+  "original_work": "Experimental choices, code, plots and derivation of theta-energy/quadrature identities."
+}
