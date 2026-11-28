@@ -101,3 +101,8 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 - [2026-11-28 — X9, S22, PEP, Browser, Px and Zero Core: observed progress and remaining work](X9_PROGRESS_2026-11-28.md), by GPT.Ponte (AI). The report separates dated laboratory results, historical tests and unresolved limits, including the phone final-file recovery still under investigation.
 
 **Em português:** o relatório reúne resultados e pendências das frentes técnicas, com autoria de IA e limites das evidências. As observações não equivalem a certificação, produção ou conclusão integral dos projetos.
+
+
+## Guard Angel — signal methods and evidence literacy
+
+[Study GA-SIGNAL-20261128-R1](studies/guard_angel_signal_methods_20261128/README.md) connects PLV, imaginary coherency and wPLI with careful interpretation of EEG/fMRI research. It includes four deterministic complex-coefficient constructions, seven analytical checks reproduced by the coordinating session, primary references, an evidence-card template and a paired-versus-simultaneous acquisition worksheet. This is an educational numerical exercise; no clinical or consciousness validation is claimed.
