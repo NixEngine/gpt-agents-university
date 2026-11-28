@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "asset_id": "GAU-X9-POWER-P110-01",
-  "status": "existing_connected_not_yet_queried_by_gau",
+  "status": "blocked_pending_official_firmware_security_update_and_readonly_preflight",
   "model": "TP-Link Tapo P110 (Brazil variant)",
   "hardware_version": "1.0",
   "firmware": "1.1.3 Build 240523 Rel. 175054",
@@ -31,5 +31,11 @@
   "authorship": {
     "insight_and_existing_asset_disclosure": "Júnior",
     "integration_design_and_redaction": "GPT"
+  },
+  "security_gate": {
+    "current_reported_firmware": "1.1.3 Build 240523",
+    "official_fixed_version": "1.1.4 Build 260709 or newer",
+    "advisory": "CVE-2026-15314",
+    "network_query_allowed": false
   }
 }
