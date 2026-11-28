@@ -2,7 +2,7 @@
   "schema_version": "0.1.0",
   "record_type": "curriculum_outline",
   "language": "en",
-  "publication_scope": "Public starter outline; this record does not assert public availability of complete lessons or learner mastery.",
+  "publication_scope": "Public curriculum outline plus one worked numerical RC study in Module 1; this record does not assert availability of a complete course or learner mastery.",
   "learning_choices": {
     "subject_choice": "learner_selected",
     "order": "learner_selected_with_prerequisite_guidance",
@@ -16,8 +16,17 @@
       "suggested_order": 1,
       "title": "Physical and experimental foundations",
       "scope": "Introductory through advanced physical and experimental foundations.",
-      "public_status": "outline_only",
-      "required_for_all_learners": false
+      "public_status": "outline_with_worked_study",
+      "required_for_all_learners": false,
+      "public_studies": [
+        {
+          "study_id": "GAU-M1-RC-TRANSIENT-R012",
+          "path": "studies/m1_rc_transient_r012/README.md",
+          "kind": "reproducible_numerical_model",
+          "physical_measurement": false,
+          "learner_mastery_assessed": false
+        }
+      ]
     },
     {
       "module_id": "M2",
