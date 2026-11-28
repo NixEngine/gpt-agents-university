@@ -38,6 +38,16 @@ The P110 can measure the **whole-X9 input envelope**, including PSU conversion l
 
 It cannot resolve waveform shape, phase angle, harmonics, inrush current or sub-second RC transients. Those require dedicated instruments.
 
+## Security gate before any LAN query
+
+The disclosed P110 V1 firmware predates TP-Link's official fix for CVE-2026-15314, an authenticated HTTP denial-of-service vulnerability. **Do not run the LAN probe until the Tapo app confirms official firmware `1.1.4 Build 260709` or newer.** After that confirmation, set:
+
+```bash
+export GAU_TAPO_SECURITY_GATE=p110-v1-1.1.4-or-newer-confirmed
+```
+
+The program refuses network access without this exact gate. Fixture/offline tests remain available while the gate is closed. Do not enable third-party compatibility, downgrade firmware, factory-reset the plug or weaken network isolation merely to make an unofficial library work.
+
 ## Dependencies
 
 Create an isolated environment on X9; do not install into the system Python:
@@ -58,6 +68,7 @@ export TAPO_HOST='<private-lan-address>'
 export TAPO_ALIAS='x9-power'
 export KASA_USERNAME='<tapo-account-email>'
 read -rsp 'Tapo password: ' KASA_PASSWORD; export KASA_PASSWORD; echo
+export GAU_TAPO_SECURITY_GATE=p110-v1-1.1.4-or-newer-confirmed
 ```
 
 For a durable service, use a root-owned environment file or systemd credentials rather than shell history.
@@ -98,7 +109,7 @@ python3 tapo_p110_readonly.py \
 
 ## Compatibility note
 
-The exact Brazilian hardware/firmware combination must be tested. `python-kasa` supports many P110 variants but not every protocol/firmware combination. A failed preflight is a compatibility result, not permission to downgrade security, factory-reset the plug, or change third-party compatibility settings without review.
+The exact Brazilian hardware/firmware combination must be tested after the official security update. `python-kasa` supports many P110 variants but not every protocol/firmware combination. A failed preflight is a compatibility result, not permission to downgrade security, factory-reset the plug, or change third-party compatibility settings without review.
 
 ## Privacy boundary
 
