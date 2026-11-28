@@ -1,0 +1,7 @@
+category,item,status,decision,reason
+smart_plug,Additional household energy smart plug,not_needed,defer,"P110 and S31 already cover plug-in coarse telemetry"
+inline_meter,Additional household inline smart energy switch,not_needed,defer,"POWR320D and Tongou JWT already owned"
+remote_switch,Additional DIN remote switch,not_needed,defer,"Tongou WT already owned, though lowest scientific priority"
+usb_lab,ADALM2000 or Analog Discovery 3,missing,retain_priority,"Required for waveform, phase and low-voltage transient acquisition"
+low_voltage_power,Nordic PPK2,missing,retain_conditional,"Distinct low-voltage current/energy profiling role"
+reference_meter,Reference DMM/power analyser,missing,defer_until_protocol,"Needed only after relative-comparison workflow is stable"
