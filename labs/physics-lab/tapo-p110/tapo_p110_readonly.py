@@ -12,6 +12,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -19,19 +20,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable, Mapping
 
-SENSITIVE_KEYS = {
-    "ip",
-    "host",
-    "mac",
-    "ssid",
-    "device_id",
-    "owner",
-    "latitude",
-    "longitude",
-    "bssid",
-    "oem_id",
-    "hw_id",
-}
+ALIAS_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$")
+
+
+def validate_alias(alias: str) -> str:
+    """Accept only a short filename-safe public alias."""
+    if not ALIAS_RE.fullmatch(alias):
+        raise ValueError("alias must match [A-Za-z0-9][A-Za-z0-9._-]{0,63}")
+    return alias
 
 
 def build_kasa_command(host: str) -> list[str]:
@@ -145,6 +141,7 @@ def write_capture(
     public_dir: Path,
 ) -> dict[str, str]:
     """Write immutable raw JSON and a redacted public telemetry record."""
+    alias = validate_alias(alias)
     raw_dir.mkdir(parents=True, exist_ok=True)
     public_dir.mkdir(parents=True, exist_ok=True)
     stamp = _safe_stamp(captured_at)
