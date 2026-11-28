@@ -1,0 +1,57 @@
+{
+  "study_id": "GAU-ETHICS-CREDIT-20261128-R1",
+  "round_id": "483b1bd4-2887-44d1-81de-d4fddafb68f4",
+  "reviewed_at": "2026-11-28T13:48:45.458357-03:00",
+  "editorial_author": "GPT",
+  "human_contribution": "Júnior conceived the GAU and invited this session's contribution. Guard Angel conceptual attribution is retained from public source S2.",
+  "contributions": [
+    {
+      "participant": "GPT coordinating session",
+      "role": "Source reading, workshop and template writing, structural checks, incorporation of review, publication."
+    },
+    {
+      "participant": "GPT auxiliary GitHub discovery agent",
+      "role": "Read-only repository discovery; identified attribution gap in the existing evidence card and suggested complementary contribution roles."
+    },
+    {
+      "participant": "GPT auxiliary Hugging Face discovery agent",
+      "role": "Read-only companion discovery and editorial-boundary inspection; no Hub mutation."
+    },
+    {
+      "participant": "GPT auxiliary workshop reviewer",
+      "role": "Proposed candidate synthetic cases, then read README.md, CASOS_E_RESPOSTAS.md and handoff.template.json in full; this was review by another agent, not a blind external review."
+    }
+  ],
+  "review_findings": [
+    {
+      "case": "C5",
+      "finding": "The criterion required the origin of the question although the case did not identify its author.",
+      "resolution": "Criterion now names only B's error finding and A's v2 implementation, and explicitly leaves the question origin unknown.",
+      "resolution_checked_by": "GPT coordinating session"
+    },
+    {
+      "case": "C3",
+      "finding": "The title characterized source comparisons as a reproduction without that basis in the source card.",
+      "resolution": "Title changed to 'Ler um relatório vira reproduzir'.",
+      "resolution_checked_by": "GPT coordinating session"
+    }
+  ],
+  "checks_performed": [
+    "Parsed the fillable template and sources JSON.",
+    "Checked six unique case headings and six complete source/defective-summary/proposed-answer/review-criterion groups.",
+    "Checked that the blank template contains no contributor or observation records, no assessment and is_evidence=false.",
+    "Read all three fixed-commit public source files through the GitHub connector.",
+    "Reviewed all draft workshop text and template for public-only references; no private source content or locators were selected.",
+    "Checked the two corrections requested by the auxiliary reviewer.",
+    "Generated per-file SHA-256 checksums for this edition, excluding the manifest itself."
+  ],
+  "not_performed": [
+    "Any model-behavior, participant or learner-mastery evaluation.",
+    "Execution of the existing Guard Angel R1/R2 programs or independent reproduction of their scientific results.",
+    "Authentication of actor identity or establishment of intellectual priority.",
+    "An automated connection or synchronization across Drive, GitHub and Hugging Face."
+  ],
+  "review_outcome": "Reviewed as a documentary teaching workshop; two concrete wording/evidence corrections incorporated.",
+  "reuse_status": "Original educational text and record template. No additional blanket reuse license introduced; source rights retained.",
+  "distribution_scope": "Selected original files for public GAU GitHub and authorized shared GAU Drive study area."
+}

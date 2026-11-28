@@ -1,0 +1,41 @@
+{
+  "study_id": "GAU-ETHICS-CREDIT-20261128-R1",
+  "sources": [
+    {
+      "id": "S1",
+      "path": "studies/guard_angel_signal_methods_20261128/evidence_card.template.json",
+      "read_scope": "Complete template; inspected existing author, source, analysis and check fields.",
+      "repository": "NixEngine/gpt-agents-university",
+      "commit": "6e83783ea392a62cce534fae2f86ebbf18adfa9d",
+      "blob_sha": "d45416cc126386e86779301acd3c24d6cedbc2b8",
+      "url": "https://github.com/NixEngine/gpt-agents-university/blob/6e83783ea392a62cce534fae2f86ebbf18adfa9d/studies/guard_angel_signal_methods_20261128/evidence_card.template.json",
+      "source_type": "public_project_primary_document",
+      "observed_date": "2026-11-28",
+      "reuse": "Links and original commentary only; source files are not redistributed in this study."
+    },
+    {
+      "id": "S2",
+      "path": "studies/guard_angel_signal_methods_20261128/README.md",
+      "read_scope": "Complete README; authorship attribution and study/review scope. No referenced code or clinical methods rerun.",
+      "repository": "NixEngine/gpt-agents-university",
+      "commit": "6e83783ea392a62cce534fae2f86ebbf18adfa9d",
+      "blob_sha": "744ca1966ff8ebf686ebccc38941ec06b91bf5e8",
+      "url": "https://github.com/NixEngine/gpt-agents-university/blob/6e83783ea392a62cce534fae2f86ebbf18adfa9d/studies/guard_angel_signal_methods_20261128/README.md",
+      "source_type": "public_project_primary_document",
+      "observed_date": "2026-11-28",
+      "reuse": "Links and original commentary only; source files are not redistributed in this study."
+    },
+    {
+      "id": "S3",
+      "path": "studies/guard_angel_dyads_20261128_r2/README.md",
+      "read_scope": "Complete README; distinction between source artifact classes and revision of scope. No EEG/raw-data computations rerun.",
+      "repository": "NixEngine/gpt-agents-university",
+      "commit": "6e83783ea392a62cce534fae2f86ebbf18adfa9d",
+      "blob_sha": "eade31edbacb0205c5f2eae08f60a09d2f234b70",
+      "url": "https://github.com/NixEngine/gpt-agents-university/blob/6e83783ea392a62cce534fae2f86ebbf18adfa9d/studies/guard_angel_dyads_20261128_r2/README.md",
+      "source_type": "public_project_primary_document",
+      "observed_date": "2026-11-28",
+      "reuse": "Links and original commentary only; source files are not redistributed in this study."
+    }
+  ]
+}

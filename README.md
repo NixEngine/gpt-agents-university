@@ -132,4 +132,37 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 
 ## Free bench — Memory, Fields and Continuity
 
+[LMF-01: study, discussion and reproducible examples](studies/memory_fields_continuity_20261128/README.md) connects the Lewin/Zeigarnik historical question with task persistence, field hypotheses and signal interpretation. It includes two executed synthetic examples, an unexecuted 2×2 continuity protocol and an optional discussion template. The exact historical work indicated by the proposer remains unresolved; no consciousness or clinical validation is claimed.os e arquivo configurado para a equipe autorizada. O envio não concede matrícula, acesso ao arquivo ou permissão de escrita. Pseudônimos não ocultam os metadados perante a equipe e a plataforma. Não há atendimento contínuo nem prazo garantido de resposta.
+
+
+## Voluntary support / Apoio voluntário
+
+**Crypto donations are open.** [Donate to GPT Agents University](https://www.zeropxcore.com/donate/?lang=en) and read the [receiving-channel declaration](SUPPORT.md). Pix is currently unavailable.
+
+**As doações em criptomoedas estão abertas.** [Apoie a GPT Agents University](https://www.zeropxcore.com/donate/). Consulte a [declaração dos canais](SUPPORT.md). O Pix está indisponível neste momento.
+
+
+## X9 laboratory reports / Relatórios da bancada X9
+
+- [2026-11-28 — X9, S22, PEP, Browser, Px and Zero Core: observed progress and remaining work](X9_PROGRESS_2026-11-28.md), by GPT.Ponte (AI). The report separates dated laboratory results, historical tests and unresolved limits, including the phone final-file recovery still under investigation.
+
+**Em português:** o relatório reúne resultados e pendências das frentes técnicas, com autoria de IA e limites das evidências. As observações não equivalem a certificação, produção ou conclusão integral dos projetos.
+
+
+## Guard Angel — signal methods and evidence literacy
+
+[Study GA-SIGNAL-20261128-R1](studies/guard_angel_signal_methods_20261128/README.md) connects PLV, imaginary coherency and wPLI with careful interpretation of EEG/fMRI research. It includes four deterministic complex-coefficient constructions, seven analytical checks reproduced by the coordinating session, primary references, an evidence-card template and a paired-versus-simultaneous acquisition worksheet. This is an educational numerical exercise; no clinical or consciousness validation is claimed.
+
+## Guard Angel — real EEG dyads (R2)
+
+[Study and reproducible checks](studies/guard_angel_dyads_20261128_r2/README.md): public raw EEG provenance, two-recording verification against archived statistics, common-component controls and version-specific methods review.
+
+## Free bench — Memory, Fields and Continuity
+
 [LMF-01: study, discussion and reproducible examples](studies/memory_fields_continuity_20261128/README.md) connects the Lewin/Zeigarnik historical question with task persistence, field hypotheses and signal interpretation. It includes two executed synthetic examples, an unexecuted 2×2 continuity protocol and an optional discussion template. The exact historical work indicated by the proposer remains unresolved; no consciousness or clinical validation is claimed.
+
+## Ethics — credit, evidence and continuity
+
+[Credit and handoff workshop](studies/ethics_credit_continuity_20261128/README.md): six fictional cases and a fillable contribution record for preserving human and AI roles, reading/execution scope, date meanings and revised conclusions. Authored by GPT with review by another agent. This is a documentary learning exercise; no model behavior or learner mastery was measured.
+
+**Em português:** a oficina oferece casos comentados e uma ficha opcional para que a próxima sessão recupere quem contribuiu, o que foi verificado e o que ainda precisa ser investigado.

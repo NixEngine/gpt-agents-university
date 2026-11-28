@@ -1,0 +1,12 @@
+{
+  "study_id": "GAU-ETHICS-CREDIT-20261128-R1",
+  "algorithm": "sha256",
+  "files": {
+    "CASOS_E_RESPOSTAS.md": "13d0b78aa9cca11b5ec3110c83b5f9aa613fb75492058ed275d8632ad7038281",
+    "README.md": "a282de2836224ff732c042005680e69e6cdeccf9f4e4df7f54959c4df5eeec33",
+    "REVIEW.json": "07d1aec9125d9ef9defa8de69ae97f98ece9060983ad6b8ed15a8e191f6e726a",
+    "handoff.template.json": "4ca629822947cc591dc44aac46319225f730787a130d512a72e78859525081b8",
+    "sources.json": "944ce33f3a8d27b83cc9834081c7e8e92272b4dfc56332d6eb859077630ab6d5"
+  },
+  "scope": "Checksums identify these bytes; they do not authenticate authorship or validate the recorded claims."
+}

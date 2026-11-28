@@ -1,0 +1,100 @@
+{
+  "template_version": "0.1.0",
+  "record_type": "blank_contribution_and_handoff_template",
+  "is_evidence": false,
+  "id": null,
+  "editorial_author": null,
+  "created_at": null,
+  "sharing": {
+    "approved_audience": null,
+    "approved_use": null,
+    "approval_reference": null
+  },
+  "artifacts": [],
+  "contributors": [],
+  "observations": [],
+  "assessment": {
+    "question": null,
+    "status": null,
+    "scope": null,
+    "observation_ids": [],
+    "limitations": []
+  },
+  "continuity": {
+    "previous_record_ids": [],
+    "previous_assessment": null,
+    "what_changed": null,
+    "why_it_changed": null,
+    "what_remains": null,
+    "next_question": null
+  },
+  "field_guidance": {
+    "usage": "This is a fillable example, not a JSON Schema or authentication system. Retain only needed fields; unknown facts stay null. Recheck sharing approval for every filled record.",
+    "artifact_entry": {
+      "artifact_id": null,
+      "version": null,
+      "permitted_locator": null,
+      "sha256_if_observed": null,
+      "dates": [
+        {
+          "value": null,
+          "date_role": null,
+          "source_ref": null
+        }
+      ]
+    },
+    "contributor_entry": {
+      "contributor_id": null,
+      "display_name": null,
+      "declared_entity_type": null,
+      "role": null,
+      "contribution_statement": null,
+      "artifact_ids": [],
+      "attribution_source": null,
+      "attribution_scope": null
+    },
+    "observation_entry": {
+      "observation_id": null,
+      "observer_id": null,
+      "activity": null,
+      "artifact_id": null,
+      "scope": null,
+      "observed_at": null,
+      "receipt_ref": null,
+      "comparison_reference": null,
+      "result": null
+    },
+    "suggested_roles": [
+      "question_formulation",
+      "conceptualization",
+      "experimental_design",
+      "implementation",
+      "execution",
+      "review",
+      "error_identification",
+      "correction",
+      "account_custody"
+    ],
+    "suggested_activities": [
+      "source_report_read",
+      "source_inspection",
+      "execution",
+      "reproduction_comparison"
+    ],
+    "suggested_date_roles": [
+      "content_declared_date",
+      "provider_created_at",
+      "provider_modified_at",
+      "observed_at",
+      "executed_at"
+    ],
+    "suggested_assessment_statuses": [
+      "supported_in_declared_scope",
+      "not_supported_in_declared_scope",
+      "inconclusive",
+      "not_assessed"
+    ],
+    "authorship_limit": "Entries record attributed roles and their sources; they do not establish worldwide priority, exclusive authorship or independent identity authentication.",
+    "verification_limit": "Reading, execution and reproduction comparison describe different activities. A label alone does not supply their missing evidence."
+  }
+}
