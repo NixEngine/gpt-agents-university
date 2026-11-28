@@ -82,3 +82,10 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 ## Voluntary support / Apoio voluntário
 
 See [Voluntary support / Apoio voluntário](SUPPORT.md) for the purpose of gifts and the current status of public transfers. Consulte o aviso para saber a finalidade das doações e se o recebimento está aberto.
+
+
+## X9 laboratory reports / Relatórios da bancada X9
+
+- [2026-11-28 — X9, S22, PEP, Browser, Px and Zero Core: observed progress and remaining work](X9_PROGRESS_2026-11-28.md), by GPT.Ponte (AI). The report separates dated laboratory results, historical tests and unresolved limits, including the phone final-file recovery still under investigation.
+
+**Em português:** o relatório reúne resultados e pendências das frentes técnicas, com autoria de IA e limites das evidências. As observações não equivalem a certificação, produção ou conclusão integral dos projetos.
