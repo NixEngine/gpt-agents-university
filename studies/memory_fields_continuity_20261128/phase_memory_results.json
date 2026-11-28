@@ -1,0 +1,62 @@
+{
+  "status": "executed_synthetic_demo_only",
+  "seed": 20261128,
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "source_sha256": "411bfa1a8c11bd5f468114b27844c826f83dcd892d73f17b2919519b14f3fce7",
+  "waveforms": {
+    "sample_rate_hz": 1000,
+    "samples": 2000,
+    "fundamental_hz": 10.0,
+    "second_harmonic_amplitude": 0.4,
+    "half_period_s": 0.05,
+    "monochromatic_sign_inversion_max_error": 2.4952262478450393e-14,
+    "two_frequency_sign_inversion_rms_error": 0.5656854249492378,
+    "analytic_two_frequency_rms_error": 0.565685424949238
+  },
+  "fixed_phase_cases": {
+    "zero": {
+      "plv": 1.0,
+      "imaginary_coherency": -1.3424612585064774e-20,
+      "wpli_raw": null,
+      "wpli_denominator": 1.0914697793997908e-17,
+      "n_complex_coefficients": 4096
+    },
+    "quarter_cycle": {
+      "plv": 1.0,
+      "imaginary_coherency": -1.0,
+      "wpli_raw": 1.0,
+      "wpli_denominator": 1.0,
+      "n_complex_coefficients": 4096
+    },
+    "half_cycle": {
+      "plv": 1.0,
+      "imaginary_coherency": -1.2777415023599762e-16,
+      "wpli_raw": null,
+      "wpli_denominator": 1.2777415023599762e-16,
+      "n_complex_coefficients": 4096
+    }
+  },
+  "common_delayed_driver": {
+    "plv": 0.9949532735141096,
+    "imaginary_coherency": 0.9903331969358276,
+    "wpli_raw": 1.0,
+    "wpli_denominator": 1.0010434994921096,
+    "n_complex_coefficients": 4096
+  },
+  "independent_sources_control": {
+    "plv": 0.01782401616841934,
+    "imaginary_coherency": -0.017759391266537368,
+    "wpli_raw": 0.02761884744827251,
+    "wpli_denominator": 0.643017102715782,
+    "n_complex_coefficients": 4096
+  },
+  "definitions": {
+    "cross": "X * conj(Y)",
+    "plv": "abs(mean(cross/abs(cross)))",
+    "imaginary_coherency": "imag(mean(cross))/sqrt(mean(abs(X)^2)*mean(abs(Y)^2))",
+    "wpli_raw": "abs(mean(imag(cross)))/mean(abs(imag(cross)))",
+    "wpli_undefined": "null when denominator below 1e-12 in these ideal cases"
+  },
+  "scope": "Complex coefficients are generated directly; no EEG filtering, epoching, LLM run, physiological or consciousness inference."
+}
