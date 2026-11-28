@@ -1,0 +1,41 @@
+{
+  "study_id": "GAU-ELB-20261128-R1",
+  "retrieved_date": "2026-11-28",
+  "status": "selected primary-source readings; not a systematic review",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "A Report on the ENIAC — Chapter 1",
+      "author": "Moore School / Ordnance Department",
+      "year": 1946,
+      "url": "https://ftp.arl.army.mil/~mike/comphist/46eniac-report/chap1.html",
+      "reading": "selected sections 1.1 and 1.2.2; primary institutional transcription recovered via search"
+    },
+    {
+      "id": "S2",
+      "title": "A Report on the ENIAC — Chapter 4",
+      "author": "Moore School / Ordnance Department",
+      "year": 1946,
+      "url": "https://ftp.arl.army.mil/mike/comphist/46eniac-report/chap4.html",
+      "reading": "selected sections 4.1.1–4.1.2, 4.3.3; primary institutional transcription recovered via search"
+    },
+    {
+      "id": "S3",
+      "title": "Electro-magnetic motor",
+      "author": "Nikola Tesla",
+      "date": "1888-05-01",
+      "patent": "US381968A",
+      "url": "https://patents.google.com/patent/US381968A/en",
+      "reading": "patent description; our local vector model is not a reconstruction of the motor"
+    },
+    {
+      "id": "S4",
+      "title": "A symbolic analysis of relay and switching circuits",
+      "author": "Claude E. Shannon",
+      "year": 1938,
+      "doi": "10.1109/EE.1938.6431064",
+      "url": "https://www.cs.virginia.edu/~evans/greatworks/shannon38.pdf",
+      "reading": "visual inspection of pp. 471–472; closed=0 and open=1 for the hindrance variable on p. 472"
+    }
+  ]
+}
