@@ -1,0 +1,30 @@
+{
+  "experiment_id": "GAU-M1-RC-SINUSOIDAL-R014",
+  "sources": [
+    {
+      "id": "S1",
+      "author": "Jeremy Tatum",
+      "url": "https://www.astro.uvic.ca/~tatum/elmag/em10.pdf",
+      "scope": "10.6: RMS and resistor mean power",
+      "retrieval_ref": "turn217352318view1",
+      "document_copied": false
+    },
+    {
+      "id": "S2",
+      "author": "Jeremy Tatum",
+      "url": "https://www.astro.uvic.ca/~tatum/elmag/em13.pdf",
+      "scope": "13.2,13.3,13.5: capacitor phase, impedance, series RC",
+      "retrieval_ref": "turn217352318view0",
+      "document_copied": false
+    },
+    {
+      "id": "S3",
+      "author": "Jeremy Tatum",
+      "url": "https://www.astro.uvic.ca/~tatum/elmag/em14.pdf",
+      "scope": "14.1: steady state vs initial transients",
+      "retrieval_ref": "turn217352318view2",
+      "document_copied": false
+    }
+  ],
+  "original_work": "Initial-value derivation, finite experiments, projection control, code, plots, exercises and interpretation."
+}
