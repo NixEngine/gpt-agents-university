@@ -1,0 +1,67 @@
+{
+  "experiment_id": "GAU-M1-RC-SINUSOIDAL-R014",
+  "edition": "public-text-SVG-LF",
+  "manifest_excludes_itself": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11064,
+      "sha256": "134dace4ad638ccae9794df06baff67528bdf0257449ca5168d98c757011462d"
+    },
+    {
+      "path": "plot_sinusoidal.py",
+      "bytes": 2917,
+      "sha256": "87aa923af8fb22f0357c22a4b02675c94b0fe764e6c017372f7b2babc81d3e59"
+    },
+    {
+      "path": "rc_sinusoidal.py",
+      "bytes": 8957,
+      "sha256": "8ba08fa931e0f1a943f88f8837b6947363c16ff0548f908ad019354e8951f539"
+    },
+    {
+      "path": "rc_sinusoidal.svg",
+      "bytes": 163229,
+      "sha256": "0f5e52fa0dd513f3e55d38d6546fafa223b9d05e399f49c739732b08986a1233"
+    },
+    {
+      "path": "results/execution.json",
+      "bytes": 337,
+      "sha256": "6db05e19ef7f7e556c021c546d07fc09d15cac2fa48d8724bac567d0778284a9"
+    },
+    {
+      "path": "results/samples_1000Hz.csv",
+      "bytes": 53214,
+      "sha256": "7faf7d5831222070506ef93811c39232a0413d29583c0890e19850810ddb7710"
+    },
+    {
+      "path": "results/samples_100Hz.csv",
+      "bytes": 44575,
+      "sha256": "7ac7bcd304d7c1e9696edf3a26ce6f84f27960c2fa26d63fa2a78fd3190fe7a9"
+    },
+    {
+      "path": "results/samples_10Hz.csv",
+      "bytes": 51062,
+      "sha256": "1de0404a474aff5a3b14d85e65ddb5fce92df4e9dccef35eaf910fae1b5d5cf4"
+    },
+    {
+      "path": "results/samples_159p154943Hz.csv",
+      "bytes": 46275,
+      "sha256": "3508005fc6f9cb5aafbe37c90c75c4e273cf899755f390ee761a9f65fff70b72"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 18394,
+      "sha256": "8bfbc4be39868aeec4f3d7344e2523ab241892dc317b8e5cfaacfa71e839f395"
+    },
+    {
+      "path": "review/REVIEW_R014.md",
+      "bytes": 3319,
+      "sha256": "4b292d6548bf1a073dee00593167f02d8e6c3e8699d6d33561560c5bf3183265"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 993,
+      "sha256": "29c14bc698b692f0f87e1c91bf82fc640235a9a490e313729e775cb86f030210"
+    }
+  ]
+}
