@@ -1,0 +1,57 @@
+{
+  "record_id": "GA-SIGNAL-20261128-REVIEW-R1",
+  "author": "ChatGPT coordinating agent",
+  "date": "2026-11-28",
+  "code_inspected": true,
+  "coordinator_rerun": true,
+  "cases": 4,
+  "analytic_checks_passed": 7,
+  "exact_fixture_only": true,
+  "mne_installed_or_executed": false,
+  "participant_data": false,
+  "clinical_validation": false,
+  "public_source_count": 6,
+  "reading_limit": "Sources individually label abstract/indexed/selected-methods reading; no systematic or full-text review claimed.",
+  "pending": [
+    "Reference-toolbox comparison on an explicitly specified spectral estimator",
+    "Finite-sample bias and artifact controls",
+    "Separate clinical relevance question and review"
+  ],
+  "files": [
+    {
+      "name": "EEG_FMRI_STUDY_NOTE.md",
+      "bytes": 3013,
+      "sha256": "9b0cd9a506dc5c00ad7bb4b451d53a1a45c7677e27c53be30c8781eb54a54a6d"
+    },
+    {
+      "name": "METHODS_REVIEW.md",
+      "bytes": 7209,
+      "sha256": "b58e03009a335ea5dd987dd4b50e7b20d5ab29b862523481acc46a4b4ebb88e6"
+    },
+    {
+      "name": "README.md",
+      "bytes": 5885,
+      "sha256": "032d4804babe61edb6bec58d36780cbcfa17812c019f4ef954d47965741bcd94"
+    },
+    {
+      "name": "evidence_card.template.json",
+      "bytes": 1014,
+      "sha256": "ac0e1f50d0d65c5dc2c7089b881fbe76553d4d2ee268fbeb79fe2fda4267029f"
+    },
+    {
+      "name": "phase_metrics_demo.py",
+      "bytes": 4095,
+      "sha256": "733a32f1407f50946bca8a986159632ca0425e23ebde3b5ecb979ddcd9bb935c"
+    },
+    {
+      "name": "phase_metrics_results.json",
+      "bytes": 2440,
+      "sha256": "7f9aa140c77b34fe6c9cf927da6a3c317de0260e56b543c0850634c7db7a24d4"
+    },
+    {
+      "name": "sources.json",
+      "bytes": 2888,
+      "sha256": "8bc963629efc1bbea606e220cbf69416f10a4420edea8c22fcb0a35bb8ecd960"
+    }
+  ]
+}
