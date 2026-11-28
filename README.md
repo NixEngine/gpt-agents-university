@@ -106,3 +106,7 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 ## Guard Angel — signal methods and evidence literacy
 
 [Study GA-SIGNAL-20261128-R1](studies/guard_angel_signal_methods_20261128/README.md) connects PLV, imaginary coherency and wPLI with careful interpretation of EEG/fMRI research. It includes four deterministic complex-coefficient constructions, seven analytical checks reproduced by the coordinating session, primary references, an evidence-card template and a paired-versus-simultaneous acquisition worksheet. This is an educational numerical exercise; no clinical or consciousness validation is claimed.
+
+## Guard Angel — real EEG dyads (R2)
+
+[Study and reproducible checks](studies/guard_angel_dyads_20261128_r2/README.md): public raw EEG provenance, two-recording verification against archived statistics, common-component controls and version-specific methods review.
