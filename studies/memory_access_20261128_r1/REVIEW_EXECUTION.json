@@ -1,0 +1,42 @@
+{
+  "review_kind": "independent_local_reproduction_by_auxiliary_chatgpt_agent",
+  "external_audit": false,
+  "observed_at_utc": "2026-11-28T16:39:25.561152+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "source_file": "reference_model.py",
+  "source_sha256": "4663cc30cbde1852757ab4ef15bd96736d6cbb592ba958418bbd7255c1b0aac0",
+  "reference_file": "results.json",
+  "reference_bytes": 30863,
+  "reference_sha256": "e1358ad57714b3272c61967a3f83e5e370b9b031aad3c54309c8acc297cf217c",
+  "reproduced_bytes": 30863,
+  "reproduced_sha256": "e1358ad57714b3272c61967a3f83e5e370b9b031aad3c54309c8acc297cf217c",
+  "exit_code": 0,
+  "stdout": "{\"study_id\": \"GAU-MEMORY-ACCESS-20261128-R1\", \"case_count\": 7, \"check_count\": 22, \"passed\": 22, \"failed\": 0, \"llm_inference_executed\": false}\n",
+  "stderr": "",
+  "byte_identical": true,
+  "parsed_json_identical": true,
+  "source_unmodified": true,
+  "reference_unmodified": true,
+  "case_count": 7,
+  "check_count": 22,
+  "passed": 22,
+  "failed": 0,
+  "auxiliary_scope_observations": {
+    "recency_not_frequency_control": {
+      "same_store": true,
+      "same_active_state": true,
+      "event_counts_before_query": [
+        2,
+        5
+      ],
+      "same_next_query_result": true
+    },
+    "record_deletion_not_all_equivalent_content": {
+      "route_A_remains_absent": true,
+      "route_B_remains_preserved": true,
+      "route_B_identifier_cue_found": true,
+      "route_B_answer": 36
+    },
+    "interpretation": "Auxiliary observations of the same explicit policy; not added to the original 22 checks, not LLM experiments."
+  }
+}
