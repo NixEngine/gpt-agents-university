@@ -1,47 +1,77 @@
-# Existing mains power assets — R18
+# Candidate GAU physical-test-bench assets — R19 clarification
 
-Júnior identified four unused devices already available for the GAU Physics Lab:
+## Supersession notice
 
-- Tongou TO-Q-SY1-WT 63A;
-- Tongou TO-Q-SY1-JWT 63A;
-- SONOFF POW Elite POWR320D 20A;
-- SONOFF S31 15A.
+This file supersedes the R18 interpretation that mixed already-owned energy devices with the separate X9 operating chain.
 
-This materially changes procurement: the laboratory does not need another household smart plug or inline household energy switch in Phase 1. The remaining acquisition priority is a true low-voltage waveform instrument such as ADALM2000 or Analog Discovery 3.
+Júnior clarified that the equipment below is available **exclusively as candidate material for a standalone GAU physical test bench**. The existing X9 electrical chain remains separate and is not part of this fixture.
 
-## Role separation
+See [`../BENCH_BOUNDARIES.md`](../BENCH_BOUNDARIES.md).
 
-| Asset | Metering | Protection | Proposed role |
-| --- | --- | --- | --- |
-| Tongou SY1-WT | No | No independent breaker/RCBO function | Optional remote actuator only |
-| Tongou SY1-JWT | Class 2.0 voltage/current/power/energy | SY1 manual does not provide SY2 protection functions | DIN-rail comparative meter behind certified protection |
-| SONOFF POWR320D | Voltage/current/active power/energy | Configurable thresholds; manufacturer still requires upstream max C20A breaker | Preferred dedicated monitored branch |
-| SONOFF S31 | Plug-in voltage/current/power/energy | Internal thresholds, not branch protection | Verified 120/127 V low-to-moderate-load comparison channel |
-| TP-Link Tapo P110 | Whole-X9 coarse telemetry | Not safety-rated | Existing X9 baseline after its separate firmware gate |
+## X9 infrastructure — outside this bench
+
+Recorded privately:
+
+`existing Tapo P110 → existing Intelbras ATTIV SENO 700 VA BI → X9 + Deco M5`
+
+This chain is not to be reused as the supply, measurement chain or switching path of the lamp bench. X9 may still host networked control, logging and analysis software.
+
+## Candidate GAU test-bench inventory
+
+| Candidate asset | Available quantity | Possible function | Decision status |
+| --- | ---: | --- | --- |
+| Lamp sockets | 2 | Physical loads/fixtures | Ratings and construction still to be verified |
+| Colour-capable dimmable smart bulbs | 2 | Controllable optical/electrical loads | Exact models, voltage and protocol pending |
+| Tongou TO-Q-SY1-JWT | 1 | DIN-rail comparative energy meter/switch | Optional; professional installation required |
+| SONOFF POW Elite POWR320D | 1 | Total branch energy meter/switch | Optional; professional installation and upstream protection required |
+| SONOFF S31 | 1 | Plug-in 120/127 V comparison channel | Optional; never use on 220 V |
+| SONOFF DUALR3 | 2 | Per-channel measurement and/or switching | Exact full-versus-Lite variants pending confirmation |
+| Hubitat Elevation C-8 | 1 | Candidate local orchestration hub | Optional controller; compatibility depends on bulbs/devices |
+| Tapo T315 + H100 | 1 pair | Ambient temperature/humidity observation | Candidate environmental channel |
+| SmartThings V3 hub | 1 | Candidate secondary controller/observer | Optional; avoid simultaneous control conflicts |
+| Intelbras ATTIV SENO 700 VA BI | 1 separate unit | Candidate continuity source for control infrastructure | Not assumed to supply all experimental loads |
+| Panamax MR4300 | 1 | Candidate surge-protected distribution boundary | 120/127 V use only after electrical review |
+
+## Selection rule
+
+Availability does not imply installation. For each experiment, the GAU chooses the smallest sufficient set of roles:
+
+1. supply and certified protection;
+2. one primary measurement path;
+3. one lamp-control path;
+4. environmental observation when relevant;
+5. orchestration and logging.
+
+Other meters, relays and hubs enter later as comparison variables, one at a time.
+
+## Initial likely study classes
+
+- command level versus reported lamp state;
+- branch power versus total power;
+- repeatability and update cadence of consumer meters;
+- energy integration over bounded runs;
+- two-lamp independent and combined states;
+- command, acknowledgement, reported-state and measured-power latency;
+- ambient temperature/humidity response;
+- controller and network recovery after bounded faults.
+
+These are proposals only. Exact experiments depend on the bulb models, electrical design and safety review.
 
 ## Boundaries
 
-These are utility-mains devices. They form a separate mains-energy annex and are not part of the initial ≤30 VDC bench.
-
+- This is a utility-mains annex, separate from the initial ≤30 VDC bench.
+- It is also electrically separate from the X9 infrastructure chain.
 - DIN and inline devices require professional installation, enclosure and independent upstream protection.
-- S31 is a 120 V / 60 Hz device and must never be used on 220 V.
-- No device is treated as a calibrated reference before comparison.
+- No consumer device is treated as a calibrated reference before comparison.
 - No smart relay is used as a safety-rated emergency stop.
-- No relay may remove power from an active X9.
 - No device is opened, probed internally or reflashed while energized.
+- Private IP addresses, MAC addresses, serial numbers, account identifiers, cloud/local keys and household topology remain outside public files.
 
-## First comparison
+## Procurement consequence
 
-Commission devices sequentially against the same stable, factory-enclosed load. Preserve raw app/API exports, timestamps, firmware versions and hashes. Compare repeatability, update cadence and relative disagreement before introducing a calibrated reference meter.
-
-See:
-
-- `assets.json`
-- `COMPARATIVE_TEST_PLAN.md`
-- `MAINS_SAFETY_GATE.md`
-- `PROCUREMENT_DELTA.csv`
+Do not purchase another household smart plug, household inline energy switch or automation hub in Phase 1. The remaining high-value acquisition is a true low-voltage waveform instrument such as ADALM2000 or Analog Discovery 3, plus any missing safe construction materials.
 
 ## Authorship
 
-- equipment disclosure, permission and human custody: Júnior;
-- classification, safety separation and comparative plan: GPT.
+- bench-only purpose, available-equipment disclosure and human custody: Júnior;
+- classification, selection rule and supersession note: GPT.
