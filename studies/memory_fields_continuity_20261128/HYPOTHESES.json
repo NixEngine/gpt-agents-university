@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "study_id": "GAU-LMF-20261128-R1",
+  "date": "2026-11-28",
+  "purpose": "A revisable ledger of claims, counterexamples and unexecuted protocols; not an endorsement of a consciousness theory.",
+  "items": [
+    {
+      "id": "LMF-H01",
+      "question": "Which 1927 work motivated the proposed connection?",
+      "status": "identity_unresolved",
+      "evidence": "The original Zeigarnik paper names Zeigarnik as author and Lewin as series editor; the publisher catalog attributes its record to Lewin. Another genuine Lewin1927 title exists.",
+      "sources": ["H01", "H02", "H04", "H10"],
+      "next_check": "Match an exact title, passage or file to the original work.",
+      "not_established": "That the indicated historical work experimentally identified consciousness with an electromagnetic wave."
+    },
+    {
+      "id": "LMF-H02",
+      "question": "Does a half-period shift of the fundamental invert a general signal?",
+      "status": "counterexample_executed_and_rerun",
+      "result": "A single 10 Hz sine matches sign inversion after 50 ms; a 10 Hz plus 20 Hz signal does not.",
+      "evidence_file": "phase_memory_results.json",
+      "scope": "A temporal shift; not multiplication of every Fourier coefficient by minus one and not semantic negation."
+    },
+    {
+      "id": "LMF-H03",
+      "question": "Are high PLV, wPLI and imaginary coherency sufficient to identify a direct X-to-Y interaction?",
+      "status": "counterexample_executed_and_rerun",
+      "result": "A known common delayed source produces high estimates with no direct X-to-Y edge.",
+      "evidence_file": "phase_memory_results.json",
+      "scope": "Synthetic complex coefficients; does not identify a cause in the real Dyads dataset and does not contradict the narrower instantaneous-mixing assumptions of source methods."
+    },
+    {
+      "id": "LMF-H04",
+      "question": "How do retained task data and completion labels separately affect recovery after reset?",
+      "status": "protocol_ready_not_executed",
+      "design": "2x2 completion label completed/interrupted by checkpoint retained/removed; matched task payload and instructions; fresh runtime in all conditions.",
+      "outcomes": ["exact accuracy", "correct resumed steps", "data corruption", "recovery cost", "correct insufficient-information response"],
+      "controls": ["same model hash", "same backend", "fixed parameters", "counterbalanced order", "independent synthetic answers", "no hidden external retrieval"],
+      "not_established": "A psychological Zeigarnik replication or a measurement of subjective continuity."
+    },
+    {
+      "id": "LMF-H05",
+      "question": "Can a stable result be wrong in version, time or interpretation?",
+      "status": "operational_definitions_found_execution_pending",
+      "proposal": "Select one documented false-lock or stale-replay case; compare stability-only acceptance with a verified version/time/payload reference.",
+      "needs": ["exact implementation", "known expected state", "controlled perturbation", "independent freshness check"],
+      "scope": "Engineering hypothesis; source-specific definitions retained in internal corpus catalog."
+    },
+    {
+      "id": "LMF-H06",
+      "question": "What role, if any, does a specified electromagnetic field organization play in subjective experience?",
+      "status": "open_requires_operationalization",
+      "sources": ["S5", "S6"],
+      "needs": ["defined measurable field variable and units", "explicit causal mechanism", "alternative explanation", "discriminating prediction", "limits of observability"],
+      "scope": "Evidence of neuronal field coupling and an EM consciousness theory are distinct evidence categories. No consciousness test was executed."
+    }
+  ],
+  "participation": "Questions, disagreement and incomplete ideas welcome; technical claims retain evidence and scope. Private notebooks are not automatically imported.",
+  "clinical_scope": "No diagnosis, pediatric intervention or validation for TEA/TDAH is established by this bench."
+}
