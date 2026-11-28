@@ -1,5 +1,4 @@
 import json
-import os
 import stat
 import tempfile
 import unittest
@@ -77,6 +76,20 @@ class TapoP110ReadonlyTests(unittest.TestCase):
         self.assertIsNone(sample["current_a"])
         self.assertIsNone(sample["energy_today_kwh"])
         self.assertIsNone(sample["energy_month_kwh"])
+
+    def test_write_capture_rejects_path_like_aliases(self):
+        payload = {"result": {"get_emeter_data": {"power_mw": 5_000}}}
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            with self.assertRaises(ValueError):
+                write_capture(
+                    payload,
+                    alias="../escape",
+                    captured_at="2026-11-28T21:30:00+00:00",
+                    raw_dir=base / "private_raw",
+                    public_dir=base / "public_samples",
+                )
+            self.assertFalse((base.parent / "escape").exists())
 
     def test_write_capture_preserves_raw_hash_and_private_permissions(self):
         payload = {"result": {"get_emeter_data": {"power_mw": 5_000}}}
