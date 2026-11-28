@@ -1,0 +1,47 @@
+{
+  "record_type": "sources_and_scope",
+  "round": "R012",
+  "public_sources": [
+    {
+      "id": "S1",
+      "title": "MIT OCW 8.02T, Chapter 7: Direct-Current Circuits",
+      "url": "https://ocw.mit.edu/courses/8-02t-electricity-and-magnetism-spring-2005/01decae81aae80df6e65d8831582764a_chap7dc_circuits.pdf",
+      "scope_read": "Section 7.6 charging and discharging; differential equation, exponential solution and RC time constant",
+      "retrieval_ref": "turn918421027view0",
+      "whole_source_read": false,
+      "source_document_copied": false
+    },
+    {
+      "id": "S2",
+      "title": "Feynman Lectures on Physics, Volume II, 22-1",
+      "url": "https://www.feynmanlectures.caltech.edu/II_22.html",
+      "scope_read": "Capacitor terminal relations Q=CV and I=dQ/dt",
+      "retrieval_ref": "turn918421027view1",
+      "whole_source_read": false,
+      "source_document_copied": false
+    },
+    {
+      "id": "S3",
+      "title": "Feynman Lectures on Physics, Volume II, 8-2",
+      "url": "https://www.feynmanlectures.caltech.edu/II_08.html",
+      "scope_read": "Work of separating charge and capacitor energy Q^2/(2C)=CV^2/2",
+      "retrieval_ref": "turn918421027view2",
+      "whole_source_read": false,
+      "source_document_copied": false
+    }
+  ],
+  "prior_project_context": [
+    "R002 five-module curriculum: transient behavior, energy and physical state are within Module 1",
+    "R005 M1 charge, conservation and current: distinguish plate charge, charge transported and net charge of a region",
+    "R006 SIM-01 particle-arrival experiment: different model; no arrival detector is reused or claimed reproduced here"
+  ],
+  "original_work": [
+    "Numerical parameter selection and charging/discharging protocol",
+    "Python runner, generated data and plot code",
+    "Euler energy-defect derivation and numerical failure control",
+    "Study questions and contextual explanation"
+  ],
+  "private_material_included": false,
+  "measurement_data": false,
+  "learner_mastery_assessed": false
+}
