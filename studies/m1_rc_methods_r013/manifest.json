@@ -1,0 +1,62 @@
+{
+  "experiment_id": "GAU-M1-RC-METHODS-R013",
+  "edition": "public-text-svg-LF",
+  "manifest_excludes_itself": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 13333,
+      "sha256": "43d3277664440de17c374fd0e8523af5f82777d48d4c21f3ff09ccae96e0d86d"
+    },
+    {
+      "path": "plot_methods.py",
+      "bytes": 3347,
+      "sha256": "bb1cf48a927d9f818c1305b1a33e778a246a4956abfe641f2ca823ab7dd9f4a4"
+    },
+    {
+      "path": "rc_methods.py",
+      "bytes": 12255,
+      "sha256": "225f526cb8d0653fe96f57c7f42bd58f2d4bc4e6bf71a835be6741a845889606"
+    },
+    {
+      "path": "rc_methods.svg",
+      "bytes": 153353,
+      "sha256": "84fbbe8eafa4d75c397714a90efdc4da99c4eb10931908f392d3d54adf8ae4a7"
+    },
+    {
+      "path": "results/execution.json",
+      "bytes": 335,
+      "sha256": "c88806f25b63d2795084277b74f91ae069f40b9d5b71e256ca5323c6315882f7"
+    },
+    {
+      "path": "results/explicit_euler.csv",
+      "bytes": 299138,
+      "sha256": "d8597034c5f838d3901a172faae3814f40333926fcdd014af4a6b59167413547"
+    },
+    {
+      "path": "results/implicit_euler.csv",
+      "bytes": 299549,
+      "sha256": "af971340df496d5ac0d4801efef162fadfcdfbcca9411340090e687d31450005"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 27132,
+      "sha256": "c8fbd416524d1af4d8a4666db2c262da6908a095893bc858aa9f79336273e398"
+    },
+    {
+      "path": "results/trapezoidal.csv",
+      "bytes": 284837,
+      "sha256": "612a7950d5fb9b6acab048afcc38a26f715a2046e9f8670f92fb2ed1ff3e51ef"
+    },
+    {
+      "path": "review/REVIEW_R013.md",
+      "bytes": 2528,
+      "sha256": "eb44bfaecafd76f3f9f709eedcbf1f69e90051810226d1180a1ac1aea1c7d684"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 1945,
+      "sha256": "6f936bbc9984d0c7c380ec02567ebecc2b0b1e47b26825a2afe23519251267cc"
+    }
+  ]
+}
