@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zeropxcore.com/schemas/gau/energy-ledger-contract-v1.schema.json",
+  "title": "GAU Energy Ledger Contract V1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "interval",
+    "source",
+    "freshness_policy",
+    "result"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "run_id": {"type": "string", "minLength": 1},
+    "interval": {
+      "type": "object",
+      "required": ["start", "end", "time_basis"],
+      "properties": {
+        "start": {"type": "string"},
+        "end": {"type": "string"},
+        "time_basis": {
+          "enum": ["monotonic", "utc_wall_clock", "declared_relative_seconds"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": ["source_id", "measurement_kind"],
+      "properties": {
+        "source_id": {"type": "string"},
+        "measurement_kind": {
+          "enum": ["power_samples", "cumulative_energy_counter", "hybrid"]
+        },
+        "firmware": {"type": ["string", "null"]},
+        "raw_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "freshness_policy": {
+      "type": "object",
+      "required": ["accepted_statuses", "unknown_freshness_action"],
+      "properties": {
+        "accepted_statuses": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "fresh_acquisition",
+              "fresh_value_changed",
+              "fresh_same_value",
+              "held_last"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "unknown_freshness_action": {"const": "treat_as_gap"},
+        "relay_gated_action": {"const": "treat_as_gap"},
+        "zero_load_hold_action": {"enum": ["quarantine", "treat_as_gap"]}
+      },
+      "additionalProperties": false
+    },
+    "gap_envelope_w": {
+      "type": ["object", "null"],
+      "required": ["min", "max", "basis"],
+      "properties": {
+        "min": {"type": "string"},
+        "max": {"type": "string"},
+        "basis": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "result": {
+      "type": "object",
+      "required": ["status", "covered_s", "gap_s", "reset_count"],
+      "properties": {
+        "status": {
+          "enum": [
+            "EXACT",
+            "BOUNDED",
+            "INDETERMINATE_UNBOUNDED_GAP",
+            "MONOTONIC",
+            "RESET_DETECTED"
+          ]
+        },
+        "lower_wh": {"type": ["string", "null"]},
+        "upper_wh": {"type": ["string", "null"]},
+        "covered_s": {"type": ["string", "null"]},
+        "gap_s": {"type": ["string", "null"]},
+        "reset_count": {"type": "integer", "minimum": 0},
+        "epoch_count": {"type": "integer", "minimum": 1},
+        "witness_boundary_verified": {"type": ["boolean", "null"]}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
