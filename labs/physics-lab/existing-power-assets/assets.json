@@ -37,7 +37,16 @@
       "type": "colour_dimmable_smart_bulb",
       "quantity": 2,
       "ownership": "already_owned",
-      "verification_pending": ["manufacturer", "model", "voltage", "power", "protocol", "controller compatibility"]
+      "manufacturer": "Xiaomi",
+      "model": "MJDPL01YL",
+      "lamp_base": "E27",
+      "rated_input": "220–240 V AC, 50/60 Hz",
+      "rated_power_per_bulb_w": 9,
+      "wireless": "Wi-Fi IEEE 802.11 b/g/n, 2.4 GHz",
+      "documented_native_control": "digital brightness via Xiaomi Home / Mi Home",
+      "external_mains_dimmer": "excluded by exact-model manual",
+      "manufacturer_sources": ["https://www.mi.com/br/product/mi-led-smart-bulb-essential-white-and-color/specs/", "https://user-guide2024.cnbj1.mi-fds.com/user-guide2024/Russia/N/Mi%20Smart%20LED%20Bulb%20Essential%20%28White%20and%20Color%29%20User%20Manual.pdf"],
+      "verification_pending": ["supply and fitted socket qualification", "native pairing and response", "Hubitat compatibility"]
     },
     {
       "asset_id": "GAU-MAINS-TONGOU-SY1-JWT-01",

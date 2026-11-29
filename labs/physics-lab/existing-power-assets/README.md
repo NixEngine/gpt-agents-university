@@ -21,7 +21,7 @@ This chain is not to be reused as the supply, measurement chain or switching pat
 | Candidate asset | Available quantity | Possible function | Decision status |
 | --- | ---: | --- | --- |
 | Lamp sockets | 2 | Physical loads/fixtures | Ratings and construction still to be verified |
-| Colour-capable dimmable smart bulbs | 2 | Controllable optical/electrical loads | Exact models, voltage and protocol pending |
+| Xiaomi Mi Smart LED Bulb Essential (White and Color), MJDPL01YL | 2 | E27, 9 W each, 220–240 V AC at 50/60 Hz, 2.4 GHz Wi-Fi | Native digital brightness via Xiaomi Home / Mi Home; no external dimmer. Fixture, pairing and Hubitat compatibility unverified |
 | Tongou TO-Q-SY1-JWT | 1 | DIN-rail comparative energy meter/switch | Optional; professional installation required |
 | SONOFF POW Elite POWR320D | 1 | Total branch energy meter/switch | Optional; professional installation and upstream protection required |
 | SONOFF S31 | 1 | Inventory only | Excluded from all powered trials in this plan |
@@ -55,7 +55,7 @@ Other meters, relays and hubs enter later as comparison variables, one at a time
 - ambient temperature/humidity response;
 - controller and network recovery after bounded faults.
 
-These are proposals only. Exact experiments depend on the bulb models, electrical design and safety review.
+These are proposals only. The [Xiaomi specification](https://www.mi.com/br/product/mi-led-smart-bulb-essential-white-and-color/specs/) and [exact-model manual](https://user-guide2024.cnbj1.mi-fds.com/user-guide2024/Russia/N/Mi%20Smart%20LED%20Bulb%20Essential%20%28White%20and%20Color%29%20User%20Manual.pdf) establish the bulb ratings and native control path, not the safety of the installed fixture. Hubitat discovery is a separate network milestone; neither discovery nor app-account setup establishes bulb pairing or integration.
 
 ## Boundaries
 

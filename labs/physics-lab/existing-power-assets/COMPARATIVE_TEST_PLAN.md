@@ -22,6 +22,8 @@ For each device, privately record:
 
 Public records use aliases only.
 
+For the two Xiaomi MJDPL01YL bulbs (E27, 9 W each, rated 220–240 V AC at 50/60 Hz), brightness is a digital setpoint via Xiaomi Home / Mi Home, not an external mains dimmer. The fixture and its actual supply still require qualification; do not connect these bulbs to a 127 V circuit. Hubitat discovery is a network-only milestone and need not wait for an energized lamp fixture. Once the separate fixture has been approved, a native app response from one bulb is a distinct acceptance check from any Hubitat integration.
+
 ## Stage 1 — commissioning without X9
 
 Use one factory-enclosed, low-power, predominantly resistive load on a verified circuit. Do not use X9 as the first commissioning load.
