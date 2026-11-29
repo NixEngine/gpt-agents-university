@@ -38,12 +38,7 @@ For every meter:
 
 ## Stage 2 — sequential comparison
 
-Run the same load sequentially through:
-
-1. P110, after its firmware gate;
-2. S31, only on verified 127 V;
-3. POWR320D;
-4. Tongou JWT.
+If approved for this separate GAU circuit, compare POWR320D and Tongou JWT sequentially with the same load. The operating X9 P110 remains on its own bench. The S31 is inventory only, excluded from powered trials. The optional Panamax distribution device is not a measurement channel and is excluded pending the mains safety gate.
 
 Do not stack all smart relays in series initially. Sequential runs avoid adding multiple relay contacts and standby loads to the same measurement path.
 

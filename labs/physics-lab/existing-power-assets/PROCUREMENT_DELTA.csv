@@ -1,5 +1,5 @@
 category,item,status,decision,reason
-smart_plug,Additional household energy smart plug,not_needed,defer,"P110 and S31 already cover plug-in coarse telemetry"
+smart_plug,Additional household energy smart plug,not_qualified,defer,"Qualify the GAU measurement path first; neither the operating X9 P110 nor the excluded S31 is an available GAU meter"
 inline_meter,Additional household inline smart energy switch,not_needed,defer,"POWR320D and Tongou JWT already owned"
 remote_switch,Additional DIN remote switch,not_needed,defer,"Tongou WT already owned, though lowest scientific priority"
 usb_lab,ADALM2000 or Analog Discovery 3,missing,retain_priority,"Required for waveform, phase and low-voltage transient acquisition"

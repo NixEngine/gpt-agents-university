@@ -65,9 +65,9 @@
       "quantity": 1,
       "ownership": "already_owned_unused",
       "rated_marking": "120V AC, 60Hz, 15A max",
-      "candidate_roles": ["plug-in comparison meter for verified 120/127V loads"],
-      "selection_status": "optional_not_committed",
-      "hard_limit": "never use on 220V"
+      "candidate_roles": [],
+      "selection_status": "inventory_only_excluded_from_powered_trials",
+      "hard_limit": "do not energize in this plan; 127 V compatibility is not established"
     },
     {
       "asset_id": "GAU-MAINS-SONOFF-DUALR3-01-02",
@@ -106,10 +106,10 @@
       "asset_id": "GAU-POWER-UPS-ATTIV-SENO-700-01",
       "model": "Intelbras ATTIV SENO 700VA BI",
       "quantity": 1,
-      "ownership": "already_owned_unused_for_this_bench",
+      "ownership": "separate_unit_allocation_unverified",
       "candidate_roles": ["continuity for control infrastructure"],
       "selection_status": "optional_not_committed",
-      "note": "separate physical unit from the UPS currently serving X9"
+      "note": "do not reuse the operating X9 UPS; confirm a separate physical unit before considering this candidate"
     },
     {
       "asset_id": "GAU-POWER-PANAMAX-MR4300-01",
@@ -118,7 +118,8 @@
       "ownership": "already_owned_unused",
       "candidate_roles": ["surge-protected distribution boundary"],
       "selection_status": "optional_not_committed",
-      "verification_pending": ["exact unit revision", "input plug", "local voltage compatibility", "grounding", "professional review"]
+      "verification_pending": ["manufacturer confirmation for exact unit revision and intended supply", "input plug", "grounding", "qualified electrician approval"],
+      "note": "published line voltage is 120 V; 140 ± 4 V protective cutoff does not qualify 127 V; keep out pending verification"
     }
   ],
   "selection_rule": {

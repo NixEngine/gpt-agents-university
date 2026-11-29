@@ -24,13 +24,13 @@ This chain is not to be reused as the supply, measurement chain or switching pat
 | Colour-capable dimmable smart bulbs | 2 | Controllable optical/electrical loads | Exact models, voltage and protocol pending |
 | Tongou TO-Q-SY1-JWT | 1 | DIN-rail comparative energy meter/switch | Optional; professional installation required |
 | SONOFF POW Elite POWR320D | 1 | Total branch energy meter/switch | Optional; professional installation and upstream protection required |
-| SONOFF S31 | 1 | Plug-in 120/127 V comparison channel | Optional; never use on 220 V |
+| SONOFF S31 | 1 | Inventory only | Excluded from all powered trials in this plan |
 | SONOFF DUALR3 | 2 | Per-channel measurement and/or switching | Exact full-versus-Lite variants pending confirmation |
 | Hubitat Elevation C-8 | 1 | Candidate local orchestration hub | Optional controller; compatibility depends on bulbs/devices |
 | Tapo T315 + H100 | 1 pair | Ambient temperature/humidity observation | Candidate environmental channel |
 | SmartThings V3 hub | 1 | Candidate secondary controller/observer | Optional; avoid simultaneous control conflicts |
-| Intelbras ATTIV SENO 700 VA BI | 1 separate unit | Candidate continuity source for control infrastructure | Not assumed to supply all experimental loads |
-| Panamax MR4300 | 1 | Candidate surge-protected distribution boundary | 120/127 V use only after electrical review |
+| Intelbras ATTIV SENO 700 VA BI | Allocation unverified | Candidate continuity source for control infrastructure | A separate physical unit must be confirmed; never reuse the X9 UPS |
+| Panamax MR4300 | 1 | Candidate surge-protected distribution boundary | Not selected. The manufacturer lists 120 V; the 140 ± 4 V cutoff does not qualify 127 V. Keep out until the manufacturer confirms compatibility of the exact revision with the intended supply and a qualified electrician verifies installation |
 
 ## Selection rule
 
@@ -69,7 +69,7 @@ These are proposals only. Exact experiments depend on the bulb models, electrica
 
 ## Procurement consequence
 
-Do not purchase another household smart plug, household inline energy switch or automation hub in Phase 1. The remaining high-value acquisition is a true low-voltage waveform instrument such as ADALM2000 or Analog Discovery 3, plus any missing safe construction materials.
+Defer household smart plugs, inline energy switches and hubs in Phase 1 while the GAU measurement path is qualified. The excluded S31 and the operating X9 P110 do not count as available GAU instruments. The remaining high-value acquisition is a true low-voltage waveform instrument such as ADALM2000 or Analog Discovery 3, plus any missing safe construction materials.
 
 ## Authorship
 
