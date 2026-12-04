@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.1.0",
+  "generated_at": "2026-11-28T23:50:33-03:00",
+  "status": "candidate_inventory_planning_only",
+  "supersedes": "R18 inventory interpretation",
+  "bench_scope": "standalone_gau_physical_test_bench",
+  "electrically_separate_from": "x9_infrastructure_bench",
+  "authorship": {
+    "bench_separation_asset_disclosure_and_permission": "Júnior",
+    "classification_and_selection_rule": "GPT"
+  },
+  "x9_infrastructure_reference": {
+    "status": "separate_not_part_of_this_inventory",
+    "public_description": "existing P110 and ATTIV SENO 700 VA BI supplying X9 and Deco M5",
+    "allowed_relationship": [
+      "network control",
+      "telemetry ingestion",
+      "logging",
+      "analysis"
+    ],
+    "forbidden_relationship": [
+      "shared experimental supply path",
+      "test-bench relay switching X9",
+      "test loads added to the X9 UPS chain"
+    ]
+  },
+  "candidate_assets": [
+    {
+      "asset_id": "GAU-LAMP-SOCKET-01-02",
+      "type": "lamp_socket",
+      "quantity": 2,
+      "ownership": "already_owned_or_under_construction",
+      "verification_pending": ["voltage rating", "power rating", "construction", "enclosure", "strain relief"]
+    },
+    {
+      "asset_id": "GAU-SMART-BULB-01-02",
+      "type": "colour_dimmable_smart_bulb",
+      "quantity": 2,
+      "ownership": "already_owned",
+      "manufacturer": "Xiaomi",
+      "model": "MJDPL01YL",
+      "lamp_base": "E27",
+      "rated_input": "220–240 V AC, 50/60 Hz",
+      "rated_power_per_bulb_w": 9,
+      "wireless": "Wi-Fi IEEE 802.11 b/g/n, 2.4 GHz",
+      "documented_native_control": "digital brightness via Xiaomi Home / Mi Home",
+      "external_mains_dimmer": "excluded by exact-model manual",
+      "manufacturer_sources": ["https://www.mi.com/br/product/mi-led-smart-bulb-essential-white-and-color/specs/", "https://user-guide2024.cnbj1.mi-fds.com/user-guide2024/Russia/N/Mi%20Smart%20LED%20Bulb%20Essential%20%28White%20and%20Color%29%20User%20Manual.pdf"],
+      "verification_pending": ["supply and fitted socket qualification", "native pairing and response", "Hubitat compatibility"]
+    },
+    {
+      "asset_id": "GAU-MAINS-TONGOU-SY1-JWT-01",
+      "model": "Tongou TO-Q-SY1-JWT",
+      "quantity": 1,
+      "ownership": "already_owned_unused",
+      "rated_marking": "63A, 90-240V AC, 50/60Hz",
+      "candidate_roles": ["comparative branch meter", "optional switching"],
+      "selection_status": "optional_not_committed",
+      "installation_gate": "qualified electrician, enclosure, independent certified protection, conductor and torque verification"
+    },
+    {
+      "asset_id": "GAU-MAINS-SONOFF-POWR320D-01",
+      "model": "SONOFF POW Elite POWR320D",
+      "quantity": 1,
+      "ownership": "already_owned_unused",
+      "rated_marking": "100-240V AC, 50/60Hz, 20A max",
+      "candidate_roles": ["total bench meter", "optional switching"],
+      "selection_status": "optional_not_committed",
+      "installation_gate": "professional installation, enclosed terminals, independent upstream protection"
+    },
+    {
+      "asset_id": "GAU-MAINS-SONOFF-S31-01",
+      "model": "SONOFF S31",
+      "quantity": 1,
+      "ownership": "already_owned_unused",
+      "rated_marking": "120V AC, 60Hz, 15A max",
+      "candidate_roles": [],
+      "selection_status": "inventory_only_excluded_from_powered_trials",
+      "hard_limit": "do not energize in this plan; 127 V compatibility is not established"
+    },
+    {
+      "asset_id": "GAU-MAINS-SONOFF-DUALR3-01-02",
+      "model": "SONOFF DUALR3",
+      "quantity": 2,
+      "ownership": "already_owned_unused",
+      "candidate_roles": ["per-channel measurement", "optional switching", "two-load comparison"],
+      "selection_status": "optional_not_committed",
+      "verification_pending": ["confirm full DUALR3 versus Lite", "hardware revision", "firmware", "supported mode"]
+    },
+    {
+      "asset_id": "GAU-CONTROL-HUBITAT-C8-01",
+      "model": "Hubitat Elevation C-8",
+      "quantity": 1,
+      "ownership": "already_owned_unused",
+      "candidate_roles": ["local orchestration", "approved-device API bridge"],
+      "selection_status": "optional_not_committed"
+    },
+    {
+      "asset_id": "GAU-ENV-TAPO-T315-H100-01",
+      "models": ["Tapo T315", "Tapo H100"],
+      "quantity": 1,
+      "ownership": "already_owned_unused",
+      "candidate_roles": ["ambient temperature observation", "ambient humidity observation", "Tapo sensor bridge"],
+      "selection_status": "optional_not_committed"
+    },
+    {
+      "asset_id": "GAU-CONTROL-SMARTTHINGS-V3-01",
+      "model": "SmartThings V3 Hub",
+      "quantity": 1,
+      "ownership": "already_owned_unused",
+      "candidate_roles": ["secondary controller", "independent state observer", "compatibility comparison"],
+      "selection_status": "optional_not_committed"
+    },
+    {
+      "asset_id": "GAU-POWER-UPS-ATTIV-SENO-700-01",
+      "model": "Intelbras ATTIV SENO 700VA BI",
+      "quantity": 1,
+      "ownership": "separate_unit_allocation_unverified",
+      "candidate_roles": ["continuity for control infrastructure"],
+      "selection_status": "optional_not_committed",
+      "note": "do not reuse the operating X9 UPS; confirm a separate physical unit before considering this candidate"
+    },
+    {
+      "asset_id": "GAU-POWER-PANAMAX-MR4300-01",
+      "model": "Panamax MR4300 Type 3",
+      "quantity": 1,
+      "ownership": "already_owned_unused",
+      "candidate_roles": ["surge-protected distribution boundary"],
+      "selection_status": "optional_not_committed",
+      "verification_pending": ["manufacturer confirmation for exact unit revision and intended supply", "input plug", "grounding", "qualified electrician approval"],
+      "note": "published line voltage is 120 V; 140 ± 4 V protective cutoff does not qualify 127 V; keep out pending verification"
+    }
+  ],
+  "selection_rule": {
+    "principle": "smallest_sufficient_subset_per_experiment",
+    "roles": [
+      "supply_and_certified_protection",
+      "primary_measurement",
+      "lamp_control",
+      "environmental_observation_if_relevant",
+      "orchestration_and_logging"
+    ],
+    "comparison_assets": "introduce_one_at_a_time_after_baseline"
+  },
+  "procurement_effect": {
+    "do_not_buy_now": [
+      "additional household smart plugs",
+      "additional household inline energy switches",
+      "additional home-automation hubs"
+    ],
+    "continue_prioritizing": [
+      "ADALM2000 or Analog Discovery 3",
+      "safe enclosure and construction materials if missing",
+      "optical sensor or lux meter when optical output must be measured",
+      "reference DMM or power analyser when justified"
+    ]
+  },
+  "publication_boundary": {
+    "withhold": [
+      "private IP addresses",
+      "MAC addresses",
+      "serial numbers",
+      "account identifiers",
+      "cloud or local keys",
+      "household circuit topology"
+    ]
+  }
+}

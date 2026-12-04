@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-11-28",
+  "currency_note": "USD snapshots exclude freight, Brazilian taxes and import charges unless stated otherwise.",
+  "selection_rule": "Choose ADALM2000 or Analog Discovery 3 initially, not both.",
+  "items": [
+    {
+      "id": "adalm2000",
+      "name": "Analog Devices ADALM2000",
+      "phase": "T1",
+      "priority": 1,
+      "role": "preferred open Linux/Python integrated USB laboratory",
+      "interfaces": ["USB", "Scopy", "libm2k Python/C++/C#"],
+      "price_snapshot_usd": 274.94,
+      "price_source": "DigiKey Brazil",
+      "official": "https://wiki.analog.com/university/tools/m2k",
+      "limits": ["SELV only", "not galvanically isolated from X9"]
+    },
+    {
+      "id": "analog-discovery-3",
+      "name": "Digilent Analog Discovery 3",
+      "phase": "T1",
+      "priority": 1,
+      "role": "polished WaveForms alternative integrated USB laboratory",
+      "interfaces": ["USB", "WaveForms", "WaveForms SDK Python/C/C++"],
+      "price_snapshot_usd": 379.00,
+      "price_source": "Digilent/DigiKey",
+      "official": "https://digilent.com/shop/analog-discovery-3/",
+      "limits": ["choose instead of ADALM2000 in T1", "not galvanically isolated from X9"]
+    },
+    {
+      "id": "bus-pirate-5",
+      "name": "Bus Pirate 5",
+      "phase": "T1",
+      "priority": 2,
+      "role": "I2C/SPI/UART/1-Wire protocol host and low-speed digital diagnostics",
+      "interfaces": ["USB serial", "open firmware/hardware"],
+      "price_snapshot_usd": 42.50,
+      "price_source": "official store",
+      "official": "https://docs.buspirate.com/",
+      "limits": ["logic-level work", "not a high-bandwidth oscilloscope"]
+    },
+    {
+      "id": "nordic-ppk2",
+      "name": "Nordic Power Profiler Kit II",
+      "phase": "T1",
+      "priority": 3,
+      "role": "low-voltage current and energy profiling",
+      "interfaces": ["USB", "nRF Connect Power Profiler"],
+      "price_snapshot_usd": 97.17,
+      "price_source": "Mouser snapshot",
+      "official": "https://docs.nordicsemi.com/r/bundle/ug_ppk2/page/ug/ppk/ppk_user_guide_intro.html",
+      "limits": ["0.8-5 V source range", "maximum 1 A measurement"]
+    },
+    {
+      "id": "rtl-sdr-v3",
+      "name": "RTL-SDR Blog V3",
+      "phase": "T2",
+      "priority": 4,
+      "role": "low-cost receive-only RF entry",
+      "interfaces": ["USB", "librtlsdr", "GNU Radio"],
+      "price_snapshot_usd": 34.95,
+      "price_source": "official store dongle-only listing",
+      "official": "https://www.rtl-sdr.com/rtl-sdr.quick.start.guide/",
+      "limits": ["receive-only initial policy", "not a calibrated spectrum analyzer"]
+    },
+    {
+      "id": "nanovna-h4",
+      "name": "NanoVNA-H4",
+      "phase": "T2",
+      "priority": 5,
+      "role": "cable/filter/antenna S-parameter studies",
+      "interfaces": ["USB-C", "Touchstone", "NanoVNA-Saver"],
+      "price_snapshot_usd": 92.99,
+      "price_source": "Radioddity; page showed sold out at snapshot",
+      "official": "https://github.com/NanoVNA-Saver/nanovna-saver",
+      "limits": ["calibration plane must be recorded", "availability varies"]
+    },
+    {
+      "id": "siglent-spd3303x-e",
+      "name": "Siglent SPD3303X-E",
+      "phase": "T2",
+      "priority": 6,
+      "role": "SCPI-controlled current-limited bench supply",
+      "interfaces": ["USB", "LAN", "SCPI"],
+      "price_snapshot_usd": 459.00,
+      "price_source": "manufacturer snapshot",
+      "official": "https://siglentna.com/product/spd3303x-e/",
+      "limits": ["mains-powered instrument", "GAU uses low-voltage outputs only"]
+    },
+    {
+      "id": "adalm-pluto",
+      "name": "ADALM-PLUTO",
+      "phase": "T3",
+      "priority": 7,
+      "role": "later transmit/receive SDR",
+      "interfaces": ["USB", "libiio", "GNU Radio"],
+      "price_snapshot_usd": 253.32,
+      "price_source": "DigiKey Brazil",
+      "official": "https://www.analog.com/en/resources/evaluation-hardware-and-software/evaluation-boards-kits/adalm-pluto.html",
+      "limits": ["defer until RF governance exists", "use dummy loads or shielding before transmission"]
+    }
+  ],
+  "starter_subtotals": {
+    "ADALM2000_plus_BusPirate5_plus_PPK2_usd": 414.61,
+    "AD3_plus_BusPirate5_plus_PPK2_usd": 518.67
+  }
+}

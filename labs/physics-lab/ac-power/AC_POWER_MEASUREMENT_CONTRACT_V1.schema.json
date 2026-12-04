@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zeropxcore.com/schemas/gau/ac_power_measurement_contract_v1.schema.json",
+  "title": "GAU AC Power Measurement Contract V1",
+  "type": "object",
+  "required": [
+    "record_id",
+    "source_kind",
+    "voltage_rms_v",
+    "current_rms_a",
+    "active_power_w",
+    "apparent_power_va",
+    "total_power_factor",
+    "waveform_observed",
+    "epistemic_status"
+  ],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "source_kind": {"enum": ["physical_telemetry", "waveform_instrument", "synthetic", "simulation"]},
+    "voltage_rms_v": {"type": ["number", "null"], "minimum": 0},
+    "current_rms_a": {"type": ["number", "null"], "minimum": 0},
+    "active_power_w": {"type": ["number", "null"]},
+    "apparent_power_va": {"type": ["number", "null"], "minimum": 0},
+    "nonactive_power_va": {"type": ["number", "null"], "minimum": 0},
+    "fundamental_reactive_power_var": {"type": ["number", "null"]},
+    "total_power_factor": {"type": ["number", "null"], "minimum": -1, "maximum": 1},
+    "displacement_power_factor": {"type": ["number", "null"], "minimum": -1, "maximum": 1},
+    "distortion_factor": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "current_thd": {"type": ["number", "null"], "minimum": 0},
+    "current_crest_factor": {"type": ["number", "null"], "minimum": 1},
+    "waveform_observed": {"type": "boolean"},
+    "harmonic_spectrum_observed": {"type": "boolean"},
+    "sampling": {
+      "type": ["object", "null"],
+      "properties": {
+        "sample_rate_hz": {"type": ["number", "null"], "exclusiveMinimum": 0},
+        "window_cycles": {"type": ["number", "null"], "exclusiveMinimum": 0},
+        "anti_alias_filter": {"type": ["string", "null"]},
+        "timebase": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "device_fields": {
+      "type": "object",
+      "properties": {
+        "reported_voltage": {"type": "boolean"},
+        "reported_current": {"type": "boolean"},
+        "reported_active_power": {"type": "boolean"},
+        "reported_apparent_power": {"type": "boolean"},
+        "reported_power_factor": {"type": "boolean"},
+        "reported_reactive_power": {"type": "boolean"},
+        "reported_thd": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "epistemic_status": {
+      "enum": ["observed_summary_only", "observed_waveform", "derived_from_waveform", "synthetic_exact_model", "indeterminate"]
+    },
+    "notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"waveform_observed": {"const": false}}},
+      "then": {"properties": {"harmonic_spectrum_observed": {"const": false}}}
+    }
+  ],
+  "additionalProperties": false
+}

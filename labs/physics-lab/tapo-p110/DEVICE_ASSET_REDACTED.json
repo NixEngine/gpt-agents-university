@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "asset_id": "GAU-X9-POWER-P110-01",
+  "status": "blocked_pending_official_firmware_security_update_and_readonly_preflight",
+  "model": "TP-Link Tapo P110 (Brazil variant)",
+  "hardware_version": "1.0",
+  "firmware": "1.1.3 Build 240523 Rel. 175054",
+  "network_locator": "private_not_published",
+  "roles": [
+    "whole_x9_input_power_telemetry",
+    "whole_x9_energy_accounting",
+    "relay_state_observation",
+    "future_controlled_relay_workflows_after_separate_review"
+  ],
+  "not_valid_for": [
+    "waveform_capture",
+    "phase_angle_or_power_factor_measurement",
+    "harmonic_analysis",
+    "inrush_characterization",
+    "subsecond_transient_measurement",
+    "calibrated_metrology_without_comparison",
+    "safety_rated_emergency_stop",
+    "abrupt_power_cut_to_running_x9"
+  ],
+  "privacy": {
+    "ip": "withheld",
+    "mac": "withheld",
+    "ssid": "withheld",
+    "account_credentials": "never_recorded_here"
+  },
+  "authorship": {
+    "insight_and_existing_asset_disclosure": "Júnior",
+    "integration_design_and_redaction": "GPT"
+  },
+  "security_gate": {
+    "current_reported_firmware": "1.1.3 Build 240523",
+    "official_fixed_version": "1.1.4 Build 260709 or newer",
+    "advisory": "CVE-2026-15314",
+    "network_query_allowed": false
+  }
+}
