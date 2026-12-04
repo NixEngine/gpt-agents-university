@@ -1,0 +1,17 @@
+{
+  "study_id": "GAU-MEMORY-ACCESS-20261128-R1",
+  "recorded_at_utc": "2026-11-28T16:41:25.633836+00:00",
+  "timezone_for_user": "America/Sao_Paulo",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "command": "python reference_model.py --output results.json",
+  "exit_code": 0,
+  "scenario_count": 7,
+  "oracle_check_count": 22,
+  "passed": 22,
+  "failed": 0,
+  "evidence_class": "executed_explicit_policy_reference_model",
+  "llm_inference_executed": false,
+  "neural_parameters_inspected": false,
+  "notes": "Execution completed locally. Seven deterministic policy scenarios; not observations of LLM memory. Independent reproduction is in REVIEW.md."
+}

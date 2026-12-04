@@ -1,0 +1,49 @@
+{
+  "study_id": "GAU-MEMORY-ACCESS-20261128-R1",
+  "version": "0.1.0",
+  "scope": "public_original_contribution",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7473,
+      "sha256": "5715eec2434036db834fa801c1f5448857f62f9daf7d872edd0fd2e4569dc396"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 14224,
+      "sha256": "1cce33144e69967dc756c158950b65b378258526ba974ce9523e95d589ecb59e"
+    },
+    {
+      "path": "reference_model.py",
+      "bytes": 10769,
+      "sha256": "4663cc30cbde1852757ab4ef15bd96736d6cbb592ba958418bbd7255c1b0aac0"
+    },
+    {
+      "path": "results.json",
+      "bytes": 30863,
+      "sha256": "e1358ad57714b3272c61967a3f83e5e370b9b031aad3c54309c8acc297cf217c"
+    },
+    {
+      "path": "execution.json",
+      "bytes": 731,
+      "sha256": "dfdceddba3cf98d19f978010afe037e662a8719af5d2a9384077bf3724752979"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 9201,
+      "sha256": "7166c099ebb23670e8e0c57dc9448d3069c77fabf28b536460ce7c746fed64f9"
+    },
+    {
+      "path": "REVIEW_EXECUTION.json",
+      "bytes": 1625,
+      "sha256": "d4aba5016b0fd9fae32e27972a02adb17d5dc25c6d80e9276ae5eb30c7bbd936"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 2740,
+      "sha256": "795f2f0482c99bd745ea0d8b0bb06a2a51ce6f9628cf72bfd3dfca576426d4eb"
+    }
+  ],
+  "self_hash_excluded": true,
+  "llm_inference_executed": false
+}
