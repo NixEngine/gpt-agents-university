@@ -1,0 +1,277 @@
+{
+  "status": "proposed_independent_oracles_not_execution_results",
+  "fluid": {
+    "U_fraction": "7117/10000",
+    "pause_start_ms": 5,
+    "pause_end_ms": 7,
+    "initial_workload_ms": 0,
+    "peak_workload_ms": 1.4234,
+    "threshold_workload_ms": 1,
+    "threshold_up_crossing_ms": 6.405086412814388,
+    "threshold_down_crossing_ms": 8.46860908775581,
+    "time_above_threshold_ms": 2.0635226749414217,
+    "workload_drained_at_ms": 11.93721817551162,
+    "virtual_wait_at_pause_start_ms": 2,
+    "deadline_ms": 1.602,
+    "interpretation": "Analytical fluid queue only. Time above workload threshold is not any message age. No historical code execution."
+  },
+  "cases": [
+    {
+      "id": "P1_periodic_pause",
+      "model": "single_server_FCFS_preempt_resume_no_early_drop",
+      "units": "ns",
+      "arrival_period": 100000,
+      "active_service_per_message": 71170,
+      "acquisition_equals_arrival": true,
+      "pause_half_open": [
+        5000000,
+        7000000
+      ],
+      "deadline": 1602000,
+      "expected": {
+        "workload_peak_including_service_and_all_simultaneous_arrivals": 1494570,
+        "sample_acquired_5000000": {
+          "start": 7000000,
+          "completion": 7071170,
+          "wait_to_first_service": 2000000,
+          "age_at_use_if_immediate": 2071170,
+          "admissible": false
+        },
+        "sample_acquired_6600000": {
+          "completion": 8209890,
+          "age_at_use_if_immediate": 1609890,
+          "admissible": false
+        },
+        "sample_acquired_6700000": {
+          "completion": 8281060,
+          "age_at_use_if_immediate": 1581060,
+          "admissible": true
+        },
+        "last_pre_pause_acquisition": 4900000,
+        "last_pre_pause_completion": 4971170,
+        "reception_AoI_left_limit_at_first_post_pause_completion": 2171170,
+        "reception_AoI_after_first_post_pause_completion": 2071170
+      }
+    },
+    {
+      "id": "P2_interrupted_service",
+      "units": "ns",
+      "acquisition": 4950000,
+      "arrival": 4950000,
+      "active_service_required": 100000,
+      "pause_half_open": [
+        5000000,
+        7000000
+      ],
+      "expected": {
+        "service_segments": [
+          [
+            4950000,
+            5000000
+          ],
+          [
+            7000000,
+            7050000
+          ]
+        ],
+        "first_service_wait": 0,
+        "active_service_total": 100000,
+        "service_elapsed_wall_time": 2100000,
+        "completion": 7050000,
+        "age_at_immediate_use": 2100000,
+        "admissible": false
+      }
+    },
+    {
+      "id": "T1_revalidate_at_use_and_boundary",
+      "units": "ns",
+      "acquisition_interval": [
+        0,
+        0
+      ],
+      "arrival": 400000,
+      "clock_mapping": "valid",
+      "identity": "expected",
+      "deadline": 1602000,
+      "expected_decisions": [
+        {
+          "use": 1600000,
+          "admissible": true
+        },
+        {
+          "use": 1602000,
+          "admissible": true
+        },
+        {
+          "use": 1602001,
+          "admissible": false,
+          "state": "DEFINITELY_EXPIRED"
+        }
+      ]
+    },
+    {
+      "id": "T2_clock_uncertainty_crosses_deadline",
+      "units": "ns",
+      "acquisition_interval": [
+        -20000,
+        20000
+      ],
+      "arrival": 100000,
+      "use": 1590000,
+      "deadline": 1602000,
+      "causality_acquisition_before_arrival": true,
+      "expected": {
+        "age_interval": [
+          1570000,
+          1610000
+        ],
+        "state": "UNCERTAIN",
+        "admissible": false
+      }
+    },
+    {
+      "id": "T3_interval_crosses_arrival",
+      "units": "ns",
+      "acquisition_interval": [
+        950000,
+        1050000
+      ],
+      "arrival": 1000000,
+      "use": 1100000,
+      "deadline": 1602000,
+      "causality_acquisition_before_arrival": true,
+      "expected": {
+        "original_interval_preserved": [
+          950000,
+          1050000
+        ],
+        "derived_causal_interval": [
+          950000,
+          1000000
+        ],
+        "age_interval": [
+          100000,
+          150000
+        ],
+        "admissible": true,
+        "future_acquisition_proven": false
+      }
+    },
+    {
+      "id": "T4_interval_entirely_after_arrival",
+      "units": "ns",
+      "acquisition_interval": [
+        1000001,
+        1050000
+      ],
+      "arrival": 1000000,
+      "use": 1100000,
+      "expected": {
+        "admissible": false,
+        "state": "INCONSISTENT_WITH_ARRIVAL"
+      }
+    },
+    {
+      "id": "T5_unknown_expired_or_invalid_clock_mapping",
+      "variants": [
+        "unknown_mapping",
+        "mapping_expired_at_use",
+        "bounds_not_finite",
+        "bounds_reversed",
+        "local_time_regressed_without_epoch_change"
+      ],
+      "expected": {
+        "admissible": false,
+        "must_not_relabel_as_definitely_expired": true
+      }
+    },
+    {
+      "id": "I1_duplicate_and_out_of_order_selection",
+      "units": "ns",
+      "deadline": 1602000,
+      "expected_epoch": "E1",
+      "expected_config": "C1",
+      "data": [
+        {
+          "sample_id": "A",
+          "sequence": 10,
+          "acquisition_interval": [
+            0,
+            0
+          ],
+          "arrival": 100000
+        },
+        {
+          "sample_id": "B",
+          "sequence": 11,
+          "acquisition_interval": [
+            500000,
+            500000
+          ],
+          "arrival": 700000
+        },
+        {
+          "sample_id": "A",
+          "sequence": 10,
+          "acquisition_interval": [
+            0,
+            0
+          ],
+          "arrival": 1600000,
+          "duplicate": true
+        }
+      ],
+      "use": 1610000,
+      "expected": {
+        "selected_sample_id": "B",
+        "selected_age": 1110000,
+        "A_age": 1610000,
+        "A_fresh": false,
+        "duplicate_refreshes_acquisition": false
+      }
+    },
+    {
+      "id": "I2_conflicting_duplicate",
+      "same_sample_id_changes": [
+        "acquisition_interval",
+        "payload_hash"
+      ],
+      "expected": {
+        "admissible": false,
+        "reason": "CONFLICTING_IDENTITY",
+        "old_record_must_not_be_silently_overwritten": true
+      }
+    },
+    {
+      "id": "I3_heartbeat_does_not_refresh_data",
+      "units": "ns",
+      "data_acquisition_interval": [
+        0,
+        0
+      ],
+      "data_arrival": 100000,
+      "heartbeat_arrival": 1600000,
+      "use": 1610000,
+      "deadline": 1602000,
+      "expected": {
+        "data_age": 1610000,
+        "data_admissible": false,
+        "heartbeat_may_update_liveness_only": true
+      }
+    },
+    {
+      "id": "I4_identity_config_and_empty_selection",
+      "variants": [
+        "unexpected_epoch",
+        "unexpected_config",
+        "unexpected_source",
+        "no_data_available"
+      ],
+      "expected": {
+        "selected_sample_id": null,
+        "admissible": false,
+        "empty_state_must_not_have_age_zero": true
+      }
+    }
+  ]
+}

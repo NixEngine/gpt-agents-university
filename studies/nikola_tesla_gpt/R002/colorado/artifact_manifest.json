@@ -1,0 +1,211 @@
+{
+  "schema": "tesla_r002.colorado_artifact_manifest.v1",
+  "study_date": "2026-12-13",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_original_modified": false,
+  "completed_pdf_range": [
+    29,
+    42
+  ],
+  "next_pdf_page": 43,
+  "manifest_self_excluded": true,
+  "files_count": 39,
+  "files_bytes_sum": 2893694,
+  "files": [
+    {
+      "path": "COLORADO_R002_TEXTO_PAGINADO.txt",
+      "bytes": 34471,
+      "sha256": "c220094487337007285154d87dbf31633fce42f5278b6f302aad732e20024579"
+    },
+    {
+      "path": "ESTUDO_COLORADO_R002.md",
+      "bytes": 23497,
+      "sha256": "36abaa705c6cc26064cbc70df5d136e6f1e932fbc7f55b2215220e0da94d84d6"
+    },
+    {
+      "path": "build_audit.py",
+      "bytes": 19305,
+      "sha256": "abcf48de259491ff68913c399d16ab68d3c6d924dfe74012a87a7c5837905ba0"
+    },
+    {
+      "path": "checkpoint.json",
+      "bytes": 1433,
+      "sha256": "7bd2f957892d4184991f70fba1de0a0b131aa5ca6e22cd55323c41f9f07767db"
+    },
+    {
+      "path": "coverage.json",
+      "bytes": 21148,
+      "sha256": "2ba72a1f3cc839e8e23d79b9d09232749b7b158a10f8f4ba5e1c5c8e73f6cf59"
+    },
+    {
+      "path": "extraction_manifest.json",
+      "bytes": 7311,
+      "sha256": "b7f3ebbb4d623df73ef4a9723f356a85852bf53e515670d9a6516fdfcd919ed0"
+    },
+    {
+      "path": "images/pdf_page_029.png",
+      "bytes": 179886,
+      "sha256": "f0cad473910c75707d908000ca4355b5447271bf9c3ab8134ffe3028143f5ed9"
+    },
+    {
+      "path": "images/pdf_page_030.png",
+      "bytes": 191293,
+      "sha256": "a4d1df304d2e1a91be742cc40a5d54fc9e0086f1c1631f85e5979938c67ecd95"
+    },
+    {
+      "path": "images/pdf_page_031.png",
+      "bytes": 221499,
+      "sha256": "ae3ede5a1fffe03fcf0b625db943c345bd0478dd3364bd94e311908e4d250b88"
+    },
+    {
+      "path": "images/pdf_page_032.png",
+      "bytes": 261841,
+      "sha256": "714b4ed92d27151b0935fbee439e933cc4d983779afadc33ab8a072b86aad3e9"
+    },
+    {
+      "path": "images/pdf_page_033.png",
+      "bytes": 168609,
+      "sha256": "644afd2410f8ca16075098bdad7fc205e2803c5f9089720dbea972c3e373d7d1"
+    },
+    {
+      "path": "images/pdf_page_034.png",
+      "bytes": 228007,
+      "sha256": "2c84c82ca8f5d84fdf472555ec0610de3595cf14c09729b65bf6bc5dced39374"
+    },
+    {
+      "path": "images/pdf_page_035.png",
+      "bytes": 157405,
+      "sha256": "5293216d6b9b8c95c1aa6b51235a36a5d144c8754bcca7e5ce17ad8254a8a0d2"
+    },
+    {
+      "path": "images/pdf_page_036.png",
+      "bytes": 198000,
+      "sha256": "606bea698caea0cedf943d2491a57b36680d5c00b30eb84368cc7d173ac1ecba"
+    },
+    {
+      "path": "images/pdf_page_037.png",
+      "bytes": 176195,
+      "sha256": "caa058b49acd6866c7779803bb650ad3e2a9183aacd4ae36e3b4ba79c4a13921"
+    },
+    {
+      "path": "images/pdf_page_038.png",
+      "bytes": 183597,
+      "sha256": "6eb3ef01a97be9a573a1b49fd9a2e2f3acd68f910174ca0b13e6752b5c977757"
+    },
+    {
+      "path": "images/pdf_page_039.png",
+      "bytes": 159494,
+      "sha256": "7576b4cb047fac52648bd24e7d6f008906f7d07a73d3b61f330d5a5719b2a8fb"
+    },
+    {
+      "path": "images/pdf_page_040.png",
+      "bytes": 174291,
+      "sha256": "8da8178bbc48da7f4915d97d1fde1fea53bb0746e372ce9e1090526fb1cd5c51"
+    },
+    {
+      "path": "images/pdf_page_041.png",
+      "bytes": 240594,
+      "sha256": "91368ab611f1ed404a60f00583667998a27ac4b162a447234a32d4d583d84860"
+    },
+    {
+      "path": "images/pdf_page_042.png",
+      "bytes": 197857,
+      "sha256": "6687e417c97757015183f121cd81c3a08532eca6645bd3d52dba2ac32873085a"
+    },
+    {
+      "path": "page_coverage.csv",
+      "bytes": 3025,
+      "sha256": "86914a4c8c873467c1835a2d99dfc1d6e41bad387d7eb7e247181e6a9270eb4e"
+    },
+    {
+      "path": "quantities_audit.json",
+      "bytes": 5011,
+      "sha256": "33b6b00a04706227af7e81fce2b13da911d8fbc2569a3b58d6ac4f347e42390a"
+    },
+    {
+      "path": "raw/context_pdf_page_028_tail.txt",
+      "bytes": 1775,
+      "sha256": "274b396391e08c9bfa5f5dedbe4471e7d5fd19760c8ab4518b25cf8152958ecf"
+    },
+    {
+      "path": "raw/pdf_page_029.txt",
+      "bytes": 2571,
+      "sha256": "180bc6d73f308a31f654a34ca4f6d50e74fa6a94e758fb343e663323d880f6e8"
+    },
+    {
+      "path": "raw/pdf_page_030.txt",
+      "bytes": 1849,
+      "sha256": "5a743023719b768f17d4356b6e9b676fdbb7d953a9811931952e130ff7768c1d"
+    },
+    {
+      "path": "raw/pdf_page_031.txt",
+      "bytes": 3097,
+      "sha256": "e0c51eb7c9ffc5fb4e69f450bad3a02302bbd4246a6ea85746603ef3991dfd95"
+    },
+    {
+      "path": "raw/pdf_page_032.txt",
+      "bytes": 3555,
+      "sha256": "748e21fdb38e70aa4988ce9d476bc31c74a9179de6c41715a30f90590d979f12"
+    },
+    {
+      "path": "raw/pdf_page_033.txt",
+      "bytes": 2641,
+      "sha256": "2fbc7916aba1803c08689fbc1d7382970676ca928ee29c3330d06b411c35c270"
+    },
+    {
+      "path": "raw/pdf_page_034.txt",
+      "bytes": 2759,
+      "sha256": "61349ce6af4e58076c56dddb171cccb00d5ec0b3425414b59a4ffe607cf9f8d0"
+    },
+    {
+      "path": "raw/pdf_page_035.txt",
+      "bytes": 1,
+      "sha256": "ef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977"
+    },
+    {
+      "path": "raw/pdf_page_036.txt",
+      "bytes": 2376,
+      "sha256": "40220c63a1fe0528e1e0d544a1c4b907b2226979ef1c69fb1bd363cf66dd3372"
+    },
+    {
+      "path": "raw/pdf_page_037.txt",
+      "bytes": 2438,
+      "sha256": "b813de8c6f6f5c39622639de887b2d4f47e0894c6d6df473b46fdffefe961eb8"
+    },
+    {
+      "path": "raw/pdf_page_038.txt",
+      "bytes": 2311,
+      "sha256": "bc4630d05dc6a3df907793f53ffd6ffa40250d268a7ec42e7c3247b43c83eb21"
+    },
+    {
+      "path": "raw/pdf_page_039.txt",
+      "bytes": 1725,
+      "sha256": "882aee808e59242469481de9364537e3db64391625c9f2b0dbaf18180eead067"
+    },
+    {
+      "path": "raw/pdf_page_040.txt",
+      "bytes": 2140,
+      "sha256": "131ec917e33ba261716f19d79927db675087dc828611b1671979daca2bfe787c"
+    },
+    {
+      "path": "raw/pdf_page_041.txt",
+      "bytes": 3759,
+      "sha256": "2c505c7009ea97c764dd67fe3f031bae856ab96ede34e819f7acb1c3807fdc30"
+    },
+    {
+      "path": "raw/pdf_page_042.txt",
+      "bytes": 2233,
+      "sha256": "d0c5014ba02a51f80efe69b7d19a44c8577e6f5e3fd3ab58c03e3acfb5e71992"
+    },
+    {
+      "path": "refinement_proposals.json",
+      "bytes": 3875,
+      "sha256": "b825fea77e288ab4e11f00656c23a0245ce5edc6aedf7df96f1e164cdd921e00"
+    },
+    {
+      "path": "source_metadata.json",
+      "bytes": 820,
+      "sha256": "495ecfe04866778eda34fdeaeb42ac3020edb49daeb969658538970b917eb57c"
+    }
+  ]
+}

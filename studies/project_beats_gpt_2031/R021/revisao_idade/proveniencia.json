@@ -1,0 +1,30 @@
+{
+  "kind": "static_reading_only",
+  "source_code_sha256": "e875310a2848d1d31a4587d6f90d4628689a3b196318672b9dae9eab96d51433",
+  "source_code_total_lines": 565,
+  "source_code_direct_ranges": [
+    [
+      1,
+      61
+    ],
+    [
+      202,
+      279
+    ],
+    [
+      480,
+      503
+    ],
+    [
+      530,
+      541
+    ]
+  ],
+  "source_code_direct_line_count": 175,
+  "source_code_remaining_not_claimed_read": true,
+  "report_sha256": "01be1b9712db99b88fdca2d625a3f1ce147e3d8b6dc5573ffd53bc80af2f8e41",
+  "report_read_in_full": true,
+  "historical_code_executed": false,
+  "other_sources_referred_by_historical_code_executed": false,
+  "remote_writes": false
+}

@@ -69,3 +69,7 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 
 [Bancada R020](https://drive.google.com/drive/folders/1iGtvsM0RP5m0hKuKbS6uO8DqiS4o85aY) · [dados completos](https://drive.google.com/file/d/1lA671YZuMtmks9-FIquwdBpyd-N6vXTP/view) · [caderno Tesla independente](../nikola_tesla_gpt/INDEX.md).
 
+
+## R021 — Idade por mensagem, configuração e uso · 13/12/2026
+
+[Relatório](R021/RELATORIO_R021.md), [código](R021/message_age/message_age.py), [revisão](R021/revisao_idade/REVISAO_FINAL.md), [DJI](R021/dji/DJI_R021_CADENCIA_CONFIGURACAO_AUTORIDADE.md) e [retomada](R021/RETOMADA_R021_TESLA_R002.json). Modelo FCFS abstrato: 200 mensagens, 17 vencidas; utilização média 0,7117 não garante prazo individual. Trinta e oito verificações do produtor; 24 probes independentes corrigem tipagem, sequência booleana e conflito posterior à seleção. Qualificação durante uso não concede autoridade física. Fontes DJI distinguem cadência de envio, configuração efetiva e autoridade. [Bancada completa](https://drive.google.com/drive/folders/1x1cGlKy6RA6y4bAzsXwnDibzbjnvpcz8). Sem novo ensaio RAP1/X9/Note20.

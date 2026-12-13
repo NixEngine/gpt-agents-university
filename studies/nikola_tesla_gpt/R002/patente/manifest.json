@@ -1,0 +1,278 @@
+{
+  "schema": "tesla.package_manifest.v1",
+  "task": "Tesla R002 / US613809A",
+  "created_at_utc": "2026-12-13T18:53:56.075663+00:00",
+  "hash_algorithm": "SHA-256",
+  "root": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/patente",
+  "self_excluded": true,
+  "source_original_outside_package": {
+    "file": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R001/originais/19Hlhpk3foljuNsv4VS3FwD7XLeLSCBsu.pdf",
+    "sha256": "5156f8888f24ae0ef4a2d113cac1d524b59ceaa6aa4c57a1c45565350c6975b5",
+    "original_modified": false
+  },
+  "files": [
+    {
+      "path": "CADERNO_US613809A.md",
+      "bytes": 26705,
+      "sha256": "0784a7da82aebf1ace46dbef066d6a2c18a20783c632f5d465bb55c462b153b0"
+    },
+    {
+      "path": "COVERAGE.md",
+      "bytes": 1596,
+      "sha256": "85aa365257f387abfb20551c69d29eaca5f71bbe9cc86f3ce4bbe214043cd0b9"
+    },
+    {
+      "path": "HIPOTESE_INICIAL.md",
+      "bytes": 1471,
+      "sha256": "52bdcd7b29669ef47d296ac69bcc30ad6161103fa58ebe06df106caa67d928e9"
+    },
+    {
+      "path": "US613809A_public_primary.pdf",
+      "bytes": 1581013,
+      "sha256": "b92da6bad46cca996f7ecc99a16a87bdd38d12b3e04a0fce11cc5f033aed849b"
+    },
+    {
+      "path": "US613809A_recorte_original.pdf",
+      "bytes": 1257132,
+      "sha256": "11dfaff763e65a83972ccf97f169faba1ab47be9e078dff963eff142cc7b58aa"
+    },
+    {
+      "path": "findings.json",
+      "bytes": 6421,
+      "sha256": "9a4aea2f8ff5ba55448a3fed28f00625f8886dfce91e2bccc4c39f996a9bbfe9"
+    },
+    {
+      "path": "local_boundary_header_search.json",
+      "bytes": 2004,
+      "sha256": "5267b4b3fc252692ac6adef31164a6094a0205ad21348a62ec41008061d9906c"
+    },
+    {
+      "path": "local_search_index.json",
+      "bytes": 147,
+      "sha256": "54cd7830adfbb9faa324b4298528a0400915a1000d0f0df03e3667e77d1d1aad"
+    },
+    {
+      "path": "ocr/p06.txt",
+      "bytes": 4910,
+      "sha256": "ec46c8de0edc7f11c378a8d196b4b2c60ddfca745c55b750ba39a5eadfbeb39b"
+    },
+    {
+      "path": "ocr/p07.txt",
+      "bytes": 5995,
+      "sha256": "df521acb766ec5f421c72a9d5c55e154e4f772808f131824b21589fa4d5bfb1e"
+    },
+    {
+      "path": "ocr/p08.txt",
+      "bytes": 6067,
+      "sha256": "f5de20be805224ad96f45ac80077b92e025a30afce3fddb83c87c20d7cdd86af"
+    },
+    {
+      "path": "ocr/p09.txt",
+      "bytes": 6135,
+      "sha256": "c8a25acb2d66c92e01b92bb84098252c7df9971b2ac791d08ef8dbec8040321d"
+    },
+    {
+      "path": "ocr/p10.txt",
+      "bytes": 6105,
+      "sha256": "ce780a1c0c9ef91bded0e7e3b2f91d587b19c9cc318abe4d5a1d5c4860b51654"
+    },
+    {
+      "path": "ocr/p11.txt",
+      "bytes": 6081,
+      "sha256": "60bcd4a1975a473a40490ff1496e32de23a2eb34ae79b801bea7a4252de212d1"
+    },
+    {
+      "path": "ocr/p12.txt",
+      "bytes": 5998,
+      "sha256": "bfea9a3cd81661a81e1a36da46471080b825993b37781e211be342cb9968057d"
+    },
+    {
+      "path": "ocr/p13.txt",
+      "bytes": 4511,
+      "sha256": "b8a4c14802a2bac19b69094396c75227af045306b111933573171040c67e273f"
+    },
+    {
+      "path": "page_map.json",
+      "bytes": 3844,
+      "sha256": "47cf3a03730b829f93241348c85c2681b28d0c60c324b84568ec363f9dfe7ee1"
+    },
+    {
+      "path": "paginas/p01_comp340.png",
+      "bytes": 253333,
+      "sha256": "04190c9d8551ae1a1de5945fce575af02bd4b52450f96eea5004dd391b4c4a12"
+    },
+    {
+      "path": "paginas/p02_comp341.png",
+      "bytes": 442363,
+      "sha256": "bc4e3e4c8dddaf20183f6f120e428180cc38d84400ba87af97fc3d21947c9f06"
+    },
+    {
+      "path": "paginas/p03_comp342.png",
+      "bytes": 345409,
+      "sha256": "e969fa094eab53983fa8b3244b42067381b78b64627a4b34f033adb87e3596c4"
+    },
+    {
+      "path": "paginas/p04_comp343.png",
+      "bytes": 400700,
+      "sha256": "aa7579b73d73f8109dd48583fd0ebe00271d0629f9bb13706d4151738dbe73f7"
+    },
+    {
+      "path": "paginas/p05_comp344.png",
+      "bytes": 284310,
+      "sha256": "8926b39c00be483f4ec4d2b05aff7dee95c734c3110ad9f03293b6a700d64725"
+    },
+    {
+      "path": "paginas/p06_comp345.png",
+      "bytes": 735215,
+      "sha256": "56962dffdf0ed93446012bca4061b54566e4ee5fcac61922e3268c4ee6dff4b9"
+    },
+    {
+      "path": "paginas/p07_comp346.png",
+      "bytes": 928031,
+      "sha256": "4d99a52a1d516849488221340072c1ec9aace50e5e691f912b5b9d58efa576c0"
+    },
+    {
+      "path": "paginas/p08_comp347.png",
+      "bytes": 887559,
+      "sha256": "4da27577c27e139dcc3af9196b30553f10d1c96cdc1d030f3cba3487d2c1e9d5"
+    },
+    {
+      "path": "paginas/p09_comp348.png",
+      "bytes": 943385,
+      "sha256": "0fda95f244104734048f9fa18950791436d23fd8fddf62a5c3fc0d00fab982e3"
+    },
+    {
+      "path": "paginas/p10_comp349.png",
+      "bytes": 838165,
+      "sha256": "8ed84b55ce0682fe382569200708b466810a67661ec049e5b57f61c8bb8c4925"
+    },
+    {
+      "path": "paginas/p11_comp350.png",
+      "bytes": 914500,
+      "sha256": "43d9f1cb9be36325e65d4f51429fb0f611681b30cf7289b9055d85db50d4b311"
+    },
+    {
+      "path": "paginas/p12_comp351.png",
+      "bytes": 850454,
+      "sha256": "c166204e3b6664cd3d8921244b7ff0e4d7b159db159b0556b7668cdb7bb4dc2d"
+    },
+    {
+      "path": "paginas/p13_comp352.png",
+      "bytes": 722645,
+      "sha256": "094aef21a6a17c6c502058ac117de86e20add8405727dfb9d51ca4707d063f3b"
+    },
+    {
+      "path": "publico/desenhos_confronto_layout.png",
+      "bytes": 509274,
+      "sha256": "cbb6844a45aefcad6b0424c245880969b8f28d9af961dab7a248d1eef24cf305"
+    },
+    {
+      "path": "publico/p01.txt",
+      "bytes": 158,
+      "sha256": "42a043463758618425d9c6e68cdc1356f46517821aebcbe6b9ad92111caec596"
+    },
+    {
+      "path": "publico/p02.txt",
+      "bytes": 316,
+      "sha256": "0a1c733bee93998a8547a29321fb47fb7fddfb7dcfbf4068ffb6e63deec01f8a"
+    },
+    {
+      "path": "publico/p03.txt",
+      "bytes": 456,
+      "sha256": "c6016c57cf90e913c7712c0ff21f7a445da148606adad945a2f7e46f6a40a4a4"
+    },
+    {
+      "path": "publico/p04.txt",
+      "bytes": 480,
+      "sha256": "32a6f4c1462d02d3fa6fbe27a63a2ca37cd48d22c3122de2673e35c65cc5b438"
+    },
+    {
+      "path": "publico/p05.txt",
+      "bytes": 748,
+      "sha256": "64dfa39810bfecc09669bb7e3e601b9c2e172456378f2e63e753f3bf6a8a1803"
+    },
+    {
+      "path": "publico/p05_imagem.png",
+      "bytes": 275780,
+      "sha256": "5ee8926068399be54f0a2a8fc876527981cf939257ff9f3918bb5e7db2975796"
+    },
+    {
+      "path": "publico/p06.txt",
+      "bytes": 6191,
+      "sha256": "4a9f1087da4a0fbe79f05245a8296d20cb86616b497c7367b2762791d1ff267a"
+    },
+    {
+      "path": "publico/p07.txt",
+      "bytes": 7104,
+      "sha256": "44da68af95f51ca62e31820c491d8c9694b28ff974cc9433e0b4c6d4c9d4133c"
+    },
+    {
+      "path": "publico/p08.txt",
+      "bytes": 8087,
+      "sha256": "df4bdeadbad87ccade7b4acb889bdeee8e9b5bcf3711b42d859fcfbd39691c99"
+    },
+    {
+      "path": "publico/p09.txt",
+      "bytes": 8353,
+      "sha256": "4c10c7ff6f4524b68c28b91b34048e4a50787a405c5dac7cc8586398cee87d7b"
+    },
+    {
+      "path": "publico/p10.txt",
+      "bytes": 6551,
+      "sha256": "d38bddadf0e87a2270f840a09a4c5fa23dd6486f3824de5a300c0d5de1d7674d"
+    },
+    {
+      "path": "publico/p10_imagem.png",
+      "bytes": 823837,
+      "sha256": "c888d738eb0d9439f68bdae4853a01c94f018ae5568d4fe1b4ef9a975c388511"
+    },
+    {
+      "path": "publico/p11.txt",
+      "bytes": 6547,
+      "sha256": "54d9e305b8b3c3491110312d4a684b702da61e3a4d834928976b72d618ff9f5f"
+    },
+    {
+      "path": "publico/p11_imagem.png",
+      "bytes": 903867,
+      "sha256": "0b1d8f5ca0a9826e278bf6f2761571743201b4ecb9982a3621210d80bb8a75c5"
+    },
+    {
+      "path": "publico/p12.txt",
+      "bytes": 6221,
+      "sha256": "b904d1f143f10e72e6e5bb776eccdbce5423f388447e96602c50d530ee9a5da5"
+    },
+    {
+      "path": "publico/p12_imagem.png",
+      "bytes": 836001,
+      "sha256": "b1897f22bdcce2da8ebfad8faf89800f272a359f0568f0243d63d4f45f95510d"
+    },
+    {
+      "path": "publico/p13.txt",
+      "bytes": 6782,
+      "sha256": "debbd4d969dfeade65a544214083a8ba2e0cc414d130f57319471dde7305967c"
+    },
+    {
+      "path": "publico/p13_imagem.png",
+      "bytes": 714266,
+      "sha256": "6c4e75b605ed6c17c247a5f86151039a17ceeb7944513d2f57d7eff7f46e4ec5"
+    },
+    {
+      "path": "read_ledger.json",
+      "bytes": 14850,
+      "sha256": "3f7363de58fd17bf060916508659da21ed4a2735de6de0a4f82202809aaecb6c"
+    },
+    {
+      "path": "state_model.json",
+      "bytes": 2259,
+      "sha256": "5521b83fae6e5bbc0019cbe467998ae3f696a1c90fc39149281785b8694c1fca"
+    },
+    {
+      "path": "status.json",
+      "bytes": 468,
+      "sha256": "7e877b603359db38ac8af5ac49574cfebdb606f4c3c8e4e0fb88fe63693bd767"
+    }
+  ],
+  "coverage_ledger": "read_ledger.json",
+  "reading_is_not_inferred_from_hashes": true,
+  "remote_writes_performed": false
+}

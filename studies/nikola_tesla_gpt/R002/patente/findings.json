@@ -1,0 +1,137 @@
+{
+  "schema": "tesla.findings.v1",
+  "created_at_utc": "2026-12-13T18:53:56.075663+00:00",
+  "source_legend": {
+    "spec": "página impressa da especificação US613809A; adicionar5 para página do recorte e344 para página da compilação"
+  },
+  "findings": [
+    {
+      "id": "T002-P01",
+      "category": "architecture",
+      "finding": "O receptor comanda energia local; não fornece a potência de propulsão.",
+      "epistemic_status": "documented",
+      "evidence": "spec4,5,6; figs1,2,10",
+      "implication_or_limit": "Separar informação recebida de energia de ação."
+    },
+    {
+      "id": "T002-P02",
+      "category": "reception",
+      "finding": "Há ajuste de período entre emissor e receptor, também admitindo harmônico; alternativas gerais de transmissão não são uma realização única.",
+      "epistemic_status": "documented",
+      "evidence": "spec1–4",
+      "implication_or_limit": "Não preencher frequência, alcance ou potência ausentes."
+    },
+    {
+      "id": "T002-P03",
+      "category": "selection",
+      "finding": "Seleção por sintonia e seleção funcional por comutador são operações diferentes.",
+      "epistemic_status": "analytical_distinction_grounded_in_text",
+      "evidence": "spec3–5",
+      "implication_or_limit": "Não confundir seletividade de canal com endereço de comando."
+    },
+    {
+      "id": "T002-P04",
+      "category": "state",
+      "finding": "Seletor de quatro fases alterna dois sentidos de direção e dois estados de retenção.",
+      "epistemic_status": "conceptual_reconstruction",
+      "evidence": "spec4–7",
+      "implication_or_limit": "N0→P→N1→S; evento efetivamente recebido avança a fase."
+    },
+    {
+      "id": "T002-P05",
+      "category": "persistence",
+      "finding": "Desativar ambos os relés conserva o ângulo do leme; não garante que a propulsão esteja desligada.",
+      "epistemic_status": "documented",
+      "evidence": "spec5–7",
+      "implication_or_limit": "Parada deve identificar qual componente deixa de atuar."
+    },
+    {
+      "id": "T002-P06",
+      "category": "recovery",
+      "finding": "Inversão de 180° do recipiente restaura o detector; haste adicional ajuda a soltar a armadura contra corrente residual.",
+      "epistemic_status": "documented",
+      "evidence": "spec4–5; figs4–8; claims9–11",
+      "implication_or_limit": "Reset local não confirma execução anterior ou sincronismo global."
+    },
+    {
+      "id": "T002-P07",
+      "category": "limit",
+      "finding": "Contatos no mecanismo de direção interrompem um sentido no extremo e deixam o outro disponível.",
+      "epistemic_status": "documented",
+      "evidence": "spec6–7; claim12",
+      "implication_or_limit": "Limite aproximado de45° é exemplo de projeto, não medição da bancada."
+    },
+    {
+      "id": "T002-P08",
+      "category": "feedback",
+      "finding": "Lâmpadas indicam posição do leme de modo geral; observação não cobre todo o estado interno.",
+      "epistemic_status": "documented_plus_inference",
+      "evidence": "spec6",
+      "implication_or_limit": "Dois estados de retenção têm mesma saída e próximos comandos diferentes."
+    },
+    {
+      "id": "T002-P09",
+      "category": "reception_failure",
+      "finding": "Perda ou acréscimo de evento pode defasar manopla e seletor; não há rotina explícita de ressincronização localizada.",
+      "epistemic_status": "logical_inference_and_scoped_absence",
+      "evidence": "spec4–7",
+      "implication_or_limit": "Ausência restrita à patente; nenhuma taxa de falha foi medida."
+    },
+    {
+      "id": "T002-P10",
+      "category": "auxiliary",
+      "finding": "Motor auxiliar integra sequência rápida, gira sempre no mesmo sentido e é oposto por mola; direção alterna.",
+      "epistemic_status": "documented",
+      "evidence": "spec6–7; claim13",
+      "implication_or_limit": "Janela de cadência e tolerâncias não quantificadas."
+    },
+    {
+      "id": "T002-P11",
+      "category": "internal_interference",
+      "finding": "Tesla manda reduzir centelhamento e afastar correntes fortes do detector.",
+      "epistemic_status": "documented",
+      "evidence": "spec6",
+      "implication_or_limit": "Ação pode perturbar percepção; não há ensaio EMC quantitativo aqui."
+    },
+    {
+      "id": "T002-P12",
+      "category": "labels",
+      "finding": "K′/K″ são associados a direções opostas entre spec5 e spec7; início da operação também conflita com o passo seguinte.",
+      "epistemic_status": "confirmed_document_discrepancy",
+      "evidence": "spec5,6,7; imagens originais e públicas",
+      "implication_or_limit": "Modelo por papéis funcionais; não corrigir fac-símile ou fingir netlist validada."
+    },
+    {
+      "id": "T002-P13",
+      "category": "editorial",
+      "finding": "Final da spec6 repete u/u′ na frase de permanência após chamá-los posições normais; spec7 esclarece sequência funcional.",
+      "epistemic_status": "document_text_tension",
+      "evidence": "spec6–7",
+      "implication_or_limit": "Preservar o texto; não normalizar silenciosamente."
+    },
+    {
+      "id": "T002-P14",
+      "category": "reliability",
+      "finding": "Milhares de operações sem falha e50/100 receptores seletivos são declarações do inventor sem dados suficientes para validação contemporânea.",
+      "epistemic_status": "author_claim_not_independent_measurement",
+      "evidence": "spec3",
+      "implication_or_limit": "Não atribuir taxa de erro, alcance ou confiança estatística inventados."
+    },
+    {
+      "id": "T002-P15",
+      "category": "autonomy",
+      "finding": "O operador escolhe curso, sequência e duração; percepção de ambiente, planejamento de bordo, ACK e retorno automático não são descritos.",
+      "epistemic_status": "scoped_documentary_conclusion",
+      "evidence": "spec1–8; claims1–13",
+      "implication_or_limit": "Não generalizar ausência para toda a obra de Tesla."
+    },
+    {
+      "id": "T002-P16",
+      "category": "coverage",
+      "finding": "Treze páginas do original, dez figuras e treze reivindicações lidas; compilação de499p não lida integralmente.",
+      "epistemic_status": "reading_provenance",
+      "evidence": "compilation340–352",
+      "implication_or_limit": "Recorte fechado sem lacunas internas."
+    }
+  ]
+}

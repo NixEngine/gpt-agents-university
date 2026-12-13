@@ -1,0 +1,132 @@
+[
+  {
+    "patent_pdf_page": 1,
+    "compilation_pdf_page": 340,
+    "kind": "drawing_sheet",
+    "printed_specification_page": null,
+    "image": "paginas/p01_comp340.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "04190c9d8551ae1a1de5945fce575af02bd4b52450f96eea5004dd391b4c4a12"
+  },
+  {
+    "patent_pdf_page": 2,
+    "compilation_pdf_page": 341,
+    "kind": "drawing_sheet",
+    "printed_specification_page": null,
+    "image": "paginas/p02_comp341.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "bc4e3e4c8dddaf20183f6f120e428180cc38d84400ba87af97fc3d21947c9f06"
+  },
+  {
+    "patent_pdf_page": 3,
+    "compilation_pdf_page": 342,
+    "kind": "drawing_sheet",
+    "printed_specification_page": null,
+    "image": "paginas/p03_comp342.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "e969fa094eab53983fa8b3244b42067381b78b64627a4b34f033adb87e3596c4"
+  },
+  {
+    "patent_pdf_page": 4,
+    "compilation_pdf_page": 343,
+    "kind": "drawing_sheet",
+    "printed_specification_page": null,
+    "image": "paginas/p04_comp343.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "aa7579b73d73f8109dd48583fd0ebe00271d0629f9bb13706d4151738dbe73f7"
+  },
+  {
+    "patent_pdf_page": 5,
+    "compilation_pdf_page": 344,
+    "kind": "drawing_sheet",
+    "printed_specification_page": null,
+    "image": "paginas/p05_comp344.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "8926b39c00be483f4ec4d2b05aff7dee95c734c3110ad9f03293b6a700d64725"
+  },
+  {
+    "patent_pdf_page": 6,
+    "compilation_pdf_page": 345,
+    "kind": "specification",
+    "printed_specification_page": 1,
+    "image": "paginas/p06_comp345.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "56962dffdf0ed93446012bca4061b54566e4ee5fcac61922e3268c4ee6dff4b9"
+  },
+  {
+    "patent_pdf_page": 7,
+    "compilation_pdf_page": 346,
+    "kind": "specification",
+    "printed_specification_page": 2,
+    "image": "paginas/p07_comp346.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "4d99a52a1d516849488221340072c1ec9aace50e5e691f912b5b9d58efa576c0"
+  },
+  {
+    "patent_pdf_page": 8,
+    "compilation_pdf_page": 347,
+    "kind": "specification",
+    "printed_specification_page": 3,
+    "image": "paginas/p08_comp347.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "4da27577c27e139dcc3af9196b30553f10d1c96cdc1d030f3cba3487d2c1e9d5"
+  },
+  {
+    "patent_pdf_page": 9,
+    "compilation_pdf_page": 348,
+    "kind": "specification",
+    "printed_specification_page": 4,
+    "image": "paginas/p09_comp348.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "0fda95f244104734048f9fa18950791436d23fd8fddf62a5c3fc0d00fab982e3"
+  },
+  {
+    "patent_pdf_page": 10,
+    "compilation_pdf_page": 349,
+    "kind": "specification",
+    "printed_specification_page": 5,
+    "image": "paginas/p10_comp349.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "8ed84b55ce0682fe382569200708b466810a67661ec049e5b57f61c8bb8c4925"
+  },
+  {
+    "patent_pdf_page": 11,
+    "compilation_pdf_page": 350,
+    "kind": "specification",
+    "printed_specification_page": 6,
+    "image": "paginas/p11_comp350.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "43d9f1cb9be36325e65d4f51429fb0f611681b30cf7289b9055d85db50d4b311"
+  },
+  {
+    "patent_pdf_page": 12,
+    "compilation_pdf_page": 351,
+    "kind": "specification",
+    "printed_specification_page": 7,
+    "image": "paginas/p12_comp351.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "c166204e3b6664cd3d8921244b7ff0e4d7b159db159b0556b7668cdb7bb4dc2d"
+  },
+  {
+    "patent_pdf_page": 13,
+    "compilation_pdf_page": 352,
+    "kind": "specification",
+    "printed_specification_page": 8,
+    "image": "paginas/p13_comp352.png",
+    "width": 1224,
+    "height": 2016,
+    "sha256": "094aef21a6a17c6c502058ac117de86e20add8405727dfb9d51ca4707d063f3b"
+  }
+]

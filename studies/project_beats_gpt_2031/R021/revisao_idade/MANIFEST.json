@@ -1,0 +1,80 @@
+{
+  "scope": "R021 independent analytical requirements and targeted prototype review; prior failures retained",
+  "files": [
+    {
+      "path": "PROBE_EXECUCOES.json",
+      "bytes": 1296,
+      "sha256": "f6c0d2d3686dd58df5a5b26515baea4d355c46e809a9f6241ef17dd74906bd1d"
+    },
+    {
+      "path": "REQUISITOS_E_ORACULO.md",
+      "bytes": 9480,
+      "sha256": "237679a6e76fb197dc5f341f0af6c95291ad57bda4309b0d3534adad40ab4cd7"
+    },
+    {
+      "path": "RESULTADOS_PROBES_FINAIS.json",
+      "bytes": 5326,
+      "sha256": "3e10a8f0b75f33ce7477c954f24790fdf134435cb8db857d90c3a05325e64bac"
+    },
+    {
+      "path": "RESULTADOS_PROBES_INICIAIS.json",
+      "bytes": 5294,
+      "sha256": "92e6b4a007ccb01128edba7b871554f507eab088d29be94ed1a2bd95eb53637a"
+    },
+    {
+      "path": "REVISAO_FINAL.md",
+      "bytes": 6935,
+      "sha256": "43a76d7b58f70f182d09e6c181bf447951e84241e17c9b35110fd37f2b586afd"
+    },
+    {
+      "path": "REVISAO_INICIAL.md",
+      "bytes": 5284,
+      "sha256": "0c16cdf2ee31601452a2def51fdfbfd39c02b4bc55de80d263dd58dd6f55d198"
+    },
+    {
+      "path": "VINCULO_VERSAO_FINAL.json",
+      "bytes": 758,
+      "sha256": "c73751e94ef514f00f1b1b2b1744854ca7e6520370201aa13895cd04d35fcdff"
+    },
+    {
+      "path": "message_age_before_root_fixes.py",
+      "bytes": 15856,
+      "sha256": "5ff4a12176d2ef6f104fae6598193ee6f9e70bd0b6941b0e9321d12fd8e7cae4"
+    },
+    {
+      "path": "message_age_delivery_snapshot.py",
+      "bytes": 18340,
+      "sha256": "fcc2813bcd4dbfba250ba390caca2a82aa3ede2906112debd03b254a453dbd93"
+    },
+    {
+      "path": "message_age_review_final_snapshot.py",
+      "bytes": 18336,
+      "sha256": "782c02f350135796de49960a5f8a8aaa22caa1b21f1883ca35c383864c12c5e7"
+    },
+    {
+      "path": "message_age_review_snapshot.py",
+      "bytes": 15856,
+      "sha256": "5ff4a12176d2ef6f104fae6598193ee6f9e70bd0b6941b0e9321d12fd8e7cae4"
+    },
+    {
+      "path": "oraculos_analiticos.json",
+      "bytes": 6971,
+      "sha256": "3de88445eb843b0fddf85acd5e29d5401c5d7019381f2102e047fb7e330b84c4"
+    },
+    {
+      "path": "probes_finais.py",
+      "bytes": 5239,
+      "sha256": "e8ab2a1b9d5e3df942a6033899adde9877746a334cdadbd7106bf3bb2b17bc98"
+    },
+    {
+      "path": "probes_independentes.py",
+      "bytes": 5204,
+      "sha256": "7674f1ceaa8d108e8ae00175df7cc2a96d0a0fb9c8df7510e3ff1360140834a8"
+    },
+    {
+      "path": "proveniencia.json",
+      "bytes": 666,
+      "sha256": "a519169c56bb5cfb1ed46d20a5a5518e5bb81520ce2e02d71f379ffbc8c5d65f"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "schema": "tesla_r002.colorado_reading_coverage.v2",
+  "source_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R001/originais/13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer.pdf",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_bytes": 17558964,
+  "planned_pdf_range": [
+    29,
+    42
+  ],
+  "allowed_extension_to": 44,
+  "extension_used": false,
+  "completed_pdf_range": [
+    29,
+    42
+  ],
+  "textual_pages_read": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "visual_pages_read": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "facsimile_with_paired_transcription_pdf_pages": [
+    35
+  ],
+  "raw_text_lines_read_including_blanks_and_form_feed": 662,
+  "raw_text_lines_not_counted_as_reading": {
+    "pdf_page_35": "One form-feed character only; not a line of readable text."
+  },
+  "coverage_assertion": "Thirteen complete embedded-text pages and fourteen complete page images were actually read/inspected. The manuscript on PDF 35 was studied with its adjacent typed transcription, without claiming an independent transcription of every handwritten glyph.",
+  "context_only": {
+    "pdf_page": 28,
+    "scope": "Last 40 extracted lines consulted for June 11 continuity; not counted as a new full-page reading.",
+    "path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/context_pdf_page_028_tail.txt",
+    "sha256": "274b396391e08c9bfa5f5dedbe4471e7d5fd19760c8ab4518b25cf8152958ecf"
+  },
+  "pages": [
+    {
+      "pdf_page": 29,
+      "printed_page_visible": "34",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-11 continuation",
+        "1899-06-12",
+        "1899-06-13 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_029.txt",
+      "text_sha256": "180bc6d73f308a31f654a34ca4f6d50e74fa6a94e758fb343e663323d880f6e8",
+      "raw_text_lines_including_blanks_and_form_feed": 57,
+      "raw_text_bytes": 2571,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        57
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_029.png",
+      "image_sha256": "f0cad473910c75707d908000ca4355b5447271bf9c3ab8134ffe3028143f5ed9",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Detector de carbono com fonte local, realimentação e reposição; película renovável; modulação por microfone."
+    },
+    {
+      "pdf_page": 30,
+      "printed_page_visible": "35",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-13 continuation",
+        "1899-06-14 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_030.txt",
+      "text_sha256": "5a743023719b768f17d4356b6e9b676fdbb7d953a9811931952e130ff7768c1d",
+      "raw_text_lines_including_blanks_and_form_feed": 40,
+      "raw_text_bytes": 1849,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        40
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_030.png",
+      "image_sha256": "a4d1df304d2e1a91be742cc40a5d54fc9e0086f1c1631f85e5979938c67ecd95",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Microfone altera ressonância; fonte de potência distinta do comando. Jato de gás proposto para modular arco."
+    },
+    {
+      "pdf_page": 31,
+      "printed_page_visible": "36",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-14 continuation",
+        "1899-06-15"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_031.txt",
+      "text_sha256": "e0c51eb7c9ffc5fb4e69f450bad3a02302bbd4246a6ea85746603ef3991dfd95",
+      "raw_text_lines_including_blanks_and_form_feed": 50,
+      "raw_text_bytes": 3097,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        50
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_031.png",
+      "image_sha256": "ae3ede5a1fffe03fcf0b625db943c345bd0478dd3364bd94e311908e4d250b88",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Modulação por jato; primeiros experimentos na estação; ligação de terra altera faiscamento. Não confundir símbolo de frequência com taxa de interrupção."
+    },
+    {
+      "pdf_page": 32,
+      "printed_page_visible": "37",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-16",
+        "1899-06-17 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_032.txt",
+      "text_sha256": "748e21fdb38e70aa4988ce9d476bc31c74a9179de6c41715a30f90590d979f12",
+      "raw_text_lines_including_blanks_and_form_feed": 51,
+      "raw_text_bytes": 3555,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        51
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_032.png",
+      "image_sha256": "714b4ed92d27151b0935fbee439e933cc4d983779afadc33ab8a072b86aad3e9",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Resistências de terra e resposta do detector a 200 pés; condições elétricas mudam. Medidas e interpretação de caminho de propagação permanecem distintas."
+    },
+    {
+      "pdf_page": 33,
+      "printed_page_visible": "38",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-17 continuation",
+        "1899-06-18 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_033.txt",
+      "text_sha256": "2fbc7916aba1803c08689fbc1d7382970676ca928ee29c3330d06b411c35c270",
+      "raw_text_lines_including_blanks_and_form_feed": 63,
+      "raw_text_bytes": 2641,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        63
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_033.png",
+      "image_sha256": "644afd2410f8ca16075098bdad7fc205e2803c5f9089720dbea972c3e373d7d1",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Autoindutância e indutância mútua; primário muda de duas para uma espira. Bobina extra e suspeita de capacitância interna."
+    },
+    {
+      "pdf_page": 34,
+      "printed_page_visible": "39",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-18 continuation",
+        "1899-06-19"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_034.txt",
+      "text_sha256": "61349ce6af4e58076c56dddb171cccb00d5ec0b3425414b59a4ffe607cf9f8d0",
+      "raw_text_lines_including_blanks_and_form_feed": 54,
+      "raw_text_bytes": 2759,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        54
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_034.png",
+      "image_sha256": "2c84c82ca8f5d84fdf472555ec0610de3595cf14c09729b65bf6bc5dced39374",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Capacitor de 0,153 mfd por unidade explicitamente a verificar. Detector automático com mecanismo de interrupção/reposição."
+    },
+    {
+      "pdf_page": 35,
+      "printed_page_visible": null,
+      "printed_page_note": "Unnumbered manuscript facsimile between printed pages 39 and 41.",
+      "dates_and_continuity": [
+        "1899-06-19 facsimile"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_035.txt",
+      "text_sha256": "ef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+      "raw_text_lines_including_blanks_and_form_feed": 1,
+      "raw_text_bytes": 1,
+      "textual_reading": "No embedded text; visual facsimile plus adjacent typed transcription.",
+      "text_read_line_range": null,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_035.png",
+      "image_sha256": "5293216d6b9b8c95c1aa6b51235a36a5d144c8754bcca7e5ce17ad8254a8a0d2",
+      "visual_reading": "Whole facsimile inspected and paired to PDF 34; not an independently certified glyph-by-glyph transcription.",
+      "reading_note": "Fac-símile manuscrito da nota de 19 de junho, cotejado com a transcrição tipográfica da página anterior. Nem cada glifo foi transcrito independentemente, nem o OCR vazio foi contado como leitura textual."
+    },
+    {
+      "pdf_page": 36,
+      "printed_page_visible": "41",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-20 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_036.txt",
+      "text_sha256": "40220c63a1fe0528e1e0d544a1c4b907b2226979ef1c69fb1bd363cf66dd3372",
+      "raw_text_lines_including_blanks_and_form_feed": 56,
+      "raw_text_bytes": 2376,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        56
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_036.png",
+      "image_sha256": "606bea698caea0cedf943d2491a57b36680d5c00b30eb84368cc7d173ac1ecba",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Estimativas condicionais de energia por descarga, potência média, frequência de oscilação, capacitância terminal e número de espiras."
+    },
+    {
+      "pdf_page": 37,
+      "printed_page_visible": "42",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-20 continuation",
+        "1899-06-21 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_037.txt",
+      "text_sha256": "b813de8c6f6f5c39622639de887b2d4f47e0894c6d6df473b46fdffefe961eb8",
+      "raw_text_lines_including_blanks_and_form_feed": 55,
+      "raw_text_bytes": 2438,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        55
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_037.png",
+      "image_sha256": "caa058b49acd6866c7779803bb650ad3e2a9183aacd4ae36e3b4ba79c4a13921",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Capacitância distribuída reconhecida; inconsistência aritmética impressa no raio do disco. Orçamento de 26 HP e estimativa de tensão secundária."
+    },
+    {
+      "pdf_page": 38,
+      "printed_page_visible": "43",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-21 continuation",
+        "1899-06-22 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_038.txt",
+      "text_sha256": "bc4630d05dc6a3df907793f53ffd6ffa40250d268a7ec42e7c3247b43c83eb21",
+      "raw_text_lines_including_blanks_and_form_feed": 52,
+      "raw_text_bytes": 2311,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        52
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_038.png",
+      "image_sha256": "6eb3ef01a97be9a573a1b49fd9a2e2f3acd68f910174ca0b13e6752b5c977757",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Estimativa de corrente a partir de resistência de arco assumida; massa de fio e circuito auxiliar para prolongar oscilação."
+    },
+    {
+      "pdf_page": 39,
+      "printed_page_visible": "44",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-22 continuation",
+        "1899-06-23 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_039.txt",
+      "text_sha256": "882aee808e59242469481de9364537e3db64391625c9f2b0dbaf18180eead067",
+      "raw_text_lines_including_blanks_and_form_feed": 46,
+      "raw_text_bytes": 1725,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        46
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_039.png",
+      "image_sha256": "7576b4cb047fac52648bd24e7d6f008906f7d07a73d3b61f330d5a5719b2a8fb",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Dois primários, ajuste sequencial e dependência da taxa de interrupções. Duas formas algebraicamente equivalentes da estimativa de indutância."
+    },
+    {
+      "pdf_page": 40,
+      "printed_page_visible": "45",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-23 continuation",
+        "1899-06-24 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_040.txt",
+      "text_sha256": "131ec917e33ba261716f19d79927db675087dc828611b1671979daca2bfe787c",
+      "raw_text_lines_including_blanks_and_form_feed": 48,
+      "raw_text_bytes": 2140,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        48
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_040.png",
+      "image_sha256": "8da8178bbc48da7f4915d97d1fde1fea53bb0746e372ce9e1090526fb1cd5c51",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Sintonia muito estreita e rupturas dos capacitores relatadas. Relação (C/2)L = C1 L1 conferida visualmente. Início da hipótese de coluna gasosa condutora."
+    },
+    {
+      "pdf_page": 41,
+      "printed_page_visible": "46",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-24 continuation",
+        "1899-06-25 begins"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_041.txt",
+      "text_sha256": "2c505c7009ea97c764dd67fe3f031bae856ab96ede34e819f7acb1c3807fdc30",
+      "raw_text_lines_including_blanks_and_form_feed": 50,
+      "raw_text_bytes": 3759,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        50
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_041.png",
+      "image_sha256": "91368ab611f1ed404a60f00583667998a27ac4b162a447234a32d4d583d84860",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Coluna de gás sustentada por excitação auxiliar; hipótese de impedância muito baixa. Amplificação por atrito magnético com cilindro em rotação."
+    },
+    {
+      "pdf_page": 42,
+      "printed_page_visible": "47",
+      "printed_page_note": null,
+      "dates_and_continuity": [
+        "1899-06-25 continuation",
+        "1899-06-26 complete"
+      ],
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_042.txt",
+      "text_sha256": "d0c5014ba02a51f80efe69b7d19a44c8577e6f5e3fd3ab58c03e3acfb5e71992",
+      "raw_text_lines_including_blanks_and_form_feed": 40,
+      "raw_text_bytes": 2233,
+      "textual_reading": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        40
+      ],
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_042.png",
+      "image_sha256": "6687e417c97757015183f121cd81c3a08532eca6645bd3d52dba2ac32873085a",
+      "visual_reading": "Whole page inspected; diagrams and central mathematics checked against the visible scan.",
+      "reading_note": "Conclusão do amplificador mecânico; separação de mistura gasosa por campo e canais concêntricos como proposta, sem desempenho medido."
+    }
+  ],
+  "reading_order": [
+    {
+      "pdf_pages": [
+        29,
+        30
+      ],
+      "mode": "Complete extracted text and both full images."
+    },
+    {
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "mode": "Complete extracted text and both full images."
+    },
+    {
+      "pdf_pages": [
+        33,
+        34
+      ],
+      "mode": "Complete extracted text and both full images."
+    },
+    {
+      "pdf_pages": [
+        35
+      ],
+      "mode": "Whole manuscript image, compared with already-read PDF 34."
+    },
+    {
+      "pdf_pages": [
+        36,
+        37,
+        38
+      ],
+      "mode": "Complete extracted text; full images subsequently inspected, PDF 36 inspected again for quantity audit."
+    },
+    {
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "mode": "Complete extracted text in one nontruncated block; both full images."
+    },
+    {
+      "pdf_pages": [
+        41,
+        42
+      ],
+      "mode": "Complete extracted text in one nontruncated block; both full images."
+    }
+  ],
+  "discarded_tool_output": "One combined attempt to display PDF 37–38 and print PDF 39–42 was truncated by available context. It was not counted. Those images and texts were reissued in bounded calls and actually observed.",
+  "mathematical_visual_corrections": [
+    {
+      "pdf_page": 32,
+      "verified_visible_content": "I = E / sqrt(R² + ω²L²); I = 34, E = 7, R = 0.015, ω = 716."
+    },
+    {
+      "pdf_page": 33,
+      "verified_visible_content": "Lp = 287000 cm; Ls = 0.0056 H = 5600000 cm. M = Ep/(ω Is) = 6×10^9/(716×10.7) = 783300 cm. The earlier mutual-inductance setup uses two primary turns; June 18 uses one primary turn, with M′ = 620000 cm. Reduction L − M²/N = L(1 − M²/(NL)) = L×0.64."
+    },
+    {
+      "pdf_page": 34,
+      "verified_visible_content": "Capacitor sections: 1 + 2₁ + 2₂ + 5 + 10 + 10 + 20 + 30 = 80. Value 0.153 mfd per unit explicitly marked for verification."
+    },
+    {
+      "pdf_page": 36,
+      "verified_visible_content": "0.174 mfd, 20000 V, energy per impulse numerically 34.8, but printed unit watts. Repetition 1600 per second gives 55680 watts. Primary period about 22 microseconds; reported n ≈ 45500 per second. Secondary L estimate 165×10^6 cm and terminal sphere radius 38 cm. Required Ls printed as 10/32 H = 312500000 cm."
+    },
+    {
+      "pdf_page": 37,
+      "verified_visible_content": "Disk relation visibly printed 2r/π = 67.3, r = 56 cm, an internal arithmetic inconsistency in this edition. Final equation reads 0.696 p1²/(2×10^6) = 12, not 10. Sphere-energy estimate prints about 753000 V."
+    },
+    {
+      "pdf_page": 38,
+      "verified_visible_content": "p1² = 10^9/29; p1 ≈ 6000 V. Arc resistance 4 ohms is assumed before initial-current estimate 1500 A. The auxiliary C1 is shunted across the primary-related branch."
+    },
+    {
+      "pdf_page": 39,
+      "verified_visible_content": "L = 4π N² S/l; S = πd²/4. Alternative L′ = Ω²/l, with Ω the total wire length ≈ 2300 cm. These formulae are algebraically equivalent for the same circular-coil idealization."
+    },
+    {
+      "pdf_page": 40,
+      "verified_visible_content": "(C/2)L = C1 L1; example L1 = L/4, C1 = 4(C/2). Secondary printed 36½ turns. 15×36/16 ≈ 34 jars is the indicated scaling."
+    }
+  ],
+  "author_vs_editor": "Dated main-text entries attributed to Tesla as presented in the edition. No 1978 commentary section was read or silently merged with those entries. A printed arithmetic inconsistency is not assigned to the autograph or to an editor without manuscript comparison.",
+  "historical_code_or_instructions_executed": false,
+  "historical_experiments_reproduced": false,
+  "modern_physical_experiments_run": false,
+  "remote_writes": false,
+  "original_pdf_modified": false,
+  "next_pdf_page": 43,
+  "last_completed_note": "1899-06-26"
+}

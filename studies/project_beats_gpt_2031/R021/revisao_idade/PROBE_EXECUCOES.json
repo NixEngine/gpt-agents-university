@@ -1,0 +1,33 @@
+{
+  "executions": [
+    {
+      "attempt": 1,
+      "exit_code": 1,
+      "status": "harness_error_before_complete_results",
+      "detail": "Root renamed information_age_ns to reception_information_age_ns before the code snapshot was captured. First probe attempted the previous key and stopped with KeyError. This was a probe integration error, not a model pass/fail result.",
+      "snapshot_unchanged_for_retry": true
+    },
+    {
+      "attempt": 2,
+      "exit_code": 0,
+      "status": "completed_independent_probes",
+      "snapshot_sha256": "5ff4a12176d2ef6f104fae6598193ee6f9e70bd0b6941b0e9321d12fd8e7cae4",
+      "result_file": "RESULTADOS_PROBES_INICIAIS.json",
+      "passed": 20,
+      "total": 24,
+      "failed_checks": 4,
+      "underlying_findings": 3
+    },
+    {
+      "attempt": 3,
+      "exit_code": 0,
+      "status": "completed_focused_corrected_version_probes",
+      "snapshot_sha256": "782c02f350135796de49960a5f8a8aaa22caa1b21f1883ca35c383864c12c5e7",
+      "result_file": "RESULTADOS_PROBES_FINAIS.json",
+      "passed": 24,
+      "total": 24,
+      "failed_checks": 0,
+      "scope_change": "Use-level integration probe now calls EvidenceStore.qualify_use; invalid observation rejection recognizes the explicit schema reason. Initial results unchanged."
+    }
+  ]
+}

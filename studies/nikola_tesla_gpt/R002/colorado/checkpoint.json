@@ -1,0 +1,25 @@
+{
+  "schema": "tesla_r002.colorado_checkpoint.v1",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "completed_pdf_pages": [
+    29,
+    42
+  ],
+  "completed_dates": "Continuation of 11 June through completed note of 26 June 1899.",
+  "facsimile_qualification": "PDF 35 visually inspected against typed PDF 34, not independently transcribed glyph by glyph.",
+  "next_pdf_page": 43,
+  "next_printed_page_expected_but_not_inspected": "48",
+  "next_note_date": "Not established; next page was not read.",
+  "open_original_author_threads": [
+    "11 June detector: threshold, feedback and recovery not quantitatively validated.",
+    "16–17 June ground-path interpretation: propagation mechanisms not isolated.",
+    "18 June capacitor value explicitly remains to be verified in this excerpt.",
+    "20 June distributed capacitance: acknowledged as unresolved in this estimate.",
+    "22 June auxiliary resonant loop: follow-up requested by author.",
+    "24 June excited gas column: follow-up requested by author.",
+    "26 June gas separation: proposed apparatus and purity claim without measured results here."
+  ],
+  "next_passage_instruction": "Read PDF 43 onward sequentially without inferring dates or conclusions from indexes.",
+  "remaining_this_assignment": [],
+  "remote_persistence": "Not performed by this child agent; parent integrates and persists the completed local package."
+}

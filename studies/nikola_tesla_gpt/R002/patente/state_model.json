@@ -1,0 +1,72 @@
+{
+  "schema": "tesla.conceptual_state_model.v1",
+  "title": "US613809A: seletor de quatro fases",
+  "kind": "author_created_analytical_model_not_historical_code",
+  "basis": [
+    "spec4",
+    "spec5",
+    "spec6",
+    "spec7"
+  ],
+  "physical_validation": false,
+  "relay_identity_discrepancy_preserved": true,
+  "states": [
+    {
+      "id": "N0",
+      "operator_handle": "u′",
+      "steering": "hold_previous_angle",
+      "propulsion": "depends_on_rudder_contact_position",
+      "next_on_accepted_event": "P"
+    },
+    {
+      "id": "P",
+      "operator_handle": "t",
+      "steering": "port_if_limit_contact_allows",
+      "propulsion": "depends_on_rudder_contact_position",
+      "next_on_accepted_event": "N1"
+    },
+    {
+      "id": "N1",
+      "operator_handle": "u",
+      "steering": "hold_previous_angle",
+      "propulsion": "depends_on_rudder_contact_position",
+      "next_on_accepted_event": "S"
+    },
+    {
+      "id": "S",
+      "operator_handle": "t′",
+      "steering": "starboard_if_limit_contact_allows",
+      "propulsion": "depends_on_rudder_contact_position",
+      "next_on_accepted_event": "N0"
+    }
+  ],
+  "transition_event": "reception converted into complete receiver/escapement operation, not mere transmission intent",
+  "unmodeled_continuous_and_local_state": [
+    "rudder_angle",
+    "auxiliary_mechanism_position",
+    "detector_readiness",
+    "available_energy",
+    "vehicle_motion"
+  ],
+  "observations_described": [
+    "approximate_rudder_lamp_indication_when_requested",
+    "visible_vehicle_and_daytime_markers"
+  ],
+  "full_state_observability_established": false,
+  "automatic_resynchronization_documented": false,
+  "automatic_return_home_documented": false,
+  "conditional_failure_inferences": [
+    "missing_or_extra_event_can_offset_phase_counts",
+    "equal_phase_after_multiple_events_does_not_recover_rudder_angle_or_trajectory",
+    "absence_of_events_in_hold_does_not_itself_disable_propulsion",
+    "absence_of_events_in_active_direction_can_lead_to_electrical_end_stop_under_normal_mechanical_operation"
+  ],
+  "not_implemented": [
+    "watchdog",
+    "acknowledgement",
+    "absolute_command_id",
+    "autonomous_navigation",
+    "collision_avoidance"
+  ],
+  "simulation_executed": false
+}

@@ -1,0 +1,217 @@
+{
+  "kind": "synthetic_binary_coincidence_model",
+  "historical_apparatus_reproduction": false,
+  "seed_base": 20261213,
+  "numpy_bitgenerator": "PCG64",
+  "windows_per_condition": 100000,
+  "total_windows": 800000,
+  "model": "C~Bernoulli(c); A=C or I_A; B=C or I_B; I_A and I_B iid Bernoulli((p-c)/(1-c)); c=theta*p",
+  "joint_formula": "c+(p-c)^2/(1-c)",
+  "assumptions": [
+    "Independent windows and independent conditional I_A/I_B",
+    "Known condition and synthetic probabilities",
+    "Positive common activation only; no spectrum, phase, dynamics or hardware"
+  ],
+  "interpretation": "Marginal activation is held fixed within each class. Shared activation changes joint false triggers and sensitivity. Monte Carlo approximates the exact model, not an observed real-world probability.",
+  "conditions": [
+    {
+      "condition": "noise_only",
+      "theta": 0.0,
+      "marginal_p": 0.01,
+      "shared_c": 0.0,
+      "independent_r": 0.01,
+      "joint_exact_fraction": "1/10000",
+      "joint_expected": 0.0001,
+      "expected_count": 10.0,
+      "observed_a": 1022,
+      "observed_b": 998,
+      "observed_joint": 12,
+      "observed_joint_rate": 0.00012,
+      "binomial_sd_under_model": 3.1621195423323263,
+      "seed": 20261213,
+      "windows": 100000
+    },
+    {
+      "condition": "noise_only",
+      "theta": 0.2,
+      "marginal_p": 0.01,
+      "shared_c": 0.002,
+      "independent_r": 0.008016032064128256,
+      "joint_exact_fraction": "103/49900",
+      "joint_expected": 0.0020641282565130262,
+      "expected_count": 206.4128256513026,
+      "observed_a": 996,
+      "observed_b": 1010,
+      "observed_joint": 199,
+      "observed_joint_rate": 0.00199,
+      "binomial_sd_under_model": 14.352238957924616,
+      "seed": 20261214,
+      "windows": 100000
+    },
+    {
+      "condition": "noise_only",
+      "theta": 0.5,
+      "marginal_p": 0.01,
+      "shared_c": 0.005,
+      "independent_r": 0.005025125628140704,
+      "joint_exact_fraction": "1/199",
+      "joint_expected": 0.005025125628140704,
+      "expected_count": 502.51256281407035,
+      "observed_a": 984,
+      "observed_b": 1021,
+      "observed_joint": 481,
+      "observed_joint_rate": 0.00481,
+      "binomial_sd_under_model": 22.360397448529636,
+      "seed": 20261215,
+      "windows": 100000
+    },
+    {
+      "condition": "noise_only",
+      "theta": 1.0,
+      "marginal_p": 0.01,
+      "shared_c": 0.01,
+      "independent_r": 0.0,
+      "joint_exact_fraction": "1/100",
+      "joint_expected": 0.01,
+      "expected_count": 1000.0,
+      "observed_a": 1029,
+      "observed_b": 1029,
+      "observed_joint": 1029,
+      "observed_joint_rate": 0.01029,
+      "binomial_sd_under_model": 31.464265445104548,
+      "seed": 20261216,
+      "windows": 100000
+    },
+    {
+      "condition": "signal_present",
+      "theta": 0.0,
+      "marginal_p": 0.9,
+      "shared_c": 0.0,
+      "independent_r": 0.9,
+      "joint_exact_fraction": "81/100",
+      "joint_expected": 0.81,
+      "expected_count": 81000.0,
+      "observed_a": 90154,
+      "observed_b": 90273,
+      "observed_joint": 81350,
+      "observed_joint_rate": 0.8135,
+      "binomial_sd_under_model": 124.05643876881199,
+      "seed": 20262213,
+      "windows": 100000
+    },
+    {
+      "condition": "signal_present",
+      "theta": 0.2,
+      "marginal_p": 0.9,
+      "shared_c": 0.18,
+      "independent_r": 0.8780487804878049,
+      "joint_exact_fraction": "333/410",
+      "joint_expected": 0.8121951219512196,
+      "expected_count": 81219.51219512195,
+      "observed_a": 89916,
+      "observed_b": 89864,
+      "observed_joint": 81052,
+      "observed_joint_rate": 0.81052,
+      "binomial_sd_under_model": 123.5047391114459,
+      "seed": 20262214,
+      "windows": 100000
+    },
+    {
+      "condition": "signal_present",
+      "theta": 0.5,
+      "marginal_p": 0.9,
+      "shared_c": 0.45,
+      "independent_r": 0.8181818181818182,
+      "joint_exact_fraction": "9/11",
+      "joint_expected": 0.8181818181818182,
+      "expected_count": 81818.18181818182,
+      "observed_a": 90016,
+      "observed_b": 89984,
+      "observed_joint": 81806,
+      "observed_joint_rate": 0.81806,
+      "binomial_sd_under_model": 121.96734422726125,
+      "seed": 20262215,
+      "windows": 100000
+    },
+    {
+      "condition": "signal_present",
+      "theta": 1.0,
+      "marginal_p": 0.9,
+      "shared_c": 0.9,
+      "independent_r": 0.0,
+      "joint_exact_fraction": "9/10",
+      "joint_expected": 0.9,
+      "expected_count": 90000.0,
+      "observed_a": 89956,
+      "observed_b": 89956,
+      "observed_joint": 89956,
+      "observed_joint_rate": 0.89956,
+      "binomial_sd_under_model": 94.86832980505137,
+      "seed": 20262216,
+      "windows": 100000
+    }
+  ],
+  "data_files": [
+    {
+      "file": "noise_only_theta_0_complete.csv",
+      "rows": 100000,
+      "bytes": 1888973,
+      "sha256": "2a620af13b4413e194331989c0a9fa045f2eb5e9ee599e33d8c9ba4438e4e6b3"
+    },
+    {
+      "file": "noise_only_theta_1_complete.csv",
+      "rows": 100000,
+      "bytes": 1888973,
+      "sha256": "72ee6bd13c4783ab3fb5ebf4dbf537769136dcb67c0e0cd112833ace43cb18d5"
+    },
+    {
+      "file": "noise_only_theta_2_complete.csv",
+      "rows": 100000,
+      "bytes": 1888973,
+      "sha256": "e1c8ebdf0b3cc455546c8f1c7ffe3c3ecc78b27db09298805e21858f7fdf69c6"
+    },
+    {
+      "file": "noise_only_theta_3_complete.csv",
+      "rows": 100000,
+      "bytes": 1888973,
+      "sha256": "d226032aeb9268d81a65a7d462564fc9b81344cda1d9c430393667a414a44495"
+    },
+    {
+      "file": "signal_present_theta_0_complete.csv",
+      "rows": 100000,
+      "bytes": 1888973,
+      "sha256": "d631d53cce0e3427cb94dbfacd7e947b51dd8fcc979bf03507cafccdfe70f2d8"
+    },
+    {
+      "file": "signal_present_theta_1_complete.csv",
+      "rows": 100000,
+      "bytes": 1888973,
+      "sha256": "544214e3f135b08b81a3cb901f367ef773d513ec8abffb6f06d97ef61694b65e"
+    },
+    {
+      "file": "signal_present_theta_2_complete.csv",
+      "rows": 100000,
+      "bytes": 1888973,
+      "sha256": "494be6497359bb7dcf951c7afbf982814618487ebcdaac34b262cee2173089fd"
+    },
+    {
+      "file": "signal_present_theta_3_complete.csv",
+      "rows": 100000,
+      "bytes": 1888973,
+      "sha256": "563eaf3f2463f3327dc4a615f74e5c74d2817b6c1b242791351959d4e46e6cbf"
+    }
+  ],
+  "checks": [
+    "Exact rational marginal preserved",
+    "Exact independent endpoint p^2",
+    "Exact fully shared endpoint p",
+    "Joint bounded between0andp",
+    "Shared endpoint generated channels identical"
+  ],
+  "limitations": [
+    "No inference of actual Tesla receiver performance",
+    "No measured ROC or calibrated detector probabilities",
+    "No proof of historical independence assumptions",
+    "No frequency or timing authentication"
+  ]
+}

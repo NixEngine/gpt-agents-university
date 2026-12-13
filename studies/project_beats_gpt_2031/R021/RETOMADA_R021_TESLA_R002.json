@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-13",
+  "round": "GPT2031_R021_Tesla_R002",
+  "previous_commit": "0e6d751048c7c7308718f3547b39717d94d880ce",
+  "status": "reports_persisted_publication_in_progress",
+  "folders": {
+    "R021": "1x1cGlKy6RA6y4bAzsXwnDibzbjnvpcz8",
+    "Tesla_R002": "1d1yCwEaCg4yVMW2e_9mtmGV9YnwZKLw6"
+  },
+  "reports": {
+    "R021": "1VmnJ6AKL7a9t8dSyEsGnd9d6VxWCPAMV",
+    "Tesla_R002": "1mM0XE89LRvXuoj7yUyOccUil3IKnCx_p",
+    "Colorado": "1CwFzYzjw3aowyseVvcJ6VVcNaZUMdRy9",
+    "Patent": "1cKPXBk-NaOQf3eb5o7fLeOzKahLlp_2j"
+  },
+  "completed": {
+    "Colorado": {
+      "pdf_pages": [
+        29,
+        42
+      ],
+      "text_pages": 13,
+      "images_inspected": 14,
+      "text_lines": 662,
+      "next_pdf": 43,
+      "next_date": null
+    },
+    "patent": {
+      "id": "US613809A",
+      "compilation_pdf_pages": [
+        340,
+        352
+      ],
+      "complete": true,
+      "claims": 13
+    },
+    "coincidence": {
+      "conditions": 8,
+      "raw_rows": 800000,
+      "independent_exact_states": 64,
+      "physical_validation": false
+    },
+    "message_age": {
+      "messages": 200,
+      "expired": 17,
+      "producer_checks": 38,
+      "independent_probes": 24,
+      "physical_validation": false
+    }
+  },
+  "next": [
+    "Colorado PDF43; recover date from source",
+    "Finite-state boat model with lost and extra events: not yet executed",
+    "Temporal dependence and unequal detector marginals",
+    "Clock bounds and effective configuration of real adapter; physical authority remains false",
+    "Radiative thermal balance from R001 remains unexecuted"
+  ],
+  "inherited_open": [
+    "CAS0/5",
+    "X9/Note20 instrumentation",
+    "RAP1 primary confrontation of derived claims"
+  ],
+  "no_new_corpus_reading": [
+    "RAP1",
+    "Note20"
+  ],
+  "publication_receipt": "RECIBO_R021_TESLA_R002.json (separate, written after successful publication)"
+}

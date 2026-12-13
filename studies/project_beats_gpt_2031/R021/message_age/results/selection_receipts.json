@@ -1,0 +1,45 @@
+[
+  {
+    "selected_id": {
+      "origin": "sensor",
+      "epoch": "epoch1",
+      "seq": 2
+    },
+    "selected_at_ns": 2200000,
+    "at_selection": {
+      "temporally_qualified": true,
+      "actuator_authority": false,
+      "reason": "WITHIN_BOUND",
+      "original_acquisition_interval": [
+        2000000,
+        2000000
+      ],
+      "effective_acquisition_interval": [
+        2000000,
+        2000000
+      ],
+      "causal_intersection_applied": false,
+      "age_lower_ns": 200000,
+      "age_upper_ns": 200000
+    },
+    "used_at_ns": 4000000,
+    "at_use": {
+      "temporally_qualified": false,
+      "actuator_authority": false,
+      "reason": "EXPIRED",
+      "original_acquisition_interval": [
+        2000000,
+        2000000
+      ],
+      "effective_acquisition_interval": [
+        2000000,
+        2000000
+      ],
+      "causal_intersection_applied": false,
+      "age_lower_ns": 2000000,
+      "age_upper_ns": 2000000,
+      "store_revision": 2
+    },
+    "effect": "no actuation"
+  }
+]

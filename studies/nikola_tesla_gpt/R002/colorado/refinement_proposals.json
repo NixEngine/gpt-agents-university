@@ -1,0 +1,100 @@
+{
+  "schema": "tesla_r002.refinement_proposals.v1",
+  "status": "Proposed analytical contracts, not deployed, not physically tested.",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "proposals": [
+    {
+      "id": "quantity_kind",
+      "source_pdf_pages": [
+        36,
+        37,
+        38
+      ],
+      "requirement": "Store printed value and unit separately from normalized physical quantity, conversion and interpretation status.",
+      "acceptance_example": "A printed energy-per-event value called watts remains preserved, while derived energy_J is separately marked as dimensional interpretation."
+    },
+    {
+      "id": "time_scale_identity",
+      "source_pdf_pages": [
+        30,
+        36,
+        37,
+        39
+      ],
+      "requirement": "Distinguish event rate, resonant frequency and information bandwidth.",
+      "acceptance_example": "1600 discharges/s cannot silently replace approximately 45500 oscillatory cycles/s."
+    },
+    {
+      "id": "configuration_identity",
+      "source_pdf_pages": [
+        33
+      ],
+      "requirement": "Compare measurements only with explicit configuration match or justified normalization and residual differences.",
+      "acceptance_example": "M from two primary turns and M from one turn are not ranked directly; secondary geometry remains a separate condition."
+    },
+    {
+      "id": "signal_power_separation",
+      "source_pdf_pages": [
+        29,
+        30,
+        31,
+        34,
+        41,
+        42
+      ],
+      "requirement": "Record control-signal origin, operating-power origin and stored energy.",
+      "acceptance_example": "Relay output is attributed to local battery energy controlled by the signal; rotating-cylinder output includes mechanical drive."
+    },
+    {
+      "id": "observable_recovery",
+      "source_pdf_pages": [
+        29,
+        34
+      ],
+      "requirement": "Record detection, intervention, reset, dead time and readiness as distinct states.",
+      "acceptance_example": "A successful first trigger cannot establish repeated-detection readiness without recovery evidence."
+    },
+    {
+      "id": "evidence_independence",
+      "source_pdf_pages": [
+        39,
+        40
+      ],
+      "requirement": "Track shared algebraic and experimental premises of nominally separate confirmations.",
+      "acceptance_example": "4πN²S/l and wire_length²/l do not count as independent confirmation under the same circular-coil idealization."
+    },
+    {
+      "id": "persistent_provisional_status",
+      "source_pdf_pages": [
+        34
+      ],
+      "requirement": "Keep an author or measurer verification caveat attached until a separately identified verification resolves it.",
+      "acceptance_example": "0.153 mfd per capacitor unit remains provisional in this excerpt despite its numerical precision."
+    },
+    {
+      "id": "closed_context_model",
+      "source_pdf_pages": [
+        31,
+        32,
+        38,
+        39,
+        40,
+        41
+      ],
+      "requirement": "Represent return paths, coupling, loads, maintenance inputs and environmental conditions rather than dropping them from a partial diagram.",
+      "acceptance_example": "A grounded-detector response cannot establish a unique propagation path without controlling alternative couplings."
+    },
+    {
+      "id": "gain_and_margin",
+      "source_pdf_pages": [
+        38,
+        39,
+        40
+      ],
+      "requirement": "Report response strength together with sensitivity to perturbation, settling or decay and failure observations.",
+      "acceptance_example": "Sharp resonance and reported capacitor breakdown coexist in the same configuration record."
+    }
+  ],
+  "implementation_or_execution_performed": false,
+  "scope_limit": "Only Colorado Springs Notes PDF pages 29–42 were used to derive these proposals."
+}

@@ -1,0 +1,994 @@
+{
+  "kind": "independent_exact_eight_state_enumeration",
+  "historical_code_or_apparatus_executed": false,
+  "producer_program_imported_or_executed": false,
+  "monte_carlo_rows_regenerated": 0,
+  "source_sha256": "f220f72064975bc9443531d856337246ab926e7961750dc2e7e4a8fb72ec01f9",
+  "producer_results_sha256": "e384dea2772814c3236a3eb4be9187cfc70c96bb0cc92e3248dc7136486f1975",
+  "parameter_conditions": 8,
+  "states_per_condition": 8,
+  "weighted_states_enumerated": 64,
+  "checks_passed": 67,
+  "checks": [
+    {
+      "name": "noise_only_0_unique_result",
+      "passed": true
+    },
+    {
+      "name": "noise_only_0_normalized",
+      "passed": true
+    },
+    {
+      "name": "noise_only_0_marginal_A",
+      "passed": true
+    },
+    {
+      "name": "noise_only_0_marginal_B",
+      "passed": true
+    },
+    {
+      "name": "noise_only_0_matches_reported_exact_joint",
+      "passed": true
+    },
+    {
+      "name": "noise_only_0_matches_closed_form",
+      "passed": true
+    },
+    {
+      "name": "noise_only_0_joint_bounds",
+      "passed": true
+    },
+    {
+      "name": "noise_only_independent_endpoint",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/5_unique_result",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/5_normalized",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/5_marginal_A",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/5_marginal_B",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/5_matches_reported_exact_joint",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/5_matches_closed_form",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/5_joint_bounds",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/2_unique_result",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/2_normalized",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/2_marginal_A",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/2_marginal_B",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/2_matches_reported_exact_joint",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/2_matches_closed_form",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1/2_joint_bounds",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1_unique_result",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1_normalized",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1_marginal_A",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1_marginal_B",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1_matches_reported_exact_joint",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1_matches_closed_form",
+      "passed": true
+    },
+    {
+      "name": "noise_only_1_joint_bounds",
+      "passed": true
+    },
+    {
+      "name": "noise_only_shared_endpoint",
+      "passed": true
+    },
+    {
+      "name": "noise_only_shared_outputs_equal_in_positive_mass_states",
+      "passed": true
+    },
+    {
+      "name": "noise_only_reported_shared_counts_equal",
+      "passed": true
+    },
+    {
+      "name": "signal_present_0_unique_result",
+      "passed": true
+    },
+    {
+      "name": "signal_present_0_normalized",
+      "passed": true
+    },
+    {
+      "name": "signal_present_0_marginal_A",
+      "passed": true
+    },
+    {
+      "name": "signal_present_0_marginal_B",
+      "passed": true
+    },
+    {
+      "name": "signal_present_0_matches_reported_exact_joint",
+      "passed": true
+    },
+    {
+      "name": "signal_present_0_matches_closed_form",
+      "passed": true
+    },
+    {
+      "name": "signal_present_0_joint_bounds",
+      "passed": true
+    },
+    {
+      "name": "signal_present_independent_endpoint",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/5_unique_result",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/5_normalized",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/5_marginal_A",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/5_marginal_B",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/5_matches_reported_exact_joint",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/5_matches_closed_form",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/5_joint_bounds",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/2_unique_result",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/2_normalized",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/2_marginal_A",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/2_marginal_B",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/2_matches_reported_exact_joint",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/2_matches_closed_form",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1/2_joint_bounds",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1_unique_result",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1_normalized",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1_marginal_A",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1_marginal_B",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1_matches_reported_exact_joint",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1_matches_closed_form",
+      "passed": true
+    },
+    {
+      "name": "signal_present_1_joint_bounds",
+      "passed": true
+    },
+    {
+      "name": "signal_present_shared_endpoint",
+      "passed": true
+    },
+    {
+      "name": "signal_present_shared_outputs_equal_in_positive_mass_states",
+      "passed": true
+    },
+    {
+      "name": "signal_present_reported_shared_counts_equal",
+      "passed": true
+    },
+    {
+      "name": "both_signal_conditions_present",
+      "passed": true
+    },
+    {
+      "name": "explicit_nonhistorical_model",
+      "passed": true
+    },
+    {
+      "name": "exactly_eight_parameter_conditions",
+      "passed": true
+    }
+  ],
+  "conditions": [
+    {
+      "condition": "noise_only",
+      "p": "1/100",
+      "theta": "0",
+      "c": "0",
+      "r": "1/100",
+      "probability_sum": "1",
+      "marginal_A": "1/100",
+      "marginal_B": "1/100",
+      "joint_enumerated": "1/10000",
+      "joint_percent": 0.01,
+      "covariance": "0",
+      "correlation": "0",
+      "states": [
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 0,
+          "B": 0,
+          "both": 0,
+          "probability": "9801/10000"
+        },
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 0,
+          "B": 1,
+          "both": 0,
+          "probability": "99/10000"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 0,
+          "both": 0,
+          "probability": "99/10000"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "1/10000"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        }
+      ]
+    },
+    {
+      "condition": "noise_only",
+      "p": "1/100",
+      "theta": "1/5",
+      "c": "1/500",
+      "r": "4/499",
+      "probability_sum": "1",
+      "marginal_A": "1/100",
+      "marginal_B": "1/100",
+      "joint_enumerated": "103/49900",
+      "joint_percent": 0.20641282565130262,
+      "covariance": "9801/4990000",
+      "correlation": "99/499",
+      "states": [
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 0,
+          "B": 0,
+          "both": 0,
+          "probability": "9801/9980"
+        },
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 0,
+          "B": 1,
+          "both": 0,
+          "probability": "99/12475"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 0,
+          "both": 0,
+          "probability": "99/12475"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "4/62375"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "9801/4980020"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "99/6225025"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "99/6225025"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "4/31125125"
+        }
+      ]
+    },
+    {
+      "condition": "noise_only",
+      "p": "1/100",
+      "theta": "1/2",
+      "c": "1/200",
+      "r": "1/199",
+      "probability_sum": "1",
+      "marginal_A": "1/100",
+      "marginal_B": "1/100",
+      "joint_enumerated": "1/199",
+      "joint_percent": 0.5025125628140703,
+      "covariance": "9801/1990000",
+      "correlation": "99/199",
+      "states": [
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 0,
+          "B": 0,
+          "both": 0,
+          "probability": "9801/9950"
+        },
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 0,
+          "B": 1,
+          "both": 0,
+          "probability": "99/19900"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 0,
+          "both": 0,
+          "probability": "99/19900"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "1/39800"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "9801/1980050"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "99/3960100"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "99/3960100"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "1/7920200"
+        }
+      ]
+    },
+    {
+      "condition": "noise_only",
+      "p": "1/100",
+      "theta": "1",
+      "c": "1/100",
+      "r": "0",
+      "probability_sum": "1",
+      "marginal_A": "1/100",
+      "marginal_B": "1/100",
+      "joint_enumerated": "1/100",
+      "joint_percent": 1.0,
+      "covariance": "99/10000",
+      "correlation": "1",
+      "states": [
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 0,
+          "B": 0,
+          "both": 0,
+          "probability": "99/100"
+        },
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 0,
+          "B": 1,
+          "both": 0,
+          "probability": "0"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 0,
+          "both": 0,
+          "probability": "0"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "1/100"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        }
+      ]
+    },
+    {
+      "condition": "signal_present",
+      "p": "9/10",
+      "theta": "0",
+      "c": "0",
+      "r": "9/10",
+      "probability_sum": "1",
+      "marginal_A": "9/10",
+      "marginal_B": "9/10",
+      "joint_enumerated": "81/100",
+      "joint_percent": 81.0,
+      "covariance": "0",
+      "correlation": "0",
+      "states": [
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 0,
+          "B": 0,
+          "both": 0,
+          "probability": "1/100"
+        },
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 0,
+          "B": 1,
+          "both": 0,
+          "probability": "9/100"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 0,
+          "both": 0,
+          "probability": "9/100"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "81/100"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        }
+      ]
+    },
+    {
+      "condition": "signal_present",
+      "p": "9/10",
+      "theta": "1/5",
+      "c": "9/50",
+      "r": "36/41",
+      "probability_sum": "1",
+      "marginal_A": "9/10",
+      "marginal_B": "9/10",
+      "joint_enumerated": "333/410",
+      "joint_percent": 81.21951219512195,
+      "covariance": "9/4100",
+      "correlation": "1/41",
+      "states": [
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 0,
+          "B": 0,
+          "both": 0,
+          "probability": "1/82"
+        },
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 0,
+          "B": 1,
+          "both": 0,
+          "probability": "18/205"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 0,
+          "both": 0,
+          "probability": "18/205"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "648/1025"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "9/3362"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "162/8405"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "162/8405"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "5832/42025"
+        }
+      ]
+    },
+    {
+      "condition": "signal_present",
+      "p": "9/10",
+      "theta": "1/2",
+      "c": "9/20",
+      "r": "9/11",
+      "probability_sum": "1",
+      "marginal_A": "9/10",
+      "marginal_B": "9/10",
+      "joint_enumerated": "9/11",
+      "joint_percent": 81.81818181818181,
+      "covariance": "9/1100",
+      "correlation": "1/11",
+      "states": [
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 0,
+          "B": 0,
+          "both": 0,
+          "probability": "1/55"
+        },
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 0,
+          "B": 1,
+          "both": 0,
+          "probability": "9/110"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 0,
+          "both": 0,
+          "probability": "9/110"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "81/220"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "9/605"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "81/1210"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "81/1210"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "729/2420"
+        }
+      ]
+    },
+    {
+      "condition": "signal_present",
+      "p": "9/10",
+      "theta": "1",
+      "c": "9/10",
+      "r": "0",
+      "probability_sum": "1",
+      "marginal_A": "9/10",
+      "marginal_B": "9/10",
+      "joint_enumerated": "9/10",
+      "joint_percent": 90.0,
+      "covariance": "9/100",
+      "correlation": "1",
+      "states": [
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 0,
+          "B": 0,
+          "both": 0,
+          "probability": "1/10"
+        },
+        {
+          "C": 0,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 0,
+          "B": 1,
+          "both": 0,
+          "probability": "0"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 0,
+          "both": 0,
+          "probability": "0"
+        },
+        {
+          "C": 0,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "9/10"
+        },
+        {
+          "C": 1,
+          "I_A": 0,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 0,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        },
+        {
+          "C": 1,
+          "I_A": 1,
+          "I_B": 1,
+          "A": 1,
+          "B": 1,
+          "both": 1,
+          "probability": "0"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Exact verification of the specified probability model only",
+    "No physical probabilities calibrated",
+    "No historical frequency formula validated",
+    "Original Monte Carlo CSV rows not audited or regenerated"
+  ]
+}

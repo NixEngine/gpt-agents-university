@@ -1,0 +1,455 @@
+{
+  "schema": "tesla.read_ledger.v1",
+  "task": "Tesla R002 / US613809A",
+  "agent": "/root/rap1_consolidated_r020",
+  "started_at_utc": "2026-12-13T18:39:54Z",
+  "closed_at_utc": "2026-12-13T18:53:56.075663+00:00",
+  "scope": {
+    "source_compilation_total_pages": 499,
+    "requested_patent": "US613809A",
+    "compilation_pages_read_in_full_inclusive": [
+      [
+        340,
+        352
+      ]
+    ],
+    "patent_pages_read_in_full_inclusive": [
+      [
+        1,
+        13
+      ]
+    ],
+    "specification_printed_pages_read_in_full_inclusive": [
+      [
+        1,
+        8
+      ]
+    ],
+    "drawing_sheets_read": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "figures_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "claims_read": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "gaps_within_target": [],
+    "next_unread_line_within_target": null,
+    "compilation_full_read_claim": false,
+    "outside_scope_compilation_pages_inclusive": [
+      [
+        1,
+        339
+      ],
+      [
+        353,
+        499
+      ]
+    ]
+  },
+  "method": "Leitura real de imagens página a página e de OCR sequencial integral por página textual. Consulta pública confrontada. Extração, hashes e pesquisa de cabeçalhos não são contados como leitura.",
+  "source": {
+    "file": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R001/originais/19Hlhpk3foljuNsv4VS3FwD7XLeLSCBsu.pdf",
+    "sha256": "5156f8888f24ae0ef4a2d113cac1d524b59ceaa6aa4c57a1c45565350c6975b5",
+    "original_modified": false
+  },
+  "pages": [
+    {
+      "patent_pdf_page": 1,
+      "compilation_pdf_page": 340,
+      "kind": "drawing_sheet",
+      "printed_specification_page": null,
+      "image": "paginas/p01_comp340.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "04190c9d8551ae1a1de5945fce575af02bd4b52450f96eea5004dd391b4c4a12",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Fig.1: planta; bateria E, motores D/F, propulsor, distribuição do mecanismo.",
+      "figures": [
+        1
+      ],
+      "ocr_assistance": null
+    },
+    {
+      "patent_pdf_page": 2,
+      "compilation_pdf_page": 341,
+      "kind": "drawing_sheet",
+      "printed_specification_page": null,
+      "image": "paginas/p02_comp341.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "bc4e3e4c8dddaf20183f6f120e428180cc38d84400ba87af97fc3d21947c9f06",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Fig.2: seção; receptor E′ elevado, ligação à quilha, motor e transmissão do leme.",
+      "figures": [
+        2
+      ],
+      "ocr_assistance": null
+    },
+    {
+      "patent_pdf_page": 3,
+      "compilation_pdf_page": 342,
+      "kind": "drawing_sheet",
+      "printed_specification_page": null,
+      "image": "paginas/p03_comp342.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "e969fa094eab53983fa8b3244b42067381b78b64627a4b34f033adb87e3596c4",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Figs.3 e 9: fiação e componentes; estação remota de comando e barco sem cabo intermediário.",
+      "figures": [
+        3,
+        9
+      ],
+      "ocr_assistance": null
+    },
+    {
+      "patent_pdf_page": 4,
+      "compilation_pdf_page": 343,
+      "kind": "drawing_sheet",
+      "printed_specification_page": null,
+      "image": "paginas/p04_comp343.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "aa7579b73d73f8109dd48583fd0ebe00271d0629f9bb13706d4151738dbe73f7",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Figs.4–8: relés, escapamento, excêntrico, mola, inversão do recipiente e detalhe do detector.",
+      "figures": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ocr_assistance": null
+    },
+    {
+      "patent_pdf_page": 5,
+      "compilation_pdf_page": 344,
+      "kind": "drawing_sheet",
+      "printed_specification_page": null,
+      "image": "paginas/p05_comp344.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "8926b39c00be483f4ec4d2b05aff7dee95c734c3110ad9f03293b6a700d64725",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Fig.10: dois níveis de circuitos, relés de direção, seletor, discos de contato, motor auxiliar e lâmpadas.",
+      "figures": [
+        10
+      ],
+      "ocr_assistance": null
+    },
+    {
+      "patent_pdf_page": 6,
+      "compilation_pdf_page": 345,
+      "kind": "specification",
+      "printed_specification_page": 1,
+      "image": "paginas/p06_comp345.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "56962dffdf0ed93446012bca4061b54566e4ee5fcac61922e3268c4ee6dff4b9",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Especificação1: identidade, limites dos cabos, alcance na região ativa e modalidades de transmissão.",
+      "figures": [],
+      "ocr_assistance": {
+        "file": "ocr/p06.txt",
+        "line_count": 157,
+        "read_intervals_inclusive": [
+          [
+            1,
+            157
+          ]
+        ],
+        "gaps": [],
+        "sha256": "ec46c8de0edc7f11c378a8d196b4b2c60ddfca745c55b750ba39a5eadfbeb39b",
+        "quality": "OCR auxiliar; imagem original prevalece. Primas, letras e números ocasionalmente mal reconhecidos."
+      }
+    },
+    {
+      "patent_pdf_page": 7,
+      "compilation_pdf_page": 346,
+      "kind": "specification",
+      "printed_specification_page": 2,
+      "image": "paginas/p07_comp346.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "4d99a52a1d516849488221340072c1ec9aace50e5e691f912b5b9d58efa576c0",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Especificação2: alternativas de recepção, sintonia e dispositivos sensíveis; mecanismos históricos de detecção.",
+      "figures": [],
+      "ocr_assistance": {
+        "file": "ocr/p07.txt",
+        "line_count": 196,
+        "read_intervals_inclusive": [
+          [
+            1,
+            196
+          ]
+        ],
+        "gaps": [],
+        "sha256": "df521acb766ec5f421c72a9d5c55e154e4f772808f131824b21589fa4d5bfb1e",
+        "quality": "OCR auxiliar; imagem original prevalece. Primas, letras e números ocasionalmente mal reconhecidos."
+      }
+    },
+    {
+      "patent_pdf_page": 8,
+      "compilation_pdf_page": 347,
+      "kind": "specification",
+      "printed_specification_page": 3,
+      "image": "paginas/p08_comp347.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "4da27577c27e139dcc3af9196b30553f10d1c96cdc1d030f3cba3487d2c1e9d5",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Especificação3: seletividade, alegação de 50/100 receptores, reset e milhares de operações; índice de figuras.",
+      "figures": [],
+      "ocr_assistance": {
+        "file": "ocr/p08.txt",
+        "line_count": 190,
+        "read_intervals_inclusive": [
+          [
+            1,
+            190
+          ]
+        ],
+        "gaps": [],
+        "sha256": "f5de20be805224ad96f45ac80077b92e025a30afce3fddb83c87c20d7cdd86af",
+        "quality": "OCR auxiliar; imagem original prevalece. Primas, letras e números ocasionalmente mal reconhecidos."
+      }
+    },
+    {
+      "patent_pdf_page": 9,
+      "compilation_pdf_page": 348,
+      "kind": "specification",
+      "printed_specification_page": 4,
+      "image": "paginas/p09_comp348.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "0fda95f244104734048f9fa18950791436d23fd8fddf62a5c3fc0d00fab982e3",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Especificação4: motor e bateria locais, receptor, detector, relés, quarter-turn do seletor e half-turn do detector.",
+      "figures": [],
+      "ocr_assistance": {
+        "file": "ocr/p09.txt",
+        "line_count": 203,
+        "read_intervals_inclusive": [
+          [
+            1,
+            203
+          ]
+        ],
+        "gaps": [],
+        "sha256": "c8a25acb2d66c92e01b92bb84098252c7df9971b2ac791d08ef8dbec8040321d",
+        "quality": "OCR auxiliar; imagem original prevalece. Primas, letras e números ocasionalmente mal reconhecidos."
+      }
+    },
+    {
+      "patent_pdf_page": 10,
+      "compilation_pdf_page": 349,
+      "kind": "specification",
+      "printed_specification_page": 5,
+      "image": "paginas/p10_comp349.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "8ed84b55ce0682fe382569200708b466810a67661ec049e5b57f61c8bb8c4925",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Especificação5: uniformidade e ambiente das partículas, haste de liberação, comutador, direção e contatos da propulsão.",
+      "figures": [],
+      "ocr_assistance": {
+        "file": "ocr/p10.txt",
+        "line_count": 195,
+        "read_intervals_inclusive": [
+          [
+            1,
+            195
+          ]
+        ],
+        "gaps": [],
+        "sha256": "ce780a1c0c9ef91bded0e7e3b2f91d587b19c9cc318abe4d5a1d5c4860b51654",
+        "quality": "OCR auxiliar; imagem original prevalece. Primas, letras e números ocasionalmente mal reconhecidos."
+      }
+    },
+    {
+      "patent_pdf_page": 11,
+      "compilation_pdf_page": 350,
+      "kind": "specification",
+      "printed_specification_page": 6,
+      "image": "paginas/p11_comp350.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "43d9f1cb9be36325e65d4f51429fb0f611681b30cf7289b9055d85db50d4b311",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Especificação6: limite do leme, preservação do sentido inverso, centelhamento, motor auxiliar, lâmpadas, manopla.",
+      "figures": [],
+      "ocr_assistance": {
+        "file": "ocr/p11.txt",
+        "line_count": 166,
+        "read_intervals_inclusive": [
+          [
+            1,
+            166
+          ]
+        ],
+        "gaps": [],
+        "sha256": "60bcd4a1975a473a40490ff1496e32de23a2eb34ae79b801bea7a4252de212d1",
+        "quality": "OCR auxiliar; imagem original prevalece. Primas, letras e números ocasionalmente mal reconhecidos."
+      }
+    },
+    {
+      "patent_pdf_page": 12,
+      "compilation_pdf_page": 351,
+      "kind": "specification",
+      "printed_specification_page": 7,
+      "image": "paginas/p12_comp351.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "c166204e3b6664cd3d8921244b7ff0e4d7b159db159b0556b7668cdb7bb4dc2d",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Especificação7: sequência operacional completa, retenção do leme, comandos rápidos e reivindicações1–3 iniciadas.",
+      "figures": [],
+      "ocr_assistance": {
+        "file": "ocr/p12.txt",
+        "line_count": 189,
+        "read_intervals_inclusive": [
+          [
+            1,
+            189
+          ]
+        ],
+        "gaps": [],
+        "sha256": "bfea9a3cd81661a81e1a36da46471080b825993b37781e211be342cb9968057d",
+        "quality": "OCR auxiliar; imagem original prevalece. Primas, letras e números ocasionalmente mal reconhecidos."
+      }
+    },
+    {
+      "patent_pdf_page": 13,
+      "compilation_pdf_page": 352,
+      "kind": "specification",
+      "printed_specification_page": 8,
+      "image": "paginas/p13_comp352.png",
+      "width": 1224,
+      "height": 2016,
+      "sha256": "094aef21a6a17c6c502058ac117de86e20add8405727dfb9d51ca4707d063f3b",
+      "visual_full_page_inspected": true,
+      "reading_status": "complete_for_this_patent_page",
+      "notes": "Especificação8: conclusão da reivindicação3, reivindicações4–13 completas e assinaturas.",
+      "figures": [],
+      "ocr_assistance": {
+        "file": "ocr/p13.txt",
+        "line_count": 160,
+        "read_intervals_inclusive": [
+          [
+            1,
+            160
+          ]
+        ],
+        "gaps": [],
+        "sha256": "b8a4c14802a2bac19b69094396c75227af045306b111933573171040c67e273f",
+        "quality": "OCR auxiliar; imagem original prevalece. Primas, letras e números ocasionalmente mal reconhecidos."
+      }
+    }
+  ],
+  "truncation_recovery": {
+    "attempt": "exibição conjunta de p07 e p08",
+    "result": "tool output exceeded available model context; neither page credited for that attempt",
+    "recovery": "p07 e p08 foram reabertas individualmente e visualmente inspecionadas por inteiro; OCR também lido integralmente",
+    "remaining_truncation_gap": false
+  },
+  "public_confrontation": {
+    "url": "https://patents.google.com/patent/US613809A/en",
+    "pdf_url": "https://patentimages.storage.googleapis.com/6b/b5/5d/3dc49d9a2758de/US613809.pdf",
+    "pdf_pages": 13,
+    "pdf_sha256": "b92da6bad46cca996f7ecc99a16a87bdd38d12b3e04a0fce11cc5f033aed849b",
+    "extracted_pdf_text_read": "Texto público extraído pelo serviço web, do início ao fim, em aberturas sobrepostas; últimas saídas chegam à assinatura e linha701. Não confundir a ordem defeituosa do OCR com a das colunas originais.",
+    "public_full_visual_pages": [
+      5,
+      10,
+      11,
+      12,
+      13
+    ],
+    "public_drawing_layout_contact_sheet_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "public_full_visual_all13_claim": false,
+    "local_public_text_files": "publico/p01.txt–p13.txt extraídos mecanicamente; o texto efetivamente lido veio das saídas web e não se atribui leitura autônoma desses arquivos locais.",
+    "comparison_result": "mesma patente e correspondência de conteúdo; discrepância K′/K″ confirmada nas imagens dos dois exemplares; identidade binária não alegada",
+    "tool_refs": [
+      "turn795656850view0",
+      "turn836008917view0",
+      "turn458901265view0",
+      "turn495442780view0"
+    ]
+  },
+  "navigation_only": {
+    "header_probe_compilation_pages": [
+      2,
+      125,
+      250,
+      375,
+      499,
+      300,
+      325,
+      338,
+      350,
+      339,
+      340,
+      344,
+      345,
+      351,
+      352,
+      353
+    ],
+    "not_full_read_credit": true,
+    "boundary_before": "339: patente613735",
+    "boundary_after": "353: patente645576"
+  },
+  "execution": {
+    "historical_instructions_executed": false,
+    "physical_measurements": false,
+    "dynamic_simulation": false,
+    "remote_writes": false
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "kind": "abstract_deterministic_single_server_and_temporal_evidence_gate",
+  "physical_validation": false,
+  "time_unit": "integer_nanoseconds",
+  "arrival_order_at_same_time": "arrivals included before dispatch",
+  "information_age_semantics": "reception age, includes expired deliveries; not applied-state age",
+  "timeline_sampling": "10us grid plus arrivals, completions, completion-minus-1ns, pause boundaries",
+  "continuous_age_supremum_before_first_postpause_delivery_ns": 2171170,
+  "max_observed_reception_age_ns": 2171169,
+  "queue_discipline": "FCFS, pauseable server, no discard, service resumes after pause",
+  "period_ns": 100000,
+  "service_ns": 71170,
+  "utilization_fraction": "7117/10000",
+  "pause_ns": [
+    [
+      5000000,
+      7000000
+    ]
+  ],
+  "deadline_ns": 1602000,
+  "message_count": 200,
+  "timeline_rows": 2501,
+  "fluid_workload_at_pause_end_ns": "1423400",
+  "discrete_max_workload_ns": 1494570,
+  "first_paused_message": {
+    "seq": 50,
+    "acquired_ns": 5000000,
+    "arrival_ns": 5000000,
+    "service_ns": 71170,
+    "first_service_ns": 7000000,
+    "done_ns": 7071170,
+    "used_ns": 7071170,
+    "waiting_ns": 2000000,
+    "active_service_ns": 71170,
+    "interrupted_service_ns": 0,
+    "delivery_latency_ns": 2071170,
+    "age_delivery_ns": 2071170,
+    "age_use_ns": 2071170,
+    "deadline_ns": 1602000,
+    "qualifies_at_delivery": false,
+    "qualifies_at_use": false
+  },
+  "expired_at_use": 17,
+  "tests": [
+    {
+      "name": "nominal_all_age_equals_service",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "outage_first_wait_ns",
+      "actual": 2000000,
+      "expected": 2000000,
+      "passed": true
+    },
+    {
+      "name": "outage_first_done_ns",
+      "actual": 7071170,
+      "expected": 7071170,
+      "passed": true
+    },
+    {
+      "name": "outage_first_age_ns",
+      "actual": 2071170,
+      "expected": 2071170,
+      "passed": true
+    },
+    {
+      "name": "outage_exact_misses",
+      "actual": 17,
+      "expected": 17,
+      "passed": true
+    },
+    {
+      "name": "discrete_workload_max_ns",
+      "actual": 1494570,
+      "expected": 1494570,
+      "passed": true
+    },
+    {
+      "name": "inflight_paused_completion",
+      "actual": 7050000,
+      "expected": 7050000,
+      "passed": true
+    },
+    {
+      "name": "inflight_conserved_service",
+      "actual": 100000,
+      "expected": 100000,
+      "passed": true
+    },
+    {
+      "name": "finish_at_pause_start",
+      "actual": 5000000,
+      "expected": 5000000,
+      "passed": true
+    },
+    {
+      "name": "arrival_at_pause_end",
+      "actual": 7000000,
+      "expected": 7000000,
+      "passed": true
+    },
+    {
+      "name": "valid_at_delivery",
+      "actual": "WITHIN_BOUND",
+      "expected": "WITHIN_BOUND",
+      "passed": true
+    },
+    {
+      "name": "expired_at_later_use",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "name": "inclusive_deadline",
+      "actual": "WITHIN_BOUND",
+      "expected": "WITHIN_BOUND",
+      "passed": true
+    },
+    {
+      "name": "one_ns_after_deadline",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "name": "clock_crosses_arrival",
+      "actual": "WITHIN_BOUND",
+      "expected": "WITHIN_BOUND",
+      "passed": true
+    },
+    {
+      "name": "clock_crosses_preserves_upper_age",
+      "actual": 900,
+      "expected": 900,
+      "passed": true
+    },
+    {
+      "name": "entirely_future_interval",
+      "actual": "INCONSISTENT_WITH_ARRIVAL",
+      "expected": "INCONSISTENT_WITH_ARRIVAL",
+      "passed": true
+    },
+    {
+      "name": "causality_unknown",
+      "actual": "CAUSALITY_UNRESOLVED",
+      "expected": "CAUSALITY_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "name": "causality_string_not_boolean",
+      "actual": "INVALID_CAUSALITY_FLAG",
+      "expected": "INVALID_CAUSALITY_FLAG",
+      "passed": true
+    },
+    {
+      "name": "clock_unknown",
+      "actual": "CLOCK_UNRESOLVED",
+      "expected": "CLOCK_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "name": "uncertainty_crosses_deadline",
+      "actual": "DEADLINE_UNRESOLVED",
+      "expected": "DEADLINE_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "name": "wrong_epoch",
+      "actual": "IDENTITY_OR_EPOCH_MISMATCH",
+      "expected": "IDENTITY_OR_EPOCH_MISMATCH",
+      "passed": true
+    },
+    {
+      "name": "bool_is_not_time",
+      "actual": "INVALID_INTEGER_CONTRACT",
+      "expected": "INVALID_INTEGER_CONTRACT",
+      "passed": true
+    },
+    {
+      "name": "use_before_receipt",
+      "actual": "USE_BEFORE_ARRIVAL",
+      "expected": "USE_BEFORE_ARRIVAL",
+      "passed": true
+    },
+    {
+      "name": "negative_relative_epoch_allowed",
+      "actual": "WITHIN_BOUND",
+      "expected": "WITHIN_BOUND",
+      "passed": true
+    },
+    {
+      "name": "first_receipt",
+      "actual": "STORED",
+      "expected": "STORED",
+      "passed": true
+    },
+    {
+      "name": "boolean_sequence_rejected",
+      "actual": "INVALID_OBSERVATION_SCHEMA",
+      "expected": "INVALID_OBSERVATION_SCHEMA",
+      "passed": true
+    },
+    {
+      "name": "invalid_boolean_does_not_quarantine_valid",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "duplicate",
+      "actual": "DUPLICATE",
+      "expected": "DUPLICATE",
+      "passed": true
+    },
+    {
+      "name": "duplicate_does_not_refresh",
+      "actual": 1000000,
+      "expected": 1000000,
+      "passed": true
+    },
+    {
+      "name": "heartbeat_does_not_refresh",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "name": "freshest_eligible_selected",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "selected_still_expires",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "name": "same_identity_conflict",
+      "actual": "CONFLICT_QUARANTINED",
+      "expected": "CONFLICT_QUARANTINED",
+      "passed": true
+    },
+    {
+      "name": "selected_then_conflicted_rejected_at_use",
+      "actual": "CONFLICT_AT_USE",
+      "expected": "CONFLICT_AT_USE",
+      "passed": true
+    },
+    {
+      "name": "conflict_removes_candidate",
+      "actual": "NO_ELIGIBLE_OBSERVATION",
+      "expected": "NO_ELIGIBLE_OBSERVATION",
+      "passed": true
+    },
+    {
+      "name": "ambiguous_temporal_order",
+      "actual": "ORDER_UNRESOLVED",
+      "expected": "ORDER_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "name": "gate_has_no_actuator_authority",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    }
+  ],
+  "checks_passed": 38,
+  "limits": [
+    "No CAN arbitration, frames, bus-off rules, measured WCET, physical failure rate or real clock synchronization",
+    "Source time bounds and identity are inputs; validation is conditional on their truth",
+    "No early discard; changing scheduling or discard policy requires a separate experiment",
+    "Temporal qualification is not identity verification or actuator authorization",
+    "The store is sequential; no concurrent atomic check-and-act transaction is implemented",
+    "Clock-bound calibration, expiry and truth are external inputs; clock epoch is checked, metrology is not"
+  ]
+}

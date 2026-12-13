@@ -1,0 +1,13 @@
+{
+  "reviewed_delivery_code_sha256": "fcc2813bcd4dbfba250ba390caca2a82aa3ede2906112debd03b254a453dbd93",
+  "independently_probed_code_sha256": "782c02f350135796de49960a5f8a8aaa22caa1b21f1883ca35c383864c12c5e7",
+  "difference_exactly_one_receipt_call": true,
+  "change": "at_use temporal_gate -> store.qualify_use",
+  "equations_and_functions_unchanged_from_24_probe_snapshot": true,
+  "independent_probes_repeated_after_receipt_only_change": false,
+  "producer_reported_checks": 38,
+  "producer_results_sha256": "d11909385b4f1ac84a80228f553ccefc8937250df26456881f6da9ec577dd667",
+  "producer_selection_receipts_sha256": "9047450154b4952040dbabda4ca65a130e698f2b14dd983e9b07f0dc51bfe504",
+  "receipt_at_use_reason": "EXPIRED",
+  "receipt_store_revision": 2
+}

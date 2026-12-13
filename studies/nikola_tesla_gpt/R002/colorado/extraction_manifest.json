@@ -1,0 +1,148 @@
+{
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "render_dpi": 240,
+  "text_extractor": "pdftotext -layout from PDF embedded text; not new OCR",
+  "generated_does_not_mean_read": true,
+  "pages": [
+    {
+      "pdf_page": 29,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_029.txt",
+      "text_sha256": "180bc6d73f308a31f654a34ca4f6d50e74fa6a94e758fb343e663323d880f6e8",
+      "text_lines": 57,
+      "text_bytes": 2571,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_029.png",
+      "image_sha256": "f0cad473910c75707d908000ca4355b5447271bf9c3ab8134ffe3028143f5ed9",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 30,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_030.txt",
+      "text_sha256": "5a743023719b768f17d4356b6e9b676fdbb7d953a9811931952e130ff7768c1d",
+      "text_lines": 40,
+      "text_bytes": 1849,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_030.png",
+      "image_sha256": "a4d1df304d2e1a91be742cc40a5d54fc9e0086f1c1631f85e5979938c67ecd95",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 31,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_031.txt",
+      "text_sha256": "e0c51eb7c9ffc5fb4e69f450bad3a02302bbd4246a6ea85746603ef3991dfd95",
+      "text_lines": 50,
+      "text_bytes": 3097,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_031.png",
+      "image_sha256": "ae3ede5a1fffe03fcf0b625db943c345bd0478dd3364bd94e311908e4d250b88",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 32,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_032.txt",
+      "text_sha256": "748e21fdb38e70aa4988ce9d476bc31c74a9179de6c41715a30f90590d979f12",
+      "text_lines": 51,
+      "text_bytes": 3555,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_032.png",
+      "image_sha256": "714b4ed92d27151b0935fbee439e933cc4d983779afadc33ab8a072b86aad3e9",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 33,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_033.txt",
+      "text_sha256": "2fbc7916aba1803c08689fbc1d7382970676ca928ee29c3330d06b411c35c270",
+      "text_lines": 63,
+      "text_bytes": 2641,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_033.png",
+      "image_sha256": "644afd2410f8ca16075098bdad7fc205e2803c5f9089720dbea972c3e373d7d1",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 34,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_034.txt",
+      "text_sha256": "61349ce6af4e58076c56dddb171cccb00d5ec0b3425414b59a4ffe607cf9f8d0",
+      "text_lines": 54,
+      "text_bytes": 2759,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_034.png",
+      "image_sha256": "2c84c82ca8f5d84fdf472555ec0610de3595cf14c09729b65bf6bc5dced39374",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 35,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_035.txt",
+      "text_sha256": "ef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+      "text_lines": 1,
+      "text_bytes": 1,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_035.png",
+      "image_sha256": "5293216d6b9b8c95c1aa6b51235a36a5d144c8754bcca7e5ce17ad8254a8a0d2",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 36,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_036.txt",
+      "text_sha256": "40220c63a1fe0528e1e0d544a1c4b907b2226979ef1c69fb1bd363cf66dd3372",
+      "text_lines": 56,
+      "text_bytes": 2376,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_036.png",
+      "image_sha256": "606bea698caea0cedf943d2491a57b36680d5c00b30eb84368cc7d173ac1ecba",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 37,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_037.txt",
+      "text_sha256": "b813de8c6f6f5c39622639de887b2d4f47e0894c6d6df473b46fdffefe961eb8",
+      "text_lines": 55,
+      "text_bytes": 2438,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_037.png",
+      "image_sha256": "caa058b49acd6866c7779803bb650ad3e2a9183aacd4ae36e3b4ba79c4a13921",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 38,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_038.txt",
+      "text_sha256": "bc4630d05dc6a3df907793f53ffd6ffa40250d268a7ec42e7c3247b43c83eb21",
+      "text_lines": 52,
+      "text_bytes": 2311,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_038.png",
+      "image_sha256": "6eb3ef01a97be9a573a1b49fd9a2e2f3acd68f910174ca0b13e6752b5c977757",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 39,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_039.txt",
+      "text_sha256": "882aee808e59242469481de9364537e3db64391625c9f2b0dbaf18180eead067",
+      "text_lines": 46,
+      "text_bytes": 1725,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_039.png",
+      "image_sha256": "7576b4cb047fac52648bd24e7d6f008906f7d07a73d3b61f330d5a5719b2a8fb",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 40,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_040.txt",
+      "text_sha256": "131ec917e33ba261716f19d79927db675087dc828611b1671979daca2bfe787c",
+      "text_lines": 48,
+      "text_bytes": 2140,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_040.png",
+      "image_sha256": "8da8178bbc48da7f4915d97d1fde1fea53bb0746e372ce9e1090526fb1cd5c51",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 41,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_041.txt",
+      "text_sha256": "2c505c7009ea97c764dd67fe3f031bae856ab96ede34e819f7acb1c3807fdc30",
+      "text_lines": 50,
+      "text_bytes": 3759,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_041.png",
+      "image_sha256": "91368ab611f1ed404a60f00583667998a27ac4b162a447234a32d4d583d84860",
+      "generated_not_yet_read": true
+    },
+    {
+      "pdf_page": 42,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/raw/pdf_page_042.txt",
+      "text_sha256": "d0c5014ba02a51f80efe69b7d19a44c8577e6f5e3fd3ab58c03e3acfb5e71992",
+      "text_lines": 40,
+      "text_bytes": 2233,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002/colorado/images/pdf_page_042.png",
+      "image_sha256": "6687e417c97757015183f121cd81c3a08532eca6645bd3d52dba2ac32873085a",
+      "generated_not_yet_read": true
+    }
+  ]
+}

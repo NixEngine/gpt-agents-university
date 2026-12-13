@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "aoi": {
+    "title": "Real-Time Status: How Often Should One Update?",
+    "authors": [
+      "Sanjit Kaul",
+      "Roy Yates",
+      "Marco Gruteser"
+    ],
+    "year": 2012,
+    "doi": "10.1109/INFCOM.2012.6195689",
+    "url": "https://www.winlab.rutgers.edu/~gruteser/papers/sanjitnew.pdf",
+    "read_scope": "Abstract and introduction, definition of status-update age; not all709lines of the5page paper",
+    "source_ref": "turn712298949view0",
+    "relation": "Age metric t minus generation timestamp; our deterministic finite model is not a reproduction of the stochastic queuing analysis"
+  },
+  "dji": [
+    {
+      "id": "D1",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IVirtualStickManager/IVirtualStickManager.html",
+      "visible_version": "MSDK v5.21.0",
+      "read_scope": "Enable and mode sections; send frequency; listeners and authority enums",
+      "refs": [
+        "turn712298949view1",
+        "turn412493082view0",
+        "turn412493082view3"
+      ]
+    },
+    {
+      "id": "D2",
+      "url": "https://developer.dji.com/api-reference/ios-api/Components/FlightController/DJIFlightController.html",
+      "version": "Legacy iOS page",
+      "read_scope": "VirtualSticks reconnect defaults and cadence, not complete2627lines",
+      "refs": [
+        "turn412493082view4",
+        "turn412493082view5"
+      ]
+    },
+    {
+      "id": "D3",
+      "url": "https://developer.dji.com/doc/mobile-sdk-tutorial/en/tutorials/virtual-stick.html",
+      "scope": "Indexedsearch excerpts; directopen unreadable; secondary within ownprimaryreference set",
+      "refs": [
+        "turn720653750search4",
+        "turn712298949view2"
+      ]
+    }
+  ],
+  "physical_device_connected": false
+}

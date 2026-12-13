@@ -1,0 +1,245 @@
+{
+  "snapshot_sha256": "5ff4a12176d2ef6f104fae6598193ee6f9e70bd0b6941b0e9321d12fd8e7cae4",
+  "snapshot_only": true,
+  "historical_code_executed": false,
+  "prototype_functions_executed": true,
+  "tests": [
+    {
+      "name": "analytical_message_50",
+      "category": "analytic",
+      "actual": [
+        7071170,
+        2071170,
+        false
+      ],
+      "expected": [
+        7071170,
+        2071170,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "name": "analytical_message_66",
+      "category": "analytic",
+      "actual": [
+        8209890,
+        1609890,
+        false
+      ],
+      "expected": [
+        8209890,
+        1609890,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "name": "analytical_message_67",
+      "category": "analytic",
+      "actual": [
+        8281060,
+        1581060,
+        true
+      ],
+      "expected": [
+        8281060,
+        1581060,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "name": "peak_workload_at_reopening",
+      "category": "analytic",
+      "actual": 1494570,
+      "expected": 1494570,
+      "passed": true
+    },
+    {
+      "name": "AoI_one_ns_before_completion",
+      "category": "analytic",
+      "actual": 2171169,
+      "expected": 2171169,
+      "passed": true
+    },
+    {
+      "name": "AoI_after_completion",
+      "category": "analytic",
+      "actual": 2071170,
+      "expected": 2071170,
+      "passed": true
+    },
+    {
+      "name": "interrupted_service_segments",
+      "category": "analytic",
+      "actual": [
+        [
+          4950000,
+          5000000
+        ],
+        [
+          7000000,
+          7050000
+        ]
+      ],
+      "expected": [
+        [
+          4950000,
+          5000000
+        ],
+        [
+          7000000,
+          7050000
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "interrupted_service_age",
+      "category": "analytic",
+      "actual": 2100000,
+      "expected": 2100000,
+      "passed": true
+    },
+    {
+      "name": "deadline_boundary_1602000",
+      "category": "analytic",
+      "actual": "WITHIN_BOUND",
+      "expected": "WITHIN_BOUND",
+      "passed": true
+    },
+    {
+      "name": "deadline_boundary_1602001",
+      "category": "analytic",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "name": "clock_uncertainty_straddles_deadline",
+      "category": "analytic",
+      "actual": "DEADLINE_UNRESOLVED",
+      "expected": "DEADLINE_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "name": "causal_intersection",
+      "category": "analytic",
+      "actual": [
+        [
+          950000,
+          1050000
+        ],
+        [
+          950000,
+          1000000
+        ],
+        100000,
+        150000
+      ],
+      "expected": [
+        [
+          950000,
+          1050000
+        ],
+        [
+          950000,
+          1000000
+        ],
+        100000,
+        150000
+      ],
+      "passed": true
+    },
+    {
+      "name": "causal_false_is_not_true",
+      "category": "schema",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "string_false_must_not_enable_causality",
+      "category": "schema",
+      "actual": true,
+      "expected": false,
+      "passed": false
+    },
+    {
+      "name": "nan_bounds_rejected",
+      "category": "schema",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "bool_time_rejected",
+      "category": "schema",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "out_of_order_duplicate_selection",
+      "category": "selection",
+      "actual": 11,
+      "expected": 11,
+      "passed": true
+    },
+    {
+      "name": "first_receipt_preserved",
+      "category": "selection",
+      "actual": 100000,
+      "expected": 100000,
+      "passed": true
+    },
+    {
+      "name": "selected_expires_by_use",
+      "category": "selection",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "name": "quarantine_excludes_future_selection",
+      "category": "selection",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "name": "detached_selected_gate_does_not_check_new_quarantine",
+      "category": "integration_gap",
+      "actual": true,
+      "expected": false,
+      "passed": false
+    },
+    {
+      "name": "invalid_bool_sequence_does_not_quarantine_valid_key",
+      "category": "schema",
+      "actual": true,
+      "expected": false,
+      "passed": false
+    },
+    {
+      "name": "invalid_bool_sequence_rejected",
+      "category": "schema",
+      "actual": "CONFLICT_QUARANTINED",
+      "expected": "REJECTED_INVALID_INPUT",
+      "passed": false
+    },
+    {
+      "name": "heartbeat_does_not_refresh_data",
+      "category": "selection",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    }
+  ],
+  "passed": 20,
+  "total": 24,
+  "existing_timeline_snapshot_max_AoI_ns": 2170000,
+  "continuous_AoI_left_limit_ns": 2171170,
+  "note": "Failures preserve the reviewed prototype snapshot. Quarantine revalidation is an integration requirement, not a claim that temporal_gate alone has authority. No hardware or CAN protocol simulated."
+}

@@ -1,0 +1,142 @@
+{
+  "schema": "tesla_r002.quantity_audit.v1",
+  "status": "Modern arithmetic and dimensional reinterpretation of stated historical assumptions; not a physical experiment.",
+  "units": {
+    "mfd_in_this_passage": "microfarad",
+    "inductance_cm_in_this_passage": "1 cm of electromagnetic inductance = 1e-9 H, consistent with the source's explicit H conversions",
+    "capacitance_cm_historical_conversion": "The source uses C_F = C_cm/(9e11).",
+    "horsepower_conversion": "750 W/HP is the historical round factor used in the passage, not an assertion of a modern exact unit."
+  },
+  "calculations": [
+    {
+      "id": "pulse_energy_20_june",
+      "source_pdf_pages": [
+        36
+      ],
+      "assumptions": {
+        "C_F": 1.74e-07,
+        "V_V": 20000,
+        "discharges_per_s": 1600
+      },
+      "equations": [
+        "E_J = C V²/2",
+        "P_W = E_J f_discharge"
+      ],
+      "results": {
+        "E_J": 34.8,
+        "P_W": 55679.99999999999,
+        "HP_using_750_W_per_HP": 74.24,
+        "E_J_at_10000_V": 8.7
+      },
+      "source_status": "Conditional design estimate; not measured station output.",
+      "unit_issue": "The source prints watts for energy per impulse. Preserve original text and attach energy unit J to its modern dimensional interpretation."
+    },
+    {
+      "id": "primary_rf_frequency",
+      "source_pdf_pages": [
+        36
+      ],
+      "assumptions": {
+        "C_F": 1.74e-07,
+        "L_H": 7e-05
+      },
+      "result_f_Hz": 45603.32276102273,
+      "source_approximation_Hz": 45500,
+      "distinction": "Resonant cycles per second are distinct from 1600 discharges per second."
+    },
+    {
+      "id": "supply_budget_21_june",
+      "source_pdf_pages": [
+        37,
+        38
+      ],
+      "assumptions": {
+        "supply_HP": 26,
+        "W_per_HP": 750,
+        "discharges_per_s": 1600,
+        "rounded_energy_J_used_by_author": 12,
+        "primary_capacitance_F": 6.96e-07
+      },
+      "results": {
+        "supply_W": 19500,
+        "energy_per_discharge_J_before_losses": 12.1875,
+        "primary_voltage_for_12_J_V": 5872.202195147035,
+        "source_rounded_primary_voltage_V": 6000
+      },
+      "limitation": "The source adds a supposition of excess input so that 12 J reaches the secondary. Losses are not measured. This is a different scenario from 20 kV on June 20."
+    },
+    {
+      "id": "sphere_energy_voltage",
+      "source_pdf_pages": [
+        37
+      ],
+      "assumptions": {
+        "sphere_radius_cm": 38,
+        "C_F": 4.222222222222222e-11,
+        "stored_energy_J": 12
+      },
+      "results": {
+        "V_V": 753937.034925052,
+        "source_rounded_V": 753000
+      },
+      "limitation": "Lumped isolated-sphere model, with internal/distributed capacitance neglected and energy transfer assumed, not measured."
+    },
+    {
+      "id": "secondary_design_rounding",
+      "source_pdf_pages": [
+        36,
+        37
+      ],
+      "results": {
+        "L_H_for_45500_Hz_with_C38cm": 0.28978532111588357,
+        "source_L_H": 0.3125,
+        "C_cm_for_45000_Hz_with_L0p165H": 68.22975329450354,
+        "source_C_cm": 67.3
+      },
+      "interpretation": "Recalculation of the explicitly idealized model differs from some printed approximate numbers. It does not establish the actual apparatus frequency."
+    },
+    {
+      "id": "disk_radius_printed_inconsistency",
+      "source_pdf_pages": [
+        37
+      ],
+      "visible_source_equation": "2r/π = 67.3; r = 56 cm.",
+      "calculated_radius_cm_from_visible_equation": 105.71459279329653,
+      "visible_source_radius_cm": 56,
+      "status": "Arithmetic inconsistency verified against scan. Its historical origin remains unassigned because the relevant autograph was not examined."
+    },
+    {
+      "id": "mutual_inductance_configuration",
+      "source_pdf_pages": [
+        33
+      ],
+      "reported_June17": {
+        "M_inductance_cm": 783300,
+        "primary_turns": 2
+      },
+      "reported_June18": {
+        "M_inductance_cm": 620000,
+        "primary_turns": 1
+      },
+      "conditional_normalization": {
+        "June17_M_per_primary_turn_cm": 391650.0,
+        "June18_M_per_primary_turn_cm": 620000
+      },
+      "limitation": "Per-turn normalization is conditional on approximately linear turn scaling; it is not a new measurement and does not remove changes in secondary geometry."
+    },
+    {
+      "id": "nonindependent_inductance_formulae",
+      "source_pdf_pages": [
+        39,
+        40
+      ],
+      "identity": "S = πd²/4 and wire_length = Nπd imply 4πN²S/l = wire_length²/l.",
+      "conclusion": "The near equality of these two numerical estimates is not independent empirical corroboration.",
+      "source_numbers": {
+        "formula_1_inductance_cm": 115600,
+        "formula_2_inductance_cm": 115700
+      },
+      "limitation": "Both share the same coil idealization. Finite length, pitch, wire thickness, parasitic capacitance and coupling need separate characterization."
+    }
+  ]
+}

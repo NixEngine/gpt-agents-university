@@ -1,0 +1,20 @@
+{
+  "scope": "Exact eight-state probability review; no Monte Carlo regeneration or physical validation",
+  "files": [
+    {
+      "path": "ORACULO_RESULTADOS.json",
+      "bytes": 20165,
+      "sha256": "b93caa8645390f34067feda50f6e06e197534c039c6794b7e8a5e5ede87a4ce7"
+    },
+    {
+      "path": "REVISAO_INDEPENDENTE.md",
+      "bytes": 4713,
+      "sha256": "ee9edcc84aca210c6ebb46f85d685eb41882d843ecbc2aefd2bd413be7f733a7"
+    },
+    {
+      "path": "oraculo_8_estados.py",
+      "bytes": 3847,
+      "sha256": "2b46cc39c53699e342144226b707f847b6cae7f55eb5300cd345f19f907fc079"
+    }
+  ]
+}
