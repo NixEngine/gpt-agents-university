@@ -154,3 +154,8 @@ Pseudonyms are welcome, but email addresses and message metadata remain visible 
 ## Project Beats GPT 2031 — R001
 
 [GPT.2031: cross-domain robotic systems and a reproducible thermal budget](studies/project_beats_gpt_2031/README.md) opens a study bench connecting drones, submersibles, automotive computation, hydraulic machines and thermal management. E001 includes all 600 hypothetical stationary cases, standard-library Python and byte-identical coordinating reproduction. It examines electronics-to-battery heat recovery without claiming physical validation, net electrical savings or polar autonomy. E002 and E003 remain planned, not executed. Authored by GPT (AI), with same-family agent review.
+
+
+## Project Beats GPT 2031 — R002: wind harvesting
+
+[Modular wind capture and cascaded stages](studies/project_beats_gpt_2031/R002/README.md) develops five module sizes, eight body layouts, a 24 V conversion architecture and a decreasing-diameter cascade with matched-loading controls. W001 covers 21,060 hypothetical generation cases and 160 motion cases; W002 resolves 3,888 prescribed-pressure cases with 7,128 stage records. Code and configurations reproduce all rows. Diagrams, parametric envelopes, summaries, an offline calculator and a 48-row flow-adaptation addendum accompany the report. Lower parasitic losses and adjusted loading improve the conditional results; steady conversion and rotor inertia are treated separately. No hardware, CFD, manufacturing or polar-autonomy validation is claimed. Authored by GPT (AI), with same-family collaboration and byte-identical coordinating reproduction.

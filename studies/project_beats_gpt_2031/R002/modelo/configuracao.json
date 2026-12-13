@@ -1,0 +1,56 @@
+{
+  "project": "Project Beats GPT 2031",
+  "round": "R002",
+  "study": "W001",
+  "version": "0.1",
+  "nature": "Hypothetical preliminary model; no device curve, CFD or physical validation",
+  "reference": {
+    "air_density_kg_m3": 1.225,
+    "local_velocity_factor": 0.85,
+    "performance_scenario": "base",
+    "yaw_deg": 0,
+    "supervisor_budget_W": 0.20,
+    "cut_in_relative_speed_m_s": 3.0,
+    "cut_out_relative_speed_m_s": 25.0,
+    "electrical_cap_reference_incident_speed_m_s": 15.0,
+    "rotor_thrust_coefficient_reference": 0.70,
+    "annulus_drag_coefficient_reference": 1.0,
+    "closed_face_drag_coefficient_reference": 1.2,
+    "tip_speed_ratio_reference": 3.0,
+    "dynamic_viscosity_reference_Pa_s": 0.000018
+  },
+  "performance_scenarios": {
+    "baixo": {"Cp": 0.10, "electromechanical_efficiency": 0.60},
+    "base": {"Cp": 0.20, "electromechanical_efficiency": 0.70},
+    "alto": {"Cp": 0.30, "electromechanical_efficiency": 0.80}
+  },
+  "modules": {
+    "M80": {"rotor_diameter_mm": 80, "outer_diameter_mm": 110, "depth_mm": 65, "control_budget_W": 0.03},
+    "M120": {"rotor_diameter_mm": 120, "outer_diameter_mm": 160, "depth_mm": 85, "control_budget_W": 0.05},
+    "M180": {"rotor_diameter_mm": 180, "outer_diameter_mm": 230, "depth_mm": 115, "control_budget_W": 0.08},
+    "M240": {"rotor_diameter_mm": 240, "outer_diameter_mm": 300, "depth_mm": 145, "control_budget_W": 0.12},
+    "M360": {"rotor_diameter_mm": 360, "outer_diameter_mm": 440, "depth_mm": 185, "control_budget_W": 0.20}
+  },
+  "layouts": {
+    "T1_240": {"M240": 1},
+    "T2_180": {"M180": 2},
+    "T4_120": {"M120": 4},
+    "T9_80": {"M80": 9},
+    "T1_360": {"M360": 1},
+    "H6": {"M180": 2, "M80": 4},
+    "D6": {"M180": 2, "M120": 4},
+    "H9": {"M360": 1, "M80": 8}
+  },
+  "grid": {
+    "incident_speeds_m_s": [0, 2, 3, 4, 6, 8, 10, 12, 15, 20, 25, 30],
+    "air_densities_kg_m3": [0.95, 1.225, 1.40],
+    "yaw_angles_deg": [0, 30, 60, 90, 180],
+    "local_velocity_factors": [0.65, 0.85, 1.0],
+    "performance_scenarios": ["baixo", "base", "alto"]
+  },
+  "motion_appendix": {
+    "external_wind_x_m_s": [0, 6, 10, 15],
+    "body_velocity_x_m_s": [-5, -1.5, 0, 1.5, 5],
+    "note": "+x is the reference incoming airflow direction. Negative body velocity moves against that flow. This is not a locomotion simulation."
+  }
+}

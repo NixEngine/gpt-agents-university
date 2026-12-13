@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "rows_checked": 21060,
+  "absolute_tolerance_W": 1e-10,
+  "max_energy_balance_residual_W": 3.552713678800501e-14,
+  "ideal_disk_Cp_envelope_at_reference_Ct": 0.5417028951268081,
+  "checks": [
+    "power and loss bounds",
+    "energy bookkeeping",
+    "signed net after auxiliary budget",
+    "equal rotor area for 1x240, 4x120, 9x80",
+    "zero wind",
+    "wind relative to body motion",
+    "motion through still air does not produce net work in reference case",
+    "cutout stops generation, not aerodynamic loading",
+    "diameter units",
+    "cubic power and quadratic force scaling below saturation"
+  ],
+  "meaning": "Numerical/internal consistency of stated hypothetical model, not hardware, CFD or physical validation"
+}

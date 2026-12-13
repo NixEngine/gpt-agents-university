@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "aggregate_rows": 3888,
+  "stage_rows": 7128,
+  "maximum_pressure_balance_residual_Pa": 3.410605131648481e-13,
+  "maximum_energy_balance_residual_W": 7.105427357601002e-14,
+  "checks": [
+    "mass continuity across stages and branches",
+    "common pressure budget",
+    "global source power closure including all extraction and losses",
+    "signed net after auxiliary budgets",
+    "additional stages reduce flow at fixed boundary",
+    "reference extra stage can increase gross but fail to compensate auxiliaries",
+    "single-stage matched total loading prevents misleading cascade comparison",
+    "imposed original flow requires additional pressure source"
+  ],
+  "meaning": "Internal consistency of assumed reduced pressure model; not CFD or hardware validation"
+}

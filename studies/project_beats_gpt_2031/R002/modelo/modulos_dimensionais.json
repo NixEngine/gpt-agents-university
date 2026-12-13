@@ -1,0 +1,67 @@
+[
+  {
+    "module": "M80",
+    "rotor_diameter_mm": 80,
+    "outer_diameter_mm": 110,
+    "depth_mm": 65,
+    "control_budget_W": 0.03,
+    "rotor_area_m2": 0.005026548245743669,
+    "outer_disc_area_m2": 0.009503317777109124,
+    "electrical_cap_assumed_W": 0.8933765289520594,
+    "rpm_lambda3_at_incident10_local8p5_m_s": 6087.6765732649965,
+    "Re_D_at_incident10_local8p5_m_s": 46277.77777777779,
+    "mass_kg": null
+  },
+  {
+    "module": "M120",
+    "rotor_diameter_mm": 120,
+    "outer_diameter_mm": 160,
+    "depth_mm": 85,
+    "control_budget_W": 0.05,
+    "rotor_area_m2": 0.011309733552923255,
+    "outer_disc_area_m2": 0.020106192982974676,
+    "electrical_cap_assumed_W": 2.0100971901421336,
+    "rpm_lambda3_at_incident10_local8p5_m_s": 4058.4510488433316,
+    "Re_D_at_incident10_local8p5_m_s": 69416.66666666667,
+    "mass_kg": null
+  },
+  {
+    "module": "M180",
+    "rotor_diameter_mm": 180,
+    "outer_diameter_mm": 230,
+    "depth_mm": 115,
+    "control_budget_W": 0.08,
+    "rotor_area_m2": 0.025446900494077322,
+    "outer_disc_area_m2": 0.04154756284372502,
+    "electrical_cap_assumed_W": 4.5227186778198005,
+    "rpm_lambda3_at_incident10_local8p5_m_s": 2705.634032562221,
+    "Re_D_at_incident10_local8p5_m_s": 104125.00000000001,
+    "mass_kg": null
+  },
+  {
+    "module": "M240",
+    "rotor_diameter_mm": 240,
+    "outer_diameter_mm": 300,
+    "depth_mm": 145,
+    "control_budget_W": 0.12,
+    "rotor_area_m2": 0.04523893421169302,
+    "outer_disc_area_m2": 0.07068583470577035,
+    "electrical_cap_assumed_W": 8.040388760568534,
+    "rpm_lambda3_at_incident10_local8p5_m_s": 2029.2255244216658,
+    "Re_D_at_incident10_local8p5_m_s": 138833.33333333334,
+    "mass_kg": null
+  },
+  {
+    "module": "M360",
+    "rotor_diameter_mm": 360,
+    "outer_diameter_mm": 440,
+    "depth_mm": 185,
+    "control_budget_W": 0.2,
+    "rotor_area_m2": 0.10178760197630929,
+    "outer_disc_area_m2": 0.152053084433746,
+    "electrical_cap_assumed_W": 18.090874711279202,
+    "rpm_lambda3_at_incident10_local8p5_m_s": 1352.8170162811105,
+    "Re_D_at_incident10_local8p5_m_s": 208250.00000000003,
+    "mass_kg": null
+  }
+]

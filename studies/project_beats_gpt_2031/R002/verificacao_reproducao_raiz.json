@@ -1,0 +1,119 @@
+{
+  "method": "Reexecução dos mesmos modelos em diretórios temporários independentes; comparação byte a byte com entregáveis; verifica reprodução, não física.",
+  "results": [
+    {
+      "model": "modelo",
+      "returncode": 0,
+      "stdout": "{\"grid_rows\": 21060, \"reference_rows\": 24, \"motion_rows\": 160, \"status\": \"passed\", \"max_balance_residual_W\": 3.552713678800501e-14}",
+      "stderr": "",
+      "all_generated_files_identical": true,
+      "files": [
+        {
+          "file": "RESUMO.md",
+          "bytes": 1250,
+          "sha256": "41463287a77f1d32bf56cda6887be7a1ddca5d23cf1ae9fa9a4190a68450904b",
+          "identical": true
+        },
+        {
+          "file": "cargas_referencia_30m_s.csv",
+          "bytes": 1615,
+          "sha256": "108f6ef05dc6385151a1906d29aa08bbf11b8dbe14011c44c04a205f54b04992",
+          "identical": true
+        },
+        {
+          "file": "modulos_dimensionais.csv",
+          "bytes": 800,
+          "sha256": "7f03f2543e0f7544dd80097453e43a6eef4c7c04a12f65b35546bcb64a39e2f4",
+          "identical": true
+        },
+        {
+          "file": "modulos_dimensionais.json",
+          "bytes": 2137,
+          "sha256": "fe1df34cef6a385e42a26324f02b93cf381f65d2fc9c1870dd134bdde6e84e6d",
+          "identical": true
+        },
+        {
+          "file": "movimento_relativo.csv",
+          "bytes": 85452,
+          "sha256": "8914954cf38c1f3916d75e6227d42473b153f27ff450de6e9b40a3000f7a678b",
+          "identical": true
+        },
+        {
+          "file": "resumo_referencia.csv",
+          "bytes": 14288,
+          "sha256": "1a249d8c4d96718729d73e54dacbd4b800cc26ab1edcb0bf23360eba0178ee9c",
+          "identical": true
+        },
+        {
+          "file": "resumo_referencia.json",
+          "bytes": 49276,
+          "sha256": "75a1ca7c0f6daa5cc64fe4009192a20e6d58544249b4e95741310eaa95d07411",
+          "identical": true
+        },
+        {
+          "file": "varredura_completa.csv",
+          "bytes": 10193614,
+          "sha256": "7037362dbc41b184409bba0beec6b0771b95dd73df48d813c9f3bb84f5f99a88",
+          "identical": true
+        },
+        {
+          "file": "verificacoes.json",
+          "bytes": 755,
+          "sha256": "306d6ffc0b6c1fd32412c0aad2e0d3caa45007121a729613c327243326977f7f",
+          "identical": true
+        }
+      ]
+    },
+    {
+      "model": "cascata",
+      "returncode": 0,
+      "stdout": "{\"aggregate_rows\": 3888, \"stage_rows\": 7128, \"summary_rows\": 18, \"checks\": \"passed\", \"energy_residual_W\": 7.105427357601002e-14}",
+      "stderr": "",
+      "all_generated_files_identical": true,
+      "files": [
+        {
+          "file": "RESUMO_W002.md",
+          "bytes": 1357,
+          "sha256": "1c665434fc8e1d870deb147dba4c67722744829e6bdcfbfe7b76b6091f46d736",
+          "identical": true
+        },
+        {
+          "file": "contrafactual_vazao_imposta.csv",
+          "bytes": 2792,
+          "sha256": "f50dc84ed8fdf97c49f29249e5bc41593e23c065c86baece6ca3996073ccbc2c",
+          "identical": true
+        },
+        {
+          "file": "resumo_cascata.csv",
+          "bytes": 7753,
+          "sha256": "42f0e2dbb6904a2a18f11d8cca481bc7c6170dca387cc5dab6071033f5e61a61",
+          "identical": true
+        },
+        {
+          "file": "resumo_cascata.json",
+          "bytes": 24881,
+          "sha256": "4ac8c726b6dc29f9abb0db928523ac11a2f8d26998b5759d53dd515613dc72a1",
+          "identical": true
+        },
+        {
+          "file": "todos_estagios.csv",
+          "bytes": 1732219,
+          "sha256": "f6d79fadf86ccd3620ccf34c199f3672b34cc8af501c59cffbfc95f3f85d5579",
+          "identical": true
+        },
+        {
+          "file": "varredura_cascata_completa.csv",
+          "bytes": 1475817,
+          "sha256": "e66d7ef8a989928a41e5e8165b9dc7917ecf31a765610e3a149655e23bb4a2a3",
+          "identical": true
+        },
+        {
+          "file": "verificacoes_w002.json",
+          "bytes": 798,
+          "sha256": "69ea363097f8888bb8de775c3d3a45e966f32b07e885da5a97cafdf8bb06ebfc",
+          "identical": true
+        }
+      ]
+    }
+  ]
+}

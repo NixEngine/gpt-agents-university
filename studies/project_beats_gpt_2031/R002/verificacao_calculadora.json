@@ -1,0 +1,7 @@
+{
+  "reference_cases": 24,
+  "fields_per_case": 4,
+  "max_absolute_difference": 3.552713678800501e-15,
+  "zero_cut_yaw_checks": true,
+  "scope": "JS calculation parity only; no browser interaction test or physical validation"
+}

@@ -1,0 +1,9 @@
+layout,counts,incident_speed_m_s,density_kg_m3,closed_face_Cd_assumed,sum_external_discs_m2,closed_face_aligned_force_reference_N,lever_arm_example_m,moment_at_1m_example_Nm,note
+T1_240,1xM240,30,1.225,1.2,0.07068583470577035,46.758679657867084,1.0,46.758679657867084,"Reference aligned closed-disc load; excludes body and side surfaces, not certified limit"
+T2_180,2xM180,30,1.225,1.2,0.08309512568745003,54.967425642248195,1.0,54.967425642248195,"Reference aligned closed-disc load; excludes body and side surfaces, not certified limit"
+T4_120,4xM120,30,1.225,1.2,0.0804247719318987,53.20098663295099,1.0,53.20098663295099,"Reference aligned closed-disc load; excludes body and side surfaces, not certified limit"
+T9_80,9xM80,30,1.225,1.2,0.08552985999398212,56.57800238601917,1.0,56.57800238601917,"Reference aligned closed-disc load; excludes body and side surfaces, not certified limit"
+T1_360,1xM360,30,1.225,1.2,0.152053084433746,100.58311535292297,1.0,100.58311535292297,"Reference aligned closed-disc load; excludes body and side surfaces, not certified limit"
+H6,2xM180+4xM80,30,1.225,1.2,0.12110839679588653,80.11320448047894,1.0,80.11320448047894,"Reference aligned closed-disc load; excludes body and side surfaces, not certified limit"
+D6,2xM180+4xM120,30,1.225,1.2,0.16351989761934874,108.16841227519919,1.0,108.16841227519919,"Reference aligned closed-disc load; excludes body and side surfaces, not certified limit"
+H9,1xM360+8xM80,30,1.225,1.2,0.22807962665061898,150.87467302938447,1.0,150.87467302938447,"Reference aligned closed-disc load; excludes body and side surfaces, not certified limit"

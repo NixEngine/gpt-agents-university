@@ -1,0 +1,987 @@
+{
+  "scope": "Projeções frontais dos envelopes circulares; pose fixa; sem movimento articular, CFD ou resistência mecânica.",
+  "layouts": {
+    "T1_240": {
+      "module_count": 1,
+      "pair_checks": [],
+      "minimum_edge_gap_mm": null,
+      "thorax_bounds_checks": [
+        {
+          "id": "T1_240_01",
+          "margins_mm": {
+            "left": 100.0,
+            "right": 100.0,
+            "bottom": 100.0,
+            "top": 100.0
+          },
+          "passes": true
+        }
+      ],
+      "passes": true
+    },
+    "T2_180": {
+      "module_count": 2,
+      "pair_checks": [
+        {
+          "a": "T2_180_01",
+          "b": "T2_180_02",
+          "edge_gap_mm": 20.0,
+          "passes": true
+        }
+      ],
+      "minimum_edge_gap_mm": 20.0,
+      "thorax_bounds_checks": [
+        {
+          "id": "T2_180_01",
+          "margins_mm": {
+            "left": 10.0,
+            "right": 260.0,
+            "bottom": 135.0,
+            "top": 135.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T2_180_02",
+          "margins_mm": {
+            "left": 260.0,
+            "right": 10.0,
+            "bottom": 135.0,
+            "top": 135.0
+          },
+          "passes": true
+        }
+      ],
+      "passes": true
+    },
+    "T4_120": {
+      "module_count": 4,
+      "pair_checks": [
+        {
+          "a": "T4_120_01",
+          "b": "T4_120_02",
+          "edge_gap_mm": 20.0,
+          "passes": true
+        },
+        {
+          "a": "T4_120_01",
+          "b": "T4_120_03",
+          "edge_gap_mm": 20.0,
+          "passes": true
+        },
+        {
+          "a": "T4_120_01",
+          "b": "T4_120_04",
+          "edge_gap_mm": 94.558441,
+          "passes": true
+        },
+        {
+          "a": "T4_120_02",
+          "b": "T4_120_03",
+          "edge_gap_mm": 94.558441,
+          "passes": true
+        },
+        {
+          "a": "T4_120_02",
+          "b": "T4_120_04",
+          "edge_gap_mm": 20.0,
+          "passes": true
+        },
+        {
+          "a": "T4_120_03",
+          "b": "T4_120_04",
+          "edge_gap_mm": 20.0,
+          "passes": true
+        }
+      ],
+      "minimum_edge_gap_mm": 20.0,
+      "thorax_bounds_checks": [
+        {
+          "id": "T4_120_01",
+          "margins_mm": {
+            "left": 80.0,
+            "right": 260.0,
+            "bottom": 80.0,
+            "top": 260.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T4_120_02",
+          "margins_mm": {
+            "left": 260.0,
+            "right": 80.0,
+            "bottom": 80.0,
+            "top": 260.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T4_120_03",
+          "margins_mm": {
+            "left": 80.0,
+            "right": 260.0,
+            "bottom": 260.0,
+            "top": 80.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T4_120_04",
+          "margins_mm": {
+            "left": 260.0,
+            "right": 80.0,
+            "bottom": 260.0,
+            "top": 80.0
+          },
+          "passes": true
+        }
+      ],
+      "passes": true
+    },
+    "T9_80": {
+      "module_count": 9,
+      "pair_checks": [
+        {
+          "a": "T9_80_01",
+          "b": "T9_80_02",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_01",
+          "b": "T9_80_03",
+          "edge_gap_mm": 140.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_01",
+          "b": "T9_80_04",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_01",
+          "b": "T9_80_05",
+          "edge_gap_mm": 66.776695,
+          "passes": true
+        },
+        {
+          "a": "T9_80_01",
+          "b": "T9_80_06",
+          "edge_gap_mm": 169.508497,
+          "passes": true
+        },
+        {
+          "a": "T9_80_01",
+          "b": "T9_80_07",
+          "edge_gap_mm": 140.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_01",
+          "b": "T9_80_08",
+          "edge_gap_mm": 169.508497,
+          "passes": true
+        },
+        {
+          "a": "T9_80_01",
+          "b": "T9_80_09",
+          "edge_gap_mm": 243.553391,
+          "passes": true
+        },
+        {
+          "a": "T9_80_02",
+          "b": "T9_80_03",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_02",
+          "b": "T9_80_04",
+          "edge_gap_mm": 66.776695,
+          "passes": true
+        },
+        {
+          "a": "T9_80_02",
+          "b": "T9_80_05",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_02",
+          "b": "T9_80_06",
+          "edge_gap_mm": 66.776695,
+          "passes": true
+        },
+        {
+          "a": "T9_80_02",
+          "b": "T9_80_07",
+          "edge_gap_mm": 169.508497,
+          "passes": true
+        },
+        {
+          "a": "T9_80_02",
+          "b": "T9_80_08",
+          "edge_gap_mm": 140.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_02",
+          "b": "T9_80_09",
+          "edge_gap_mm": 169.508497,
+          "passes": true
+        },
+        {
+          "a": "T9_80_03",
+          "b": "T9_80_04",
+          "edge_gap_mm": 169.508497,
+          "passes": true
+        },
+        {
+          "a": "T9_80_03",
+          "b": "T9_80_05",
+          "edge_gap_mm": 66.776695,
+          "passes": true
+        },
+        {
+          "a": "T9_80_03",
+          "b": "T9_80_06",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_03",
+          "b": "T9_80_07",
+          "edge_gap_mm": 243.553391,
+          "passes": true
+        },
+        {
+          "a": "T9_80_03",
+          "b": "T9_80_08",
+          "edge_gap_mm": 169.508497,
+          "passes": true
+        },
+        {
+          "a": "T9_80_03",
+          "b": "T9_80_09",
+          "edge_gap_mm": 140.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_04",
+          "b": "T9_80_05",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_04",
+          "b": "T9_80_06",
+          "edge_gap_mm": 140.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_04",
+          "b": "T9_80_07",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_04",
+          "b": "T9_80_08",
+          "edge_gap_mm": 66.776695,
+          "passes": true
+        },
+        {
+          "a": "T9_80_04",
+          "b": "T9_80_09",
+          "edge_gap_mm": 169.508497,
+          "passes": true
+        },
+        {
+          "a": "T9_80_05",
+          "b": "T9_80_06",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_05",
+          "b": "T9_80_07",
+          "edge_gap_mm": 66.776695,
+          "passes": true
+        },
+        {
+          "a": "T9_80_05",
+          "b": "T9_80_08",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_05",
+          "b": "T9_80_09",
+          "edge_gap_mm": 66.776695,
+          "passes": true
+        },
+        {
+          "a": "T9_80_06",
+          "b": "T9_80_07",
+          "edge_gap_mm": 169.508497,
+          "passes": true
+        },
+        {
+          "a": "T9_80_06",
+          "b": "T9_80_08",
+          "edge_gap_mm": 66.776695,
+          "passes": true
+        },
+        {
+          "a": "T9_80_06",
+          "b": "T9_80_09",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_07",
+          "b": "T9_80_08",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_07",
+          "b": "T9_80_09",
+          "edge_gap_mm": 140.0,
+          "passes": true
+        },
+        {
+          "a": "T9_80_08",
+          "b": "T9_80_09",
+          "edge_gap_mm": 15.0,
+          "passes": true
+        }
+      ],
+      "minimum_edge_gap_mm": 15.0,
+      "thorax_bounds_checks": [
+        {
+          "id": "T9_80_01",
+          "margins_mm": {
+            "left": 70.0,
+            "right": 320.0,
+            "bottom": 70.0,
+            "top": 320.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T9_80_02",
+          "margins_mm": {
+            "left": 195.0,
+            "right": 195.0,
+            "bottom": 70.0,
+            "top": 320.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T9_80_03",
+          "margins_mm": {
+            "left": 320.0,
+            "right": 70.0,
+            "bottom": 70.0,
+            "top": 320.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T9_80_04",
+          "margins_mm": {
+            "left": 70.0,
+            "right": 320.0,
+            "bottom": 195.0,
+            "top": 195.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T9_80_05",
+          "margins_mm": {
+            "left": 195.0,
+            "right": 195.0,
+            "bottom": 195.0,
+            "top": 195.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T9_80_06",
+          "margins_mm": {
+            "left": 320.0,
+            "right": 70.0,
+            "bottom": 195.0,
+            "top": 195.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T9_80_07",
+          "margins_mm": {
+            "left": 70.0,
+            "right": 320.0,
+            "bottom": 320.0,
+            "top": 70.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T9_80_08",
+          "margins_mm": {
+            "left": 195.0,
+            "right": 195.0,
+            "bottom": 320.0,
+            "top": 70.0
+          },
+          "passes": true
+        },
+        {
+          "id": "T9_80_09",
+          "margins_mm": {
+            "left": 320.0,
+            "right": 70.0,
+            "bottom": 320.0,
+            "top": 70.0
+          },
+          "passes": true
+        }
+      ],
+      "passes": true
+    },
+    "T1_360": {
+      "module_count": 1,
+      "pair_checks": [],
+      "minimum_edge_gap_mm": null,
+      "thorax_bounds_checks": [
+        {
+          "id": "T1_360_01",
+          "margins_mm": {
+            "left": 30.0,
+            "right": 30.0,
+            "bottom": 30.0,
+            "top": 30.0
+          },
+          "passes": true
+        }
+      ],
+      "passes": true
+    },
+    "H6": {
+      "module_count": 6,
+      "pair_checks": [
+        {
+          "a": "H6_01",
+          "b": "H6_02",
+          "edge_gap_mm": 20.0,
+          "passes": true
+        },
+        {
+          "a": "H6_01",
+          "b": "H6_03",
+          "edge_gap_mm": 97.301328,
+          "passes": true
+        },
+        {
+          "a": "H6_01",
+          "b": "H6_04",
+          "edge_gap_mm": 346.18795,
+          "passes": true
+        },
+        {
+          "a": "H6_01",
+          "b": "H6_05",
+          "edge_gap_mm": 315.103082,
+          "passes": true
+        },
+        {
+          "a": "H6_01",
+          "b": "H6_06",
+          "edge_gap_mm": 380.295375,
+          "passes": true
+        },
+        {
+          "a": "H6_02",
+          "b": "H6_03",
+          "edge_gap_mm": 346.18795,
+          "passes": true
+        },
+        {
+          "a": "H6_02",
+          "b": "H6_04",
+          "edge_gap_mm": 97.301328,
+          "passes": true
+        },
+        {
+          "a": "H6_02",
+          "b": "H6_05",
+          "edge_gap_mm": 380.295375,
+          "passes": true
+        },
+        {
+          "a": "H6_02",
+          "b": "H6_06",
+          "edge_gap_mm": 315.103082,
+          "passes": true
+        },
+        {
+          "a": "H6_03",
+          "b": "H6_04",
+          "edge_gap_mm": 670.0,
+          "passes": true
+        },
+        {
+          "a": "H6_03",
+          "b": "H6_05",
+          "edge_gap_mm": 469.158873,
+          "passes": true
+        },
+        {
+          "a": "H6_03",
+          "b": "H6_06",
+          "edge_gap_mm": 628.935045,
+          "passes": true
+        },
+        {
+          "a": "H6_04",
+          "b": "H6_05",
+          "edge_gap_mm": 628.935045,
+          "passes": true
+        },
+        {
+          "a": "H6_04",
+          "b": "H6_06",
+          "edge_gap_mm": 469.158873,
+          "passes": true
+        },
+        {
+          "a": "H6_05",
+          "b": "H6_06",
+          "edge_gap_mm": 160.0,
+          "passes": true
+        }
+      ],
+      "minimum_edge_gap_mm": 20.0,
+      "thorax_bounds_checks": [
+        {
+          "id": "H6_01",
+          "margins_mm": {
+            "left": 10.0,
+            "right": 260.0,
+            "bottom": 135.0,
+            "top": 135.0
+          },
+          "passes": true
+        },
+        {
+          "id": "H6_02",
+          "margins_mm": {
+            "left": 260.0,
+            "right": 10.0,
+            "bottom": 135.0,
+            "top": 135.0
+          },
+          "passes": true
+        }
+      ],
+      "passes": true
+    },
+    "D6": {
+      "module_count": 6,
+      "pair_checks": [
+        {
+          "a": "D6_01",
+          "b": "D6_02",
+          "edge_gap_mm": 20.0,
+          "passes": true
+        },
+        {
+          "a": "D6_01",
+          "b": "D6_03",
+          "edge_gap_mm": 72.301328,
+          "passes": true
+        },
+        {
+          "a": "D6_01",
+          "b": "D6_04",
+          "edge_gap_mm": 321.18795,
+          "passes": true
+        },
+        {
+          "a": "D6_01",
+          "b": "D6_05",
+          "edge_gap_mm": 290.103082,
+          "passes": true
+        },
+        {
+          "a": "D6_01",
+          "b": "D6_06",
+          "edge_gap_mm": 355.295375,
+          "passes": true
+        },
+        {
+          "a": "D6_02",
+          "b": "D6_03",
+          "edge_gap_mm": 321.18795,
+          "passes": true
+        },
+        {
+          "a": "D6_02",
+          "b": "D6_04",
+          "edge_gap_mm": 72.301328,
+          "passes": true
+        },
+        {
+          "a": "D6_02",
+          "b": "D6_05",
+          "edge_gap_mm": 355.295375,
+          "passes": true
+        },
+        {
+          "a": "D6_02",
+          "b": "D6_06",
+          "edge_gap_mm": 290.103082,
+          "passes": true
+        },
+        {
+          "a": "D6_03",
+          "b": "D6_04",
+          "edge_gap_mm": 620.0,
+          "passes": true
+        },
+        {
+          "a": "D6_03",
+          "b": "D6_05",
+          "edge_gap_mm": 419.158873,
+          "passes": true
+        },
+        {
+          "a": "D6_03",
+          "b": "D6_06",
+          "edge_gap_mm": 578.935045,
+          "passes": true
+        },
+        {
+          "a": "D6_04",
+          "b": "D6_05",
+          "edge_gap_mm": 578.935045,
+          "passes": true
+        },
+        {
+          "a": "D6_04",
+          "b": "D6_06",
+          "edge_gap_mm": 419.158873,
+          "passes": true
+        },
+        {
+          "a": "D6_05",
+          "b": "D6_06",
+          "edge_gap_mm": 110.0,
+          "passes": true
+        }
+      ],
+      "minimum_edge_gap_mm": 20.0,
+      "thorax_bounds_checks": [
+        {
+          "id": "D6_01",
+          "margins_mm": {
+            "left": 10.0,
+            "right": 260.0,
+            "bottom": 135.0,
+            "top": 135.0
+          },
+          "passes": true
+        },
+        {
+          "id": "D6_02",
+          "margins_mm": {
+            "left": 260.0,
+            "right": 10.0,
+            "bottom": 135.0,
+            "top": 135.0
+          },
+          "passes": true
+        }
+      ],
+      "passes": true
+    },
+    "H9": {
+      "module_count": 9,
+      "pair_checks": [
+        {
+          "a": "H9_01",
+          "b": "H9_02",
+          "edge_gap_mm": 116.567363,
+          "passes": true
+        },
+        {
+          "a": "H9_01",
+          "b": "H9_03",
+          "edge_gap_mm": 116.567363,
+          "passes": true
+        },
+        {
+          "a": "H9_01",
+          "b": "H9_04",
+          "edge_gap_mm": 214.31074,
+          "passes": true
+        },
+        {
+          "a": "H9_01",
+          "b": "H9_05",
+          "edge_gap_mm": 214.31074,
+          "passes": true
+        },
+        {
+          "a": "H9_01",
+          "b": "H9_06",
+          "edge_gap_mm": 301.042533,
+          "passes": true
+        },
+        {
+          "a": "H9_01",
+          "b": "H9_07",
+          "edge_gap_mm": 156.653796,
+          "passes": true
+        },
+        {
+          "a": "H9_01",
+          "b": "H9_08",
+          "edge_gap_mm": 301.042533,
+          "passes": true
+        },
+        {
+          "a": "H9_01",
+          "b": "H9_09",
+          "edge_gap_mm": 156.653796,
+          "passes": true
+        },
+        {
+          "a": "H9_02",
+          "b": "H9_03",
+          "edge_gap_mm": 670.0,
+          "passes": true
+        },
+        {
+          "a": "H9_02",
+          "b": "H9_04",
+          "edge_gap_mm": 114.610774,
+          "passes": true
+        },
+        {
+          "a": "H9_02",
+          "b": "H9_05",
+          "edge_gap_mm": 761.923162,
+          "passes": true
+        },
+        {
+          "a": "H9_02",
+          "b": "H9_06",
+          "edge_gap_mm": 537.340714,
+          "passes": true
+        },
+        {
+          "a": "H9_02",
+          "b": "H9_07",
+          "edge_gap_mm": 402.884002,
+          "passes": true
+        },
+        {
+          "a": "H9_02",
+          "b": "H9_08",
+          "edge_gap_mm": 683.504883,
+          "passes": true
+        },
+        {
+          "a": "H9_02",
+          "b": "H9_09",
+          "edge_gap_mm": 578.222348,
+          "passes": true
+        },
+        {
+          "a": "H9_03",
+          "b": "H9_04",
+          "edge_gap_mm": 761.923162,
+          "passes": true
+        },
+        {
+          "a": "H9_03",
+          "b": "H9_05",
+          "edge_gap_mm": 114.610774,
+          "passes": true
+        },
+        {
+          "a": "H9_03",
+          "b": "H9_06",
+          "edge_gap_mm": 683.504883,
+          "passes": true
+        },
+        {
+          "a": "H9_03",
+          "b": "H9_07",
+          "edge_gap_mm": 578.222348,
+          "passes": true
+        },
+        {
+          "a": "H9_03",
+          "b": "H9_08",
+          "edge_gap_mm": 537.340714,
+          "passes": true
+        },
+        {
+          "a": "H9_03",
+          "b": "H9_09",
+          "edge_gap_mm": 402.884002,
+          "passes": true
+        },
+        {
+          "a": "H9_04",
+          "b": "H9_05",
+          "edge_gap_mm": 800.0,
+          "passes": true
+        },
+        {
+          "a": "H9_04",
+          "b": "H9_06",
+          "edge_gap_mm": 386.789694,
+          "passes": true
+        },
+        {
+          "a": "H9_04",
+          "b": "H9_07",
+          "edge_gap_mm": 284.08121,
+          "passes": true
+        },
+        {
+          "a": "H9_04",
+          "b": "H9_08",
+          "edge_gap_mm": 591.783442,
+          "passes": true
+        },
+        {
+          "a": "H9_04",
+          "b": "H9_09",
+          "edge_gap_mm": 523.245608,
+          "passes": true
+        },
+        {
+          "a": "H9_05",
+          "b": "H9_06",
+          "edge_gap_mm": 591.783442,
+          "passes": true
+        },
+        {
+          "a": "H9_05",
+          "b": "H9_07",
+          "edge_gap_mm": 523.245608,
+          "passes": true
+        },
+        {
+          "a": "H9_05",
+          "b": "H9_08",
+          "edge_gap_mm": 386.789694,
+          "passes": true
+        },
+        {
+          "a": "H9_05",
+          "b": "H9_09",
+          "edge_gap_mm": 284.08121,
+          "passes": true
+        },
+        {
+          "a": "H9_06",
+          "b": "H9_07",
+          "edge_gap_mm": 40.0,
+          "passes": true
+        },
+        {
+          "a": "H9_06",
+          "b": "H9_08",
+          "edge_gap_mm": 160.0,
+          "passes": true
+        },
+        {
+          "a": "H9_06",
+          "b": "H9_09",
+          "edge_gap_mm": 198.868904,
+          "passes": true
+        },
+        {
+          "a": "H9_07",
+          "b": "H9_08",
+          "edge_gap_mm": 198.868904,
+          "passes": true
+        },
+        {
+          "a": "H9_07",
+          "b": "H9_09",
+          "edge_gap_mm": 160.0,
+          "passes": true
+        },
+        {
+          "a": "H9_08",
+          "b": "H9_09",
+          "edge_gap_mm": 40.0,
+          "passes": true
+        }
+      ],
+      "minimum_edge_gap_mm": 40.0,
+      "thorax_bounds_checks": [
+        {
+          "id": "H9_01",
+          "margins_mm": {
+            "left": 30.0,
+            "right": 30.0,
+            "bottom": 30.0,
+            "top": 30.0
+          },
+          "passes": true
+        }
+      ],
+      "passes": true
+    }
+  },
+  "outlet_targets": {
+    "M80": {
+      "target_area_ratio": 1.1921249999999999,
+      "window_band_end_from_back_mm": 26.0,
+      "reference_rotor_station_from_back_mm": 50.7,
+      "band_fits_upstream_of_rear_and_downstream_of_rotor": true,
+      "passes": true
+    },
+    "M120": {
+      "target_area_ratio": 1.1560000000000001,
+      "window_band_end_from_back_mm": 38.0,
+      "reference_rotor_station_from_back_mm": 66.3,
+      "band_fits_upstream_of_rear_and_downstream_of_rotor": true,
+      "passes": true
+    },
+    "M180": {
+      "target_area_ratio": 1.1078333333333332,
+      "window_band_end_from_back_mm": 56.0,
+      "reference_rotor_station_from_back_mm": 89.7,
+      "band_fits_upstream_of_rear_and_downstream_of_rotor": true,
+      "passes": true
+    },
+    "M240": {
+      "target_area_ratio": 1.08375,
+      "window_band_end_from_back_mm": 74.0,
+      "reference_rotor_station_from_back_mm": 113.10000000000001,
+      "band_fits_upstream_of_rear_and_downstream_of_rotor": true,
+      "passes": true
+    },
+    "M360": {
+      "target_area_ratio": 1.0596666666666665,
+      "window_band_end_from_back_mm": 110.0,
+      "reference_rotor_station_from_back_mm": 144.3,
+      "band_fits_upstream_of_rear_and_downstream_of_rotor": true,
+      "passes": true
+    }
+  },
+  "all_checks_pass": true
+}

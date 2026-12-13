@@ -1,0 +1,901 @@
+{
+  "project": "Project Beats GPT 2031",
+  "round": "R002",
+  "units": "mm",
+  "status": "Envelopes e canais conceituais; não é desenho de fabricação.",
+  "coordinates": {
+    "x": "lateral (direita da prancha positiva)",
+    "y": "anterior positivo",
+    "z": "altura sobre o piso",
+    "incident_flow_unit": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "reference_body": {
+    "height_mm": 1800,
+    "thorax_center_mm": [
+      0,
+      0,
+      1350
+    ],
+    "thorax_useful_width_mm": 500,
+    "thorax_useful_height_mm": 500,
+    "reference_depth_mm": 250,
+    "front_mount_plane_y_mm": 125,
+    "all_limb_mount_planes_coplanar_for_concept": true,
+    "joint_motion_validated": false
+  },
+  "outlet_hypothesis": {
+    "formula": "A_livre_alvo = pi * OD * (0.30 * D) * 0.85 * 0.85",
+    "circumference_windows_total_fraction": 0.85,
+    "guard_free_area_target_fraction": 0.85,
+    "number_of_window_sectors": 4,
+    "window_sector_angle_deg": 76.5,
+    "solid_sector_between_windows_deg": 13.5,
+    "notes": "Área de janelas na superfície cilíndrica externa, multiplicada por meta de área livre de grade ainda não projetada. Não garante área mínima interna, vazão, perdas ou Cp."
+  },
+  "module_definitions": {
+    "M80": {
+      "rotor_diameter_mm": 80,
+      "outer_diameter_mm": 110,
+      "depth_mm": 65,
+      "rotor_area_mm2": 5026.548245743669,
+      "lateral_window_axial_length_mm": 24.0,
+      "lateral_window_total_circumference_fraction": 0.85,
+      "guard_target_free_area_fraction": 0.85,
+      "lateral_window_gross_area_mm2": 7049.733914655496,
+      "lateral_window_target_free_area_mm2": 5992.273827457171,
+      "target_free_outlet_to_rotor_area_ratio": 1.1921249999999999,
+      "guard_geometry_designed": false,
+      "display_wall_mm": 2,
+      "display_wall_is_structural_design": false
+    },
+    "M120": {
+      "rotor_diameter_mm": 120,
+      "outer_diameter_mm": 160,
+      "depth_mm": 85,
+      "rotor_area_mm2": 11309.733552923255,
+      "lateral_window_axial_length_mm": 36.0,
+      "lateral_window_total_circumference_fraction": 0.85,
+      "guard_target_free_area_fraction": 0.85,
+      "lateral_window_gross_area_mm2": 15381.237631975628,
+      "lateral_window_target_free_area_mm2": 13074.051987179284,
+      "target_free_outlet_to_rotor_area_ratio": 1.1560000000000001,
+      "guard_geometry_designed": false,
+      "display_wall_mm": 2,
+      "display_wall_is_structural_design": false
+    },
+    "M180": {
+      "rotor_diameter_mm": 180,
+      "outer_diameter_mm": 230,
+      "depth_mm": 115,
+      "rotor_area_mm2": 25446.900494077327,
+      "lateral_window_axial_length_mm": 54.0,
+      "lateral_window_total_circumference_fraction": 0.85,
+      "guard_target_free_area_fraction": 0.85,
+      "lateral_window_gross_area_mm2": 33165.79364394744,
+      "lateral_window_target_free_area_mm2": 28190.924597355326,
+      "target_free_outlet_to_rotor_area_ratio": 1.1078333333333332,
+      "guard_geometry_designed": false,
+      "display_wall_mm": 2,
+      "display_wall_is_structural_design": false
+    },
+    "M240": {
+      "rotor_diameter_mm": 240,
+      "outer_diameter_mm": 300,
+      "depth_mm": 145,
+      "rotor_area_mm2": 45238.93421169302,
+      "lateral_window_axial_length_mm": 72.0,
+      "lateral_window_total_circumference_fraction": 0.85,
+      "guard_target_free_area_fraction": 0.85,
+      "lateral_window_gross_area_mm2": 57679.64111990861,
+      "lateral_window_target_free_area_mm2": 49027.69495192231,
+      "target_free_outlet_to_rotor_area_ratio": 1.08375,
+      "guard_geometry_designed": false,
+      "display_wall_mm": 2,
+      "display_wall_is_structural_design": false
+    },
+    "M360": {
+      "rotor_diameter_mm": 360,
+      "outer_diameter_mm": 440,
+      "depth_mm": 185,
+      "rotor_area_mm2": 101787.6019763093,
+      "lateral_window_axial_length_mm": 108.0,
+      "lateral_window_total_circumference_fraction": 0.85,
+      "guard_target_free_area_fraction": 0.85,
+      "lateral_window_gross_area_mm2": 126895.21046379893,
+      "lateral_window_target_free_area_mm2": 107860.92889422909,
+      "target_free_outlet_to_rotor_area_ratio": 1.0596666666666665,
+      "guard_geometry_designed": false,
+      "display_wall_mm": 2,
+      "display_wall_is_structural_design": false
+    }
+  },
+  "layouts": {
+    "T1_240": [
+      {
+        "type": "M240",
+        "site": "torax",
+        "center_mm": [
+          0,
+          197.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 270,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 240,
+        "outer_diameter_mm": 300,
+        "depth_mm": 145,
+        "id": "T1_240_01"
+      }
+    ],
+    "T2_180": [
+      {
+        "type": "M180",
+        "site": "torax",
+        "center_mm": [
+          -125,
+          182.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 240,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 180,
+        "outer_diameter_mm": 230,
+        "depth_mm": 115,
+        "id": "T2_180_01"
+      },
+      {
+        "type": "M180",
+        "site": "torax",
+        "center_mm": [
+          125,
+          182.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 240,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 180,
+        "outer_diameter_mm": 230,
+        "depth_mm": 115,
+        "id": "T2_180_02"
+      }
+    ],
+    "T4_120": [
+      {
+        "type": "M120",
+        "site": "torax",
+        "center_mm": [
+          -90,
+          167.5,
+          1260
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 210,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 120,
+        "outer_diameter_mm": 160,
+        "depth_mm": 85,
+        "id": "T4_120_01"
+      },
+      {
+        "type": "M120",
+        "site": "torax",
+        "center_mm": [
+          90,
+          167.5,
+          1260
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 210,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 120,
+        "outer_diameter_mm": 160,
+        "depth_mm": 85,
+        "id": "T4_120_02"
+      },
+      {
+        "type": "M120",
+        "site": "torax",
+        "center_mm": [
+          -90,
+          167.5,
+          1440
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 210,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 120,
+        "outer_diameter_mm": 160,
+        "depth_mm": 85,
+        "id": "T4_120_03"
+      },
+      {
+        "type": "M120",
+        "site": "torax",
+        "center_mm": [
+          90,
+          167.5,
+          1440
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 210,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 120,
+        "outer_diameter_mm": 160,
+        "depth_mm": 85,
+        "id": "T4_120_04"
+      }
+    ],
+    "T9_80": [
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          -125,
+          157.5,
+          1225
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_01"
+      },
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          0,
+          157.5,
+          1225
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_02"
+      },
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          125,
+          157.5,
+          1225
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_03"
+      },
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          -125,
+          157.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_04"
+      },
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          0,
+          157.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_05"
+      },
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          125,
+          157.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_06"
+      },
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          -125,
+          157.5,
+          1475
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_07"
+      },
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          0,
+          157.5,
+          1475
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_08"
+      },
+      {
+        "type": "M80",
+        "site": "torax",
+        "center_mm": [
+          125,
+          157.5,
+          1475
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "T9_80_09"
+      }
+    ],
+    "T1_360": [
+      {
+        "type": "M360",
+        "site": "torax",
+        "center_mm": [
+          0,
+          217.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 310,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 360,
+        "outer_diameter_mm": 440,
+        "depth_mm": 185,
+        "id": "T1_360_01"
+      }
+    ],
+    "H6": [
+      {
+        "type": "M180",
+        "site": "torax",
+        "center_mm": [
+          -125,
+          182.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 240,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 180,
+        "outer_diameter_mm": 230,
+        "depth_mm": 115,
+        "id": "H6_01"
+      },
+      {
+        "type": "M180",
+        "site": "torax",
+        "center_mm": [
+          125,
+          182.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 240,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 180,
+        "outer_diameter_mm": 230,
+        "depth_mm": 115,
+        "id": "H6_02"
+      },
+      {
+        "type": "M80",
+        "site": "braco_anterior",
+        "center_mm": [
+          -390,
+          157.5,
+          1385
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H6_03"
+      },
+      {
+        "type": "M80",
+        "site": "braco_anterior",
+        "center_mm": [
+          390,
+          157.5,
+          1385
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H6_04"
+      },
+      {
+        "type": "M80",
+        "site": "coxa_anterior",
+        "center_mm": [
+          -135,
+          157.5,
+          865
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H6_05"
+      },
+      {
+        "type": "M80",
+        "site": "coxa_anterior",
+        "center_mm": [
+          135,
+          157.5,
+          865
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H6_06"
+      }
+    ],
+    "D6": [
+      {
+        "type": "M180",
+        "site": "torax",
+        "center_mm": [
+          -125,
+          182.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 240,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 180,
+        "outer_diameter_mm": 230,
+        "depth_mm": 115,
+        "id": "D6_01"
+      },
+      {
+        "type": "M180",
+        "site": "torax",
+        "center_mm": [
+          125,
+          182.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 240,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 180,
+        "outer_diameter_mm": 230,
+        "depth_mm": 115,
+        "id": "D6_02"
+      },
+      {
+        "type": "M120",
+        "site": "braco_anterior",
+        "center_mm": [
+          -390,
+          167.5,
+          1385
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 210,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 120,
+        "outer_diameter_mm": 160,
+        "depth_mm": 85,
+        "id": "D6_03"
+      },
+      {
+        "type": "M120",
+        "site": "braco_anterior",
+        "center_mm": [
+          390,
+          167.5,
+          1385
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 210,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 120,
+        "outer_diameter_mm": 160,
+        "depth_mm": 85,
+        "id": "D6_04"
+      },
+      {
+        "type": "M120",
+        "site": "coxa_anterior",
+        "center_mm": [
+          -135,
+          167.5,
+          865
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 210,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 120,
+        "outer_diameter_mm": 160,
+        "depth_mm": 85,
+        "id": "D6_05"
+      },
+      {
+        "type": "M120",
+        "site": "coxa_anterior",
+        "center_mm": [
+          135,
+          167.5,
+          865
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 210,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 120,
+        "outer_diameter_mm": 160,
+        "depth_mm": 85,
+        "id": "D6_06"
+      }
+    ],
+    "H9": [
+      {
+        "type": "M360",
+        "site": "torax",
+        "center_mm": [
+          0,
+          217.5,
+          1350
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 310,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 360,
+        "outer_diameter_mm": 440,
+        "depth_mm": 185,
+        "id": "H9_01"
+      },
+      {
+        "type": "M80",
+        "site": "braco_anterior",
+        "center_mm": [
+          -390,
+          157.5,
+          1385
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H9_02"
+      },
+      {
+        "type": "M80",
+        "site": "braco_anterior",
+        "center_mm": [
+          390,
+          157.5,
+          1385
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H9_03"
+      },
+      {
+        "type": "M80",
+        "site": "braco_anterior",
+        "center_mm": [
+          -455,
+          157.5,
+          1170
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H9_04"
+      },
+      {
+        "type": "M80",
+        "site": "braco_anterior",
+        "center_mm": [
+          455,
+          157.5,
+          1170
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H9_05"
+      },
+      {
+        "type": "M80",
+        "site": "coxa_anterior",
+        "center_mm": [
+          -135,
+          157.5,
+          790
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H9_06"
+      },
+      {
+        "type": "M80",
+        "site": "coxa_anterior",
+        "center_mm": [
+          -135,
+          157.5,
+          940
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H9_07"
+      },
+      {
+        "type": "M80",
+        "site": "coxa_anterior",
+        "center_mm": [
+          135,
+          157.5,
+          790
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H9_08"
+      },
+      {
+        "type": "M80",
+        "site": "coxa_anterior",
+        "center_mm": [
+          135,
+          157.5,
+          940
+        ],
+        "mount_plane_y_mm": 125,
+        "front_plane_y_mm": 190,
+        "axis_outward_unit": [
+          0,
+          1,
+          0
+        ],
+        "rotor_diameter_mm": 80,
+        "outer_diameter_mm": 110,
+        "depth_mm": 65,
+        "id": "H9_09"
+      }
+    ]
+  },
+  "limitations": [
+    "A ausência de sobreposição frontal não prova ausência de esteira ou de interação aerodinâmica.",
+    "Não foram avaliados movimento articular, cabos, tolerâncias, massa, cargas, gelo ou proteção contra fragmentos.",
+    "Todos os módulos estão anteriores e normais ao vento nesta pose; módulos traseiros não foram acrescentados.",
+    "A saída axial exige traseira livre e suporte afastado; a superfície sólida do tórax a bloquearia.",
+    "A espessura de parede de 2 mm é apenas recurso de visualização."
+  ]
+}

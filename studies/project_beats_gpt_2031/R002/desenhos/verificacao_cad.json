@@ -1,0 +1,66 @@
+{
+  "scope": "OpenSCAD compilação CSG; não prova malha fabricável, hidráulica ou resistência",
+  "checks": [
+    {
+      "scene": "layout",
+      "layout": "T1_240",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "layout",
+      "layout": "T2_180",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "layout",
+      "layout": "T4_120",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "layout",
+      "layout": "T9_80",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "layout",
+      "layout": "T1_360",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "layout",
+      "layout": "H6",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "layout",
+      "layout": "D6",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "layout",
+      "layout": "H9",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "pod",
+      "outlet_mode": "lateral",
+      "exit_code": 0,
+      "warnings_errors": []
+    },
+    {
+      "scene": "pod",
+      "outlet_mode": "axial",
+      "exit_code": 0,
+      "warnings_errors": []
+    }
+  ],
+  "all_pass": true
+}

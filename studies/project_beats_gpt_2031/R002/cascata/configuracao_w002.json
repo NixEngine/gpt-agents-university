@@ -1,0 +1,29 @@
+{
+  "project": "Project Beats GPT 2031",
+  "round": "R002",
+  "study": "W002",
+  "version": "0.1",
+  "nature": "Reduced prescribed-pressure-flow model; not external aerodynamics, CFD or measured turbine performance",
+  "inlet_diameter_mm": 240,
+  "K_entry": 1.0,
+  "K_exit_unrecovered": 1.0,
+  "electromechanical_efficiency": 0.70,
+  "supervisor_budget_W": 0.20,
+  "module_control_budgets_W": {"M80": 0.03, "M120": 0.05, "M240": 0.12},
+  "reference": {"density_kg_m3": 1.225, "C_drive": 0.60, "K_work_base": 1.0, "K_loss_per_stage": 0.50},
+  "configurations": {
+    "S1": [{"module": "M240", "count": 1, "diameter_mm": 240, "K_work_multiplier": 1}],
+    "S2": [{"module": "M240", "count": 1, "diameter_mm": 240, "K_work_multiplier": 1}, {"module": "M120", "count": 4, "diameter_mm": 120, "K_work_multiplier": 1}],
+    "S3": [{"module": "M240", "count": 1, "diameter_mm": 240, "K_work_multiplier": 1}, {"module": "M120", "count": 4, "diameter_mm": 120, "K_work_multiplier": 1}, {"module": "M80", "count": 9, "diameter_mm": 80, "K_work_multiplier": 1}],
+    "S3_estreita": [{"module": "M240", "count": 1, "diameter_mm": 240, "K_work_multiplier": 1}, {"module": "M120", "count": 1, "diameter_mm": 120, "K_work_multiplier": 1}, {"module": "M80", "count": 1, "diameter_mm": 80, "K_work_multiplier": 1}],
+    "C1_Ksum2": [{"module": "M240", "count": 1, "diameter_mm": 240, "K_work_multiplier": 2}],
+    "C1_Ksum3": [{"module": "M240", "count": 1, "diameter_mm": 240, "K_work_multiplier": 3}]
+  },
+  "grid": {
+    "wind_reference_speeds_m_s": [0, 3, 6, 10, 15, 20, 25, 30],
+    "densities_kg_m3": [0.95, 1.225, 1.40],
+    "C_drive_values": [0.30, 0.60, 0.90],
+    "K_loss_values": [0.10, 0.50, 1.0],
+    "K_work_base_values": [0.30, 1.0, 3.0]
+  }
+}
