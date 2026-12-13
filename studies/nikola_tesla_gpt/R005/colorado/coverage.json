@@ -1,0 +1,251 @@
+{
+  "source_drive_id": "13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "edition": "1978 edition of notes dated 1899",
+  "read_pdf_pages": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+  ],
+  "read_printed_pages": [
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+  ],
+  "read_count": 14,
+  "text_lines": 472,
+  "text_mode": "PyMuPDF page.get_text(text); existing embedded text; no fresh OCR",
+  "image_mode": "PyMuPDF render matrix1.5 (108dpi); all14 inspected; five additional full-page enlargements matrix3 (216dpi) individually inspected",
+  "additional_enlargements": [
+    72,
+    73,
+    77,
+    78,
+    79
+  ],
+  "reading_blocks": [
+    [
+      71,
+      74
+    ],
+    [
+      75,
+      78
+    ],
+    [
+      79,
+      82
+    ],
+    [
+      83,
+      84
+    ]
+  ],
+  "coverage_note": "Raw extraction is not corrected; visual omissions documented separately. Line counts depend on extractor and cannot be compared directly to pdftotext-layout R004. One incorrect unpadded image pathname failed before display and was corrected; it was not counted as inspection.",
+  "pages": [
+    {
+      "pdf_page": 71,
+      "printed_page": 76,
+      "note_date": "1899-07-10 continuation",
+      "text_path": "text/pdf_071.txt",
+      "text_sha256": "709a7f833e3d1284da37b69d96bacc62e5729024be1b34c5ca5617b07ec64de3",
+      "text_lines": 42,
+      "image_path": "images/pdf_071.png",
+      "image_sha256": "4510f72645bfcdff09de2aced3c81eef976c030da764da5a7455675aafca3383",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 72,
+      "printed_page": 77,
+      "note_date": "1899-07-10 continuation",
+      "text_path": "text/pdf_072.txt",
+      "text_sha256": "084959511d738ca935007532d105018be480246df06da2579871462ba753f497",
+      "text_lines": 41,
+      "image_path": "images/pdf_072.png",
+      "image_sha256": "9405661c63c1aef1e07c6511d8409af437ef8b72bfd2ab75b4ed97c79c3e3f04",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 73,
+      "printed_page": 78,
+      "note_date": "1899-07-10 end; 1899-07-11 begins",
+      "text_path": "text/pdf_073.txt",
+      "text_sha256": "609cfa6ed6d18c5c3100e50d53e56f06d5a49de92ab685e8483d838da291dbec",
+      "text_lines": 42,
+      "image_path": "images/pdf_073.png",
+      "image_sha256": "ef47e7553cdaf06c138a97ae3b75565d4e5e890032953278f0541d813570aff4",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 74,
+      "printed_page": 79,
+      "note_date": "1899-07-11",
+      "text_path": "text/pdf_074.txt",
+      "text_sha256": "28e80e5403367ea4eeead10269ebd3517ebbbf5fc61a7db31b9771209aeecbfd",
+      "text_lines": 35,
+      "image_path": "images/pdf_074.png",
+      "image_sha256": "cd01dce77d0cded8a7825d552b0220399040b6ddac514a9295aa112589f26d37",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 75,
+      "printed_page": 80,
+      "note_date": "1899-07-11",
+      "text_path": "text/pdf_075.txt",
+      "text_sha256": "71dc1c6bbbaf70a0a3ce482a24f6869a9f35b2f66a929deb2c2548763839b594",
+      "text_lines": 50,
+      "image_path": "images/pdf_075.png",
+      "image_sha256": "e6d78001a63ad37dc1079de483e650078939e809604fbee02ccf97f0cdbfc62d",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 76,
+      "printed_page": 81,
+      "note_date": "1899-07-11",
+      "text_path": "text/pdf_076.txt",
+      "text_sha256": "c2feb077843541fb6241d5b9018ce0e25cff865132ab1837e61e36f43c914ff8",
+      "text_lines": 39,
+      "image_path": "images/pdf_076.png",
+      "image_sha256": "a845e4591fda5e90550cbaa546f366f5d62bd205e2852fb1d2d62ac4a50254ad",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 77,
+      "printed_page": 82,
+      "note_date": "1899-07-11",
+      "text_path": "text/pdf_077.txt",
+      "text_sha256": "b3987e103c5a19f9c296ed995accd32acc9b9792bac291a075f9d2112f14b2fd",
+      "text_lines": 47,
+      "image_path": "images/pdf_077.png",
+      "image_sha256": "564d93c9d350e594ec5da6ca24a9cdaff26fed43bbe3f2ea6a4037ca9c58232b",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 78,
+      "printed_page": 83,
+      "note_date": "1899-07-11 end",
+      "text_path": "text/pdf_078.txt",
+      "text_sha256": "1a2ad977185e9a572b4ac18ff2ecff3c2d0b11f5eac9d4ca31b83c8fb71669b1",
+      "text_lines": 50,
+      "image_path": "images/pdf_078.png",
+      "image_sha256": "b351649ccf0f7c62e7029f54e736707bae6b5641b9ba64931163c5839cb204c3",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 79,
+      "printed_page": 84,
+      "note_date": "1899-07-12",
+      "text_path": "text/pdf_079.txt",
+      "text_sha256": "ec759b8d212158f59091c1822ce48fa482a46cfb30f69269ec84df2a34d94d6d",
+      "text_lines": 23,
+      "image_path": "images/pdf_079.png",
+      "image_sha256": "cdee32ec2a582dc3b972c581fa6d4ac0d89c25f9ccd71f3aa92aea033a778188",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 80,
+      "printed_page": 85,
+      "note_date": "1899-07-13; 1899-07-14 begins",
+      "text_path": "text/pdf_080.txt",
+      "text_sha256": "55f815a83d7a914598ae9f8d22005bd743999b7ec9ca163feaa9a538bc129b33",
+      "text_lines": 26,
+      "image_path": "images/pdf_080.png",
+      "image_sha256": "b8faad2e026eb794319406bd934a1d91a0d6b9ae1b050a94c604ed526857330f",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 81,
+      "printed_page": 86,
+      "note_date": "1899-07-14 continuation",
+      "text_path": "text/pdf_081.txt",
+      "text_sha256": "875fd285b9b3435cbb43a4eafd55da8f74ca6dbc281abaf8841bab684bbb54f0",
+      "text_lines": 14,
+      "image_path": "images/pdf_081.png",
+      "image_sha256": "719ca031a5098232bb3319b5c2dc049e8af4bbaa3226c74b4bec9152e93b6050",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 82,
+      "printed_page": 87,
+      "note_date": "1899-07-15",
+      "text_path": "text/pdf_082.txt",
+      "text_sha256": "1197573ecdddde2c554c38c2c66cba13efdbb2c14ff2f878f0a263fb995814e4",
+      "text_lines": 17,
+      "image_path": "images/pdf_082.png",
+      "image_sha256": "6f2d8e5ba2eacef9af4ed561e3ce88753a1cf51d3d250b7f9e0107242b90a067",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 83,
+      "printed_page": 88,
+      "note_date": "1899-07-16 begins",
+      "text_path": "text/pdf_083.txt",
+      "text_sha256": "c3a9661e46c27f6d5da3d09d87bfd1d81fb34a96b546f5b754b7aaee5d8074cc",
+      "text_lines": 35,
+      "image_path": "images/pdf_083.png",
+      "image_sha256": "cf4300e45e645f2a142b1b5e7815e1ba6dec06edab251b7618ba08efee41ee21",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 84,
+      "printed_page": 89,
+      "note_date": "1899-07-16 end; 1899-07-17",
+      "text_path": "text/pdf_084.txt",
+      "text_sha256": "323ac0828295d9db5dda123988618286285f4cba753bbb0622948379e14a706b",
+      "text_lines": 11,
+      "image_path": "images/pdf_084.png",
+      "image_sha256": "0ad3f494247fe21342e601d193c996701da0f10bb6f96d5ca0d4da51f4aaf15d",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    }
+  ]
+}

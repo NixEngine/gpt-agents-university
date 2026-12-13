@@ -83,3 +83,8 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R023 — observadores e retomada
 
 [Relatório](R023/RELATORIO_R023.md) · [Caderno](R023/observadores/CADERNO_OBSERVADORES_LOCAL_RELATIVITY.md).
+
+
+## R024 — complementaridade, tempo e instrumento
+
+[Relatório](R024/RELATORIO_R024.md) · [Modelos e dados](R024/README.md) · [Retomada](R024/RETOMADA_R024_TESLA_R005.json). Aquisição assíncrona, reprodução creditada à Coordenação R395, carregamento RLC e recortes RAP1/DJI. Proposta de complementaridade de Júnior preservada. Três revisões independentes, sem ensaio físico.

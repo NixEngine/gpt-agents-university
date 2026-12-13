@@ -1,0 +1,272 @@
+{
+  "status": "PASS",
+  "checks_passed": 52,
+  "checks_total": 52,
+  "checks": [
+    {
+      "name": "Cp=0.0;Rp=None:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=None:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=None:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=None:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=1000000.0:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=1000000.0:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=1000000.0:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=1000000.0:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=100000.0:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=100000.0:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=100000.0:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=0.0;Rp=100000.0:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=None:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=None:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=None:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=None:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=1000000.0:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=1000000.0:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=1000000.0:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=1000000.0:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=100000.0:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=100000.0:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=100000.0:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-11;Rp=100000.0:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=None:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=None:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=None:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=None:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=1000000.0:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=1000000.0:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=1000000.0:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=1000000.0:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=100000.0:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=100000.0:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=100000.0:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-10;Rp=100000.0:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=None:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=None:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=None:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=None:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=1000000.0:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=1000000.0:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=1000000.0:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=1000000.0:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=100000.0:power_balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=100000.0:retuned_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=100000.0:retuning_not_lower_amplitude",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cp=1e-09;Rp=100000.0:partition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline_voltage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline_frequency",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pure_capacitive_load_can_be_retuned_under_ideal_current_source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "energy_and_charge_constraints_differ",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "impedance_cases": 12,
+  "static_cases": 4,
+  "empirical_fit": false,
+  "physical_experiment": false,
+  "source_code_sha256": "122b31281abcc54f10d1fabf24e51604a09a51275ae677ad67f5274cb97c402b"
+}

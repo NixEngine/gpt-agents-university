@@ -30,3 +30,8 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R004 — observação comparada
 
 [Colorado Springs PDF57–70](R004/colorado/ESTUDO_COLORADO_R004.md). Próximo PDF 71, 10 de julho de 1899.
+
+
+## R005 — instrumento, sintonia e energia
+
+[Colorado Springs PDF71–84](R005/colorado/ESTUDO_COLORADO_R005.md) · [Cobertura](R005/colorado/coverage.json). Notas10–17/07/1899;14 páginas e cinco ampliações inspecionadas;11 reconstruções aritméticas. Próxima PDF85, impressa90. [Modelo ilustrativo motivado pela leitura](../project_beats_gpt_2031/R024/measurement_loading/ESTUDO_CARREGAMENTO_R024.md).

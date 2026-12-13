@@ -1,0 +1,122 @@
+{
+  "manual_pages": 94,
+  "source_url": "https://dl.djicdn.com/downloads/DJI_Air_3S/UM/20260423/DJI_Air_3S_um_en.pdf",
+  "source_sha256": "9b85587eff087d2c62bdcb15e8dd3fdf5c81747073cbd07d4345dde82f67a619",
+  "pages": [
+    {
+      "pdf_page": 28,
+      "text_lines": 49,
+      "chars": 928,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": true
+    },
+    {
+      "pdf_page": 29,
+      "text_lines": 59,
+      "chars": 1760,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 30,
+      "text_lines": 51,
+      "chars": 2042,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 39,
+      "text_lines": 43,
+      "chars": 2240,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 41,
+      "text_lines": 46,
+      "chars": 2554,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 42,
+      "text_lines": 50,
+      "chars": 2267,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 44,
+      "text_lines": 40,
+      "chars": 2385,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 45,
+      "text_lines": 50,
+      "chars": 2361,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": true
+    },
+    {
+      "pdf_page": 46,
+      "text_lines": 42,
+      "chars": 1777,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": true
+    },
+    {
+      "pdf_page": 49,
+      "text_lines": 48,
+      "chars": 1817,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 50,
+      "text_lines": 51,
+      "chars": 2305,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 51,
+      "text_lines": 50,
+      "chars": 2104,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 54,
+      "text_lines": 52,
+      "chars": 2052,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    },
+    {
+      "pdf_page": 55,
+      "text_lines": 49,
+      "chars": 2218,
+      "extracted": true,
+      "read_status": "extracted_text_read_in_full",
+      "image_inspected": false
+    }
+  ],
+  "text_pages_read": 14,
+  "page_images_inspected": 3,
+  "full_manual_read": false
+}

@@ -1,0 +1,43 @@
+{
+  "review_kind": "independent; producer not executed or imported",
+  "producer_source_sha256": "f99509d6469cbdc3163173b68757bc311c0b678b1c5ea4a1190ee93d5a9cc5ef",
+  "files": [
+    {
+      "path": "AUDIT.json",
+      "size": 3807,
+      "sha256": "f9c75644a5cf21b105cb8112ef82b84864b778be8eac32d7cadaec17a869f39a"
+    },
+    {
+      "path": "COUNTEREXAMPLE_MODEL_OMISSION.json",
+      "size": 674,
+      "sha256": "300a4afc3c42ed7fa378994166ae54936e3b78d7e61da62cdc08d85f8e5aa4ea"
+    },
+    {
+      "path": "REVISAO_INDEPENDENTE.md",
+      "size": 4918,
+      "sha256": "67cd8e6ea85cc43840f8a1514cb6c54c1d4eddc705e58afec421f682695a1a30"
+    },
+    {
+      "path": "audit_independent.py",
+      "size": 8166,
+      "sha256": "56490f49ff080f2da94e4e7c67b5586e1796c81adf5f441540bb53a1b910f38b"
+    },
+    {
+      "path": "make_figure.py",
+      "size": 1814,
+      "sha256": "a6d990d067a2fa05fbe58144a55c04ad4853f094cc5f07cc48d2f477301c62e1"
+    },
+    {
+      "path": "observacoes_assincronas_r024.png",
+      "size": 191899,
+      "sha256": "8c6cd3e9a727e0e0ffcad1cbfb1376be65f133b553ac52e73eb265bff8d87233"
+    },
+    {
+      "path": "observacoes_assincronas_r024.svg",
+      "size": 89989,
+      "sha256": "355120840f515be1427524b67594449e1a099b0a90a56061e0cab7773f8dac02"
+    }
+  ],
+  "figure_inspected": true,
+  "physical_experiment": false
+}

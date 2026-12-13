@@ -1,0 +1,129 @@
+{
+  "kind": "arithmetic_reconstruction_from_printed_source",
+  "units_note": "Historical centimetre-to-farad factors are used exactly as printed where applicable; no modern exact conversion substituted.",
+  "physical_experiment": false,
+  "calculations": [
+    {
+      "id": "wire_resistance",
+      "pdf_page": 71,
+      "printed_page": 76,
+      "expression": "5280/9.7",
+      "recalculated": 544.3298969072165,
+      "printed": 544,
+      "interpretation": "ohm; approximate match"
+    },
+    {
+      "id": "turn_ratio_voltage",
+      "pdf_page": 72,
+      "printed_page": 77,
+      "expression": "40000*36; then *0.6",
+      "recalculated": {
+        "ideal_V": 1440000,
+        "scaled_V": 864000.0
+      },
+      "printed": {
+        "first_product": 1440000,
+        "next_printed_multiplicand": 1444000,
+        "scaled": 864000
+      },
+      "interpretation": "Visible intermediate1444000 differs from initial multiplication. No attribution to autograph."
+    },
+    {
+      "id": "charge_and_event_rate",
+      "pdf_page": 72,
+      "printed_page": 77,
+      "expression": "864000*480/(9e11); result*87000",
+      "recalculated": {
+        "charge_C": 0.0004608,
+        "charge_per_second_A": 40.0896
+      },
+      "printed": {
+        "reduced_expression": "86*87*48/(9e4)",
+        "value_from_reduced_expression": 3.9904,
+        "reported_A": 4
+      },
+      "interpretation": "Earlier expression40.0896 differs from reduced3.9904 by aboutfactor10. Historical conversion as printed. Not RMS current."
+    },
+    {
+      "id": "power_current_loss",
+      "pdf_page": 72,
+      "printed_page": 77,
+      "expression": "37500/864000; (37500/864000)^2*544",
+      "recalculated": {
+        "I_A": 0.043402777777777776,
+        "resistive_loss_W": 1.0247878086419753
+      },
+      "printed": {
+        "I_A": 0.043,
+        "loss_W": 1
+      },
+      "interpretation": "Arithmetic of a separate ideal case; waveform/power factor not supplied."
+    },
+    {
+      "id": "coil_inductance",
+      "pdf_page": 72,
+      "printed_page": 77,
+      "expression": "12.57*260^2*2922/180/1e9",
+      "recalculated": 0.0137939828,
+      "printed": 0.013925,
+      "interpretation": "H; displayed factors yield0.013794. Edition reports0.013925, then rounds0.0139."
+    },
+    {
+      "id": "ideal_capacitance",
+      "pdf_page": 73,
+      "printed_page": 78,
+      "expression": "9e6/142336; 1/((2*pi*160000)^2*.0139)*9e11",
+      "recalculated": {
+        "printed_fraction_cm": 63.2306654676259,
+        "f_L_recomputed_cm": 64.06605867672549
+      },
+      "printed": 63.2,
+      "interpretation": "Printed fraction yields63.2307 historicalcm. Direct f,L yields64.0661cm; intermediate approximations differ."
+    },
+    {
+      "id": "magnification_arithmetic",
+      "pdf_page": 73,
+      "printed_page": 78,
+      "expression": "14000/1.56",
+      "recalculated": 8974.358974358975,
+      "printed": 8910,
+      "interpretation": "Rounded printed ratio equals8974.36, not8910. This does not validate an actual voltage gain."
+    },
+    {
+      "id": "turns_from_empirical_coefficient",
+      "pdf_page": 78,
+      "printed_page": 83,
+      "expression": "747e9/(1488e3*13e4)*sqrt(5*5.254/.254)",
+      "recalculated": 39.272404870530956,
+      "printed": 39.24,
+      "interpretation": "With printed intermediates39.2724; author compares with40 turns. Calibration/test datasets not separable in excerpt."
+    },
+    {
+      "id": "interruptions",
+      "pdf_page": 79,
+      "printed_page": 84,
+      "expression": "180*20/60",
+      "recalculated": 60.0,
+      "printed": 60,
+      "interpretation": "interruptions/s; exact arithmetic"
+    },
+    {
+      "id": "LC_for_60_Hz",
+      "pdf_page": 79,
+      "printed_page": 84,
+      "expression": "1/(0.5e-6*(2*pi*60)^2)",
+      "recalculated": 14.072386616991363,
+      "printed": 14,
+      "interpretation": "H; ideal LC model14.0724 rounds to14. Display includes approximate long division."
+    },
+    {
+      "id": "oscillatory_R_bound",
+      "pdf_page": 79,
+      "printed_page": 84,
+      "expression": "sqrt(4*1/(0.5e-6))",
+      "recalculated": 2828.42712474619,
+      "printed": 3000,
+      "interpretation": "ohm; exact boundary2828.427 under the stated series-RLC inequality.3000 is a loose historical approximation."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "review_kind": "independent_dimensionless_loading_audit",
+  "producer_imported": false,
+  "producer_executed": false,
+  "source_sha256": "122b31281abcc54f10d1fabf24e51604a09a51275ae677ad67f5274cb97c402b",
+  "audit_groups": 9,
+  "audit_groups_passed": 9,
+  "groups": [
+    {
+      "name": "source_identity",
+      "passed": true,
+      "description": "122b31281abcc54f10d1fabf24e51604a09a51275ae677ad67f5274cb97c402b"
+    },
+    {
+      "name": "complete_case_grid",
+      "passed": true,
+      "description": "12 RLC cases, 4 static cases; no sampled parameter points omitted."
+    },
+    {
+      "name": "frequency_and_amplitudes",
+      "passed": true,
+      "description": {
+        "formula_basis": "Dimensionless scalar closed forms; 50-digit Decimal except atan.",
+        "max_absolute_field_errors": {
+          "fixed_frequency_hz": 0,
+          "retuned_frequency_hz": 7.275957614183426e-12,
+          "fixed_voltage_rms_v": 2.7755575615628914e-17,
+          "retuned_voltage_rms_v": 2.7755575615628914e-17
+        }
+      }
+    },
+    {
+      "name": "impedance_and_phase",
+      "passed": true,
+      "description": {
+        "formula_basis": "Dimensionless scalar closed forms; 50-digit Decimal except atan.",
+        "max_absolute_field_errors": {
+          "fixed_impedance_real_ohm": 4.3655745685100555e-11,
+          "fixed_impedance_imag_ohm": 6.548361852765083e-11,
+          "retuned_impedance_real_ohm": 1.4551915228366852e-11,
+          "retuned_impedance_imag_ohm": 1.0842021724855042e-09,
+          "fixed_phase_rad": 8.326672684688674e-16,
+          "retuned_phase_rad": 1.0842021724855044e-14
+        }
+      }
+    },
+    {
+      "name": "loaded_quality_factor",
+      "passed": true,
+      "description": {
+        "formula_basis": "Dimensionless scalar closed forms; 50-digit Decimal except atan.",
+        "max_absolute_field_errors": {
+          "loaded_Q": 7.105427357601002e-15
+        }
+      }
+    },
+    {
+      "name": "all_power_terms",
+      "passed": true,
+      "description": {
+        "formula_basis": "Dimensionless scalar closed forms; 50-digit Decimal except atan.",
+        "max_absolute_field_errors": {
+          "fixed_source_power_w": 3.970466940254533e-23,
+          "retuned_source_power_w": 2.6469779601696886e-23,
+          "fixed_resistive_power_w": 3.970466940254533e-23,
+          "retuned_resistive_power_w": 3.970466940254533e-23,
+          "fixed_original_resistor_power_w": 3.970466940254533e-23,
+          "retuned_original_resistor_power_w": 3.970466940254533e-23,
+          "fixed_instrument_power_w": 9.926167350636332e-24,
+          "retuned_instrument_power_w": 9.926167350636332e-24
+        }
+      }
+    },
+    {
+      "name": "static_constraints",
+      "passed": true,
+      "description": {
+        "failures": [],
+        "basis": "E=CV_peak²/2; q=CV; ratios only; not a switching transient."
+      }
+    },
+    {
+      "name": "retuning_restores_baseline_only_without_extra_conductance",
+      "passed": true,
+      "description": "For this source and passive parallel load: Vretuned=I/G; added Cp changes frequency, added G changes peak."
+    },
+    {
+      "name": "declared_monotonicity",
+      "passed": true,
+      "description": "Increasing Cp at fixed positive G lowers tuned frequency and fixed-original-frequency amplitude."
+    }
+  ],
+  "cases": [
+    {
+      "Cp_f": 0.0,
+      "Rp_ohm": "infinity",
+      "r": "1",
+      "g": "1",
+      "expected_voltage_fixed_v": "0.1",
+      "expected_voltage_retuned_v": "0.1",
+      "expected_frequency_retuned_hz": "50329.212104487035036227530142746438701634461841729",
+      "failures": []
+    },
+    {
+      "Cp_f": 0.0,
+      "Rp_ohm": 1000000.0,
+      "r": "1",
+      "g": "1.1",
+      "expected_voltage_fixed_v": "0.090909090909090909090909090909090909090909090909091",
+      "expected_voltage_retuned_v": "0.090909090909090909090909090909090909090909090909091",
+      "expected_frequency_retuned_hz": "50329.212104487035036227530142746438701634461841729",
+      "failures": []
+    },
+    {
+      "Cp_f": 0.0,
+      "Rp_ohm": 100000.0,
+      "r": "1",
+      "g": "2",
+      "expected_voltage_fixed_v": "0.05",
+      "expected_voltage_retuned_v": "0.05",
+      "expected_frequency_retuned_hz": "50329.212104487035036227530142746438701634461841729",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-11,
+      "Rp_ohm": "infinity",
+      "r": "1.01",
+      "g": "1",
+      "expected_voltage_fixed_v": "0.095346258924559231544677592152721599861388350698319",
+      "expected_voltage_retuned_v": "0.1",
+      "expected_frequency_retuned_hz": "50079.437797931353482414855759307687698727698501734",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-11,
+      "Rp_ohm": 1000000.0,
+      "r": "1.01",
+      "g": "1.1",
+      "expected_voltage_fixed_v": "0.087370405666103794191171254108337283450756578679470",
+      "expected_voltage_retuned_v": "0.090909090909090909090909090909090909090909090909091",
+      "expected_frequency_retuned_hz": "50079.437797931353482414855759307687698727698501734",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-11,
+      "Rp_ohm": 100000.0,
+      "r": "1.01",
+      "g": "2",
+      "expected_voltage_fixed_v": "0.049386479832479480324992444609515048985921559474014",
+      "expected_voltage_retuned_v": "0.05",
+      "expected_frequency_retuned_hz": "50079.437797931353482414855759307687698727698501734",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-10,
+      "Rp_ohm": "infinity",
+      "r": "1.1",
+      "g": "1",
+      "expected_voltage_fixed_v": "0.030151134457776362264681206697006242581155350414448",
+      "expected_voltage_retuned_v": "0.1",
+      "expected_frequency_retuned_hz": "47987.020887834814677928082622732696139466479688146",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-10,
+      "Rp_ohm": 1000000.0,
+      "r": "1.1",
+      "g": "1.1",
+      "expected_voltage_fixed_v": "0.029867384554474944725239747493131211840021764390649",
+      "expected_voltage_retuned_v": "0.090909090909090909090909090909090909090909090909091",
+      "expected_frequency_retuned_hz": "47987.020887834814677928082622732696139466479688146",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-10,
+      "Rp_ohm": 100000.0,
+      "r": "1.1",
+      "g": "2",
+      "expected_voltage_fixed_v": "0.026726124191242438468455348087975352155400141484134",
+      "expected_voltage_retuned_v": "0.05",
+      "expected_frequency_retuned_hz": "47987.020887834814677928082622732696139466479688146",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-09,
+      "Rp_ohm": "infinity",
+      "r": "2",
+      "g": "1",
+      "expected_voltage_fixed_v": "0.0031606977062050698444661629954846136950129923595385",
+      "expected_voltage_retuned_v": "0.1",
+      "expected_frequency_retuned_hz": "35588.127170858852923838133820190153251777751192498",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-09,
+      "Rp_ohm": 1000000.0,
+      "r": "2",
+      "g": "1.1",
+      "expected_voltage_fixed_v": "0.0031603662166441723913186514724330875123925067736338",
+      "expected_voltage_retuned_v": "0.090909090909090909090909090909090909090909090909091",
+      "expected_frequency_retuned_hz": "35588.127170858852923838133820190153251777751192498",
+      "failures": []
+    },
+    {
+      "Cp_f": 1e-09,
+      "Rp_ohm": 100000.0,
+      "r": "2",
+      "g": "2",
+      "expected_voltage_fixed_v": "0.0031559720154890158336168916438341802427989436857987",
+      "expected_voltage_retuned_v": "0.05",
+      "expected_frequency_retuned_hz": "35588.127170858852923838133820190153251777751192498",
+      "failures": []
+    }
+  ],
+  "physical_experiment": false,
+  "material_bugs_found": false
+}

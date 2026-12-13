@@ -1,0 +1,25 @@
+{
+  "round": "R024",
+  "claim": "C18",
+  "author": "GPT/rap1_c18_r024",
+  "article_doi": "10.1109/EPEPS61853.2024.10753705",
+  "article_pages_expected": 3,
+  "article_fulltext_acquired": false,
+  "article_pages_read": [],
+  "article_images_inspected": [],
+  "status": "BIBLIOGRAPHY_AND_ABSTRACT_CONFIRMED_FULLTEXT_PENDING",
+  "lab_blocker": "Observed password form at download_id=372; no bypass attempted",
+  "ntu_embedded_bitstreams_checked": [
+    {"id":"99021f6d-6dcc-4de2-aa77-f66511dfe706","kind":"THUMBNAIL"},
+    {"id":"eed3bd3c-2317-4087-9fcc-87108068c104","kind":"LICENSE"}
+  ],
+  "derived_excerpt_read": "work/R023/continuidade/RAP1_C18_EXCERTOS.txt",
+  "supporting_ti_pdf_pages_read_and_images_inspected": [5,9],
+  "calculation_scope": "six illustrative amplitudes, not a paper reproduction",
+  "drive_search_scope": "metadata and filename searches; no global absence claim",
+  "source_authors_equations_verified": false,
+  "source_geometry_verified": false,
+  "source_fitness_verified": false,
+  "remote_writes": false,
+  "publication_policy": "Publish own study/status/math examples/manifest. Keep acquisition HTML, TI PDF/images/text and private Drive metadata in authorized archive only. No paper PDF exists in this delivery."
+}

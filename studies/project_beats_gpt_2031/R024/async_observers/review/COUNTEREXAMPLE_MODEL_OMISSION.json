@@ -1,0 +1,64 @@
+{
+  "true_initial": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "true_trajectory": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "observations": [
+    0,
+    0,
+    0
+  ],
+  "assumed_dynamics": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "target_id": 8,
+  "compatible_target_ids": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "truth_retained": false,
+  "conclusion": "Union over a family that omits the generating dynamics can exclude truth."
+}

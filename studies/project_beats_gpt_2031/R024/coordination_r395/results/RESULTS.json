@@ -1,0 +1,900 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "PHASES_source_hash",
+      "passed": true,
+      "detail": "486a78351a1cbd75258cbda53c42b83f6ebaf175e26814b03566371cfadf502d"
+    },
+    {
+      "name": "RISKS_source_hash",
+      "passed": true,
+      "detail": "8d738bc78d4d2dd4dceaaa423be1b9473e01b36671457d267121bb0b87b2290b"
+    },
+    {
+      "name": "0:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "0:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "0:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "0:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "0:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "0:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "1:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "2:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "2:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "2:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "2:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "2:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "2:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "3:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "3:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "3:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "3:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "3:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "3:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "4:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "4:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "4:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "4:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "4:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "4:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "5:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "5:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "5:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "5:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "5:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "5:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "6:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "6:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "6:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "6:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "6:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "6:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "7:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "7:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "7:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "7:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "7:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "7:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "8:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "8:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "8:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "8:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "8:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "8:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "9:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "9:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "9:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "9:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "9:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "9:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "10:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "10:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "10:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "10:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "10:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "10:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "11:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "11:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "11:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "11:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "11:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "11:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "12:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "12:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "12:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "12:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "12:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "12:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "13:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "14:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "14:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "14:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "14:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "14:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "14:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "15:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "15:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "15:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "15:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "15:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "15:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "16:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "16:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "16:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "16:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "16:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "16:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "17:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "17:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "17:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "17:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "17:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "17:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "18:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "18:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "18:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "18:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "18:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "18:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "19:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "19:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "19:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "19:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "19:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "19:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "20:probability_law",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "20:marginals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "20:pairwise_independence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "20:first_majority_bayes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "20:all_received_phase_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "20:all256_received_risk_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuous_minimax_endpoints",
+      "passed": true,
+      "detail": {
+        "risk": "1/10",
+        "masks": [
+          240
+        ]
+      }
+    },
+    {
+      "name": "transition_t005_has_four_minimizers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "joint_independence_only_t006_on_grid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "phases_byte_identical_after_declared_normalization",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "risks_byte_identical_after_declared_normalization",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 133,
+  "checks_total": 133,
+  "laws": 21,
+  "rules": 256,
+  "risk_rows": 5376,
+  "joint_rows": 336,
+  "zero_joint_rows": 4,
+  "source_code_executed": false,
+  "hardware_effects": false,
+  "summaries": [
+    {
+      "t": "0",
+      "first": "1/10",
+      "majority": "11/100",
+      "bayes": "1/10",
+      "optimal_masks": [
+        240
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "1/1000",
+      "first": "1/10",
+      "majority": "27/250",
+      "bayes": "1/10",
+      "optimal_masks": [
+        240
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "1/500",
+      "first": "1/10",
+      "majority": "53/500",
+      "bayes": "1/10",
+      "optimal_masks": [
+        240
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "3/1000",
+      "first": "1/10",
+      "majority": "13/125",
+      "bayes": "1/10",
+      "optimal_masks": [
+        240
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "1/250",
+      "first": "1/10",
+      "majority": "51/500",
+      "bayes": "1/10",
+      "optimal_masks": [
+        240
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "1/200",
+      "first": "1/10",
+      "majority": "1/10",
+      "bayes": "1/10",
+      "optimal_masks": [
+        224,
+        232,
+        240,
+        248
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "3/500",
+      "first": "1/10",
+      "majority": "49/500",
+      "bayes": "49/500",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": true
+    },
+    {
+      "t": "7/1000",
+      "first": "1/10",
+      "majority": "12/125",
+      "bayes": "12/125",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "1/125",
+      "first": "1/10",
+      "majority": "47/500",
+      "bayes": "47/500",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "9/1000",
+      "first": "1/10",
+      "majority": "23/250",
+      "bayes": "23/250",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "1/100",
+      "first": "1/10",
+      "majority": "9/100",
+      "bayes": "9/100",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "11/1000",
+      "first": "1/10",
+      "majority": "11/125",
+      "bayes": "11/125",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "3/250",
+      "first": "1/10",
+      "majority": "43/500",
+      "bayes": "43/500",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "13/1000",
+      "first": "1/10",
+      "majority": "21/250",
+      "bayes": "21/250",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "7/500",
+      "first": "1/10",
+      "majority": "41/500",
+      "bayes": "41/500",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "3/200",
+      "first": "1/10",
+      "majority": "2/25",
+      "bayes": "2/25",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "2/125",
+      "first": "1/10",
+      "majority": "39/500",
+      "bayes": "39/500",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "17/1000",
+      "first": "1/10",
+      "majority": "19/250",
+      "bayes": "19/250",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "9/500",
+      "first": "1/10",
+      "majority": "37/500",
+      "bayes": "37/500",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "19/1000",
+      "first": "1/10",
+      "majority": "9/125",
+      "bayes": "9/125",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    },
+    {
+      "t": "1/50",
+      "first": "1/10",
+      "majority": "7/100",
+      "bayes": "7/100",
+      "optimal_masks": [
+        232
+      ],
+      "jointly_independent": false
+    }
+  ],
+  "continuous_reason": "Every deterministic risk is affine in t, so its maximum over the interval occurs at an endpoint. Randomized rules cannot improve below Bayes risk 1/10 at t=0; first sensor attains 1/10 throughout."
+}

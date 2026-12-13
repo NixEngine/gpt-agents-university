@@ -1,0 +1,81 @@
+{
+  "root": "R024/async_observers",
+  "files": [
+    {
+      "path": "ESTUDO_OBSERVACOES_ASSINCRONAS.md",
+      "bytes": 8839,
+      "sha256": "2dfb37c596a954955677e921225dbe38ed20eda54feca22763073ea5cdeee1b5"
+    },
+    {
+      "path": "EXECUTION.json",
+      "bytes": 476,
+      "sha256": "f5a88f72cf539110d4a3bf656cd30e48e91c76418fd61f0edae0214e47de859f"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 2568,
+      "sha256": "264aeb81d5e71221047785a30a13b8831fbab4988f5b547595cf9bfdfe2f74ac"
+    },
+    {
+      "path": "async_observers.py",
+      "bytes": 13050,
+      "sha256": "f99509d6469cbdc3163173b68757bc311c0b678b1c5ea4a1190ee93d5a9cc5ef"
+    },
+    {
+      "path": "results/RESULTS.json",
+      "bytes": 28354,
+      "sha256": "37950974806d8969e2450a40ced0ec2ab9a13103aa2663feb6bcce83b07a6aaa"
+    },
+    {
+      "path": "results/hypotheses_all_including_rejected.csv",
+      "bytes": 1247635,
+      "sha256": "ddf6bf314f5b5c7039ff96894e4f607a22c0cbbea4234d8d678d04d74b2d4402"
+    },
+    {
+      "path": "results/hypotheses_all_including_rejected.jsonl",
+      "bytes": 3293920,
+      "sha256": "cf60cddfb26aba97925893c2a3ab01f33f220556164fad56a4faf9eaddbdbc32"
+    },
+    {
+      "path": "results/inferences_all.csv",
+      "bytes": 51056,
+      "sha256": "2c29a718ba019a26387caffb5bea09df8e82d64d296e48ba9c664375015b9652"
+    },
+    {
+      "path": "results/inferences_all.jsonl",
+      "bytes": 129424,
+      "sha256": "ce29c90ac9a491fd047b2a74006c5265c29e38378ed2ca2e2560262f03ceab1c"
+    },
+    {
+      "path": "results/observations_all.csv",
+      "bytes": 39275,
+      "sha256": "44b2814921007bc9b31fd779c1c7e198fbc3514de33b646d99239233f818ba07"
+    },
+    {
+      "path": "results/observations_all.jsonl",
+      "bytes": 187552,
+      "sha256": "77559ed01d44b6de3e121ef3f69384b968f70627eae310784b9297c0a1952611"
+    },
+    {
+      "path": "results/summaries.csv",
+      "bytes": 786,
+      "sha256": "e520ab55dd2f689fc1a12ff1b32d8ce85985d2c7093633677823f7c35b78eba2"
+    },
+    {
+      "path": "results/summaries.jsonl",
+      "bytes": 2581,
+      "sha256": "d45744f48b49b2a5ebf74e4596bfb3b24b0b64d25b9475dfea564b2e1d3b7064"
+    },
+    {
+      "path": "results/trajectories_all.csv",
+      "bytes": 2979,
+      "sha256": "101d21893cd02de62c860ac211fabd8a3bd8d4e2d52127922594e6b3c5fbe3f7"
+    },
+    {
+      "path": "results/trajectories_all.jsonl",
+      "bytes": 4668,
+      "sha256": "c009de67f5a1004eefc36cd50b50989a174241cb42a3712c6e32f641b6e6b9a3"
+    }
+  ],
+  "code_frozen": true
+}

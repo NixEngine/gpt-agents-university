@@ -1,0 +1,23 @@
+{
+  "root": "review",
+  "files": [
+    {
+      "path": "AUDIT.json",
+      "bytes": 2140,
+      "sha256": "5960cd2f036dd6f2b7f4b3646a400fc161da1e8c3a7d2d4dd74ca1dfbcedb650",
+      "public": true
+    },
+    {
+      "path": "REVISAO_INDEPENDENTE.md",
+      "bytes": 3792,
+      "sha256": "96b2c7abcabb7528fb0b81ad25a22c348e4771be5b11ae07c92cb7d7026a01da",
+      "public": true
+    },
+    {
+      "path": "audit_closed_form.py",
+      "bytes": 3560,
+      "sha256": "6352d06175e3b2f50c6af1e8c51dd0834eceeb7d48c93606db110d82ece0685c",
+      "public": true
+    }
+  ]
+}

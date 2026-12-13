@@ -1,0 +1,73 @@
+{
+  "kind": "mathematical illustration; no HBM geometry or paper reproduction",
+  "assumptions": [
+    "real positive matched reference impedances",
+    "power-wave S parameters",
+    "passive amplitude 0<=abs(S21)<=1",
+    "other ports matched",
+    "pointwise frequency, no band aggregation"
+  ],
+  "rows": [
+    {
+      "amplitude_abs_s21": 1.0,
+      "matched_power_fraction": 1.0,
+      "transmission_db": 0.0,
+      "positive_loss_db": -0.0,
+      "gain_db_reciprocal": null,
+      "loss_db_reciprocal": null,
+      "status": "UNITY_TRANSMISSION_RECIPROCAL_UNDEFINED"
+    },
+    {
+      "amplitude_abs_s21": 0.99,
+      "matched_power_fraction": 0.9801,
+      "transmission_db": -0.08729610804900176,
+      "positive_loss_db": 0.08729610804900176,
+      "gain_db_reciprocal": -11.455264413834714,
+      "loss_db_reciprocal": 11.455264413834714,
+      "status": "FINITE"
+    },
+    {
+      "amplitude_abs_s21": 0.9,
+      "matched_power_fraction": 0.81,
+      "transmission_db": -0.9151498112135024,
+      "positive_loss_db": 0.9151498112135024,
+      "gain_db_reciprocal": -1.0927172663391418,
+      "loss_db_reciprocal": 1.0927172663391418,
+      "status": "FINITE"
+    },
+    {
+      "amplitude_abs_s21": 0.5,
+      "matched_power_fraction": 0.25,
+      "transmission_db": -6.020599913279624,
+      "positive_loss_db": 6.020599913279624,
+      "gain_db_reciprocal": -0.1660964047443681,
+      "loss_db_reciprocal": 0.1660964047443681,
+      "status": "FINITE"
+    },
+    {
+      "amplitude_abs_s21": 0.1,
+      "matched_power_fraction": 0.010000000000000002,
+      "transmission_db": -20.0,
+      "positive_loss_db": 20.0,
+      "gain_db_reciprocal": -0.05,
+      "loss_db_reciprocal": 0.05,
+      "status": "FINITE"
+    },
+    {
+      "amplitude_abs_s21": 0.0,
+      "matched_power_fraction": 0.0,
+      "transmission_db": null,
+      "positive_loss_db": null,
+      "gain_db_reciprocal": null,
+      "loss_db_reciprocal": null,
+      "status": "ZERO_TRANSMISSION_LOG_LIMIT"
+    }
+  ],
+  "conclusions": {
+    "min_transmission_db_selects_lower_transmission": true,
+    "max_transmission_db_matches_min_positive_loss_db": true,
+    "unity_reciprocal_undefined": true,
+    "amplitude_is_not_power_fraction": true
+  },
+  "calculation_not_counted_as_new_independent_measurements": true
+}

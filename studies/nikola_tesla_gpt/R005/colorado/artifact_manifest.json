@@ -1,0 +1,208 @@
+{
+  "round": "Tesla_R005",
+  "files": [
+    {
+      "path": "ESTUDO_COLORADO_R005.md",
+      "size": 12107,
+      "sha256": "8c00b0698ca12246431aca0a69f9b9f51ca692c50bfa050b81018851f1482b19"
+    },
+    {
+      "path": "VISUAL_NOTES.md",
+      "size": 3224,
+      "sha256": "520be995bea8624d262e1f94fc2cf0401273d90704edec1a53ed6a5e2035fb7c"
+    },
+    {
+      "path": "audit_quantities.py",
+      "size": 3283,
+      "sha256": "2bdc6914b22f5587bb883d9776dd9fc44a3a16514ddafde2109bd862ec26ffca"
+    },
+    {
+      "path": "checkpoint.json",
+      "size": 495,
+      "sha256": "71907be2e781bb52d966531f9384438bbe70d7e1c9622d90b36df3ab9e98ad0a"
+    },
+    {
+      "path": "coverage.csv",
+      "size": 3097,
+      "sha256": "1582cbdac7dc7d1e381afa7591e56972bf2db9666813ba9e03583108e6adfebf"
+    },
+    {
+      "path": "coverage.json",
+      "size": 8124,
+      "sha256": "a15617c436fd01c194b2a01da0782d9e3fcb25e32ad246855efef96728f18617"
+    },
+    {
+      "path": "images/detail_pdf_072.png",
+      "size": 261952,
+      "sha256": "c100e336f46eb34081e9130f1b036b76bf6ee1d81c54036a59471576ac0da976"
+    },
+    {
+      "path": "images/detail_pdf_073.png",
+      "size": 347109,
+      "sha256": "9bf9ddafb52353ee4e759fb703c5a82846f8dbf8047d2926dfe8b7343606e11f"
+    },
+    {
+      "path": "images/detail_pdf_077.png",
+      "size": 394490,
+      "sha256": "11f2f9ad993c81a5ee5587c15641bb9053505aeadfaf18321cc7b36aeeadce39"
+    },
+    {
+      "path": "images/detail_pdf_078.png",
+      "size": 306022,
+      "sha256": "6ddce51420f1b593e192354d403f9c6ec4bc80024262bb9b9aee53941735fe76"
+    },
+    {
+      "path": "images/detail_pdf_079.png",
+      "size": 187289,
+      "sha256": "af1e5c80909ff35057ac6454613ba9b2080c6510267290fb9edaf4e4f7fbfdac"
+    },
+    {
+      "path": "images/pdf_071.png",
+      "size": 121763,
+      "sha256": "4510f72645bfcdff09de2aced3c81eef976c030da764da5a7455675aafca3383"
+    },
+    {
+      "path": "images/pdf_072.png",
+      "size": 94883,
+      "sha256": "9405661c63c1aef1e07c6511d8409af437ef8b72bfd2ab75b4ed97c79c3e3f04"
+    },
+    {
+      "path": "images/pdf_073.png",
+      "size": 120062,
+      "sha256": "ef47e7553cdaf06c138a97ae3b75565d4e5e890032953278f0541d813570aff4"
+    },
+    {
+      "path": "images/pdf_074.png",
+      "size": 131716,
+      "sha256": "cd01dce77d0cded8a7825d552b0220399040b6ddac514a9295aa112589f26d37"
+    },
+    {
+      "path": "images/pdf_075.png",
+      "size": 141113,
+      "sha256": "e6d78001a63ad37dc1079de483e650078939e809604fbee02ccf97f0cdbfc62d"
+    },
+    {
+      "path": "images/pdf_076.png",
+      "size": 145470,
+      "sha256": "a845e4591fda5e90550cbaa546f366f5d62bd205e2852fb1d2d62ac4a50254ad"
+    },
+    {
+      "path": "images/pdf_077.png",
+      "size": 137707,
+      "sha256": "564d93c9d350e594ec5da6ca24a9cdaff26fed43bbe3f2ea6a4037ca9c58232b"
+    },
+    {
+      "path": "images/pdf_078.png",
+      "size": 108375,
+      "sha256": "b351649ccf0f7c62e7029f54e736707bae6b5641b9ba64931163c5839cb204c3"
+    },
+    {
+      "path": "images/pdf_079.png",
+      "size": 68741,
+      "sha256": "cdee32ec2a582dc3b972c581fa6d4ac0d89c25f9ccd71f3aa92aea033a778188"
+    },
+    {
+      "path": "images/pdf_080.png",
+      "size": 84206,
+      "sha256": "b8faad2e026eb794319406bd934a1d91a0d6b9ae1b050a94c604ed526857330f"
+    },
+    {
+      "path": "images/pdf_081.png",
+      "size": 66499,
+      "sha256": "719ca031a5098232bb3319b5c2dc049e8af4bbaa3226c74b4bec9152e93b6050"
+    },
+    {
+      "path": "images/pdf_082.png",
+      "size": 82298,
+      "sha256": "6f2d8e5ba2eacef9af4ed561e3ce88753a1cf51d3d250b7f9e0107242b90a067"
+    },
+    {
+      "path": "images/pdf_083.png",
+      "size": 114921,
+      "sha256": "cf4300e45e645f2a142b1b5e7815e1ba6dec06edab251b7618ba08efee41ee21"
+    },
+    {
+      "path": "images/pdf_084.png",
+      "size": 50014,
+      "sha256": "0ad3f494247fe21342e601d193c996701da0f10bb6f96d5ca0d4da51f4aaf15d"
+    },
+    {
+      "path": "quantities_audit.json",
+      "size": 4299,
+      "sha256": "ef708c7d2fd5b746f1be73281ce5a4178f6b7b0c1aa26fb13fcc61c3568be64d"
+    },
+    {
+      "path": "text/pdf_071.txt",
+      "size": 2684,
+      "sha256": "709a7f833e3d1284da37b69d96bacc62e5729024be1b34c5ca5617b07ec64de3"
+    },
+    {
+      "path": "text/pdf_072.txt",
+      "size": 1974,
+      "sha256": "084959511d738ca935007532d105018be480246df06da2579871462ba753f497"
+    },
+    {
+      "path": "text/pdf_073.txt",
+      "size": 2916,
+      "sha256": "609cfa6ed6d18c5c3100e50d53e56f06d5a49de92ab685e8483d838da291dbec"
+    },
+    {
+      "path": "text/pdf_074.txt",
+      "size": 2953,
+      "sha256": "28e80e5403367ea4eeead10269ebd3517ebbbf5fc61a7db31b9771209aeecbfd"
+    },
+    {
+      "path": "text/pdf_075.txt",
+      "size": 3381,
+      "sha256": "71dc1c6bbbaf70a0a3ce482a24f6869a9f35b2f66a929deb2c2548763839b594"
+    },
+    {
+      "path": "text/pdf_076.txt",
+      "size": 3248,
+      "sha256": "c2feb077843541fb6241d5b9018ce0e25cff865132ab1837e61e36f43c914ff8"
+    },
+    {
+      "path": "text/pdf_077.txt",
+      "size": 3316,
+      "sha256": "b3987e103c5a19f9c296ed995accd32acc9b9792bac291a075f9d2112f14b2fd"
+    },
+    {
+      "path": "text/pdf_078.txt",
+      "size": 2240,
+      "sha256": "1a2ad977185e9a572b4ac18ff2ecff3c2d0b11f5eac9d4ca31b83c8fb71669b1"
+    },
+    {
+      "path": "text/pdf_079.txt",
+      "size": 1064,
+      "sha256": "ec759b8d212158f59091c1822ce48fa482a46cfb30f69269ec84df2a34d94d6d"
+    },
+    {
+      "path": "text/pdf_080.txt",
+      "size": 1716,
+      "sha256": "55f815a83d7a914598ae9f8d22005bd743999b7ec9ca163feaa9a538bc129b33"
+    },
+    {
+      "path": "text/pdf_081.txt",
+      "size": 881,
+      "sha256": "875fd285b9b3435cbb43a4eafd55da8f74ca6dbc281abaf8841bab684bbb54f0"
+    },
+    {
+      "path": "text/pdf_082.txt",
+      "size": 1225,
+      "sha256": "1197573ecdddde2c554c38c2c66cba13efdbb2c14ff2f878f0a263fb995814e4"
+    },
+    {
+      "path": "text/pdf_083.txt",
+      "size": 2559,
+      "sha256": "c3a9661e46c27f6d5da3d09d87bfd1d81fb34a96b546f5b754b7aaee5d8074cc"
+    },
+    {
+      "path": "text/pdf_084.txt",
+      "size": 622,
+      "sha256": "323ac0828295d9db5dda123988618286285f4cba753bbb0622948379e14a706b"
+    }
+  ],
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "physical_experiment": false,
+  "remote_writes": false
+}

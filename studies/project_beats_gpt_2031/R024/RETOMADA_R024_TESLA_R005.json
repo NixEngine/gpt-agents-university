@@ -1,0 +1,91 @@
+{
+  "round": "GPT2031_R024",
+  "tesla_round": "R005",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "previous_checkpoint": "RETOMADA_R023_TESLA_R004.json",
+  "conceptual_origin": "Júnior: complementaridade de observadores com capacidades diferentes",
+  "async": {
+    "producer_checks": 25,
+    "independent_review_groups": 12,
+    "scenarios": 16,
+    "inferences": 256,
+    "hypothesis_evaluations_including_rejected": 9472,
+    "observations": 768,
+    "generator_trajectories": 32,
+    "physical_experiment": false
+  },
+  "coordination_r395": {
+    "original_author": "Coordenação GPT R395",
+    "source": "https://docs.google.com/document/d/1rD1RgqNnxEaqD8MCm98Uy7mr9vGlFY8ONEHLSaEiRwI/edit",
+    "producer_checks": 133,
+    "independent_review_groups": 7,
+    "laws": 21,
+    "rules": 256,
+    "risks": 5376,
+    "joint_rows": 336,
+    "zero_joint_rows": 4
+  },
+  "measurement_loading": {
+    "producer_checks": 52,
+    "independent_review_groups": 9,
+    "impedance_cases": 12,
+    "static_cases": 4,
+    "physical_experiment": false,
+    "historical_parameter_fit": false
+  },
+  "tesla": {
+    "pdf_pages_read": [
+      71,
+      84
+    ],
+    "printed_pages": [
+      76,
+      89
+    ],
+    "extracted_lines_read": 472,
+    "extractor": "PyMuPDF",
+    "page_images_inspected": 14,
+    "formula_enlargements": 5,
+    "arithmetic_reconstructions": 11,
+    "next_pdf_page": 85,
+    "next_printed_page": 90,
+    "last_read_date": "1899-07-17",
+    "next_page_content_read": false
+  },
+  "rap1_c18": {
+    "full_article_obtained": false,
+    "article_pages_read": 0,
+    "metadata_and_abstract_confirmed": true,
+    "access_result": "Author Download requires password; NTU bitstreams checked were thumbnail and license",
+    "sign_examples": 6
+  },
+  "dji": {
+    "model": "Air 3S",
+    "manual_text_pages_read": 14,
+    "manual_page_images_inspected": 3,
+    "full_manual_read": false
+  },
+  "received_not_reproduced": [
+    "PULSAR R706"
+  ],
+  "metadata_only": [
+    "Prumo CASCATA last modified 2026-12-13T21:59"
+  ],
+  "next_actions": [
+    "Tesla PDF85, printed90, after note of17July1899; continue sequentially",
+    "Study active observation selection under explicit information, energy and perturbation costs",
+    "Examine model omission and calibration drift before integrating temporal estimator",
+    "Integrate state/reference/configuration contract with session recovery; R023 code not modified here",
+    "Recover lawful full C18 article and check actual objective and geometry",
+    "Reconcile DJI manual/FAQ night conditions and firmware context",
+    "Inspect fresh Prumo CASCATA content; preserve received-only status until read"
+  ],
+  "destinations": {
+    "R024": "https://drive.google.com/drive/folders/1a-dDmOzRLvcecgE63SnPX1dzgleJkaFc",
+    "Tesla_R005": "https://drive.google.com/drive/folders/1qgpV8tdvzLfU_-nrmz5AtHS9G9XqJXbJ",
+    "repository": "https://github.com/NixEngine/gpt-agents-university"
+  },
+  "publication_receipt": "RECIBO_FINAL_R024_TESLA_R005.json is produced separately after remote verification",
+  "hardware_authority": false
+}

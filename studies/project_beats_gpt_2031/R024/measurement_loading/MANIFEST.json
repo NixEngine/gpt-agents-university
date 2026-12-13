@@ -1,0 +1,84 @@
+{
+  "root": "R024/measurement_loading",
+  "files": [
+    {
+      "path": "ESTUDO_CARREGAMENTO_R024.md",
+      "bytes": 5140,
+      "sha256": "49e6b8e0d052a7ce54d4e76368a06835bc7893e7cacd68aa17769a510b50b7dc"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 2041,
+      "sha256": "e72791a24f4581daf499d46450a14e3e9fbdefd0d03b53dd5fbe34614d73099c"
+    },
+    {
+      "path": "loading.py",
+      "bytes": 4050,
+      "sha256": "122b31281abcc54f10d1fabf24e51604a09a51275ae677ad67f5274cb97c402b"
+    },
+    {
+      "path": "results/RESULTS.json",
+      "bytes": 5978,
+      "sha256": "c3a7890c3b3dcd491d70f11b2856d920e0e4bfb49354c4f31249d0c8261b8e59"
+    },
+    {
+      "path": "results/all_impedance_cases.csv",
+      "bytes": 5289,
+      "sha256": "8957932e5e14d8b2bc5f30c3b0a5dff674af1a0ffc994f22d6f0e9027130969e"
+    },
+    {
+      "path": "results/all_impedance_cases.jsonl",
+      "bytes": 11223,
+      "sha256": "07daf2b6eee114750dc76d66a4f1304fe3ca0bcb31a1145ae11c1d995b8c50b3"
+    },
+    {
+      "path": "results/all_static_cases.csv",
+      "bytes": 363,
+      "sha256": "dba4bb5588534dc854c69a818888e7bf8669882c1654e8008f2a44ac81fd39b9"
+    },
+    {
+      "path": "results/all_static_cases.jsonl",
+      "bytes": 755,
+      "sha256": "bd0d033134f77e09ade41456a8fe033417e0b9b53ce4c9f49badf1bbd20e4c18"
+    },
+    {
+      "path": "review/AUDIT.json",
+      "bytes": 7635,
+      "sha256": "cabd701c664f9480905908ebb0b06df4c784b5ee2566110d8c17a5cb5b392382"
+    },
+    {
+      "path": "review/REVIEW_MANIFEST.json",
+      "bytes": 1170,
+      "sha256": "d53560cbb34b45f56299628efc735655ee52e598b7d8900f83ba290fb1902425"
+    },
+    {
+      "path": "review/REVISAO_INDEPENDENTE.md",
+      "bytes": 5573,
+      "sha256": "12a28958ade73f8666e61a72738c46129254345cc9695ba403a943f3f8a45f15"
+    },
+    {
+      "path": "review/audit_independent.py",
+      "bytes": 5800,
+      "sha256": "179bdf02c45e0cae47c6f32a7b5c9eee14e09252fcab52e0ce69513161b34cc8"
+    },
+    {
+      "path": "review/carregamento_instrumento_r024.png",
+      "bytes": 297222,
+      "sha256": "530e97e370cd6a6aabd3047903ddb03976268e9d690f1867b5238d2c7d881017"
+    },
+    {
+      "path": "review/carregamento_instrumento_r024.svg",
+      "bytes": 122603,
+      "sha256": "68603c7aaaea94371bfcc9dc61a9e02dfc95bfa272740f0bfb2e15018d9a4a02"
+    },
+    {
+      "path": "review/make_figure.py",
+      "bytes": 3280,
+      "sha256": "29b618aca534fe237ea8e8f921b5bc79c31c04673ec2f64e9a917de21a53eabd"
+    }
+  ],
+  "producer_checks": 52,
+  "independent_audit_groups": 9,
+  "physical_experiment": false,
+  "empirical_fit": false
+}

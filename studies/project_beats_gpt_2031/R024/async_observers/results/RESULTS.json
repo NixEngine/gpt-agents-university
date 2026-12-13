@@ -1,0 +1,1960 @@
+{
+  "kind": "exact_finite_asynchronous_observation",
+  "version": "R024",
+  "physical_experiment": false,
+  "probabilities_assigned": false,
+  "target_epoch": 2,
+  "initial_states": 16,
+  "input_model": "a,b toggle each step; c,d fixed, unless case explicitly changes masks",
+  "source_sha256": "f99509d6469cbdc3163173b68757bc311c0b678b1c5ea4a1190ee93d5a9cc5ef",
+  "requirements_sha256": "264aeb81d5e71221047785a30a13b8831fbab4988f5b547595cf9bfdfe2f74ac",
+  "counts": {
+    "scenarios": 16,
+    "generator_trajectories": 32,
+    "observation_rows": 768,
+    "inference_rows": 256,
+    "hypothesis_rows": 9472
+  },
+  "scenarios": [
+    {
+      "name": "stationary_naive",
+      "true_masks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": true
+    },
+    {
+      "name": "stationary_transport",
+      "true_masks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_naive_all",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": true
+    },
+    {
+      "name": "dynamic_transport_known",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_fresh_only_age0",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        2
+      ],
+      "deadline": 0,
+      "target_read": true
+    },
+    {
+      "name": "dynamic_fresh_only_age1",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        1,
+        2
+      ],
+      "deadline": 1,
+      "target_read": true
+    },
+    {
+      "name": "dynamic_time_interval_B",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_wrong_time_B",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_unknown_transition_family",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_arbitrary_ab_steps",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_ref_inverted_known",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        2,
+        2
+      ],
+      "true_refs": [
+        0,
+        1,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_ref_inverted_wrong",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        2,
+        2
+      ],
+      "true_refs": [
+        0,
+        1,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_ref_inverted_unknown",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        2,
+        2
+      ],
+      "true_refs": [
+        0,
+        1,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_ref_inverted_fresh_age0_wrong",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        2,
+        2
+      ],
+      "true_refs": [
+        0,
+        1,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        1,
+        2
+      ],
+      "deadline": 0,
+      "target_read": true
+    },
+    {
+      "name": "dynamic_simultaneous",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        2,
+        2,
+        2
+      ],
+      "true_refs": [
+        0,
+        0,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    },
+    {
+      "name": "dynamic_time_and_ref_unknown",
+      "true_masks": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "true_times": [
+        0,
+        1,
+        2
+      ],
+      "true_refs": [
+        0,
+        1,
+        0
+      ],
+      "assumed_masks": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "time_choices": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "ref_choices": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "keep": [
+        0,
+        1,
+        2
+      ],
+      "deadline": null,
+      "target_read": false
+    }
+  ],
+  "summaries": [
+    {
+      "case": "stationary_naive",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        2
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 32
+    },
+    {
+      "case": "stationary_transport",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        2
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 32
+    },
+    {
+      "case": "dynamic_naive_all",
+      "cases": 16,
+      "truth_retained_cases": 0,
+      "candidate_counts": [
+        2
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 32
+    },
+    {
+      "case": "dynamic_transport_known",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        2
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 32
+    },
+    {
+      "case": "dynamic_fresh_only_age0",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        8
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 128
+    },
+    {
+      "case": "dynamic_fresh_only_age1",
+      "cases": 16,
+      "truth_retained_cases": 0,
+      "candidate_counts": [
+        4
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 64
+    },
+    {
+      "case": "dynamic_time_interval_B",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        4
+      ],
+      "evaluated_hypotheses": 512,
+      "compatible_hypotheses": 64
+    },
+    {
+      "case": "dynamic_wrong_time_B",
+      "cases": 16,
+      "truth_retained_cases": 0,
+      "candidate_counts": [
+        2
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 32
+    },
+    {
+      "case": "dynamic_unknown_transition_family",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        4
+      ],
+      "evaluated_hypotheses": 512,
+      "compatible_hypotheses": 64
+    },
+    {
+      "case": "dynamic_arbitrary_ab_steps",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        8
+      ],
+      "evaluated_hypotheses": 4096,
+      "compatible_hypotheses": 512
+    },
+    {
+      "case": "dynamic_ref_inverted_known",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        2
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 32
+    },
+    {
+      "case": "dynamic_ref_inverted_wrong",
+      "cases": 16,
+      "truth_retained_cases": 0,
+      "candidate_counts": [
+        2
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 32
+    },
+    {
+      "case": "dynamic_ref_inverted_unknown",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        4
+      ],
+      "evaluated_hypotheses": 512,
+      "compatible_hypotheses": 64
+    },
+    {
+      "case": "dynamic_ref_inverted_fresh_age0_wrong",
+      "cases": 16,
+      "truth_retained_cases": 0,
+      "candidate_counts": [
+        4
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 64
+    },
+    {
+      "case": "dynamic_simultaneous",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        2
+      ],
+      "evaluated_hypotheses": 256,
+      "compatible_hypotheses": 32
+    },
+    {
+      "case": "dynamic_time_and_ref_unknown",
+      "cases": 16,
+      "truth_retained_cases": 16,
+      "candidate_counts": [
+        4
+      ],
+      "evaluated_hypotheses": 1024,
+      "compatible_hypotheses": 128
+    }
+  ],
+  "checks": [
+    {
+      "name": "stationary_naive_coverage_and_size",
+      "actual": [
+        16,
+        [
+          2
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "stationary_transport_coverage_and_size",
+      "actual": [
+        16,
+        [
+          2
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_naive_all_coverage_and_size",
+      "actual": [
+        0,
+        [
+          2
+        ]
+      ],
+      "expected": [
+        0,
+        [
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_transport_known_coverage_and_size",
+      "actual": [
+        16,
+        [
+          2
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_fresh_only_age0_coverage_and_size",
+      "actual": [
+        16,
+        [
+          8
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          8
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_fresh_only_age1_coverage_and_size",
+      "actual": [
+        0,
+        [
+          4
+        ]
+      ],
+      "expected": [
+        0,
+        [
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_time_interval_B_coverage_and_size",
+      "actual": [
+        16,
+        [
+          4
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_wrong_time_B_coverage_and_size",
+      "actual": [
+        0,
+        [
+          2
+        ]
+      ],
+      "expected": [
+        0,
+        [
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_unknown_transition_family_coverage_and_size",
+      "actual": [
+        16,
+        [
+          4
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_arbitrary_ab_steps_coverage_and_size",
+      "actual": [
+        16,
+        [
+          8
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          8
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_ref_inverted_known_coverage_and_size",
+      "actual": [
+        16,
+        [
+          2
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_ref_inverted_wrong_coverage_and_size",
+      "actual": [
+        0,
+        [
+          2
+        ]
+      ],
+      "expected": [
+        0,
+        [
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_ref_inverted_unknown_coverage_and_size",
+      "actual": [
+        16,
+        [
+          4
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_ref_inverted_fresh_age0_wrong_coverage_and_size",
+      "actual": [
+        0,
+        [
+          4
+        ]
+      ],
+      "expected": [
+        0,
+        [
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_simultaneous_coverage_and_size",
+      "actual": [
+        16,
+        [
+          2
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_time_and_ref_unknown_coverage_and_size",
+      "actual": [
+        16,
+        [
+          4
+        ]
+      ],
+      "expected": [
+        16,
+        [
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "complete_row_denominators",
+      "actual": [
+        16,
+        32,
+        768,
+        256,
+        9472
+      ],
+      "expected": [
+        16,
+        32,
+        768,
+        256,
+        9472
+      ],
+      "passed": true
+    },
+    {
+      "name": "all_candidates_leave_d_unresolved",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "stationary_naive_equals_transport",
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_transport_equals_simultaneous_for_same_initial",
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "dynamic_naive_tuple_never_existed_simultaneously",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "name": "unknown_time_keeps_all_exact_candidates",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unknown_model_keeps_all_exact_candidates",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "freshness_filters_match_acquisition_not_arrival",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all_targets_and_arrivals_are_epoch2",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    }
+  ],
+  "checks_passed": 25,
+  "checks_total": 25,
+  "interpretation": "Counts describe this finite declared set; no empirical frequencies or physical rates.",
+  "limits": [
+    "Known noise-free observation law; no fitted calibration",
+    "Integer acquisition epochs and shared epoch vocabulary",
+    "Uncertain times/references are finite alternatives, not probability distributions",
+    "Candidate dynamics share fixed c,d and may omit real-world possibilities",
+    "No timing transport, packet parser, state estimator or control law implemented"
+  ]
+}

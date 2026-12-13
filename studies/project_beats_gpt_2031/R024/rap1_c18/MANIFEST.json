@@ -1,0 +1,107 @@
+{
+  "root": "rap1_c18",
+  "files": [
+    {
+      "path": "ESTUDO_C18_R024.md",
+      "bytes": 6726,
+      "sha256": "e555d35203d4f10fa45b003a2ce109d92698354b6784acd6e4d2bbcae5eb5194",
+      "public": true
+    },
+    {
+      "path": "SIGN_EXAMPLES.csv",
+      "bytes": 564,
+      "sha256": "2689f3aca0e595d1be4c5d09cf8069f716b79b600493a392499097f0422143e1",
+      "public": true
+    },
+    {
+      "path": "SIGN_EXAMPLES.json",
+      "bytes": 2293,
+      "sha256": "a4ad4dd55350f9e852d489b09f71f0df5fd2c250ed7c616db0b70e720cad4d26",
+      "public": true
+    },
+    {
+      "path": "STATUS.json",
+      "bytes": 1244,
+      "sha256": "b3198ea1e34614d4378f130a81a23b900ea474d720856e7d5c3820ff8caae81e",
+      "public": true
+    },
+    {
+      "path": "acquisition/99021f6d-6dcc-4de2-aa77-f66511dfe706.json",
+      "bytes": 1714,
+      "sha256": "7f899f4d0c302bd189cf9e84d900bfde6cba533bd0b9eb1f4ea902e929255ff5",
+      "public": false
+    },
+    {
+      "path": "acquisition/HTTP_RESULTS.json",
+      "bytes": 1840,
+      "sha256": "1357bef374270b86792f7cd11716f545619678006678d79c98bfdd1dd483ef13",
+      "public": false
+    },
+    {
+      "path": "acquisition/PRIVATE_DRIVE_SEARCHES.json",
+      "bytes": 254175,
+      "sha256": "51f49a66f5fb9f04eb577c9e1e834d5f0959f34510aa26d8990487c9dd35ff2d",
+      "public": false
+    },
+    {
+      "path": "acquisition/eed3bd3c-2317-4087-9fcc-87108068c104.json",
+      "bytes": 1657,
+      "sha256": "1cc7469cd9098606d99d6cda6991c06e11863d9a32947102945025f2174aaeee",
+      "public": false
+    },
+    {
+      "path": "acquisition/lab_conference.html",
+      "bytes": 22100,
+      "sha256": "51324912fd2993b24cc23e20452252f4b22fccbb5f807b4111acd8c998bef600",
+      "public": false
+    },
+    {
+      "path": "acquisition/lab_password.html",
+      "bytes": 454,
+      "sha256": "9f02a341a549c10f4cb38ed7231949bb34793bf9414b6ba0fae404d562325d98",
+      "public": false
+    },
+    {
+      "path": "acquisition/ntu_record.html",
+      "bytes": 527666,
+      "sha256": "666ea827d8fc46755e15ffd0176ce32b082de2f96e43b89c471243a8c54fcf35",
+      "public": false
+    },
+    {
+      "path": "acquisition/ti_page05.png",
+      "bytes": 60718,
+      "sha256": "86646760e2deb1469caf6590d736142e359a3c28108f9201e4768260eed6a86b",
+      "public": false
+    },
+    {
+      "path": "acquisition/ti_page05.txt",
+      "bytes": 320,
+      "sha256": "53240d9c208db0ce27fcef7d0952cdf8c21409cb31ee68da0bb2aface50d2a13",
+      "public": false
+    },
+    {
+      "path": "acquisition/ti_page09.png",
+      "bytes": 81336,
+      "sha256": "427ea95f4b8497fa0f4cae61c85f2ad1834e32fec21313fb4357e857a1c4a449",
+      "public": false
+    },
+    {
+      "path": "acquisition/ti_page09.txt",
+      "bytes": 242,
+      "sha256": "388830a050c320d94194d7f76ebcedcfc3846384d0699c47b8de33f9ab2a7c1a",
+      "public": false
+    },
+    {
+      "path": "acquisition/ti_sparameters.pdf",
+      "bytes": 1172155,
+      "sha256": "682b4553937812ab5b2feee1278f8a9adc6e8334338528e0d0c728dff6174413",
+      "public": false
+    },
+    {
+      "path": "calculate_sign_examples.py",
+      "bytes": 1485,
+      "sha256": "54b36dcc5feb7258fbae0a10f5cec1170ae516ff5eeceddcebbb8a68cda742db",
+      "public": true
+    }
+  ]
+}

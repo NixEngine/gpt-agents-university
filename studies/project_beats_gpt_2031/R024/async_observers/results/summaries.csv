@@ -1,0 +1,17 @@
+case,cases,truth_retained_cases,candidate_counts,evaluated_hypotheses,compatible_hypotheses
+stationary_naive,16,16,[2],256,32
+stationary_transport,16,16,[2],256,32
+dynamic_naive_all,16,0,[2],256,32
+dynamic_transport_known,16,16,[2],256,32
+dynamic_fresh_only_age0,16,16,[8],256,128
+dynamic_fresh_only_age1,16,0,[4],256,64
+dynamic_time_interval_B,16,16,[4],512,64
+dynamic_wrong_time_B,16,0,[2],256,32
+dynamic_unknown_transition_family,16,16,[4],512,64
+dynamic_arbitrary_ab_steps,16,16,[8],4096,512
+dynamic_ref_inverted_known,16,16,[2],256,32
+dynamic_ref_inverted_wrong,16,0,[2],256,32
+dynamic_ref_inverted_unknown,16,16,[4],512,64
+dynamic_ref_inverted_fresh_age0_wrong,16,0,[4],256,64
+dynamic_simultaneous,16,16,[2],256,32
+dynamic_time_and_ref_unknown,16,16,[4],1024,128

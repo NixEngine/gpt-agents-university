@@ -1,0 +1,11 @@
+{
+  "execution": "first_producer_run",
+  "command": "python work/R024/async_observers/async_observers.py",
+  "exit_code": 0,
+  "checks_passed": 25,
+  "checks_total": 25,
+  "source_sha256": "f99509d6469cbdc3163173b68757bc311c0b678b1c5ea4a1190ee93d5a9cc5ef",
+  "requirements_sha256": "264aeb81d5e71221047785a30a13b8831fbab4988f5b547595cf9bfdfe2f74ac",
+  "previous_failed_executions": [],
+  "note": "No prior failure in this producer execution; independent audit is separate."
+}

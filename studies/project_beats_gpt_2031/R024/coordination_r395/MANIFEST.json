@@ -1,0 +1,83 @@
+{
+  "root": "coordination_r395",
+  "original_deduction_credit": "Coordenação GPT R395",
+  "complementarity_proposal_credit": "Júnior",
+  "source_document_id": "1rD1RgqNnxEaqD8MCm98Uy7mr9vGlFY8ONEHLSaEiRwI",
+  "files": [
+    {
+      "path": "ESTUDO_REPRODUCAO_R395_R024.md",
+      "bytes": 4355,
+      "sha256": "6929dd8ecfa24beb453a3b5894abbde08fad72a5e3d939c12c6916505f1dd842"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 1653,
+      "sha256": "4b1f40a4aced2897e58a218eeda2f06aeadef558026214543ad8f7bb62aa003a"
+    },
+    {
+      "path": "received_source.json",
+      "bytes": 32759,
+      "sha256": "f6cec605a977067e0f4de8a7dcdce89a23faa52e6e0f90fa6cd17e94c95d80fa"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 5796,
+      "sha256": "b68e0df44236b2456d5e1ab0f2458ceb25656aaf52d8cb9e00ec9e69c120a898"
+    },
+    {
+      "path": "results/RESULTS.json",
+      "bytes": 17498,
+      "sha256": "7bf1c5dbb69dcce2ad8670f843f639c0c205d36095899c119c2476ad1193e2e0"
+    },
+    {
+      "path": "results/joint_all_cases.csv",
+      "bytes": 6717,
+      "sha256": "3235df544b007faa02278b8eda970bf3a1d6bfc8786cc382043e9aa18353ef8e"
+    },
+    {
+      "path": "results/phases_independent.csv",
+      "bytes": 1133,
+      "sha256": "486a78351a1cbd75258cbda53c42b83f6ebaf175e26814b03566371cfadf502d"
+    },
+    {
+      "path": "results/phases_received.csv",
+      "bytes": 1133,
+      "sha256": "486a78351a1cbd75258cbda53c42b83f6ebaf175e26814b03566371cfadf502d"
+    },
+    {
+      "path": "results/risks_independent_long.csv",
+      "bytes": 94077,
+      "sha256": "062900bb2673e53ef3b7ab988b90f959dcaa52a9fb281a903df04a29abbbca57"
+    },
+    {
+      "path": "results/risks_independent_wide.csv",
+      "bytes": 25602,
+      "sha256": "8d738bc78d4d2dd4dceaaa423be1b9473e01b36671457d267121bb0b87b2290b"
+    },
+    {
+      "path": "results/risks_received.csv",
+      "bytes": 25602,
+      "sha256": "8d738bc78d4d2dd4dceaaa423be1b9473e01b36671457d267121bb0b87b2290b"
+    },
+    {
+      "path": "review/AUDIT.json",
+      "bytes": 2140,
+      "sha256": "5960cd2f036dd6f2b7f4b3646a400fc161da1e8c3a7d2d4dd74ca1dfbcedb650"
+    },
+    {
+      "path": "review/MANIFEST.json",
+      "bytes": 564,
+      "sha256": "1509437b8c35bf584698a2e6e55efed36c8fa493b54785058262b522905c8912"
+    },
+    {
+      "path": "review/REVISAO_INDEPENDENTE.md",
+      "bytes": 3792,
+      "sha256": "96b2c7abcabb7528fb0b81ad25a22c348e4771be5b11ae07c92cb7d7026a01da"
+    },
+    {
+      "path": "review/audit_closed_form.py",
+      "bytes": 3560,
+      "sha256": "6352d06175e3b2f50c6af1e8c51dd0834eceeb7d48c93606db110d82ece0685c"
+    }
+  ]
+}

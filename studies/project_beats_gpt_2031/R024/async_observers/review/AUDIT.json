@@ -1,0 +1,175 @@
+{
+  "review_kind": "independent closed-form and reverse-time reconstruction",
+  "producer_imported_or_executed": false,
+  "checks_total": 12,
+  "checks_passed": 12,
+  "checks": [
+    {
+      "name": "producer_identity",
+      "passed": true,
+      "detail": "f99509d6469cbdc3163173b68757bc311c0b678b1c5ea4a1190ee93d5a9cc5ef"
+    },
+    {
+      "name": "all_record_denominators",
+      "passed": true,
+      "detail": [
+        32,
+        768,
+        256,
+        9472,
+        16
+      ]
+    },
+    {
+      "name": "declared_scenario_names",
+      "passed": true,
+      "detail": [
+        "dynamic_arbitrary_ab_steps",
+        "dynamic_fresh_only_age0",
+        "dynamic_fresh_only_age1",
+        "dynamic_naive_all",
+        "dynamic_ref_inverted_fresh_age0_wrong",
+        "dynamic_ref_inverted_known",
+        "dynamic_ref_inverted_unknown",
+        "dynamic_ref_inverted_wrong",
+        "dynamic_simultaneous",
+        "dynamic_time_and_ref_unknown",
+        "dynamic_time_interval_B",
+        "dynamic_transport_known",
+        "dynamic_unknown_transition_family",
+        "dynamic_wrong_time_B",
+        "stationary_naive",
+        "stationary_transport"
+      ]
+    },
+    {
+      "name": "all256_sets_by_closed_form",
+      "passed": true,
+      "detail": {
+        "rows": 256,
+        "violations": []
+      }
+    },
+    {
+      "name": "all768_observations_reconstructed",
+      "passed": true,
+      "detail": {
+        "rows": 768,
+        "violations": []
+      }
+    },
+    {
+      "name": "all32_generator_trajectories",
+      "passed": true,
+      "detail": {
+        "rows": 32,
+        "violations": []
+      }
+    },
+    {
+      "name": "all9472_hypotheses_reverse_time",
+      "passed": true,
+      "detail": {
+        "rows": 9472,
+        "duplicates": 0,
+        "violations": []
+      }
+    },
+    {
+      "name": "complete_hypothesis_domains_and_unions",
+      "passed": true,
+      "detail": {
+        "inferences": 256,
+        "violations": []
+      }
+    },
+    {
+      "name": "csv_jsonl_equivalence",
+      "passed": true,
+      "detail": {
+        "files": 5,
+        "violations": []
+      }
+    },
+    {
+      "name": "unobserved_d_pairing",
+      "passed": true,
+      "detail": "d does not enter acquisition or dynamics; paired alternatives remain"
+    },
+    {
+      "name": "non_simultaneous_tuple",
+      "passed": true,
+      "detail": "All16 asynchronous triples occur in none of their3 generator states"
+    },
+    {
+      "name": "out_of_family_counterexample",
+      "passed": true,
+      "detail": {
+        "true_initial": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "true_trajectory": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "observations": [
+          0,
+          0,
+          0
+        ],
+        "assumed_dynamics": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "target_id": 8,
+        "compatible_target_ids": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "truth_retained": false,
+        "conclusion": "Union over a family that omits the generating dynamics can exclude truth."
+      }
+    }
+  ],
+  "source_sha256": "f99509d6469cbdc3163173b68757bc311c0b678b1c5ea4a1190ee93d5a9cc5ef",
+  "scope": "Finite noiseless model only; no physical inference, calibration learning or control validation"
+}

@@ -1,0 +1,38 @@
+{
+  "review": "independent_dimensionless_audit",
+  "files": [
+    {
+      "path": "AUDIT.json",
+      "bytes": 7635,
+      "sha256": "cabd701c664f9480905908ebb0b06df4c784b5ee2566110d8c17a5cb5b392382"
+    },
+    {
+      "path": "REVISAO_INDEPENDENTE.md",
+      "bytes": 5573,
+      "sha256": "12a28958ade73f8666e61a72738c46129254345cc9695ba403a943f3f8a45f15"
+    },
+    {
+      "path": "audit_independent.py",
+      "bytes": 5800,
+      "sha256": "179bdf02c45e0cae47c6f32a7b5c9eee14e09252fcab52e0ce69513161b34cc8"
+    },
+    {
+      "path": "carregamento_instrumento_r024.png",
+      "bytes": 297222,
+      "sha256": "530e97e370cd6a6aabd3047903ddb03976268e9d690f1867b5238d2c7d881017"
+    },
+    {
+      "path": "carregamento_instrumento_r024.svg",
+      "bytes": 122603,
+      "sha256": "68603c7aaaea94371bfcc9dc61a9e02dfc95bfa272740f0bfb2e15018d9a4a02"
+    },
+    {
+      "path": "make_figure.py",
+      "bytes": 3280,
+      "sha256": "29b618aca534fe237ea8e8f921b5bc79c31c04673ec2f64e9a917de21a53eabd"
+    }
+  ],
+  "producer_sha256": "122b31281abcc54f10d1fabf24e51604a09a51275ae677ad67f5274cb97c402b",
+  "producer_modified": false,
+  "figure_visually_inspected": true
+}
