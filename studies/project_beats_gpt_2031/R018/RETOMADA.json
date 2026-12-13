@@ -1,1 +1,53 @@
-{"schema":"GPT2031-R018/checkpoint/v1","local_date":"2026-12-13","timezone":"America/Sao_Paulo","predecessor":"R017","round":"R018","status":"core_verified_extended_reading_in_progress","bench_url":"https://drive.google.com/drive/folders/1uR_SOV77uWKc9RS7vWHXFY4R-8obRLZ6","synthetic_replay":{"passed":46,"total":46,"independent_directed_probes":6,"physical_validation":false},"completed":["R017 recovery","X9 return reconciled","Note20 main 1859 lines","RAP1 consolidated PDF 238 pages text layer","RAP1 smaller compendia","DJI 29 primary sources directed coverage","component-level evidence contract"],"active_readings":[{"path":"11NBxklysnsZeosONQyWyat6NpFQVOJo3_rivian_autonomy_processor_1_rap1_conteudo_tecnico.md","lines":13269,"status":"sequential_reading_in_progress"},{"path":"14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q_rivian_autonomy_processor_1_rap1_conteudo_tecnico.md","lines":13269,"status":"sequential_reading_in_progress"}],"open_physical_requirements":["C1 adjacent field export requires newly identified execution","initcheck/memcheck not executed; negative control not detected by uninstrumented run","two X9 scripts rc=1 lack stderr","geometry Lt and chosen revision","Note20 five CAS objects and lowlevel","actual minimum service and transfer energy","hardware sensor inventory and calibrated bounds"],"do_not_infer":["all RAP1 Drive copies semantically read","full visual reading of 238 PDF pages","all DJI manuals fully read","physical autonomy from synthetic tests","independent failures from disjoint declarations","zero energy cost from unused CPU cycles or heat reuse"],"next_action":"Finish both contiguous variant readings, merge coverage and any new errata, then finalize manifests and publication receipts."}
+{
+  "schema": "GPT2031-R018/checkpoint/v1",
+  "local_date": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "predecessor": "R017",
+  "round": "R018",
+  "status": "R018_complete_as_delimited_research_and_synthetic_validation",
+  "bench_url": "https://drive.google.com/drive/folders/1uR_SOV77uWKc9RS7vWHXFY4R-8obRLZ6",
+  "synthetic_replay": {
+    "passed": 46,
+    "total": 46,
+    "independent_directed_probes": 6,
+    "physical_validation": false
+  },
+  "completed": [
+    "R017 recovery",
+    "X9 return reconciled",
+    "Note20 main 1859 lines",
+    "RAP1 consolidated PDF 238 pages text layer",
+    "RAP1 smaller compendia",
+    "DJI 29 primary sources directed coverage",
+    "component-level evidence contract",
+    "Both large RAP1 variants fully read, 13269 lines each"
+  ],
+  "active_readings": [],
+  "open_physical_requirements": [
+    "C1 adjacent field export requires newly identified execution",
+    "initcheck/memcheck not executed; negative control not detected by uninstrumented run",
+    "two X9 scripts rc=1 lack stderr",
+    "geometry Lt and chosen revision",
+    "Note20 five CAS objects and lowlevel",
+    "actual minimum service and transfer energy",
+    "hardware sensor inventory and calibrated bounds"
+  ],
+  "do_not_infer": [
+    "all RAP1 Drive copies semantically read",
+    "full visual reading of 238 PDF pages",
+    "all DJI manuals fully read",
+    "physical autonomy from synthetic tests",
+    "independent failures from disjoint declarations",
+    "zero energy cost from unused CPU cycles or heat reuse"
+  ],
+  "next_action": "Select the next concrete physical or documentary requirement: C1 new adjacent fields, instrumented microtest, CAS objects, geometry, or a derivative source; do not repeat completed base readings.",
+  "reading_coverage": {
+    "RAP1_lines": 42558,
+    "base_binary_versions": 8,
+    "base_ids_by_checksum": 117,
+    "remaining_metadata_only": 68,
+    "Note20_lines": 1859,
+    "DJI_primary_sources": 29,
+    "DJI_coverage_axes": 18
+  }
+}

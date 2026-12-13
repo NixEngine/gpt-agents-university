@@ -1,0 +1,182 @@
+[
+  {
+    "id": "A01",
+    "linhas_fonte": "3709",
+    "area": "GRPO/KL",
+    "tipo": "Contradição algébrica",
+    "observacao": "A expressão log(pi_nova/pi_antiga) com termo externo −1 retorna −1 se as políticas são idênticas.",
+    "implicacao": "Uma divergência KL não pode ter esse valor no caso de identidade; impede aceitar esta expressão como objetivo de treinamento.",
+    "tratamento": "Voltar ao artigo/implementação primária; checar identidade, sinal, distribuição da esperança e variante do estimador."
+  },
+  {
+    "id": "A02",
+    "linhas_fonte": "4247–4268",
+    "area": "GRPO/vantagem",
+    "tipo": "Contradição interna",
+    "observacao": "Vantagem R/(mu+epsilon), texto fala em padronização por média e desvio; pseudocódigo posterior usa (R−mu)/(sigma+epsilon).",
+    "implicacao": "Três semânticas diferentes mudam a atualização de política; epsilon de clipping não é epsilon numérico.",
+    "tratamento": "Escolher variante documentada; cobrir recompensa constante, grupo unitário e desvio zero."
+  },
+  {
+    "id": "A03",
+    "linhas_fonte": "3972",
+    "area": "RivLink/propagação",
+    "tipo": "Unidade incompatível",
+    "observacao": "L/v é igualado a L*c/sqrt(eps_r).",
+    "implicacao": "O primeiro membro é tempo; o último é m²/s. Não estima latência de RivLink.",
+    "tratamento": "Para o modelo dielétrico ideal aqui suposto, L/v=L*sqrt(eps_r)/c; confirmar modelo e parâmetros antes de usar."
+  },
+  {
+    "id": "A04",
+    "linhas_fonte": "4967;5009–5041",
+    "area": "TSV/capacitância",
+    "tipo": "Unidade incompatível",
+    "observacao": "Ctsv usa epsilon_ox/l; Cc usa 1/(epsilon_ox*l) com constantes declaradas adimensionais.",
+    "implicacao": "Resultam F/m² e 1/F, não F.",
+    "tratamento": "Recuperar equações originais de TSV; não corrigir coeficientes por adivinhação."
+  },
+  {
+    "id": "A05",
+    "linhas_fonte": "5587;5603;5655–5688",
+    "area": "Geometria epipolar",
+    "tipo": "Corrupção e contradição",
+    "observacao": "Restrição perde a prima do ponto correspondente, F omite K prima e R=U*Vt conflita com as quatro soluções UWVt/UWtVt apresentadas depois.",
+    "implicacao": "Pode produzir pose incorreta ou dimensão incompatível ao implementar.",
+    "tratamento": "Reconstituir correspondências, convenção da transformação, normalização e teste de quiralidade pela fonte primária."
+  },
+  {
+    "id": "A06",
+    "linhas_fonte": "6495–6530",
+    "area": "PMHF/SF2",
+    "tipo": "Substituição inválida",
+    "observacao": "A fórmula anunciada como substituição das parcelas anteriores muda T_service para T_lifetime e coeficientes.",
+    "implicacao": "A derivação não segue das próprias premissas; não é evidência normativa de segurança.",
+    "tratamento": "Preservar parcela, hipótese de independência, manutenção e regime de aproximação; confrontar norma e artigo originais."
+  },
+  {
+    "id": "A07",
+    "linhas_fonte": "7377–7381",
+    "area": "Energy Roofline",
+    "tipo": "Unidade incompatível",
+    "observacao": "AI [Ops/Byte] multiplica EE_transfer definido Ops/Byte/Joule.",
+    "implicacao": "O produto tem Ops²/(Byte²*J), não Ops/J; Ops/W e Ops/J também não são intercambiáveis.",
+    "tratamento": "Reformular a métrica com definições consistentes de energia por operação, energia por byte e trabalho útil."
+  },
+  {
+    "id": "A08",
+    "linhas_fonte": "7791–7835",
+    "area": "Transformer/MHA",
+    "tipo": "Dimensão e operando ausente",
+    "observacao": "Uma cabeça recebe Wq em vez de QWq; dimensão de Wo aparece h×dv.",
+    "implicacao": "A expressão não representa a projeção de consulta e saída descrita.",
+    "tratamento": "Reconstituir MHA com shapes explícitos, por exemplo concatenação n×(h*dv) e projeção (h*dv)×d_model."
+  },
+  {
+    "id": "A09",
+    "linhas_fonte": "8198–8259",
+    "area": "Dennard",
+    "tipo": "Contradição algébrica",
+    "observacao": "A tabela declara C~1/S, V~1/S, f~S e potência~1/S³.",
+    "implicacao": "A própria relação P~CV²f fornece 1/S²; o texto conta frequência novamente depois.",
+    "tratamento": "Separar energia por comutação (~1/S³) de potência por transistor (~1/S²) sob essas hipóteses ideais."
+  },
+  {
+    "id": "A10",
+    "linhas_fonte": "9370–9578;9600–9784",
+    "area": "Fusão KF/EKF/UKF",
+    "tipo": "Equações incompletas",
+    "observacao": "Tabelas de filtro perdem lados direitos; CTRV declara estado5D e imprime transições3D; G e Q têm formas incompatíveis; H LiDAR vira vetor9elementos.",
+    "implicacao": "A compilação não é implementação reproduzível do estimador.",
+    "tratamento": "Recuperar equações na fonte, revisar parser de barras condicionais/tabelas, validar shapes e preservação da covariância."
+  },
+  {
+    "id": "A11",
+    "linhas_fonte": "9557;9686;9758",
+    "area": "UKF/radar/Riccati",
+    "tipo": "Condição de contorno e modelo",
+    "observacao": "Sigma points têm raiz adicional; radar usa arctan(y/x); a suposta DARE só contém Phi*P*Phit+Q.",
+    "implicacao": "Escala de sigma points muda; perde-se quadrante; falta o termo de atualização por medição na equação estacionária de filtro.",
+    "tratamento": "Confrontar forma UKF; usar semântica atan2 e regra para distância zero; restaurar a Riccati correspondente ao modelo."
+  },
+  {
+    "id": "A12",
+    "linhas_fonte": "10475–10617",
+    "area": "RSS",
+    "tipo": "Unidades e resposta ambígua",
+    "observacao": "Distância lateral soma velocidades com distâncias; rho é distância em uma tabela e tempo em outra; proper-response a<=a_min_brake não explicita sinal/regime.",
+    "implicacao": "Uma regra de frenagem derivada literalmente pode aceitar comportamento incorreto.",
+    "tratamento": "Recuperar o modelo RSS original, convenções de sinais e fases de resposta; bloquear uso desta transcrição em controle."
+  },
+  {
+    "id": "A13",
+    "linhas_fonte": "10937;10949",
+    "area": "GAAFET",
+    "tipo": "Dimensão e identidade trivial",
+    "observacao": "Lambda calculado tem unidade sqrt(m); em phi_min o cosh do numerador é igual ao denominador.",
+    "implicacao": "O comprimento característico não é comprimento; o termo corretivo de potencial zera identicamente.",
+    "tratamento": "Exigir equação original e condições geométricas; não inferir parâmetros físicos do RAP1 a partir desta seção."
+  },
+  {
+    "id": "A14",
+    "linhas_fonte": "11365–11422",
+    "area": "Densidade de transistores",
+    "tipo": "Contradição algébrica",
+    "observacao": "Derivação multiplica CPP fora do denominador; cálculo numérico posterior divide por CH*CPP.",
+    "implicacao": "A fórmula intermediária tem unidade errada e não deriva a densidade calculada.",
+    "tratamento": "Fixar unidades nm/mm/MTr, biblioteca de células e denominadores; não confundir densidade de célula com densidade média do chip."
+  },
+  {
+    "id": "A15",
+    "linhas_fonte": "12391;12575;12843;13038;13210",
+    "area": "TSV/resistência DC",
+    "tipo": "Versões incompatíveis",
+    "observacao": "Há rho/(pi*h)*r², rho/(pi*h*r²), rho*h/(pi*r²) e rho/h*pi*r².",
+    "implicacao": "As versões não são equivalentes; somente rho*h/área tem as dimensões da resistência de condutor uniforme no modelo descrito.",
+    "tratamento": "Referenciar versão corrigida separada e manter trilha até fonte primária; não escolher automaticamente a última ocorrência."
+  },
+  {
+    "id": "A16",
+    "linhas_fonte": "12426;12876",
+    "area": "TSV/resistência AC",
+    "tipo": "Unidade incompatível",
+    "observacao": "Rdc*r/(2delta) é igualado a h/(pi*r*delta).",
+    "implicacao": "O membro direito tem unidade1/m e omite resistividade; substituindo o Rdc uniforme da própria fonte resulta rho*h/(2*pi*r*delta).",
+    "tratamento": "Preservar regime delta<<r, material e parâmetros; validação separada de alta frequência."
+  },
+  {
+    "id": "A17",
+    "linhas_fonte": "12489–12506;12933–12965",
+    "area": "GA/perda de inserção",
+    "tipo": "Objetivo invertido",
+    "observacao": "O texto minimiza20log10(abs(S21)) e usa fitness1/custo.",
+    "implicacao": "Para transmissão passiva menor que1, o valor é negativo; minimizar favorece maior atenuação e o recíproco pode ser negativo ou singular.",
+    "tratamento": "Definir objetivo positivo de perda ou maximizar transmissão; separar amplitude de potência e checar casos0/1."
+  },
+  {
+    "id": "A18",
+    "linhas_fonte": "12706;13137",
+    "area": "HBM/largura de banda",
+    "tipo": "Aritmética",
+    "observacao": "A expressão(8*128*6.4)/8 é anunciada como1024GB/s.",
+    "implicacao": "A expressão impressa resulta819.2GB/s; erro de25% frente ao resultado correto da conta.",
+    "tratamento": "Corrigir a aritmética em camada derivada; arquitetura de canais e geraçãoHBM ainda precisam fonte específica."
+  },
+  {
+    "id": "A19",
+    "linhas_fonte": "12555–12560;12706–12715;13137–13148",
+    "area": "HBM/energia por bit",
+    "tipo": "Conversão de unidade",
+    "observacao": "BW aparece emBytes/s na largura de banda e em bits/s ao calcular energia/bit.",
+    "implicacao": "Reutilizar o número sem conversão causa fator8 no custo energético.",
+    "tratamento": "Manter campos distintos bytes_per_second e bits_per_second; E_bit=P/(8*BW_bytes)."
+  },
+  {
+    "id": "A20",
+    "linhas_fonte": "939–946;~1000",
+    "area": "Comparação de hardware",
+    "tipo": "Contradição de especificação",
+    "observacao": "Xavier é listado com800TFLOPS,16Tensor e52CUDA; seção seguinte apresenta outros valores incompatíveis.",
+    "implicacao": "Tabela não serve como base de dimensionamento nem comparação comRAP1.",
+    "tratamento": "Validar por modelo, revisão, precisão, sparsidade, escopo chip/placa e fonte oficial. Não assumir que tabela é fabricante."
+  }
+]

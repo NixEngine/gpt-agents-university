@@ -1,0 +1,123 @@
+{
+  "source": "/workspace/scratch/6cf1ec619e6f/rap1_research/14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q_rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+  "source_sha256": "387bf93582e61b1bc1940260ffcd6edc68bbaf6833789839ed9698cd655822a9",
+  "total_lines": 13269,
+  "ranges_read": [
+    {
+      "start": 1,
+      "end": 300,
+      "truncated": false
+    },
+    {
+      "start": 301,
+      "end": 1000,
+      "truncated": false
+    },
+    {
+      "start": 1001,
+      "end": 1800,
+      "truncated": false
+    },
+    {
+      "start": 1801,
+      "end": 2600,
+      "truncated": false
+    },
+    {
+      "start": 2601,
+      "end": 3400,
+      "truncated": false
+    },
+    {
+      "start": 3401,
+      "end": 4200,
+      "truncated": false
+    },
+    {
+      "start": 4201,
+      "end": 5000,
+      "truncated": false
+    },
+    {
+      "start": 5001,
+      "end": 5800,
+      "truncated": false
+    },
+    {
+      "start": 5801,
+      "end": 6600,
+      "truncated": false
+    },
+    {
+      "start": 6601,
+      "end": 7400,
+      "truncated": false
+    },
+    {
+      "start": 7401,
+      "end": 8200,
+      "truncated": false
+    },
+    {
+      "start": 8201,
+      "end": 9000,
+      "truncated": false
+    },
+    {
+      "start": 9001,
+      "end": 9800,
+      "truncated": false
+    },
+    {
+      "start": 9801,
+      "end": 10600,
+      "truncated": false
+    },
+    {
+      "start": 10601,
+      "end": 11400,
+      "truncated": false
+    },
+    {
+      "start": 11401,
+      "end": 12200,
+      "truncated": false
+    },
+    {
+      "start": 12201,
+      "end": 13269,
+      "truncated": false
+    }
+  ],
+  "contiguous_through": 13269,
+  "next_line": null,
+  "status": "complete",
+  "method": "Leitura semântica sequencial local, sem executar conteúdo; intervalos registrados após retorno visível completo.",
+  "read_lines": 13269,
+  "source_bytes": 417092,
+  "source_chars": 408502,
+  "semantic_reading_complete": true,
+  "source_code_executed": false,
+  "coverage_verified_contiguous": true,
+  "first_line": "## Page 1",
+  "last_line": "*   Número de Autores Identificados: 17",
+  "output_tokens_by_range": [
+    3351,
+    5651,
+    6023,
+    7258,
+    7127,
+    6778,
+    6690,
+    6098,
+    5691,
+    6380,
+    5842,
+    5403,
+    5123,
+    7379,
+    5802,
+    5241,
+    8936
+  ]
+}

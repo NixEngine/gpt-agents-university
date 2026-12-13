@@ -5,7 +5,7 @@
   "inventory_total_unique_ids": 188,
   "inventory_files": 186,
   "inventory_folders": 2,
-  "materialized_source_objects": 12,
+  "materialized_source_objects": 14,
   "unique_materialized_binary_hashes": 11,
   "sequentially_read_objects": 9,
   "sequentially_read_lines": 16020,
@@ -16,7 +16,7 @@
       "page": 169
     }
   ],
-  "metadata_only_objects": 176,
+  "metadata_only_objects": 174,
   "other_unread_materialized_objects": 2,
   "files": [
     {
@@ -455,6 +455,54 @@
       "graphical_full_read": null,
       "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
       "line_count": 75
+    },
+    {
+      "drive_id": "1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw-",
+      "title": "RAP1_Technical_Content_Consolidated.pdf",
+      "mime_type": "application/pdf",
+      "size": "2731876",
+      "created_at": "2026-08-01T09:47:37.204Z",
+      "updated_at": "2026-08-01T09:47:37.204Z",
+      "parent_ids": [
+        "1g3eSXSaH85rR8AHBYdpjKT-cznqk7KiK"
+      ],
+      "source_url": "https://drive.google.com/file/d/1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw-/view",
+      "local_filename": "1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw-.pdf",
+      "family": "research_consolidated",
+      "download_bytes": 2731876,
+      "sha256": "143575ace3341ec6982aa97779aaac6b9be2ffed2804cf5dc08d0b168ae5f604",
+      "method": "Google Drive API metadata had MD5 only; raw download hashed locally with SHA256",
+      "status": "binary_duplicate_verified_not_reread_separately",
+      "read_line_intervals": [],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": false,
+      "binary_duplicate_of": "120HvM_GuzwYkFdipbMxb0PLR6tlJUYaq",
+      "source_authority": "secondary compilation; not official silicon datasheet"
+    },
+    {
+      "drive_id": "1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX",
+      "title": "RAP1_math_compendium.pdf",
+      "mime_type": "application/pdf",
+      "size": "23497",
+      "created_at": "2026-08-01T09:47:12.340Z",
+      "updated_at": "2026-08-01T09:47:12.340Z",
+      "parent_ids": [
+        "1g3eSXSaH85rR8AHBYdpjKT-cznqk7KiK"
+      ],
+      "source_url": "https://drive.google.com/file/d/1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX/view",
+      "local_filename": "1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX.pdf",
+      "family": "formula_compendium",
+      "download_bytes": 23497,
+      "sha256": "9ddf959b0a7dbb496cd6c2a16e88a48ec1ad10a04e873a5ddce0b25c88affb7b",
+      "method": "Google Drive API metadata had MD5 only; raw download hashed locally with SHA256",
+      "status": "binary_duplicate_verified_not_reread_separately",
+      "read_line_intervals": [],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": false,
+      "binary_duplicate_of": "1ofmJdtRIf2tgbXNierQ7ZDP1m0BxIptg",
+      "source_authority": "secondary compilation; not official silicon datasheet"
     }
   ],
   "limitations": [
@@ -463,5 +511,24 @@
     "Full text reading is not equivalent to independent verification of each scientific reference.",
     "PDF tables can lose formula content in the source rendering; reading cannot repair nonexistent source symbols.",
     "No hardware RAP1 measurements or bench tests were performed."
-  ]
+  ],
+  "metadata_checksum_verification": {
+    "as_of": "2026-12-13",
+    "source": "Google Drive files.get SHA256 and MD5 metadata; local raw-byte SHA256 for2API-MD5-onlyPDFs",
+    "scope": "117 IDs in five core title families from bounded188-IDinventory; byte identity does not imply correctness",
+    "queried_objects": 117,
+    "api_sha256_available": 115,
+    "local_sha256_fallback_objects": [
+      "1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw-",
+      "1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX"
+    ],
+    "verified_sha256_objects": 117,
+    "unique_sha256": 8,
+    "all_groups_match_local": true,
+    "all_md5_consistent": true,
+    "read_equivalence_covered_objects_at_rap1_agent_handoff": 74,
+    "pending_parallel_read_equivalence_objects": 43
+  },
+  "metadata_only_objects_note": "174 objects were not downloaded.106 are core-family copies with SHA256 matching local canonical sources, and68 belong to other related/derived/auxiliary/folder categories. Byte equivalence coverage is not independent reading.",
+  "coordinated_followup": "Root assigned the two13269-line MDvariants to gau_recovery and dji_research for full parallel reading; results not included until root merges their completion evidence."
 }

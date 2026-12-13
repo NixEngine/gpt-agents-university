@@ -1,0 +1,18 @@
+{
+  "RAP1_variante_A_releitura_integral_20261213.md": {
+    "bytes": 12132,
+    "sha256": "3e931d783757b752d7b30e026d4f838520233f40cf839f213c1e95f5e49613d5"
+  },
+  "achados_prioritarios.csv": {
+    "bytes": 7303,
+    "sha256": "ce384ddf5cf72f60a8c722adb1e3aeb3dd97787cd58554210738ccdeb2ecf696"
+  },
+  "achados_prioritarios.json": {
+    "bytes": 9926,
+    "sha256": "8760f0df2d0a15c8be70152679a0cd421e7363921eefba05c90d12099667706a"
+  },
+  "coverage.json": {
+    "bytes": 10094,
+    "sha256": "71023089407c74c7212dea75e696b21f42df60f49bd6c88c49d8093347a01cac"
+  }
+}

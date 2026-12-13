@@ -1,0 +1,755 @@
+{
+  "as_of": "2026-12-13",
+  "source": "Google Drive files.get SHA256 and MD5 metadata; local raw-byte SHA256 for2API-MD5-onlyPDFs",
+  "scope": "117 IDs in five core title families from bounded188-IDinventory; byte identity does not imply correctness",
+  "queried_objects": 117,
+  "api_sha256_available": 115,
+  "local_sha256_fallback_objects": [
+    "1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw-",
+    "1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX"
+  ],
+  "verified_sha256_objects": 117,
+  "unique_sha256": 8,
+  "all_groups_match_local": true,
+  "all_md5_consistent": true,
+  "read_equivalence_covered_objects_at_rap1_agent_handoff": 74,
+  "pending_parallel_read_equivalence_objects": 43,
+  "groups": [
+    {
+      "sha256": "143575ace3341ec6982aa97779aaac6b9be2ffed2804cf5dc08d0b168ae5f604",
+      "google_drive_ids_count": 10,
+      "title": "RAP1_Technical_Content_Consolidated.pdf",
+      "bytes": "2731876",
+      "local_source_ids": [
+        "120HvM_GuzwYkFdipbMxb0PLR6tlJUYaq",
+        "1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw-"
+      ],
+      "sequential_read_source_ids": [
+        "120HvM_GuzwYkFdipbMxb0PLR6tlJUYaq"
+      ],
+      "coverage": "read_text_by_verified_byte_equivalence",
+      "drive_ids": [
+        "1F6ihfAUK3Xuap7f-FA27uFsfM0QpknXx",
+        "1NibN1aYbDguXBDfpgTa0mrOrDJ0nXEGR",
+        "120HvM_GuzwYkFdipbMxb0PLR6tlJUYaq",
+        "1LmIZr1mh3LL8BD0CIYuSd1zFLozCEYku",
+        "1gTPO2OwvdC9hhKyOAgIoR_uiYu8J7QP0",
+        "11zQtZp03YGhHqNsE-GuVTgRWRHiSBOu7",
+        "1UE5GiMECmbXwwcM32Rn28gfldRDJSMzh",
+        "16oo7DJAW06OVWdp3FluqKZ8fHhKPs991",
+        "1DSlismY57k7sJ5xR-u9uMGpSAtL3xUIQ",
+        "1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw-"
+      ],
+      "objects": [
+        {
+          "drive_id": "1F6ihfAUK3Xuap7f-FA27uFsfM0QpknXx",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1NibN1aYbDguXBDfpgTa0mrOrDJ0nXEGR",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "120HvM_GuzwYkFdipbMxb0PLR6tlJUYaq",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1LmIZr1mh3LL8BD0CIYuSd1zFLozCEYku",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1gTPO2OwvdC9hhKyOAgIoR_uiYu8J7QP0",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "11zQtZp03YGhHqNsE-GuVTgRWRHiSBOu7",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1UE5GiMECmbXwwcM32Rn28gfldRDJSMzh",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "16oo7DJAW06OVWdp3FluqKZ8fHhKPs991",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1DSlismY57k7sJ5xR-u9uMGpSAtL3xUIQ",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw-",
+          "basis": "local SHA256 after raw download; API supplied MD5 only"
+        }
+      ],
+      "sha256_matches_local": true,
+      "md5_consistent_with_local": true
+    },
+    {
+      "sha256": "a1c7937686fbbfc1a469992050edafa12050488a71741d82962aa39623819e65",
+      "google_drive_ids_count": 1,
+      "title": "rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+      "bytes": "410644",
+      "local_source_ids": [
+        "11NBxklysnsZeosONQyWyat6NpFQVOJo3"
+      ],
+      "sequential_read_source_ids": [],
+      "coverage": "materialized_not_yet_sequentially_read_by_rap1_agent",
+      "drive_ids": [
+        "11NBxklysnsZeosONQyWyat6NpFQVOJo3"
+      ],
+      "objects": [
+        {
+          "drive_id": "11NBxklysnsZeosONQyWyat6NpFQVOJo3",
+          "basis": "Google Drive SHA256 metadata"
+        }
+      ],
+      "sha256_matches_local": true,
+      "md5_consistent_with_local": true
+    },
+    {
+      "sha256": "91812c663d75cd66e082a2b9e96e161d1163380100ba0729f15b033b4736337d",
+      "google_drive_ids_count": 10,
+      "title": "RAP1_Technical_Compendium.md",
+      "bytes": "28589",
+      "local_source_ids": [
+        "1QmQvpq3W9F0O6FW9RoUOYQfTqRwp4-Aw",
+        "1eaz-ZT1Ll1LNgCJPfPYzefdxuVs5yRZC"
+      ],
+      "sequential_read_source_ids": [
+        "1QmQvpq3W9F0O6FW9RoUOYQfTqRwp4-Aw"
+      ],
+      "coverage": "read_text_by_verified_byte_equivalence",
+      "drive_ids": [
+        "1QmQvpq3W9F0O6FW9RoUOYQfTqRwp4-Aw",
+        "1eaz-ZT1Ll1LNgCJPfPYzefdxuVs5yRZC",
+        "1xjwC4I17J5D2tcFIRI7NmLgOHUN_6xF3",
+        "1yyzK9G-fyxjqPoHVRAAoP3OQTTsyx95A",
+        "1B3sVe5WVpvGar_TmqyBY7hj68HK9B5XE",
+        "1edPmV-VZ4COKsIb9Lj3PkKiktHSkW1Ss",
+        "1vz74vmXCPJ8_QV6bdeqRmGBmgSihf9ea",
+        "1EKBTnrXpSSaNwoNsA_ZVPz-LTVazDSeN",
+        "1Hch3k1pFOTeJLMlFa_8sLhrMMmxX9EUw",
+        "1c8qHOQTt3Y_AUwrHyZR2hY1NFTOiIdkd"
+      ],
+      "objects": [
+        {
+          "drive_id": "1QmQvpq3W9F0O6FW9RoUOYQfTqRwp4-Aw",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1eaz-ZT1Ll1LNgCJPfPYzefdxuVs5yRZC",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1xjwC4I17J5D2tcFIRI7NmLgOHUN_6xF3",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1yyzK9G-fyxjqPoHVRAAoP3OQTTsyx95A",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1B3sVe5WVpvGar_TmqyBY7hj68HK9B5XE",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1edPmV-VZ4COKsIb9Lj3PkKiktHSkW1Ss",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1vz74vmXCPJ8_QV6bdeqRmGBmgSihf9ea",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1EKBTnrXpSSaNwoNsA_ZVPz-LTVazDSeN",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1Hch3k1pFOTeJLMlFa_8sLhrMMmxX9EUw",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1c8qHOQTt3Y_AUwrHyZR2hY1NFTOiIdkd",
+          "basis": "Google Drive SHA256 metadata"
+        }
+      ],
+      "sha256_matches_local": true,
+      "md5_consistent_with_local": true
+    },
+    {
+      "sha256": "9ddf959b0a7dbb496cd6c2a16e88a48ec1ad10a04e873a5ddce0b25c88affb7b",
+      "google_drive_ids_count": 10,
+      "title": "RAP1_math_compendium.pdf",
+      "bytes": "23497",
+      "local_source_ids": [
+        "1ofmJdtRIf2tgbXNierQ7ZDP1m0BxIptg",
+        "1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX"
+      ],
+      "sequential_read_source_ids": [
+        "1ofmJdtRIf2tgbXNierQ7ZDP1m0BxIptg"
+      ],
+      "coverage": "read_text_by_verified_byte_equivalence",
+      "drive_ids": [
+        "1XDFF-VmQhe04N2SMjqoLwIN-rRxxIesf",
+        "1ofmJdtRIf2tgbXNierQ7ZDP1m0BxIptg",
+        "1v5n1rPG8hHjQ94vOWJkMP3zjNkodJwhA",
+        "1aZ-GrIDfFYSRVDJpT39X6JA3l1ckm908",
+        "1vRneOAuerDpGlxTIpjRg4GvaLgeUJPp_",
+        "1yFYaCMW3CrOUeL8VYPOHWpPmhIWkaszR",
+        "1MuLADlZVusHzLwCg3Cb7bp7gcZ_hPK5i",
+        "1dgjIwXc37MkSHBi-VY-OKvdlJpt19kKB",
+        "1l93zprfm2H_XTkw1q88z4bpdRIUvZQb_",
+        "1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX"
+      ],
+      "objects": [
+        {
+          "drive_id": "1XDFF-VmQhe04N2SMjqoLwIN-rRxxIesf",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1ofmJdtRIf2tgbXNierQ7ZDP1m0BxIptg",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1v5n1rPG8hHjQ94vOWJkMP3zjNkodJwhA",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1aZ-GrIDfFYSRVDJpT39X6JA3l1ckm908",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1vRneOAuerDpGlxTIpjRg4GvaLgeUJPp_",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1yFYaCMW3CrOUeL8VYPOHWpPmhIWkaszR",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1MuLADlZVusHzLwCg3Cb7bp7gcZ_hPK5i",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1dgjIwXc37MkSHBi-VY-OKvdlJpt19kKB",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1l93zprfm2H_XTkw1q88z4bpdRIUvZQb_",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX",
+          "basis": "local SHA256 after raw download; API supplied MD5 only"
+        }
+      ],
+      "sha256_matches_local": true,
+      "md5_consistent_with_local": true
+    },
+    {
+      "sha256": "486073f58db5a46a15fdfa5f4d7a568575302fc65aa80bebea35a316d383e4ac",
+      "google_drive_ids_count": 1,
+      "title": "RAP1_Technical_Compendium.md",
+      "bytes": "27961",
+      "local_source_ids": [
+        "1kS6LHUI6egUnaBQDPQaOkpTuKL9lpYF3"
+      ],
+      "sequential_read_source_ids": [
+        "1kS6LHUI6egUnaBQDPQaOkpTuKL9lpYF3"
+      ],
+      "coverage": "read_text_by_verified_byte_equivalence",
+      "drive_ids": [
+        "1kS6LHUI6egUnaBQDPQaOkpTuKL9lpYF3"
+      ],
+      "objects": [
+        {
+          "drive_id": "1kS6LHUI6egUnaBQDPQaOkpTuKL9lpYF3",
+          "basis": "Google Drive SHA256 metadata"
+        }
+      ],
+      "sha256_matches_local": true,
+      "md5_consistent_with_local": true
+    },
+    {
+      "sha256": "77aff818fc310fdb90faf786f07adb0076d103cabc508b945aefc98fe25f2271",
+      "google_drive_ids_count": 1,
+      "title": "rivian_autonomy_processor_1_rap1_technical_formula_compendium.md",
+      "bytes": "17495",
+      "local_source_ids": [
+        "1Xj3JsHvmfgj31YN8d_oFp9accGImljyk"
+      ],
+      "sequential_read_source_ids": [
+        "1Xj3JsHvmfgj31YN8d_oFp9accGImljyk"
+      ],
+      "coverage": "read_text_by_verified_byte_equivalence",
+      "drive_ids": [
+        "1Xj3JsHvmfgj31YN8d_oFp9accGImljyk"
+      ],
+      "objects": [
+        {
+          "drive_id": "1Xj3JsHvmfgj31YN8d_oFp9accGImljyk",
+          "basis": "Google Drive SHA256 metadata"
+        }
+      ],
+      "sha256_matches_local": true,
+      "md5_consistent_with_local": true
+    },
+    {
+      "sha256": "387bf93582e61b1bc1940260ffcd6edc68bbaf6833789839ed9698cd655822a9",
+      "google_drive_ids_count": 42,
+      "title": "rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+      "bytes": "417092",
+      "local_source_ids": [
+        "14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q"
+      ],
+      "sequential_read_source_ids": [],
+      "coverage": "materialized_not_yet_sequentially_read_by_rap1_agent",
+      "drive_ids": [
+        "1J1jCfpTXSl5GuZJRD4ZPkEuWO_8tworl",
+        "1OMXWj4OEvbAqkzlT3GN0Nri0obsnc7Kc",
+        "1iRkGk850But0tEt2Wca1h7cLhBh8qJOQ",
+        "12s17H_wHIm3TcI2H3nC9URcyc4PaTCUa",
+        "1Qdrps9BOBjWShPfr94lKRbvBKNHbO7kf",
+        "14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q",
+        "1-7TAoSwSTZEoIcjsgYU9Oad4hXJQhKYs",
+        "1xKRl5M0DjnD2lJr7-SGe2wqkeaJBdp_m",
+        "1xeFoQFw1YaSgMHkBeyPa5ypXyvre0Qkf",
+        "1HtWICipNYBADSsrfAlGJEKPY0RVt_SeZ",
+        "1OtGWEmUvi_iL39ABAuCwYjiKh5lsdwtU",
+        "1qgi5O-f9eJTOUsRJu5dgqBfn34QSuwh0",
+        "15HaPlOL_z6UVCtA80XvOEJoFjKY8F6U8",
+        "1Vys3Q435s_vk25NnWLf_5CkPG39KcrbU",
+        "1JDcFzY7JMKUqFwzPRh6sts09vp93cdl6",
+        "1G_7o0TshHI8EF5GBRhHxJkE-yEVKipOK",
+        "1HOYhnQA6Mi5nZVwYiN4IWPblkhPLKrkg",
+        "11r5jKxKCNIs_ohUHbSexDYq5emXLvJvo",
+        "1RZvMLFjUalIhicDKdxoyt53qUNl1cZwC",
+        "1YNIPvKug__0_5YRtOw8oW_pdzGcuipOE",
+        "1LfZodkFic0CuZR890ZtymYyMlD5dOYrx",
+        "1v1pXWT4_q5cnPk-fcmQNLZ_IOE9Y54VS",
+        "1RvtKLa_qcdgVSAm0-loAxV8CPCSoJoQh",
+        "125bBdlq8cQv1eK7XCNDyuJcp1PEemELU",
+        "189BjHBFUUZUshXfxDGTBsOESQvEC0AMR",
+        "1VgwQvHy6U4Ou22rec8TlPqOkWF4KANZj",
+        "1FkVeP3vVvaZ9Oznz1vS6j5c7KVV41FL-",
+        "1-d1IMJK7xqck8gT6dw_QfrxTCoof7h0S",
+        "1yzBQmbKmevFgQ7q-8QiiFj2jvZHF8wu4",
+        "1WgBP6EU2QNcR63PKCLIPYCqmOsJed3zL",
+        "1zhaRctXPUIBNzQW8T2g-f2uHddcTgEjc",
+        "1UKbBY6cO-yUAzWz8Ghcu88XQziPdh8ad",
+        "1cukJXUH3O2ZoimXUz5Hs7vh29e9_8EDt",
+        "1qoTGo7KNhPuES52unVNCt2pDPq0itUXw",
+        "1cQ-MXB94KNzdIsZ54yP95jJbbPFe3ehZ",
+        "1q4qv3aGx92i1TaSNWd3L3RQaH4cU5SWa",
+        "1raoriKP42k6M8bME1qe0xpXUENeF7h82",
+        "1bdJtH5Y0JiFfduDg29XH_q4kAlPgaXkQ",
+        "1qXEkwHhuBLi44503egYXxP6VBGAyTcEk",
+        "1LwjLQjyw05N6ar01ZVL9ocs-hhUKBRS2",
+        "1MeQWf6VfH7E2Luv9Q06GAPwYLcOKgJMo",
+        "1rRSwHp4ytINZf7yFkX_NApMnz6gPvncv"
+      ],
+      "objects": [
+        {
+          "drive_id": "1J1jCfpTXSl5GuZJRD4ZPkEuWO_8tworl",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1OMXWj4OEvbAqkzlT3GN0Nri0obsnc7Kc",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1iRkGk850But0tEt2Wca1h7cLhBh8qJOQ",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "12s17H_wHIm3TcI2H3nC9URcyc4PaTCUa",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1Qdrps9BOBjWShPfr94lKRbvBKNHbO7kf",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1-7TAoSwSTZEoIcjsgYU9Oad4hXJQhKYs",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1xKRl5M0DjnD2lJr7-SGe2wqkeaJBdp_m",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1xeFoQFw1YaSgMHkBeyPa5ypXyvre0Qkf",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1HtWICipNYBADSsrfAlGJEKPY0RVt_SeZ",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1OtGWEmUvi_iL39ABAuCwYjiKh5lsdwtU",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1qgi5O-f9eJTOUsRJu5dgqBfn34QSuwh0",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "15HaPlOL_z6UVCtA80XvOEJoFjKY8F6U8",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1Vys3Q435s_vk25NnWLf_5CkPG39KcrbU",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1JDcFzY7JMKUqFwzPRh6sts09vp93cdl6",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1G_7o0TshHI8EF5GBRhHxJkE-yEVKipOK",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1HOYhnQA6Mi5nZVwYiN4IWPblkhPLKrkg",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "11r5jKxKCNIs_ohUHbSexDYq5emXLvJvo",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1RZvMLFjUalIhicDKdxoyt53qUNl1cZwC",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1YNIPvKug__0_5YRtOw8oW_pdzGcuipOE",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1LfZodkFic0CuZR890ZtymYyMlD5dOYrx",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1v1pXWT4_q5cnPk-fcmQNLZ_IOE9Y54VS",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1RvtKLa_qcdgVSAm0-loAxV8CPCSoJoQh",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "125bBdlq8cQv1eK7XCNDyuJcp1PEemELU",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "189BjHBFUUZUshXfxDGTBsOESQvEC0AMR",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1VgwQvHy6U4Ou22rec8TlPqOkWF4KANZj",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1FkVeP3vVvaZ9Oznz1vS6j5c7KVV41FL-",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1-d1IMJK7xqck8gT6dw_QfrxTCoof7h0S",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1yzBQmbKmevFgQ7q-8QiiFj2jvZHF8wu4",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1WgBP6EU2QNcR63PKCLIPYCqmOsJed3zL",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1zhaRctXPUIBNzQW8T2g-f2uHddcTgEjc",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1UKbBY6cO-yUAzWz8Ghcu88XQziPdh8ad",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1cukJXUH3O2ZoimXUz5Hs7vh29e9_8EDt",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1qoTGo7KNhPuES52unVNCt2pDPq0itUXw",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1cQ-MXB94KNzdIsZ54yP95jJbbPFe3ehZ",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1q4qv3aGx92i1TaSNWd3L3RQaH4cU5SWa",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1raoriKP42k6M8bME1qe0xpXUENeF7h82",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1bdJtH5Y0JiFfduDg29XH_q4kAlPgaXkQ",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1qXEkwHhuBLi44503egYXxP6VBGAyTcEk",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1LwjLQjyw05N6ar01ZVL9ocs-hhUKBRS2",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1MeQWf6VfH7E2Luv9Q06GAPwYLcOKgJMo",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1rRSwHp4ytINZf7yFkX_NApMnz6gPvncv",
+          "basis": "Google Drive SHA256 metadata"
+        }
+      ],
+      "sha256_matches_local": true,
+      "md5_consistent_with_local": true
+    },
+    {
+      "sha256": "e053bb96f4afff44f877ed7cd095f3cb8f5481176686cebc8e2a0773dd3fa518",
+      "google_drive_ids_count": 42,
+      "title": "rivian_autonomy_processor_1_rap1_technical_formula_compendium.md",
+      "bytes": "17696",
+      "local_source_ids": [
+        "19vQGz7msXLFFJV5fs6B6CD624FuWA5jd"
+      ],
+      "sequential_read_source_ids": [
+        "19vQGz7msXLFFJV5fs6B6CD624FuWA5jd"
+      ],
+      "coverage": "read_text_by_verified_byte_equivalence",
+      "drive_ids": [
+        "19vQGz7msXLFFJV5fs6B6CD624FuWA5jd",
+        "1VU1uU_A5EESfDQqYJyHA995_-XFdfGE4",
+        "1PupqREyE0FTaZmZM7FhlUXz8W292aktH",
+        "1EkdqvJaYp0P-G2SPIGUvgwdeJ6ZchkDG",
+        "1LHGyQlOt35jyoPw5U2pIgMfYgoeYaEW5",
+        "1P2Gk2EEdBmZ6vIrzdHf3Vk0wtub6K1sK",
+        "1D8WXHIRrEg6Oj7xRYqqUmguZV8_VxvGt",
+        "1w65BZPRHg6j1vyUK8jXEvg4sWquPup2N",
+        "1B09AaOXrTjWqAEqBMi7cB8ojpX4bJTL8",
+        "1Xby28livjN7k3sP-guKMeSQlDlUaLJwV",
+        "1tWJ7r3hQYjDpyKJove9IpYnPoWNRTQn2",
+        "1PhHNJCUCnpmTugC-ziEQwmObp0Lt6rZV",
+        "1HMTV05Cp-eP2sxIFRed3qx_HX9KtJX_9",
+        "1yDLEC3crM5N8Bd0WUHGyCSHwirQ3DN9C",
+        "1NaV9gJOMgS7Fb7LnkZEkHcPa-AxMz8Cr",
+        "1ZilxyuytgoQld8S5WYuXFmTLpkAJTM-3",
+        "1bXkHfEHz3Y3gGp98uq-X8pfzyO3aBNKd",
+        "1c9efxy9i4k4h0q92luBYtH0BKO-nQTnE",
+        "1DO98arELaz7AGxSgMJAw3NQua9RgqFmZ",
+        "191zx0NiwWgRX5lvj9gu8HaJBrh01sW5Y",
+        "1N7OskTTbIzWwvU15i_BtZ15nGWALZmp9",
+        "1MlT8LrpftoQgP_16quIvGml6ITcygtV5",
+        "1SIhaRh3OiULLwPrqWj72th9ngHhf7Asg",
+        "1Wcyfn_LI5-rUD_7N3JOLm63PSwJ54n6U",
+        "1wEQF79ViLaozqb1TIZaPNxYxubNY0xwB",
+        "1fYurVExlsU034GCVTuQEQoqv0nUbOTlJ",
+        "1OzWJEp8anXJ8cUoBdRI0x9vl8FePIIgz",
+        "104RL-dptD1nb6b_Fg9BtGMCIYnRGADQk",
+        "1LA2tUtQRM1cicRLyAYqwc8j7LO_Ex457",
+        "1na5i7smpiyDpk-50l-WDR8upLK1eeq8z",
+        "1p7tTnZDejTpFPF4MN8UCgEKrE4Dyxnv4",
+        "1RumkvUXui1QDlrneYVLT2uIkHllWmn7P",
+        "1RC6rJOiZoigsmQNANWKPvr28U1bdRcXM",
+        "1EjR2YzswzOPnx7zLc5HZalsmNSJ64YQS",
+        "1lu8Og_T7DVqZwPNddGgQQy3vfbwFg-Ji",
+        "1FcQ4xrD2K2ZZXEOKcwUPfGE2B8Mv7ob1",
+        "1s_ejtJu3CQACWkV5p8JuGvsxA3Lo_yEl",
+        "1z_xfrW9oD811t-t9pwNkgRle4CQfXvZB",
+        "1q8YraPFwzriNo58V56OXcDeOff9zSmr1",
+        "1tPp1Yel2XRf4PE4nZRQpedc7TnACf08H",
+        "1vUiHh4sp3Qp0fgvjYDi-Deeqb5K0IW5m",
+        "1nplTko9hxwR_PFEkejeY237xb097k5Xn"
+      ],
+      "objects": [
+        {
+          "drive_id": "19vQGz7msXLFFJV5fs6B6CD624FuWA5jd",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1VU1uU_A5EESfDQqYJyHA995_-XFdfGE4",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1PupqREyE0FTaZmZM7FhlUXz8W292aktH",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1EkdqvJaYp0P-G2SPIGUvgwdeJ6ZchkDG",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1LHGyQlOt35jyoPw5U2pIgMfYgoeYaEW5",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1P2Gk2EEdBmZ6vIrzdHf3Vk0wtub6K1sK",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1D8WXHIRrEg6Oj7xRYqqUmguZV8_VxvGt",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1w65BZPRHg6j1vyUK8jXEvg4sWquPup2N",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1B09AaOXrTjWqAEqBMi7cB8ojpX4bJTL8",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1Xby28livjN7k3sP-guKMeSQlDlUaLJwV",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1tWJ7r3hQYjDpyKJove9IpYnPoWNRTQn2",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1PhHNJCUCnpmTugC-ziEQwmObp0Lt6rZV",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1HMTV05Cp-eP2sxIFRed3qx_HX9KtJX_9",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1yDLEC3crM5N8Bd0WUHGyCSHwirQ3DN9C",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1NaV9gJOMgS7Fb7LnkZEkHcPa-AxMz8Cr",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1ZilxyuytgoQld8S5WYuXFmTLpkAJTM-3",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1bXkHfEHz3Y3gGp98uq-X8pfzyO3aBNKd",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1c9efxy9i4k4h0q92luBYtH0BKO-nQTnE",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1DO98arELaz7AGxSgMJAw3NQua9RgqFmZ",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "191zx0NiwWgRX5lvj9gu8HaJBrh01sW5Y",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1N7OskTTbIzWwvU15i_BtZ15nGWALZmp9",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1MlT8LrpftoQgP_16quIvGml6ITcygtV5",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1SIhaRh3OiULLwPrqWj72th9ngHhf7Asg",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1Wcyfn_LI5-rUD_7N3JOLm63PSwJ54n6U",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1wEQF79ViLaozqb1TIZaPNxYxubNY0xwB",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1fYurVExlsU034GCVTuQEQoqv0nUbOTlJ",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1OzWJEp8anXJ8cUoBdRI0x9vl8FePIIgz",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "104RL-dptD1nb6b_Fg9BtGMCIYnRGADQk",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1LA2tUtQRM1cicRLyAYqwc8j7LO_Ex457",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1na5i7smpiyDpk-50l-WDR8upLK1eeq8z",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1p7tTnZDejTpFPF4MN8UCgEKrE4Dyxnv4",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1RumkvUXui1QDlrneYVLT2uIkHllWmn7P",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1RC6rJOiZoigsmQNANWKPvr28U1bdRcXM",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1EjR2YzswzOPnx7zLc5HZalsmNSJ64YQS",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1lu8Og_T7DVqZwPNddGgQQy3vfbwFg-Ji",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1FcQ4xrD2K2ZZXEOKcwUPfGE2B8Mv7ob1",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1s_ejtJu3CQACWkV5p8JuGvsxA3Lo_yEl",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1z_xfrW9oD811t-t9pwNkgRle4CQfXvZB",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1q8YraPFwzriNo58V56OXcDeOff9zSmr1",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1tPp1Yel2XRf4PE4nZRQpedc7TnACf08H",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1vUiHh4sp3Qp0fgvjYDi-Deeqb5K0IW5m",
+          "basis": "Google Drive SHA256 metadata"
+        },
+        {
+          "drive_id": "1nplTko9hxwR_PFEkejeY237xb097k5Xn",
+          "basis": "Google Drive SHA256 metadata"
+        }
+      ],
+      "sha256_matches_local": true,
+      "md5_consistent_with_local": true
+    }
+  ]
+}

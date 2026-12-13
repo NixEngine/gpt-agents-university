@@ -1,0 +1,1 @@
+{"schema": "GPT2031-R018/synthetic-replay/v1", "total": 46, "passed": 46, "no_actuator_authority": true, "physical_validation": false}

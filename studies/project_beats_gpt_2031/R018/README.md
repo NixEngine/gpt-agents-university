@@ -25,6 +25,12 @@ O ponto de retomada continha cinco frentes: retorno de compilação/microensaio 
 | Geometria | Dois candidatos R017 preservados | Lt, variante escolhida e condições físicas ainda pendentes |
 | Energia e sobrevivência | Novo verificador condicional de orçamento | Grandezas físicas do serviço mínimo continuam sem medição nova |
 
+## 1.1 Cobertura final das duas passadas
+
+**RAP1: 42.558 linhas lidas sequencialmente em 11 objetos distintos**, incluindo o texto dos PDFs de 238 e 12 páginas, compêndios e duas variantes Markdown de 13.269 linhas cada. O confronto de checksums vinculou 117 IDs das famílias-base a oito versões binárias efetivamente lidas. Isso não significa 117 leituras independentes. Foram materializados 14 objetos com 11 hashes únicos.
+
+O inventário delimitado contém 188 IDs. Além das famílias-base e dos três secundários lidos, 68 objetos permanecem somente em metadados: 18 derivados, 42 relacionados, seis auxiliares e duas pastas. A inspeção visual do PDF foi localizada na página 169; o restante foi leitura da camada textual. O ledger consolidado e os relatórios das variantes permitem continuar sem confundir leitura, extração, equivalência binária e validação factual.
+
 ## 2. RAP1: separar arquitetura confirmada, compêndio e cálculo
 
 Os documentos do acervo combinam compilação técnica produzida por IA, fórmulas gerais, hipóteses e especificações atribuídas ao fabricante. A releitura não promoveu esse conjunto a datasheet da Rivian. A cobertura e os defeitos encontrados estão em `rap1/`, com identificação de versões e intervalos realmente examinados.
@@ -130,6 +136,6 @@ UWB é uma rota relativa possível a investigar com base em documentação NXP/S
 3. **Microensaio instrumentado:** manter o ensaio negativo e exigir que a instrumentação consiga distinguir o defeito conhecido; preservar falhas e stderr.
 4. **Rastreio de alvo:** elaborar contrato próprio de perda/reassociação antes de dar continuidade automática à identidade.
 5. **Serviço e energia:** medir energia entregável e custo integral de transição por fase; mesma função útil, fronteira e condições na comparação.
-6. **Acervo:** continuar as variantes RAP1 não lidas integralmente exatamente a partir do ledger; ampliar DJI por modelo e versão conforme a decisão concreta a sustentar.
+6. **Acervo:** continuar pelos derivados e projetos relacionados ainda sem leitura, conforme o ledger; ampliar DJI por modelo e versão conforme a decisão concreta a sustentar.
 
 O checkpoint da rodada reúne o estado confirmado, as fontes, as alterações, os resultados completos, as limitações e os próximos procedimentos. A continuidade não exige reconstituir decisões a partir da memória do chat.

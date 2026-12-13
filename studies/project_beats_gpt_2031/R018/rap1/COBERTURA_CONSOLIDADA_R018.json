@@ -1,0 +1,268 @@
+{
+  "schema": "GPT2031-R018/consolidated-reading/v1",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "first_pass_objects": 9,
+  "first_pass_lines": 16020,
+  "additional_variants": 2,
+  "additional_lines": 26538,
+  "total_sequential_lines": 42558,
+  "total_distinct_read_objects": 11,
+  "base_file_ids_checksum_equivalent": 117,
+  "base_binary_versions_read": 8,
+  "secondary_objects_read": 3,
+  "downloaded_objects": 14,
+  "unique_downloaded_sha256": 11,
+  "inventory_ids": 188,
+  "inventory_is_drive_exhaustive": false,
+  "remaining_metadata_only": {
+    "derived_analyses_logs_indices": 18,
+    "related_projects": 42,
+    "auxiliary_files": 6,
+    "folders": 2,
+    "total": 68
+  },
+  "pdf_text_pages": [
+    238,
+    12
+  ],
+  "pdf_visual_pages_checked": [
+    169
+  ],
+  "note20_separate_lines": 1859,
+  "variant_a": {
+    "source_path": "/workspace/scratch/6cf1ec619e6f/rap1_research/11NBxklysnsZeosONQyWyat6NpFQVOJo3_rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+    "sha256": "a1c7937686fbbfc1a469992050edafa12050488a71741d82962aa39623819e65",
+    "bytes": 410644,
+    "lines": 13269,
+    "mode": "sequential_model_visible_read",
+    "observed_ranges": [
+      [
+        1,
+        240
+      ],
+      [
+        241,
+        900
+      ],
+      [
+        901,
+        1700
+      ],
+      [
+        1701,
+        2500
+      ],
+      [
+        2501,
+        3300
+      ],
+      [
+        3301,
+        4100
+      ],
+      [
+        4101,
+        4900
+      ],
+      [
+        4901,
+        5700
+      ],
+      [
+        5701,
+        6500
+      ],
+      [
+        6501,
+        7300
+      ],
+      [
+        7301,
+        8100
+      ],
+      [
+        8101,
+        8900
+      ],
+      [
+        8901,
+        9700
+      ],
+      [
+        9701,
+        10500
+      ],
+      [
+        10501,
+        11300
+      ],
+      [
+        11301,
+        12100
+      ],
+      [
+        12101,
+        12900
+      ],
+      [
+        12901,
+        13269
+      ]
+    ],
+    "last_observed": 13269,
+    "complete": true,
+    "notes": [
+      "1-240: duplicated incompatible LDA count definition and missing smoothing terms; equations contain likely extraction artifacts; historical instructions treated as data.",
+      "241-900: PMHF uses probability/time and mean point-unavailability inconsistently; LFM subtracts dimensional rates from ratio; PPO ratio divides policy by action instead of old-policy probability; hard-negative FaceNet narrative needs semi-hard distinction; no source claims validated by this read.",
+      "901-1700: hardware table contains mutually inconsistent Xavier claims (800 TFLOPS/52 CUDA/16 Tensor vs later30TOPS/512CUDA/64Tensor), unspecified-generation generic TPU/Xeon Phi figures; bicycle equations conflict with corrected block on next page; IDM acceleration lacks distance interaction term; electron/hole continuity signs warrant review.",
+      "1701-2500: Schrodinger kinetic term printed with positive Laplacian; process node equated to channel length; BSIM surface equation dimensionally malformed; depletion-width dopant factor outside sqrt; RDD formula contradicts inverse-sqrt prose; PINN residual first subtracts solution then corrected; SID log bins use plus i instead of multiplicative interpolation.",
+      "2501-3300: second gLDA Gibbs formula inconsistent with first and lacks pseudocount additions; alternative graph normalization not bounded like cosine; yaw moment uses wheel torque times track without wheel radius (Nm*m rather than Nm); front lateral-force equation absent at page break.",
+      "3301-4100: GRPO objective corrupted (state/action reversal, exponent in probability ratio, min operand); alleged KL returns -1 for equal policies, invalid divergence; correct intra-group std denominator needs zero variance handling; propagation delay L*c/sqrt(eps_r) dimensionally not time; RivLink bandwidth/topology explicitly unavailable then speculative generalization.",
+      "4101–4900: vantagem GRPO R/(mu+epsilon) contradiz texto padronizado e pseudocódigo (R−mu)/(sigma+epsilon); epsilon de estabilidade numérica conflado com clipping. Sparsidade 2:4 promovida a 2x/tempo metade sem limite a kernels elegíveis. Derivação de throughput tem 0/T, possivelmente O transcrito como zero. MCM associado indevidamente a integração vertical/TSV como se universal. Quantização minmax sem caso degenerado S=0; tabela mistura INT8 com faixa UINT8. Bloco lido integralmente, sem truncamento.",
+      "4901–5700: Ctsv proporcional epsilon_ox/l_v tem unidade F/m², não F; Cc proporcional 1/(epsilon_ox*l_v) tem unidade 1/F apesar de k adimensionais. TOPS novamente LaTeX quebrado. Jdrift=qDE com D definido difusão é incompatível e próximo bloco imprime q(nmu_n+pmu_p)E. Restrição epipolar perde p prima; F usa K em ambas câmeras apesar de definir K e K prima; recuperação R=UVt contradiz quatro soluções UWVt/ UWtVt que seguem. Bloco lido integralmente sem truncamento.",
+      "5701–6500: matemática de odometria, bicicleta rear-axle e variáveis; define f vetor de F por coluna ou linha sem ajustar W, tornando reconstrução ambígua. Ruído reset kT/(2C) apresentado como correção universal a kT/C sem explicitar regime de reset (exige consulta original). Nova seção PMHF repete mistura item-down/ponto-indisponibilidade com densidade de evento; tabelas IF não explicitam categorias mutuamente exclusivas. Leitura integral do bloco, sem truncamento.",
+      "6501–7300: alegada substituição PMHF (2–5)→(7) troca T_service por T_lifetime e coeficientes, não segue algebricamente equações anteriores. SPFM/LFM precisam fonte normativa; fórmulas da compilação não devem ser normativas. RRT comum chamado assintoticamente ótimo sem variante estrela/condições. MPC define Q,R,P mas omite ponderação na equação; soma unidades heterogêneas. Sinais dos slip angles e forças precisam convenção coerente. Roofline usa FLOPS/s ou TOPS/s, duplicando denominador tempo. Quantização M=2^-n M0 com n não-negativo exclui M>=1 sem explicitar hipótese; prosa subtrai termo NZ1Z2 que fórmula soma. Bloco integral sem truncamento.",
+      "7301–8100: energy-roofline EE=min(EE_peak,AI*EE_transfer) define EE_transfer Ops/Byte/J, produz Ops²/Byte²/J e não Ops/J; também mistura Ops/W com Ops/J. Latência sistólica T=2N−1 apresentada universal para multiplicação NxN sem fluxo/fill/drain. Atenção multihead perde Q em Attention(Wq,KWk,VWv), fecha Concat incorretamente e define Wo como h×dv em vez da projeção compatível. Convolução usa convenção correlação (comum CNN, explicar se comparar). Bloco lido integralmente sem truncamento.",
+      "8101–8900: derivada matricial atenção tratada como produtos simples sem índices/contração; Jacobiano softmax por linha omite delta entre linhas. Dennard tabela Ptransistor=1/S³ contradiz C~1/S,V~1/S,f~S e P=CV²f (resulta1/S²); narrativa multiplica f duas vezes. YOLOv1 loss perde superscritos obj/noobj e confiança-alvo1 versus IoU; SmoothL1 primeiro ramo externo |x|¹ é descontínuo, depois outra fórmula corrige para |x|−0.5. DIOU tabela c=distância centros, próxima página c=diagonal envoltória; contradição afeta zero/singularidades. CIOU alpha indefinido0/0 na caixa perfeita sem regra limite. Bloco integral, sem truncamento.",
+      "8901–9700: YOLOv9 CIoU imprimida com A,B,C indefinidos e fragmento seguinte incompatível. Tabelas KF/EKF/UKF perdem lados direitos (xhat_k/P_k isolados, ganhoK=P), aparente corrupção ao interpretar barras condicionais. UKF sigma sqrt(sqrt(L+lambda)*P) escala quarta-raiz em vez raiz usual. CTRV define estado5D, transições3D malformadas, matrizG4x4 e Q com linhas de comprimentos distintos; impossível implementar literal. Radar usa arctan(py/px), perde quadrantes e singular em px=0, precisa atan2 e regra para rho0. Bloco integral sem truncamento.",
+      "9701–10500: HLiDAR vira vetor9elementos em vez matriz2x5; Riccati estacionária impressa só PhiPPhit+Q omite atualização medição (equação Lyapunov, não filtro completo), observabilidade malformada. Doppler Waymo omite2 na primeira versão e traz2 logo depois. Prosa atribui fórmulas genéricas ao EMMA sem prova primária; mistura distribuição somada sem pesos. Tabela sensores chama barômetro bússola e aceleração medição direta velocidade. Tesla pseudocódigo tem indentação c fora de j; não executar. RSS lateral soma velocidades e distâncias, unidades incompatíveis. Bloco integral sem truncamento.",
+      "10501–11300: RSS define rho como distância[m] e mu adimensional, depois rho tempo[s]/mu margem[m]; proper-response a1<=amin_brake sem sinal negativo/regime temporal pode permitir aceleração. GAAFET lambda=sqrt(epsSi*Tns²/(12epsox*tox)) tem unidade sqrt(m), não comprimento. phi_min usa cosh idêntico numerador/denominador, termo inteiro zera. Densidade quantizada combina prefator m^-2 e psi2D[m^-1]², resulta m^-4 apesar de n[m^-3]. Fórmulas WKB/BTBT estão quebradas e expoentes sem unidade adimensional. Modelo5nm agrega densidades/processos sem demonstrar valores RAP1. Bloco integral, sem truncamento.",
+      "11301–12100: densidade lógica fórmula principal N/A não divide1e6 para MTr/mm²; derivação3/4 multiplicaCPP fora denominador e vira adimensional, cálculo5 usaCH*CPP corretamente. Modelo térmico stacked inclui j=1 na soma e também R(J1,REF), risco dupla contagem sem nóJ0 definido; Psi caracterização tratado resistência física requer condições. Fatores microstrip r(eps) e q(g) aparecem sem definições separadas completas, não reproduzível. Bloco integral sem truncamento.",
+      "12101–12900: gamma propagação declarado adimensional apesar alpha[Np/m]+jbeta[rad/m]. PDN desigualdade complexa sem módulo. HBM resistênciaDC aparece rho/(pi*h)*r², resumo rho/(pi*h*r²) e última versão rho*h/(pi*r²), incompatíveis; AC igualdade perde rho/2, RHS1/m. Cmutua cresce arccosh(p/d), precisa verificar inversão. GA minimiza20log10|S21|, o que prefere mais atenuação; fitness1/custo negativo ou singular0. HBM3 generaliza8x128 para todasgerações; cálculo(8*128*6.4)/8=1024GB/s errado(resultado819.2). Energia/bit reutiliza BW já definidoBytes/s e depoisbits/s; fator8 deve ser explícito. Bloco integral sem truncamento.",
+      "12901–13269: repetição HBM com novas formas incompatíveis em resumos: Rdc rho/h*pi*r², Ctsv epsilon0 invertido, Ltsv mu0/muTSV*rTSV/ln*altura, além da aritmética819.2vs1024 repetida. Permanecem placeholders A ser preenchido. Leitura final até Page238 e contagem autores17, incluindo última linha sem quebra; nenhum conteúdo executado."
+    ],
+    "coverage_lines": 13269,
+    "coverage_fraction": 1.0,
+    "gap_count": 0,
+    "source_unchanged": true,
+    "final_sha256": "a1c7937686fbbfc1a469992050edafa12050488a71741d82962aa39623819e65",
+    "truncated_read_count": 0,
+    "execution_of_source_content": false,
+    "coverage_definition": "Cada linha foi exibida ao agente em blocos sed contíguos e lida. Cobertura não é validação factual integral nem leitura de todas as referências externas."
+  },
+  "variant_b": {
+    "source": "/workspace/scratch/6cf1ec619e6f/rap1_research/14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q_rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+    "source_sha256": "387bf93582e61b1bc1940260ffcd6edc68bbaf6833789839ed9698cd655822a9",
+    "total_lines": 13269,
+    "ranges_read": [
+      {
+        "start": 1,
+        "end": 300,
+        "truncated": false
+      },
+      {
+        "start": 301,
+        "end": 1000,
+        "truncated": false
+      },
+      {
+        "start": 1001,
+        "end": 1800,
+        "truncated": false
+      },
+      {
+        "start": 1801,
+        "end": 2600,
+        "truncated": false
+      },
+      {
+        "start": 2601,
+        "end": 3400,
+        "truncated": false
+      },
+      {
+        "start": 3401,
+        "end": 4200,
+        "truncated": false
+      },
+      {
+        "start": 4201,
+        "end": 5000,
+        "truncated": false
+      },
+      {
+        "start": 5001,
+        "end": 5800,
+        "truncated": false
+      },
+      {
+        "start": 5801,
+        "end": 6600,
+        "truncated": false
+      },
+      {
+        "start": 6601,
+        "end": 7400,
+        "truncated": false
+      },
+      {
+        "start": 7401,
+        "end": 8200,
+        "truncated": false
+      },
+      {
+        "start": 8201,
+        "end": 9000,
+        "truncated": false
+      },
+      {
+        "start": 9001,
+        "end": 9800,
+        "truncated": false
+      },
+      {
+        "start": 9801,
+        "end": 10600,
+        "truncated": false
+      },
+      {
+        "start": 10601,
+        "end": 11400,
+        "truncated": false
+      },
+      {
+        "start": 11401,
+        "end": 12200,
+        "truncated": false
+      },
+      {
+        "start": 12201,
+        "end": 13269,
+        "truncated": false
+      }
+    ],
+    "contiguous_through": 13269,
+    "next_line": null,
+    "status": "complete",
+    "method": "Leitura semântica sequencial local, sem executar conteúdo; intervalos registrados após retorno visível completo.",
+    "read_lines": 13269,
+    "source_bytes": 417092,
+    "source_chars": 408502,
+    "semantic_reading_complete": true,
+    "source_code_executed": false,
+    "coverage_verified_contiguous": true,
+    "first_line": "## Page 1",
+    "last_line": "*   Número de Autores Identificados: 17",
+    "output_tokens_by_range": [
+      3351,
+      5651,
+      6023,
+      7258,
+      7127,
+      6778,
+      6690,
+      6098,
+      5691,
+      6380,
+      5842,
+      5403,
+      5123,
+      7379,
+      5802,
+      5241,
+      8936
+    ]
+  },
+  "scope": "Semantic sequential reading is distinct from factual verification, independent rereading of identical copies, and full inspection of every figure."
+}

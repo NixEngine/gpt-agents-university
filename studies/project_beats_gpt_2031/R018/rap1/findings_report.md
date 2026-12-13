@@ -6,7 +6,11 @@ Data de referência: 13 de dezembro de 2026. Autor desta passada: agente de pesq
 
 Foi concluída a leitura sequencial do **texto extraído do PDF consolidado de 238 páginas**, das 12 páginas do compêndio matemático e de sete objetos Markdown adicionais. O total efetivamente trazido ao raciocínio é **16.020 linhas em nove objetos**. Isso não equivale a ler todos os arquivos RAP1 existentes no Google Drive nem a verificar independentemente cada publicação científica citada pelos compêndios.
 
-O inventário delimitado reuniu **188 IDs distintos: 186 arquivos e duas pastas**, a partir da união de duas buscas com até 100 resultados cada. Esses resultados incluem cópias aparentes, documentos de outros projetos que mencionam RAP1 e registros de análises anteriores. Foram materializados 12 objetos, correspondentes a 11 hashes binários distintos. Uma cópia adicional do compêndio foi confirmada como idêntica por SHA256; dois Markdown grandes foram comparados por programa e por fragmentos, sem leitura sequencial integral. Os outros 176 objetos continuam somente inventariados.
+O inventário delimitado reuniu **188 IDs distintos: 186 arquivos e duas pastas**, a partir da união de duas buscas com até 100 resultados cada. Esses resultados incluem cópias, documentos de outros projetos que mencionam RAP1 e registros de análises anteriores. Foram materializados **14 objetos, correspondentes a 11 hashes binários distintos**. Três cópias foram confirmadas como idênticas a cópias locais por SHA256; dois Markdown grandes foram comparados por programa e por fragmentos, sem leitura sequencial integral por este agente. Os outros 174 objetos não foram baixados.
+
+Uma etapa adicional consultou checksums dos **117 objetos das cinco famílias-base por título**. Eles correspondem a **oito versões binárias distintas**, todas materializadas localmente. Em 115 objetos, a API forneceu SHA256; os dois PDFs que tinham somente MD5 foram baixados para calcular SHA256. Todos os grupos coincidiram com os hashes locais. Assim, nesta entrega do agente RAP1, **74 IDs têm conteúdo coberto por equivalência de bytes a seis versões-base lidas**. Os 43 IDs das duas versões Markdown grandes aguardam a conclusão das leituras paralelas coordenadas pelo agente principal. Equivalência de bytes é registrada separadamente de uma nova leitura independente.
+
+Entre os **174 objetos não baixados**, 106 são cópias das famílias-base verificadas por SHA256. Os outros 68 foram classificados apenas por metadados: 18 análises, registros, logs ou índices derivados; 42 documentos de projetos relacionados; seis auxiliares de 263 bytes; e duas pastas. A presença de PDF, Google Doc ou planilha não determina se seu conteúdo é textual: são formatos que exigem leitura própria. A classificação original de 176 objetos antes dos dois downloads adicionais está preservada em `unread_inventory_classification.json`.
 
 “Canônico” neste relatório significa **cópia escolhida para leitura e referência**. Não significa fonte oficial, versão correta ou autoridade técnica.
 
@@ -22,6 +26,8 @@ O inventário delimitado reuniu **188 IDs distintos: 186 arquivos e duas pastas*
 | Resumo executivo da pesquisa, ID 1866b_NaAnIOL0SylX_f4QyrENpctLCSv | 1–46 | Lido integralmente |
 | Registro de leitura de maio, ID 1gPj2I7lkhaJz6ctEFBqpG1ZdPo7MqTnj | 1–75 | Lido integralmente |
 | Cópia do compêndio, ID 1eaz-ZT1Ll1LNgCJPfPYzefdxuVs5yRZC | SHA256 idêntico à cópia de 1001 linhas | Não contada como nova leitura |
+| Cópia do PDF consolidado, ID 1W3Zs8jLz7XxISZ0a4hhTbdVRUw9UKLw- | SHA256 calculado localmente e idêntico ao PDF lido | Não contada como nova leitura |
+| Cópia do PDF matemático, ID 1xC4Kant5c0f4ZmviB5SXIG7QiR_qITCX | SHA256 calculado localmente e idêntico ao PDF lido | Não contada como nova leitura |
 | Conteúdo técnico Markdown, ID 11NBxklysnsZeosONQyWyat6NpFQVOJo3 | Diff e fragmentos das 13269 linhas | Leitura integral pendente |
 | Conteúdo técnico Markdown, ID 14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q | Diff e fragmentos das 13269 linhas | Leitura integral pendente |
 
@@ -133,8 +139,8 @@ A ressalva da R22 contra 205 GB/s precisa ser refinada porque a carta oficial da
 
 ## 6. Próximo ponto verificável
 
-1. Para a família consolidada em Markdown, iniciar o ID **14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q** na **linha 1**, primeiro bloco 1–700, total 13269. É a variante com mais símbolos entre as duas baixadas. Nenhuma parte não contígua já inspecionada deve ser usada para saltar o início.
-2. Reconciliar essa versão com o PDF, recuperando fórmulas truncadas somente com prova do conteúdo anterior e referência científica adequada. Manter a variante ID **11NBxklysnsZeosONQyWyat6NpFQVOJo3** separada; leitura integral também pendente desde a linha 1.
+1. A leitura integral das duas versões Markdown grandes foi distribuída aos outros dois agentes. Nesta entrega, o ponto de início comprovado por este agente permanece **linha 1**, primeiro bloco 1–700, total 13269 para cada versão. O agente principal integrará os intervalos e a conclusão de cada leitura quando os receber. A variante **14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q** preserva mais símbolos; a variante **11NBxklysnsZeosONQyWyat6NpFQVOJo3** deve continuar identificada separadamente.
+2. Reconciliar essas versões com o PDF, recuperando fórmulas truncadas somente com prova do conteúdo anterior e referência científica adequada. O fechamento da leitura sequencial dos Markdown não confere automaticamente validade às equações.
 3. Expandir o inventário além dos dois conjuntos de até 100 resultados e examinar famílias de análise e registros que ainda estão apenas nos metadados. Igualdade de título e tamanho não autoriza deduplicação por conteúdo.
 4. Para novas afirmações de hardware, procurar a fonte primária específica e uma condição de medição. Dados ausentes continuam ausentes; nenhum número de consumo ou ganho de robustez é preenchido por analogia.
 
