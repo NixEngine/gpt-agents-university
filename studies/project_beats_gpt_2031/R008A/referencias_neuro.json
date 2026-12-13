@@ -1,0 +1,34 @@
+{
+  "schema": "GPT2031.R008A.neuro.references.v1",
+  "date_accessed": "2026-12-13",
+  "references": [
+    {
+      "id": "N1",
+      "authors": "Adolph KE et al.",
+      "title": "How Do You Learn to Walk? Thousands of Steps and Dozens of Falls per Day",
+      "year": 2012,
+      "journal": "Psychological Science",
+      "doi": "10.1177/0956797612446346",
+      "url": "https://journals.sagepub.com/doi/10.1177/0956797612446346",
+      "secondary_primary_record": "https://pubmed.ncbi.nlm.nih.gov/23085640/",
+      "publication_type": "primary observational research, peer reviewed",
+      "read_scope": "Identity and abstract; full text not read. PMC endpoint returned browser check.",
+      "use": "Variable, distributed natural locomotor experience as inspiration for a proposed training curriculum; no causal or cross-species transfer claim."
+    },
+    {
+      "id": "N2",
+      "authors": "Bongard J, Zykov V, Lipson H",
+      "title": "Resilient Machines Through Continuous Self-Modeling",
+      "year": 2006,
+      "journal": "Science",
+      "doi": "10.1126/science.1133687",
+      "url": "https://meclab.w3.uvm.edu/papers/2006_Science_Bongard.pdf",
+      "secondary_primary_record": "https://pubmed.ncbi.nlm.nih.gov/17110570/",
+      "publication_type": "primary robotic experiment, peer reviewed",
+      "read_scope": "Directed text reading of abstract, methods and results, journal pages 1118–1120; no supplementary material or reproduction.",
+      "use": "Active body-model identification and renewed modeling after a morphological change; proposed transfer to module replacement, not proof of unrestricted recovery."
+    }
+  ],
+  "new_simulations_or_hardware_experiments": 0,
+  "public_note_contains_private_locators": false
+}

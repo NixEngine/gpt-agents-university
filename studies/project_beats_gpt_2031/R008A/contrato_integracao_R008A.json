@@ -1,0 +1,77 @@
+{
+  "schema": "GPT2031.R008A.integration_proposal.v1",
+  "date_local": "2026-12-13",
+  "status": "documentary_proposal_not_firmware",
+  "parent_round": "R008",
+  "hardware_installed": false,
+  "physical_actions_executed": false,
+  "source_code_executed_this_addendum": false,
+  "existing_source_families": [
+    "Project_Px control.hpp/control.cpp and Windows-Qt ExecutionSupervisor",
+    "Zero_Core 0.3.0-candidate R3 C++17 Windows: contracts reviewed",
+    "ZERO_Core_v0.3.0 C++20: README reviewed",
+    "ZERO_Core_Px_v0.4.0-LAB: survival.hpp and contract reviewed"
+  ],
+  "selected_deployment_build": null,
+  "axes": {
+    "capacity_proposed": ["normal", "reduced", "emergency_reserve", "capsule_separated", "insufficient_for_active_service"],
+    "authority_v04_existing": ["BOOT_LOCKED", "FULL", "ISOLATED", "CUT_LATCHED"],
+    "coupling": [
+      "Low body energy can motivate reduced work while valid permissions and all essential margins remain satisfied.",
+      "Resource pressure, invalid observations, uncertainty, deadlines and integrity remain subject to Zero_Core criteria.",
+      "Available energy does not override ISOLATED or CUT_LATCHED.",
+      "A smaller inference model is still inference; it is not reclassified as vital-only supervision.",
+      "Revoking admission requires integration that also stops already-running work within its measured deadline.",
+      "Recharging does not clear an authority latch."
+    ]
+  },
+  "minimum_agent_service": {
+    "definition": "A running essential agent with retained working context, minimum perception and observable response.",
+    "essential_dependencies": ["compute", "working_memory", "persistent_reference", "local_sensing", "clock", "radio_and_antenna", "eligible_power", "electrical_protection", "thermal_support"],
+    "outside_optional_worker_termination_domain": true,
+    "checkpoint_alone_satisfies_active_service": false,
+    "beacon_alone_satisfies_active_service": false,
+    "inference_allowed_in_v04_ISOLATED": false,
+    "vital_only_allowed_in_v04_CUT_LATCHED": false,
+    "checkpoint_rule": "Only while admitted by the deployed contract; v0.4 requires FULL, normal profile and valid authorization.",
+    "model_id": null,
+    "hardware_id": null,
+    "measured_total_power_w": null,
+    "max_observation_latency_ms": null,
+    "max_response_latency_ms": null,
+    "minimum_memory_bytes": null,
+    "unknown_numeric_values_are_not_zero": true
+  },
+  "telemetry_requirements": [
+    {"id":"IT01","quantity":"temperature","unit":"degC","representation":"signed with explicit validity, uncertainty, range and timestamp","source_issue":"Px Vitals stores temp_c*1000 in uint32_t in the examined copy"},
+    {"id":"IT02","quantity":"CPU utilization","unit":"explicit fraction or percent, consistently converted","representation":"bounded value plus origin and validity","source_issue":"cpu_pct naming versus cpu_max default 0.80; callers not reviewed"},
+    {"id":"IT03","quantity":"eligible energy","unit":"Wh","representation":"connected source identity, state of health, allowed state-of-charge window, temperature and availability estimate","source_issue":"Software credit budgets are not physical energy measurements"},
+    {"id":"IT04","quantity":"sensor sample","unit":"quantity-specific","representation":"source ID, clock ID, timestamp, unit, calibration ID, validity and uncertainty","source_issue":"Missing data must remain distinguishable from a legitimate zero"},
+    {"id":"IT05","quantity":"actuation confirmation","unit":"state and elapsed time","representation":"request generation, observed generation, actual state and deadline","source_issue":"A cut or isolation request is not proof of physical completion"}
+  ],
+  "motor_episode_contract": {
+    "status": "field_contract_no_measured_episode_yet",
+    "required_identity_fields": ["episode_id", "body_configuration_id", "module_ids", "firmware_versions", "controller_version", "candidate_version", "calibration_ids", "clock_ids"],
+    "required_context_fields": ["initial_state", "support_state", "contact_state", "temperature_observations", "eligible_energy_observations", "active_limits", "authority_state", "capacity_state"],
+    "required_action_fields": ["intended_command", "admitted_command", "applied_command", "rejection_reason", "saturation_flags", "timestamps"],
+    "required_measurement_fields": ["raw_observations", "units", "origins", "timestamps", "validity", "uncertainty", "prediction", "prediction_error", "interruptions"],
+    "retained_outcomes": ["successful", "rejected", "interrupted", "negative", "sensor_invalid", "inconclusive"],
+    "rejected_commands_are_not_execution": true,
+    "training_and_evaluation_episodes_identified_separately": true,
+    "promotion_requires": ["declared valid domain", "independent evaluation episodes", "retention check", "energy and thermal bounds", "movement and support bounds", "versioned evidence", "current admission"],
+    "motor_exploration_allowed_in_emergency": false,
+    "candidate_policy_promotion_allowed_in_emergency": false,
+    "minimal_perception_and_response_in_emergency": "Allowed only while essential margins and current authority permit the service",
+    "module_change": "Version the body configuration, invalidate affected capabilities, recalibrate and revalidate before reuse"
+  },
+  "proposed_acceptance_groups": [
+    {"id":"IA01","scenario":"negative and missing temperature observations","expected":"representation distinguishes negative temperature, zero, absence and invalid values","executed":false},
+    {"id":"IA02","scenario":"energy reduction with valid integrity and sufficient capsule margin","expected":"optional work is reduced while measured essential agent service remains active","executed":false},
+    {"id":"IA03","scenario":"Zero_Core isolation with energy still available","expected":"inference admission is revoked and actual stoppage is confirmed within specified time; no active-inference claim","executed":false},
+    {"id":"IA04","scenario":"body disconnection","expected":"capsule power, memory, perception, timing, communication and thermal path remain demonstrably local","executed":false},
+    {"id":"IA05","scenario":"module replacement","expected":"affected body model and capabilities become pending revalidation; unaffected knowledge is preserved with explicit scope","executed":false},
+    {"id":"IA06","scenario":"one supported joint exploration followed by emergency transition","expected":"complete command-measurement evidence retained while exploration and candidate promotion stop; essential service remains subject to current permission","executed":false}
+  ],
+  "required_measurements_pending": ["eligible energy by source and temperature", "total active agent power", "thermal losses and rejection capacity", "sensor and response deadlines", "actuator safe state and mechanical support", "actual shutdown and isolation times", "motor torque/current/position/speed limits", "calibration accuracy and motor acceptance criteria"],
+  "claims_excluded": ["complete port to ARM or MCU", "physical integration already operating", "unlimited active persistence", "all versions of source corpus reviewed", "medical equivalence of software and biological structures", "R008A provides new physical simulation or controller benchmark"]
+}

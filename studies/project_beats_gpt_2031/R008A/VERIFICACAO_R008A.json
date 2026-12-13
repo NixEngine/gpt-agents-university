@@ -1,0 +1,19 @@
+{
+  "schema": "GPT2031.R008A.verification.v1",
+  "date_local": "2026-12-13",
+  "purpose": "Package, provenance and document consistency checks; no firmware or hardware validation",
+  "original_count": 19,
+  "original_bytes": 595580,
+  "all_local_original_sizes_and_hashes_match_provenance": true,
+  "metadata_hash_agreement": "Direct comparison repeated for Px/Zero; neuro provenance records prior current-metadata comparison",
+  "full_reads_recorded": 17,
+  "partial_reads_recorded": 2,
+  "R008_zip_unchanged": true,
+  "integration_groups_are_unexecuted": true,
+  "code_received_executed": false,
+  "new_hardware_tests": 0,
+  "semantic_review": {
+    "project_px": "no material correction requested",
+    "zero_core": "authority, isolation, checkpoint and terminal-cut semantics reviewed"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "date_local": "2026-12-13",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1704,
+      "sha256": "94ea0ac2bc6d332195dc7ff869d1be71f312fc00fa8819fe2871d9d7571ffd58"
+    },
+    {
+      "path": "Project_Beats_GPT_2031_R008A_Px_Zero_Core_Aprendizagem.md",
+      "bytes": 19371,
+      "sha256": "28f1a8d78a30e4c25494a10de1e5f951de077a6af972b40b33745c1337f38991"
+    },
+    {
+      "path": "contrato_integracao_R008A.json",
+      "bytes": 7307,
+      "sha256": "1950f41af1b70c13ce4fe9c30552010f7f425967c52bf4836d76ab2d5846363a"
+    },
+    {
+      "path": "ESTADO_R008A.json",
+      "bytes": 1713,
+      "sha256": "ae83b805edfce9718143b4d25b2ac3cbd6e30dddfb0d9a267ae334ae927d13ce"
+    },
+    {
+      "path": "VERIFICACAO_R008A.json",
+      "bytes": 796,
+      "sha256": "4a3390f1dc24808593b4ca8be274275602c9d50828c3f7ca09cf13a865ce6f12"
+    },
+    {
+      "path": "referencias_neuro.json",
+      "bytes": 1745,
+      "sha256": "75090cf0aebc40666e15c8af91cc7485faf364ba4c0a750f1c92f2c89f04f54b"
+    },
+    {
+      "path": "notas/project_px_publico.md",
+      "bytes": 10991,
+      "sha256": "0335ad38458b4a9259d8b8da6615c4652a5cccdba6c2fc9666c029bdd03d37d1"
+    },
+    {
+      "path": "notas/zero_core_mapeamento_publico.md",
+      "bytes": 9947,
+      "sha256": "71cb06be8caf9e149263525c51c8e708f445b0035e8929630daf244b6ec9c9a7"
+    },
+    {
+      "path": "notas/neurodesenvolvimento_aprendizagem_motora.md",
+      "bytes": 12145,
+      "sha256": "f81022e24baf4e840d933b19d0323dc5e65e56cece19cce4614ed2db4b948075"
+    }
+  ],
+  "private_identifiers_or_originals_in_public_selection": false
+}

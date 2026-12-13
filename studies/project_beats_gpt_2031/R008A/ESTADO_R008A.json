@@ -1,0 +1,36 @@
+{
+  "schema": "GPT2031.R008A.state.v1",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "status": "source_review_and_integration_specification_complete",
+  "parent_round": "R008",
+  "parent_round_modified": false,
+  "originals_preserved": 19,
+  "original_bytes": 595580,
+  "originals_read_in_full": 17,
+  "originals_read_in_part": 2,
+  "whole_drive_inventory": false,
+  "source_code_executions": 0,
+  "new_model_simulations": 0,
+  "new_hardware_tests": 0,
+  "motor_learning_episodes": 0,
+  "existing_code_modified": false,
+  "publications_contain_private_originals": false,
+  "integration_acceptance_groups_proposed": 6,
+  "new_energy_claims": false,
+  "main_decisions": [
+    "Reuse existing Px effort governance and owned-worker containment.",
+    "Preserve the separate Zero_Core implementation families.",
+    "Keep energy capacity and integrity/authority distinct without bypassing resource or authority gates.",
+    "ISOLATED stops inference; CUT_LATCHED ends vital-only permission in the reviewed v0.4 domain.",
+    "Keep the essential agent outside optional worker termination domains.",
+    "Introduce staged sensorimotor learning and body revalidation after module changes.",
+    "Suspend motor exploration and candidate policy promotion during emergency.",
+    "Fix and validate signed temperature and explicit telemetry units before physical integration."
+  ],
+  "review": {
+    "project_px_fidelity": "Peer review completed; no material correction requested.",
+    "zero_core_contract": "Two-axis proposal reviewed; isolation and checkpoint semantics clarified.",
+    "neuro_scope": "Full versus partial source reading and primary research consultation explicitly recorded."
+  }
+}

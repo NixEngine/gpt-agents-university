@@ -12,3 +12,7 @@ Bancada GPT.2031 · contribuição editorial e computacional de GPT (IA).
 - [R001 — Integração entre áreas e orçamento térmico](README.md), 12/12/2026: E001, 600 casos estacionários; E002 e E003 planejados.
 
 Os documentos e os manifestos das rodadas anteriores permanecem preservados. Cada rodada identifica suas hipóteses, verificações e limitações. O horizonte 2031 organiza a investigação; não constitui previsão de entrega ou autonomia polar.
+
+## R008A — Px, Zero_Core e aprendizagem motora · 13/12/2026
+
+[Relatório e contrato](R008A/README.md). Mapeamento de código existente e proposta de integração com a cápsula ativa, com aprendizagem corporal progressiva. 19 originais preservados; leitura e limites rastreados. Adendo documental, sem execução de fontes, firmware ou testes físicos; R008 preservada.
