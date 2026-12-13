@@ -1,0 +1,173 @@
+{
+  "scope": "Leitura dirigida de duas fontes originais do corpus Ethernet, sem execução do RAG, configuração de rede ou teste de hardware.",
+  "original_pdf_reading_mode": "Drive fetch, texto extraído; leitura dos intervalos registrados abaixo. Não houve inspeção visual das páginas nem leitura integral dos PDFs.",
+  "rag_folder": {
+    "id": "1svZ4O3e9woqeT5SsZ4wW_u10JkJcMbzZ",
+    "url": "https://drive.google.com/drive/folders/1svZ4O3e9woqeT5SsZ4wW_u10JkJcMbzZ"
+  },
+  "inventory": {
+    "id": "19wtFDb1XUxdEe0XLyv9ve8khCkvdOtf9",
+    "title": "SOURCE_INVENTORY.csv",
+    "read_scope": "Cabeçalho e três registros localizados por nome; dois utilizados como fontes da nota. Inventário completo não declarado lido."
+  },
+  "directly_read_primary_sources": [
+    {
+      "key": "E1",
+      "id": "1_XlfwClr_Mr24yJFyrFzmGRjG-cuMoeM",
+      "url": "https://drive.google.com/file/d/1_XlfwClr_Mr24yJFyrFzmGRjG-cuMoeM/view",
+      "title": "Manual-Comunicacao-Ethernet-TCPIP.pdf",
+      "pages_in_inventory": 33,
+      "metadata": {
+        "id": "1_XlfwClr_Mr24yJFyrFzmGRjG-cuMoeM",
+        "title": "Manual-Comunicacao-Ethernet-TCPIP.pdf",
+        "mime_type": "application/pdf",
+        "size": "1205158",
+        "url": null,
+        "file_or_folder": "file",
+        "created_time": null,
+        "modified_time": "2026-11-18T21:51:26.532Z",
+        "parent_ids": null,
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "permissions": null,
+        "source_visibility_status": "access_not_verified",
+        "sha256_checksum": "8b0222b4e91ccd669155a2c86d7e51d0299f8898dd8611f65064a6d5f1a126e2"
+      },
+      "inventory_sha256": "8b0222b4e91ccd669155a2c86d7e51d0299f8898dd8611f65064a6d5f1a126e2",
+      "provider_sha256_matches_inventory": true,
+      "extracted_text_lines": 1051,
+      "read_intervals_in_extraction": [
+        [
+          70,
+          104
+        ],
+        [
+          145,
+          173
+        ],
+        [
+          370,
+          400
+        ]
+      ],
+      "read_lines": 95,
+      "sections": [
+        "1-2: Port number, UDP, TCP; byte stream and order",
+        "TCP connection establishment and three-way handshake",
+        "4-1-1 S_OPEN: timeout and TCP keep alive"
+      ],
+      "short_exact_excerpt": "receiving and sending bytes have the same content and sequence.",
+      "findings": [
+        "O manual descreve TCP como fluxo de bytes e explicita ausência de fronteira de mensagem.",
+        "A confirmação no trecho de handshake se refere ao estabelecimento da conexão; não é recibo de efeito de atuador.",
+        "Timeout e keepalive são parâmetros da função/equipamento descritos; não fornecem por si prazo de aquisição-até-uso.",
+        "ACK de transporte versus efeito é distinção do contrato proposto; este recorte não é auditoria completa das regras de ACK TCP."
+      ]
+    },
+    {
+      "key": "E2",
+      "id": "1JhlmQ59vIejdY4eP7om0F_gLKhMI0OMM",
+      "url": "https://drive.google.com/file/d/1JhlmQ59vIejdY4eP7om0F_gLKhMI0OMM/view",
+      "title": "01-16 ERPS (G 8032) Configuration.pdf",
+      "pages_in_inventory": 59,
+      "metadata": {
+        "id": "1JhlmQ59vIejdY4eP7om0F_gLKhMI0OMM",
+        "title": "01-16 ERPS (G 8032) Configuration.pdf",
+        "mime_type": "application/pdf",
+        "size": "529828",
+        "url": null,
+        "file_or_folder": "file",
+        "created_time": null,
+        "modified_time": "2026-11-18T21:35:53.027Z",
+        "parent_ids": null,
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "permissions": null,
+        "source_visibility_status": "access_not_verified",
+        "sha256_checksum": "7ec3a5c2e52134c2f85e021958693fb8aa4c9744185f0c86f9fba6bb9cad1ac1"
+      },
+      "inventory_sha256": "7ec3a5c2e52134c2f85e021958693fb8aa4c9744185f0c86f9fba6bb9cad1ac1",
+      "provider_sha256_matches_inventory": true,
+      "extracted_text_lines": 2340,
+      "read_intervals_in_extraction": [
+        [
+          120,
+          218
+        ],
+        [
+          380,
+          440
+        ]
+      ],
+      "read_lines": 160,
+      "sections": [
+        "Port Role, Port Status, Control VLAN, Data VLAN, ERP Instance",
+        "Timer: Guard, WTR, Holdoff, WTB; switching modes",
+        "Single-ring networking: normal, link failure, link recovery"
+      ],
+      "printed_page_markers_in_excerpts": [
+        700,
+        701,
+        702,
+        708,
+        709,
+        710
+      ],
+      "short_exact_excerpt": "to avoid receiving out-of-date RAPS (NR) messages",
+      "findings": [
+        "Guard distingue o retorno do enlace da aceitação imediata de mensagens de controle antigas.",
+        "WTR procura evitar alternância de estado durante a recuperação; Holdoff posterga notificação de falha conforme configuração.",
+        "VLAN de controle, VLANs de dados e mapeamento ERP têm funções diferentes; ausência de mapeamento pode produzir tempestade e indisponibilidade.",
+        "A transferência para identidade, configuração e autoridade de atuadores é proposta desta nota, não função demonstrada no manual."
+      ]
+    }
+  ],
+  "contextual_documents": [
+    {
+      "id": "1SHofw5dqSS65_LnhKondt-n5uYcFNFsf",
+      "title": "Project_Beats_GPT_2031_R008B_B777_Ethernet.md",
+      "sections_used": [
+        "Contrato proposto para comandos",
+        "4. Rede observável, com prazos e dependências explícitas",
+        "6. Falhas e recuperação a verificar"
+      ],
+      "role": "Síntese histórica de projeto; conserva natureza proposta e ausência de ensaio. Não usada como fonte original de TCP/ERPS.",
+      "simulator_B777_not_reexamined": true
+    },
+    {
+      "path": "work/Tesla_R002A/LOCAL_RELATIVITY_PONTE.md",
+      "read_scope": "Texto integral do adendo já produzido pelo root, como ponte secundária; sem nova leitura do PDF original por este agente.",
+      "primary_id_reported": "1DPXQmK_6s78eo4p0GpwFjsFm4WsbznSx",
+      "sections_used": [
+        "93/93.4 observabilidade",
+        "108.3 snapshot e estado histórico",
+        "10 ordem causal",
+        "113 aquisição",
+        "114 limites incertos"
+      ]
+    },
+    {
+      "path": "work/Tesla_R002/patente/CADERNO_US613809A.md",
+      "read_scope": "Passagens dirigidas sobre sequência de eventos, lâmpadas, falta de confirmação por evento e recuperação; original da patente não relido por este agente nesta passagem."
+    }
+  ],
+  "triaged_not_used_as_primary_evidence": [
+    {
+      "id": "1kINq8GUbR7KI5ueCcNpv77HoMwumYmBF",
+      "title": "Honeywell_BMS-WP-T1L-Ethernet-TechResourceGuide.pdf",
+      "scope": "Texto obtido e busca lexical de dados/energia/cabeamento; não houve leitura contínua de um recorte selecionado nem uso probatório nas três conexões."
+    }
+  ],
+  "total_direct_read_primary_extraction_lines": 255,
+  "limits": [
+    "Linhas referem-se à representação extraída, não às linhas tipográficas do PDF.",
+    "Nenhum índice vetorial foi consultado, banco importado ou script recebido executado.",
+    "Não foi demonstrada implementação integrada de Tesla, R021 ou Local Relativity sobre Ethernet.",
+    "Demais páginas dos dois manuais e demais fontes do RAG permanecem abertas.",
+    "R002 publicado não foi alterado; este material pertence ao adendo R002A."
+  ]
+}

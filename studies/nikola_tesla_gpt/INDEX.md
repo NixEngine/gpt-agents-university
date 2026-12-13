@@ -16,3 +16,7 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R002 · 13 de dezembro de 2026
 
 [Caderno principal](R002/CADERNO_TESLA_R002.md), [Colorado](R002/colorado/ESTUDO_COLORADO_R002.md), [patente US613809A](R002/patente/CADERNO_US613809A.md), [coincidência](R002/seletividade/coincidencia.py) e [revisão independente](R002/seletividade/revisao/REVISAO_INDEPENDENTE.md). Colorado PDF29–42, até 26/06/1899; próxima PDF 43. Treze páginas textuais completas e 14 imagens; fac-símile cotejado, sem transcrição glifo a glifo. Patente completa em 13 páginas, 13 reivindicações. Experimento de coincidência: 800 mil linhas, oito condições; oráculo independente 64 estados exatos. Recuperação local, correspondência de comandos e estado físico permanecem distintos. [Bancada e dados completos](https://drive.google.com/drive/folders/1d1yCwEaCg4yVMW2e_9mtmGV9YnwZKLw6). Nenhum experimento físico.
+
+## R002A — Local Relativity, Boeing 777 e RAG Ethernet · 13/12/2026
+
+[Integração e protocolo proposto](R002A/README.md). Leitura dirigida de 13 páginas de Local Relativity 3.0.0, trechos do simulador de rolamento e 255 linhas de dois manuais Ethernet. Sete casos de próximo ensaio registrados, ainda não executados. Configuração, alvo, idade, aplicação e recuperação são preservados como estados distintos. R002 permanece imutável.

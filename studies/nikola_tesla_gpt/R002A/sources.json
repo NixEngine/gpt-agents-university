@@ -1,0 +1,189 @@
+{
+  "schema": "tesla_r002a.boeing777_bridge_sources.v1",
+  "study_date": "2026-12-13",
+  "scope": "Directed Boeing simulation/GAU reading and three connections to Tesla boat and R021",
+  "package": {
+    "drive_id": "1z-sl0aEMYfEZDY_fgkV_DhrM8lMWyD3b",
+    "bytes": 1197822,
+    "sha256": "484fc96692184cc11298b06491f73f3b5142df853ed862ff7be1977f95a22330",
+    "local_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002A/evidencia_b777/R008B_Completo.zip",
+    "scope_limit": "ZIP acquired and member names inspected. Only listed sources and metadata were opened/read; not a complete corpus reading."
+  },
+  "sources": [
+    {
+      "id": "1XhjmHQGUaANJWv6MojDkUQbMIbfw8oaA",
+      "title": "simulate_remote_flight_control.py",
+      "url": "https://drive.google.com/file/d/1XhjmHQGUaANJWv6MojDkUQbMIbfw8oaA/view",
+      "local_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002A/evidencia_b777/simulate_remote_flight_control.py",
+      "sha256": "33a1be9ff9a56bb38875cfe44eaacb3fd4519c61a19f03849cd77301e9fb21b9",
+      "bytes": 35515,
+      "fresh_drive_metadata": {
+        "id": "1XhjmHQGUaANJWv6MojDkUQbMIbfw8oaA",
+        "title": "simulate_remote_flight_control.py",
+        "mime_type": "text/x-python",
+        "size": "35515",
+        "url": null,
+        "file_or_folder": "file",
+        "created_time": null,
+        "modified_time": "2026-08-29T03:49:58.000Z",
+        "parent_ids": null,
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "permissions": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "44742e7a040857ed592cff2dc6c25fc8",
+        "sha256_checksum": "33a1be9ff9a56bb38875cfe44eaacb3fd4519c61a19f03849cd77301e9fb21b9"
+      },
+      "source_kind": "Original numerical-study source preserved within R008B package",
+      "read_line_ranges": [
+        [
+          275,
+          415
+        ]
+      ],
+      "total_lines": 976,
+      "reading_mode": "Directed textual/static reading; not full-file reading",
+      "code_executed": false,
+      "historical_results_reproduced": false
+    },
+    {
+      "id": "1dvXAMccViS3jt1oA9Fb41dZQZsQzbYYv",
+      "title": "REPORT_PTBR.md",
+      "url": "https://drive.google.com/file/d/1dvXAMccViS3jt1oA9Fb41dZQZsQzbYYv/view",
+      "local_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002A/evidencia_b777/REPORT_PTBR.md",
+      "sha256": "564ce8822f5ed837beeb212e8062c7cc6ef779ca8255b75af524a930fc1abc17",
+      "bytes": 15396,
+      "fresh_drive_metadata": {
+        "id": "1dvXAMccViS3jt1oA9Fb41dZQZsQzbYYv",
+        "title": "REPORT_PTBR.md",
+        "mime_type": "text/markdown",
+        "size": "15396",
+        "url": null,
+        "file_or_folder": "file",
+        "created_time": null,
+        "modified_time": "2026-08-29T03:49:58.000Z",
+        "parent_ids": null,
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "permissions": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "a86708afa330f613bfc7da80de6526cd",
+        "sha256_checksum": "564ce8822f5ed837beeb212e8062c7cc6ef779ca8255b75af524a930fc1abc17"
+      },
+      "source_kind": "Original numerical-study source preserved within R008B package",
+      "read_line_ranges": [
+        [
+          1,
+          53
+        ],
+        [
+          190,
+          240
+        ]
+      ],
+      "total_lines": 240,
+      "reading_mode": "Directed textual/static reading; not full-file reading",
+      "code_executed": false,
+      "historical_results_reproduced": false
+    },
+    {
+      "id": "1-93MDZejEl3zei5H_63ffPO01Pvq6iD0",
+      "title": "README.md",
+      "url": "https://drive.google.com/file/d/1-93MDZejEl3zei5H_63ffPO01Pvq6iD0/view",
+      "local_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002A/evidencia_b777/README_estudo_relacionado.md",
+      "sha256": "293b5658c06a7656fd500b9f62414c024e499525b49550dd5e8417bf01dfa606",
+      "bytes": 12437,
+      "fresh_drive_metadata": {
+        "id": "1-93MDZejEl3zei5H_63ffPO01Pvq6iD0",
+        "title": "README.md",
+        "mime_type": "text/markdown",
+        "size": "12437",
+        "url": null,
+        "file_or_folder": "file",
+        "created_time": null,
+        "modified_time": "2026-11-29T16:23:05.489Z",
+        "parent_ids": null,
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "permissions": null,
+        "source_visibility_status": "access_not_verified",
+        "md5_checksum": "6623c28c3d4651a00e83ecfb9228b58d",
+        "sha256_checksum": "293b5658c06a7656fd500b9f62414c024e499525b49550dd5e8417bf01dfa606"
+      },
+      "source_kind": "Original numerical-study source preserved within R008B package",
+      "read_line_ranges": [
+        [
+          8,
+          23
+        ],
+        [
+          58,
+          75
+        ]
+      ],
+      "total_lines": 82,
+      "reading_mode": "Directed textual/static reading; not full-file reading",
+      "code_executed": false,
+      "historical_results_reproduced": false
+    },
+    {
+      "id": "GAU_R008B_BOEING_NOTE",
+      "url": "https://github.com/NixEngine/gpt-agents-university/blob/main/studies/project_beats_gpt_2031/R008B/notas/boeing777_gerenciamento.md",
+      "historical_commit_in_receipt": "14079b3f5e11497152a13be9a2b8a698db9af307",
+      "local_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002A/evidencia_b777/GAU_boeing777_gerenciamento.md",
+      "sha256": "d489c52007bcf9e6846aa11cebcfa84a3407818340a4c8a343ec2d5ac09a6628",
+      "reading_scope": "Complete note, including §§1–8 and reference list; referenced external publications not re-read",
+      "total_lines": 100,
+      "source_kind": "Architecture synthesis and proposals; not a primary Boeing aircraft design document",
+      "fresh_github_bytes_equal_package_bytes": true
+    },
+    {
+      "id": "1BmqE5p2gxppCrz4rh-2sfw8z99XHkyon",
+      "title": "The Problem of Increasing Human Energy",
+      "original_sha256": "3a61393f75d52911d4b528c095641be64f92ed68ba1be81b51b38a30f4dcab1b",
+      "reading_scope": "Printed page 187 / PDF 13 OCR text reconsulted in full. Whole article reading and visual coverage remain attributed to R001. No new image inspection counted here.",
+      "local_text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R001/century_reading/ocr/page_013.txt",
+      "local_text_sha256": "392ff5f650d2680e8e9e66d99c2d6553ba11ad2f06705fdc2268fa681b9ee09b",
+      "source_kind": "Historical author text; borrowed mind versus future independent behavior distinguished"
+    },
+    {
+      "id": "GPT2031_R021_REPORT",
+      "local_path": "/workspace/scratch/6cf1ec619e6f/work/R021/RELATORIO_R021.md",
+      "sha256_at_read": "26de43060f098c3a583166f12dbfdbf2d9c82de0b1f7c3e989333d2c2fd3b1fd",
+      "reading_scope": "Complete local report; connection chiefly §§3–4",
+      "total_lines": 116,
+      "source_kind": "Current project report; no R021 code rerun in this subtask"
+    }
+  ],
+  "additional_consulted_metadata": [
+    "GAU_R008B_README.md",
+    "GAU_referencias_boeing777.json",
+    "GAU_VERIFICACAO_R008B.json",
+    "metadados_fontes.json",
+    "metadados_readmes.json",
+    "R008B_recibo.json"
+  ],
+  "additional_read_source": {
+    "file": "SOURCE_ANCHORS.md",
+    "scope": "Complete short anchor list; underlying external sources not opened in this pass; no new aircraft-certification claim based on this list."
+  },
+  "materialized_not_read": [
+    "proveniencia_boeing777.json"
+  ],
+  "search_limit": "One regex discovery output was truncated; it was not counted as source reading. Selected source ranges were then printed without truncation and read directly.",
+  "actions": {
+    "remote_writes": false,
+    "source_code_executed": false,
+    "simulation_reproduced": false,
+    "hardware_test": false,
+    "R002_files_modified": false
+  },
+  "note_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R002A/BOEING777_PONTE.md",
+  "note_sha256": "351f06d1fd6ac2e6104327dc9d9e3a1163cde324589e4cb444d25590146dcb66"
+}
