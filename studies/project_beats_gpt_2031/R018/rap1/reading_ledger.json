@@ -1,0 +1,467 @@
+{
+  "as_of": "2026-12-13",
+  "language": "pt-BR",
+  "scope": "Bounded discovery from RAP1 and Rivian search (top 100 each), union by Drive ID. Not an exhaustive listing of every Drive file. Canonical means selected read copy, not authoritative source.",
+  "inventory_total_unique_ids": 188,
+  "inventory_files": 186,
+  "inventory_folders": 2,
+  "materialized_source_objects": 12,
+  "unique_materialized_binary_hashes": 11,
+  "sequentially_read_objects": 9,
+  "sequentially_read_lines": 16020,
+  "pdf_text_pages_read": 250,
+  "pdf_visual_pages_inspected": [
+    {
+      "drive_id": "120HvM_GuzwYkFdipbMxb0PLR6tlJUYaq",
+      "page": 169
+    }
+  ],
+  "metadata_only_objects": 176,
+  "other_unread_materialized_objects": 2,
+  "files": [
+    {
+      "title": "RAP1_Technical_Compendium.md",
+      "mime_type": "text/markdown",
+      "size": "28589",
+      "created_at": "2026-12-13T00:24:03.255Z",
+      "updated_at": "2026-12-13T00:24:03.255Z",
+      "parent_ids": [
+        "1HuQdua8YvKJjUTS2x9PEgFNPn7cXXQQM"
+      ],
+      "drive_id": "1QmQvpq3W9F0O6FW9RoUOYQfTqRwp4-Aw",
+      "source_url": "https://drive.google.com/file/d/1QmQvpq3W9F0O6FW9RoUOYQfTqRwp4-Aw/view",
+      "local_filename": "RAP1_Technical_Compendium.md",
+      "family": "math_physical_compendium",
+      "download_bytes": 28589,
+      "sha256": "91812c663d75cd66e082a2b9e96e161d1163380100ba0729f15b033b4736337d",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          360
+        ],
+        [
+          361,
+          720
+        ],
+        [
+          721,
+          1001
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 1001
+    },
+    {
+      "title": "RAP1_Technical_Content_Consolidated.pdf",
+      "mime_type": "application/pdf",
+      "size": "2731876",
+      "created_at": "2026-12-13T00:24:01.663Z",
+      "updated_at": "2026-12-13T00:24:01.663Z",
+      "parent_ids": [
+        "1HuQdua8YvKJjUTS2x9PEgFNPn7cXXQQM"
+      ],
+      "drive_id": "120HvM_GuzwYkFdipbMxb0PLR6tlJUYaq",
+      "source_url": "https://drive.google.com/file/d/120HvM_GuzwYkFdipbMxb0PLR6tlJUYaq/view",
+      "local_filename": "RAP1_Technical_Content_Consolidated.pdf",
+      "family": "research_consolidated",
+      "download_bytes": 2731876,
+      "sha256": "143575ace3341ec6982aa97779aaac6b9be2ffed2804cf5dc08d0b168ae5f604",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "extracted_text_sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          700
+        ],
+        [
+          701,
+          1400
+        ],
+        [
+          1401,
+          2100
+        ],
+        [
+          2101,
+          2800
+        ],
+        [
+          2801,
+          3500
+        ],
+        [
+          3501,
+          4200
+        ],
+        [
+          4201,
+          4900
+        ],
+        [
+          4901,
+          5600
+        ],
+        [
+          5601,
+          6300
+        ],
+        [
+          6301,
+          7000
+        ],
+        [
+          7001,
+          7700
+        ],
+        [
+          7701,
+          8400
+        ],
+        [
+          8401,
+          9100
+        ],
+        [
+          9101,
+          9800
+        ],
+        [
+          9801,
+          10500
+        ],
+        [
+          10501,
+          11200
+        ],
+        [
+          11201,
+          11598
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [
+        169
+      ],
+      "graphical_full_read": false,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "pages": 238,
+      "extracted_text_file": "RAP1_Technical_Content_Consolidated.txt",
+      "extraction_method": "PyMuPDF page.get_text(sort=True), page boundary markers included",
+      "text_sha256": "bcda2c04285e72175cae8caec8a4db78eafed474b82875af66fd4926758cc4c3",
+      "text_line_count": 11598,
+      "source_defect": "Kalman/EKF table formulas are cut at the | character in original PDF. Page 169 visually inspected; full extraction does not recover missing source mathematics."
+    },
+    {
+      "title": "RAP1_math_compendium.pdf",
+      "mime_type": "application/pdf",
+      "size": "23497",
+      "created_at": "2026-12-13T00:24:00.188Z",
+      "updated_at": "2026-12-13T00:24:00.188Z",
+      "parent_ids": [
+        "1HuQdua8YvKJjUTS2x9PEgFNPn7cXXQQM"
+      ],
+      "drive_id": "1ofmJdtRIf2tgbXNierQ7ZDP1m0BxIptg",
+      "source_url": "https://drive.google.com/file/d/1ofmJdtRIf2tgbXNierQ7ZDP1m0BxIptg/view",
+      "local_filename": "RAP1_math_compendium.pdf",
+      "family": "formula_compendium",
+      "download_bytes": 23497,
+      "sha256": "9ddf959b0a7dbb496cd6c2a16e88a48ec1ad10a04e873a5ddce0b25c88affb7b",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "extracted_text_sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          554
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": false,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "pages": 12,
+      "extracted_text_file": "RAP1_math_compendium.txt",
+      "extraction_method": "PyMuPDF page.get_text(sort=True), page boundary markers included",
+      "text_sha256": "fabaadba36fb31c52224703ee5da7e633b687f9a17ee8c27e2677769b0f79a4b",
+      "text_line_count": 554
+    },
+    {
+      "title": "estudo_r22_rivian_rap1_bda_f.md",
+      "mime_type": "text/markdown",
+      "size": "11384",
+      "created_at": "2026-12-13T08:23:21.846Z",
+      "updated_at": "2026-12-13T08:23:21.846Z",
+      "parent_ids": [
+        "1PKMSFf7jy0iqcZy3deQh9Sze8w0QQ0rP"
+      ],
+      "drive_id": "1KcMSL8WTCkYnZAojaZkwXp1qD9FAEj7O",
+      "source_url": "https://drive.google.com/file/d/1KcMSL8WTCkYnZAojaZkwXp1qD9FAEj7O/view",
+      "local_filename": "estudo_r22_rivian_rap1_bda_f.md",
+      "family": "secondary_agent_analysis",
+      "download_bytes": 11384,
+      "sha256": "a8c42701dd6fabc0257c23183134e688e58a49afc25e5d5d2631889b8504c94b",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          81
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 81
+    },
+    {
+      "title": "RAP1_Technical_Compendium.md",
+      "mime_type": "text/markdown",
+      "size": "28589",
+      "created_at": "2026-11-20T23:47:07.830Z",
+      "updated_at": "2026-11-20T23:47:07.841Z",
+      "parent_ids": [
+        "1EAw9cO2yk2o01bPzV1DqHAwtaweYQ5fr"
+      ],
+      "drive_id": "1eaz-ZT1Ll1LNgCJPfPYzefdxuVs5yRZC",
+      "source_url": "https://drive.google.com/file/d/1eaz-ZT1Ll1LNgCJPfPYzefdxuVs5yRZC/view",
+      "local_filename": "1eaz-ZT1Ll1LNgCJPfPYzefdxuVs5yRZC_RAP1_Technical_Compendium.md",
+      "family": "math_physical_compendium",
+      "download_bytes": 28589,
+      "sha256": "91812c663d75cd66e082a2b9e96e161d1163380100ba0729f15b033b4736337d",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "binary_duplicate_verified_not_reread_separately",
+      "read_line_intervals": [],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 1001,
+      "binary_duplicate_of": "1QmQvpq3W9F0O6FW9RoUOYQfTqRwp4-Aw"
+    },
+    {
+      "title": "rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+      "mime_type": "text/markdown",
+      "size": "410644",
+      "created_at": "2026-11-01T01:29:43.335Z",
+      "updated_at": "2026-08-20T02:08:16.158Z",
+      "parent_ids": [
+        "1MxGSq7IbzpKC3BgQVXb1LDXlxWbgLSlj"
+      ],
+      "drive_id": "11NBxklysnsZeosONQyWyat6NpFQVOJo3",
+      "source_url": "https://drive.google.com/file/d/11NBxklysnsZeosONQyWyat6NpFQVOJo3/view",
+      "local_filename": "11NBxklysnsZeosONQyWyat6NpFQVOJo3_rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+      "family": "research_consolidated",
+      "download_bytes": 410644,
+      "sha256": "a1c7937686fbbfc1a469992050edafa12050488a71741d82962aa39623819e65",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "diff_and_selected_fragments_only",
+      "read_line_intervals": [],
+      "next_sequential_line": 1,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 13269,
+      "selected_fragments_inspected_not_contiguous": [
+        77,
+        92,
+        227,
+        245,
+        1351
+      ],
+      "next_pass": "Read complete file sequentially from line 1; 13269 lines. Suggested first range 1–700. Diff inspection does not count as complete read."
+    },
+    {
+      "title": "rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+      "mime_type": "text/markdown",
+      "size": "417092",
+      "created_at": "2026-08-19T06:02:38.121Z",
+      "updated_at": "2026-03-09T00:44:26.000Z",
+      "parent_ids": [
+        "1pS8Tw_Ifmkw9EdZS1Qvx17RLq69Ul35b"
+      ],
+      "drive_id": "14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q",
+      "source_url": "https://drive.google.com/file/d/14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q/view",
+      "local_filename": "14cnBFmGdf24skOlXTTnVK5AyjEZJDx9q_rivian_autonomy_processor_1_rap1_conteudo_tecnico.md",
+      "family": "research_consolidated",
+      "download_bytes": 417092,
+      "sha256": "387bf93582e61b1bc1940260ffcd6edc68bbaf6833789839ed9698cd655822a9",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "diff_and_selected_fragments_only",
+      "read_line_intervals": [],
+      "next_sequential_line": 1,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 13269,
+      "selected_fragments_inspected_not_contiguous": [
+        77,
+        92,
+        227,
+        245,
+        1351
+      ],
+      "next_pass": "Read complete file sequentially from line 1; 13269 lines. Suggested first range 1–700. Diff inspection does not count as complete read."
+    },
+    {
+      "title": "rivian_autonomy_processor_1_rap1_technical_formula_compendium.md",
+      "mime_type": "text/markdown",
+      "size": "17495",
+      "created_at": "2026-11-01T01:29:43.061Z",
+      "updated_at": "2026-08-20T02:08:16.158Z",
+      "parent_ids": [
+        "1MxGSq7IbzpKC3BgQVXb1LDXlxWbgLSlj"
+      ],
+      "drive_id": "1Xj3JsHvmfgj31YN8d_oFp9accGImljyk",
+      "source_url": "https://drive.google.com/file/d/1Xj3JsHvmfgj31YN8d_oFp9accGImljyk/view",
+      "local_filename": "1Xj3JsHvmfgj31YN8d_oFp9accGImljyk_rivian_autonomy_processor_1_rap1_technical_formula_compendium.md",
+      "family": "formula_compendium",
+      "download_bytes": 17495,
+      "sha256": "77aff818fc310fdb90faf786f07adb0076d103cabc508b945aefc98fe25f2271",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          420
+        ],
+        [
+          421,
+          832
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 832
+    },
+    {
+      "title": "rivian_autonomy_processor_1_rap1_technical_formula_compendium.md",
+      "mime_type": "text/markdown",
+      "size": "17696",
+      "created_at": "2026-08-01T10:46:06.035Z",
+      "updated_at": "2026-08-01T10:48:23.045Z",
+      "parent_ids": [
+        "1g3eSXSaH85rR8AHBYdpjKT-cznqk7KiK"
+      ],
+      "drive_id": "19vQGz7msXLFFJV5fs6B6CD624FuWA5jd",
+      "source_url": "https://drive.google.com/file/d/19vQGz7msXLFFJV5fs6B6CD624FuWA5jd/view",
+      "local_filename": "19vQGz7msXLFFJV5fs6B6CD624FuWA5jd.md",
+      "family": "formula_compendium",
+      "download_bytes": 17696,
+      "sha256": "e053bb96f4afff44f877ed7cd095f3cb8f5481176686cebc8e2a0773dd3fa518",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          832
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 832
+    },
+    {
+      "title": "RAP1_Technical_Compendium.md",
+      "mime_type": "text/markdown",
+      "size": "27961",
+      "created_at": "2026-11-01T01:29:41.156Z",
+      "updated_at": "2026-08-20T02:08:15.948Z",
+      "parent_ids": [
+        "1MxGSq7IbzpKC3BgQVXb1LDXlxWbgLSlj"
+      ],
+      "drive_id": "1kS6LHUI6egUnaBQDPQaOkpTuKL9lpYF3",
+      "source_url": "https://drive.google.com/file/d/1kS6LHUI6egUnaBQDPQaOkpTuKL9lpYF3/view",
+      "local_filename": "1kS6LHUI6egUnaBQDPQaOkpTuKL9lpYF3.md",
+      "family": "math_physical_compendium",
+      "download_bytes": 27961,
+      "sha256": "486073f58db5a46a15fdfa5f4d7a568575302fc65aa80bebea35a316d383e4ac",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          1001
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 1001
+    },
+    {
+      "title": "RESUMO EXECUTIVO - Pesquisa Massiva sobre Rivian Autonomy Processor 1 (RAP1).md",
+      "mime_type": "text/markdown",
+      "size": "2475",
+      "created_at": "2026-06-05T15:51:48.675Z",
+      "updated_at": "2026-05-17T07:26:22.000Z",
+      "parent_ids": [
+        "1KtyAxffhw0lSYvchtXW_dZVNxx-5tsJB"
+      ],
+      "drive_id": "1866b_NaAnIOL0SylX_f4QyrENpctLCSv",
+      "source_url": "https://drive.google.com/file/d/1866b_NaAnIOL0SylX_f4QyrENpctLCSv/view",
+      "local_filename": "1866b_NaAnIOL0SylX_f4QyrENpctLCSv.md",
+      "family": "research_executive_summary",
+      "download_bytes": 2475,
+      "sha256": "a825123e76358fba3e0e6b63ba24f002ce850d62f30b96f7be886db404f0963b",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          46
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 46
+    },
+    {
+      "title": "rivian_autonomy_processor_1_rap1_technical_formula_compendium_20260527T024039Z.md",
+      "mime_type": "text/markdown",
+      "size": "2602",
+      "created_at": "2026-05-30T14:48:09.870Z",
+      "updated_at": "2026-05-27T02:41:16.487Z",
+      "parent_ids": [
+        "1JAgTkyedIkPT0925s21ieAqbbh-yb1Xq"
+      ],
+      "drive_id": "1gPj2I7lkhaJz6ctEFBqpG1ZdPo7MqTnj",
+      "source_url": "https://drive.google.com/file/d/1gPj2I7lkhaJz6ctEFBqpG1ZdPo7MqTnj/view",
+      "local_filename": "1gPj2I7lkhaJz6ctEFBqpG1ZdPo7MqTnj.md",
+      "family": "prior_reading_record",
+      "download_bytes": 2602,
+      "sha256": "63efda4b002e73bde7f435156e8d71d7a54ff8b451305d797517888acaff79cb",
+      "method": "Google Drive fetch download_raw_file=true include_base64=false, download bytes via returned temporary URL",
+      "status": "sequential_complete",
+      "read_line_intervals": [
+        [
+          1,
+          75
+        ]
+      ],
+      "next_sequential_line": null,
+      "visual_pages_inspected": [],
+      "graphical_full_read": null,
+      "source_authority": "secondary compilation or prior agent analysis; not an official silicon datasheet",
+      "line_count": 75
+    }
+  ],
+  "limitations": [
+    "No assertion that all RAP1 files in Drive were read.",
+    "Only downloaded byte-identical copies are deduplicated by hash. Same title and size alone do not prove duplication.",
+    "Full text reading is not equivalent to independent verification of each scientific reference.",
+    "PDF tables can lose formula content in the source rendering; reading cannot repair nonexistent source symbols.",
+    "No hardware RAP1 measurements or bench tests were performed."
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "name": "huge_integer_value",
+    "exception": "OverflowError",
+    "message": "int too large to convert to float"
+  },
+  {
+    "name": "huge_clock_uncertainty",
+    "exception": "OverflowError",
+    "message": "int too large to convert to float"
+  },
+  {
+    "name": "supported_but_support_not_preserved",
+    "returned": {
+      "status": "budget_consistent",
+      "reason": "conditional_ledger_only",
+      "actuator_authority": false,
+      "timing_ok": true,
+      "energy_ok": true,
+      "energy_required_J": 178.0,
+      "transition_time_upper_s": 0.30000000000000004
+    }
+  }
+]

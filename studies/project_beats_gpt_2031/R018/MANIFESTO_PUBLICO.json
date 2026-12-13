@@ -1,0 +1,101 @@
+{
+  "scope": "own reports, code and synthetic outcomes; no complete external web sources",
+  "status": "R018 core verified; two long RAP1 variants still being read",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 17501,
+      "sha256": "ae52fc0ea5143385833d0ed8d8e07c5a438d72c010cf3dc4e402ef92a6ebd29f"
+    },
+    {
+      "path": "RETOMADA.json",
+      "bytes": 1732,
+      "sha256": "34736203d7ed7ba2be1702ab52d70cf968832cfbbdc88cfc0e183493e0fa6812"
+    },
+    {
+      "path": "continuidade/COBERTURA_NOTE20_R018.json",
+      "bytes": 915,
+      "sha256": "00ec688036910d7e4dc8b46c4401f04d037a0bb6b9f3bfbba54a64d00dfeaaf0"
+    },
+    {
+      "path": "continuidade/RECONCILIACAO_RETORNO_X9_R018.json",
+      "bytes": 3218,
+      "sha256": "941b91dffeba8a2a758cb3522e5ccf17c32c98ffe20d17fc64b7093d818a7e0a"
+    },
+    {
+      "path": "continuidade/RECUPERACAO_GAU_X9_NOTE20_R018.md",
+      "bytes": 12187,
+      "sha256": "08a8a75fcd78d7f7876c7dd60b0c5ba989ba94d5a313985669cd6275fcdd5686"
+    },
+    {
+      "path": "continuidade/REVISAO_CONTRATO_V2_PROBES.json",
+      "bytes": 599,
+      "sha256": "e3ccc21c999ef96c4e61baf775c334dbb1dd5eeb0a0bb09a76b0cd972df9e7b3"
+    },
+    {
+      "path": "continuidade/REVISAO_INDEPENDENTE_CONTRATO_R018.json",
+      "bytes": 2191,
+      "sha256": "04f3899876edfb9a8ecaac24f1fdf8bd34dff9c938539351e7e683cac91aaba5"
+    },
+    {
+      "path": "continuidade/REVISAO_INDEPENDENTE_CONTRATO_R018.md",
+      "bytes": 3185,
+      "sha256": "d19a70c01cec19230a80aad27c6176be2a57dc0178f5d38f1e5393f736f23949"
+    },
+    {
+      "path": "dji/DJI_GPT2031_relatorio_20261213.md",
+      "bytes": 25565,
+      "sha256": "2901238466727a0e85981a61854273176194e9612ea71d733cd6d0af0b0266bb"
+    },
+    {
+      "path": "dji/DJI_fontes_20261213.json",
+      "bytes": 9893,
+      "sha256": "841adffb8a38f66c3b451e37c7362bf6d16945efc1931c7e2d09c54a035fe5fe"
+    },
+    {
+      "path": "dji/DJI_matriz_cobertura_20261213.csv",
+      "bytes": 4057,
+      "sha256": "5f9369a147c235531846e8c41f9df204278557c505e26a6ed626bb4165a5e2e1"
+    },
+    {
+      "path": "percepcao/README.md",
+      "bytes": 2125,
+      "sha256": "150d7e0f75b34bf0d0941e35efef008264e7ed3dfb0b4d2a7143f59a614d6c1b"
+    },
+    {
+      "path": "percepcao/RESULTADOS_REPLAY.json",
+      "bytes": 62895,
+      "sha256": "aeebaa74b0aedb4f60e9488ad2b98e0d6ecffb6d4b107ddb81eabd713af5e845"
+    },
+    {
+      "path": "percepcao/contrato_v2.py",
+      "bytes": 10286,
+      "sha256": "13cbdb92dd163184aae30f5103de383b2c7f5d89e42926ab4ceaa4bc68aa1fc4"
+    },
+    {
+      "path": "percepcao/replay_cenarios.py",
+      "bytes": 9338,
+      "sha256": "d25cbcec6aa3b1f4248eb6010e3db6574db9f62db1c43f48246b83fb6b41d4ca"
+    },
+    {
+      "path": "rap1/equation_checks.json",
+      "bytes": 1217,
+      "sha256": "9622287736276ac782c354bb4ec93d59a1ca7b6c8a7a845421367a46f2b3e82e"
+    },
+    {
+      "path": "rap1/errata.csv",
+      "bytes": 6827,
+      "sha256": "a2d5e8dc9a687749ae7fe95186438200a64489f64c2144593e598972dd3b11c0"
+    },
+    {
+      "path": "rap1/findings_report.md",
+      "bytes": 17349,
+      "sha256": "04496f2495a4205e33aea0e7b12e486dfa59bec41e5d9bac6576b2b30abcfd50"
+    },
+    {
+      "path": "rap1/reading_ledger.json",
+      "bytes": 17758,
+      "sha256": "020554b1044f57fb876308651e11c14ec0d4a9f7950a97dbddf2e900344a3d8a"
+    }
+  ]
+}

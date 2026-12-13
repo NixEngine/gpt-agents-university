@@ -1,0 +1,63 @@
+{
+  "kind": "analytical_counterexamples_not_hardware_tests",
+  "as_of": "2026-12-13",
+  "rate_monotonic": {
+    "tasks": [
+      {
+        "C": 2,
+        "T": 5,
+        "D": 5
+      },
+      {
+        "C": 4,
+        "T": 7,
+        "D": 7
+      }
+    ],
+    "assumptions": [
+      "single_processor",
+      "preemptive_fixed_priority",
+      "independent_periodic_tasks",
+      "simultaneous_release",
+      "higher_priority_shorter_period"
+    ],
+    "utilization": 0.9714285714285714,
+    "task2_response_iteration": [
+      4,
+      6,
+      8
+    ],
+    "task2_response": 8,
+    "deadline": 7,
+    "deadline_miss": true
+  },
+  "closest_approach": {
+    "r": [
+      10,
+      10
+    ],
+    "v": [
+      -1,
+      0
+    ],
+    "convention": "r(t)=r+v*t",
+    "t_star_seconds": 10,
+    "d_min_m": 10,
+    "combined_radius_m": 1,
+    "collision": false
+  },
+  "arithmetic": {
+    "HBM_given_expression": 819.2,
+    "HBM_units": "GB/s with given stated operands",
+    "SPP_given_expression": 5376
+  },
+  "thermal": {
+    "C_J_per_K": 10,
+    "R_K_per_W": 2,
+    "P_W": 20,
+    "T_C": 60,
+    "Ta_C": 20,
+    "correct_dT_dt_K_per_s": 0.0,
+    "source_expression_numerical_value_not_dimensionally_valid": -18.0
+  }
+}

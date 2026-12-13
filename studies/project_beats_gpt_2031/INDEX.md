@@ -45,3 +45,12 @@ Os documentos e os manifestos das rodadas anteriores permanecem preservados. Cad
 ## R013 — Prumo, energia por serviço e proteção do núcleo · 13/12/2026
 
 [Relatório](R013/README.md), [energia](R013/energia/README.md), [protótipo próprio](R013/prototipo/README.md), [adendo de medições](R013/PROTOCOLO_MEDICOES_X9.md) e [plano das rodadas](R013/PLANO_RODADAS.md). Leitura integral de 17 originais selecionados; B+DA+F preservada como variante Prumo. Cálculo hipotético de 1.296 casos: 954 viáveis temporalmente, 342 inviáveis e 27 grupos empatados; revisão Decimal sem divergências. Protótipo C++20 com 30 verificações, sem integração física ou execução dos originais. Achados estáticos de temperatura negativa e ordem temporal de ACK preservados com limites. R014 compara arquiteturas sob premissas conciliadas; R015 depende de dados instrumentados. Nenhuma nova carga X9 foi iniciada nesta rodada.
+
+
+## R014–R017 — Continuidade preservada na BVG · 13/12/2026
+
+As rodadas intermediárias foram recuperadas pelas fontes persistidas: [R014 — mapa dos acervos](https://drive.google.com/drive/folders/1a1qD7dOO5ILOKWm3J3omHwhWC7FkFzbq), [R015 — inventário e X9](https://drive.google.com/drive/folders/1oOJTX2atXlWA5NFK__-CiEx7ZXb8ifPl), [R016 — correções e sobrevivência](https://drive.google.com/drive/folders/1zbUplZTB1lc6oDqZaBdWe-mkkT8Lm86T), [R017 — observador, observação e observado](https://drive.google.com/drive/folders/1H9_SMLdJZO2EmwvtuNc_RXFTztv7lWcA). Esses links preservam continuidade, sem afirmar que todos os arquivos dessas rodadas estão replicados neste repositório.
+
+## R018 — RAP1, DJI e validade por componente · 13/12/2026
+
+[Relatório](R018/README.md), [contrato executável](R018/percepcao/README.md), [revisão independente](R018/continuidade/REVISAO_INDEPENDENTE_CONTRATO_R018.md), [RAP1](R018/rap1/findings_report.md) e [DJI](R018/dji/DJI_GPT2031_relatorio_20261213.md). 46 cenários sintéticos executados e seis probes independentes; identidade, aquisição por componente, semântica de processamento, causas comuns declaradas e energia de transferência. Novo retorno X9 reconciliado com falhas preservadas; Note20 principal integralmente lido. Texto das 238 páginas RAP1 e compêndios menores relidos; as duas variantes grandes têm cobertura própria no checkpoint. [Bancada completa](https://drive.google.com/drive/folders/1uR_SOV77uWKc9RS7vWHXFY4R-8obRLZ6). Nenhuma validação física ou autoridade de atuação é conferida pelos testes.

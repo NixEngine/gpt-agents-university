@@ -1,0 +1,267 @@
+{
+  "retrieved_date": "2026-12-13",
+  "source_count": 29,
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Flight Controller — Mobile SDK (legado, 2018)",
+      "url": "https://developer.dji.com/mobile-sdk/documentation/introduction/component-guide-flightController.html",
+      "ref": "turn368167278view0",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S02",
+      "title": "Flight Control — eixos e referenciais",
+      "url": "https://developer.dji.com/mobile-sdk/documentation/introduction/flightController_concepts.html",
+      "ref": "turn378412837view0",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S03",
+      "title": "Flight Controller — Onboard SDK (legado, 2019)",
+      "url": "https://developer.dji.com/onboard-sdk/documentation/guides/component-guide-flight-control.html",
+      "ref": "turn368167278view1",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S04",
+      "title": "Telemetry Topics — OSDK M210V2/M300",
+      "url": "https://developer.dji.com/onboard-api-reference/group__telem.html",
+      "ref": "turn505365299view0",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S05",
+      "title": "Flight Altitude — OSDK (2020)",
+      "url": "https://developer.dji.com/onboard-sdk/documentation/guides/component-guide-altitude.html",
+      "ref": "turn485538464view0",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S06",
+      "title": "Control Authority — OSDK (2017)",
+      "url": "https://developer.dji.com/onboard-sdk/documentation/guides/component-guide-control-authority.html",
+      "ref": "turn485538464view1",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S07",
+      "title": "Time Sync — OSDK M210 V2",
+      "url": "https://developer.dji.com/onboard-sdk/documentation/guides/component-guide-time-sync.html",
+      "ref": "turn485538464view2",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S08",
+      "title": "Advanced Sensing Stereo Camera — M210",
+      "url": "https://developer.dji.com/onboard-sdk/documentation/guides/component-guide-advanced-sensing-stereo-camera.html",
+      "ref": "turn378412837view2",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S09",
+      "title": "Target Tracking Sample — M210",
+      "url": "https://developer.dji.com/onboard-sdk/documentation/sample-doc/advanced-sensing-target-tracking.html",
+      "ref": "turn378412837view3",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S10",
+      "title": "Gimbal — Mobile SDK",
+      "url": "https://developer.dji.com/mobile-sdk/documentation/introduction/component-guide-gimbal.html",
+      "ref": "turn378412837view1",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S11",
+      "title": "Air 3S — Specifications",
+      "url": "https://www.dji.com/air-3s/specs",
+      "ref": "turn113985591view2",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S12",
+      "title": "Air 3S — FAQ",
+      "url": "https://www.dji.com/air-3s/faq",
+      "ref": "turn458920137view0",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S13",
+      "title": "Air 3S User Manual — conteúdo v1.0 2024.10, arquivo em diretório 20260423",
+      "url": "https://dl.djicdn.com/downloads/DJI_Air_3S/UM/20260423/DJI_Air_3S_um_en.pdf",
+      "ref": "turn858467976view2",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S14",
+      "title": "Mavic 4 Pro — DJI Europe press release, 2025-05-13",
+      "url": "https://www.mynewsdesk.com/uk/dji/pressreleases/dji-mavic-4-pro-unlocks-shots-from-any-angle-for-aerial-narrators-3385627",
+      "ref": "turn798650098view3",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S15",
+      "title": "Mavic 4 Pro — Specifications (ES)",
+      "url": "https://www.dji.com/es/mavic-4-pro/specs",
+      "ref": "turn858467976view1",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S16",
+      "title": "Mavic 4 Pro User Manual v1.2 2025.09",
+      "url": "https://dl.djicdn.com/downloads/mavic-4-pro/20250925/DJI_Mavic_4_Pro_User_Manual_v1.2_en.pdf",
+      "ref": "turn798650098view1",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S17",
+      "title": "DJI Neo — Specifications",
+      "url": "https://www.dji.com/neo/specs",
+      "ref": "turn113985591view3",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S18",
+      "title": "DJI Neo — Support",
+      "url": "https://www.dji.com/support/product/neo",
+      "ref": "turn103601039search0",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S19",
+      "title": "FaceAware — IntelligentFlightAssistant Android API",
+      "url": "https://developer.dji.com/api-reference/android-api/Components/IntelligentFlightAssistant/DJIIntelligentFlightAssistant.html",
+      "ref": "turn378412837view5",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S20",
+      "title": "Matrice 400 — Specifications",
+      "url": "https://enterprise.dji.com/matrice-400/specs",
+      "ref": "turn555912147view3",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S21",
+      "title": "Matrice 400 — FAQ",
+      "url": "https://enterprise.dji.com/matrice-400/faq",
+      "ref": "turn458920137view2",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S22",
+      "title": "Matrice 4 series — official product page (search-text usable; open empty)",
+      "url": "https://www.dji.com/matrice-4-series",
+      "ref": "turn110100093search3",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S23",
+      "title": "FlightHub 2 — Release notes, AI recognition",
+      "url": "https://fh.dji.com/user-manual/en/release-notes/release-notes-public.html",
+      "ref": "turn110100093search4",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S24",
+      "title": "Manifold 3 — Specifications",
+      "url": "https://enterprise.dji.com/manifold-3/specs",
+      "ref": "turn505365299view2",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S25",
+      "title": "Manifold 3 — FAQ",
+      "url": "https://enterprise.dji.com/manifold-3/faq",
+      "ref": "turn110100093search1",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S26",
+      "title": "Manifold 3 — PSDK hardware tutorial (2026-03-18)",
+      "url": "https://developer.dji.com/doc/payload-sdk-tutorial/en/manifold-quick-start/manifold-development-introduction/manifold-product.html",
+      "ref": "turn110100093search2",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S27",
+      "title": "Smart Battery — Mobile SDK (legado)",
+      "url": "https://developer.dji.com/mobile-sdk/documentation/introduction/component-guide-battery.html",
+      "ref": "turn858467976view3",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S28",
+      "title": "BatteryKey — MSDK v5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IKeyManager/Key_Battery_BatteryKey.html",
+      "ref": "turn113985591view1",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    },
+    {
+      "id": "S29",
+      "title": "Intelligent Flight Battery Technical Specifications",
+      "url": "https://support.dji.com/help/content?customId=en-us03400006564&documentType=artical&lang=en&paperDocType=paper&spaceId=34",
+      "ref": "turn517512495search4",
+      "retrieved_date": "2026-12-13",
+      "source_type": "primary_manufacturer",
+      "measured_by_this_agent": false
+    }
+  ]
+}

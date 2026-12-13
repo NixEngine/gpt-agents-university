@@ -1,0 +1,76 @@
+{
+  "schema": "gpt2031.independent_review.r018.v1",
+  "reviewer": "GPT subagent gau_recovery",
+  "review_type": "leitura integral previa e verificacao dirigida posterior dos reparos; seis probes proprios",
+  "physical_validation": false,
+  "no_remote_actions": true,
+  "received_external_code_executed": false,
+  "probes_own_code": [
+    {
+      "name": "huge_integer_value",
+      "returned": {
+        "status": "inconclusive",
+        "reason": "nonfinite_or_missing_value",
+        "actuator_authority": false
+      },
+      "passed": true
+    },
+    {
+      "name": "huge_clock_uncertainty",
+      "returned": {
+        "status": "inconclusive",
+        "reason": "bound_overflow",
+        "actuator_authority": false
+      },
+      "passed": true
+    },
+    {
+      "name": "different_component_same_epoch_and_target",
+      "returned": {
+        "status": "inconclusive",
+        "reason": "mismatch_component_id",
+        "actuator_authority": false
+      },
+      "passed": true
+    },
+    {
+      "name": "missing_component_identity",
+      "returned": {
+        "status": "inconclusive",
+        "reason": "mismatch_component_id",
+        "actuator_authority": false
+      },
+      "passed": true
+    },
+    {
+      "name": "supported_but_support_not_preserved",
+      "returned": {
+        "status": "inconclusive",
+        "reason": "support_during_transition_unproven",
+        "actuator_authority": false
+      },
+      "passed": true
+    },
+    {
+      "name": "same_component_twice_with_complementary_rows",
+      "returned": {
+        "status": "inconclusive",
+        "reason": "same_component_counted_twice",
+        "actuator_authority": false
+      },
+      "passed": true
+    }
+  ],
+  "all_targeted_probes_passed": true,
+  "replay_result_read_only": {
+    "total": 46,
+    "passed": 46,
+    "physical_validation": false,
+    "no_actuator_authority": true
+  },
+  "source_hashes": {
+    "contrato_v2.py": "13cbdb92dd163184aae30f5103de383b2c7f5d89e42926ab4ceaa4bc68aa1fc4",
+    "replay_cenarios.py": "d25cbcec6aa3b1f4248eb6010e3db6574db9f62db1c43f48246b83fb6b41d4ca",
+    "RESULTADOS_REPLAY.json": "aeebaa74b0aedb4f60e9488ad2b98e0d6ecffb6d4b107ddb81eabd713af5e845"
+  }
+}

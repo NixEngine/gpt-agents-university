@@ -1,0 +1,44 @@
+{
+  "schema": "gpt2031.read_coverage.v1",
+  "file_name": "note20_ultra_exynos_framework_final.md",
+  "drive_id": "1zoFYD__Vn0jjpIsMWWzxvfJB_Wtjdkb8",
+  "sha256": "6d35d3b35900c4de6649c3dfcc4e8c5aeb5d8285229388c1816171081508ddab",
+  "bytes": 168200,
+  "lines": 1859,
+  "reader": "GPT subagent gau_recovery",
+  "read_method": "leitura sequencial de texto UTF-8 por blocos, todos exibidos sem truncamento",
+  "ranges_inclusive": [
+    [
+      1,
+      220
+    ],
+    [
+      221,
+      480
+    ],
+    [
+      481,
+      760
+    ],
+    [
+      761,
+      1040
+    ],
+    [
+      1041,
+      1320
+    ],
+    [
+      1321,
+      1600
+    ],
+    [
+      1601,
+      1859
+    ]
+  ],
+  "text_coverage": "integral",
+  "bibliographic_sources_coverage": "seletiva: Samsung Exynos 990, Samsung Newsroom BR Note20, NXP UWB; nao leitura integral das referencias",
+  "code_received_executed": false,
+  "hardware_accessed": false
+}

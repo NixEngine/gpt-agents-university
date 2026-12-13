@@ -1,0 +1,76 @@
+{
+  "schema": "gpt2031.x9_return_reconciliation.r018.v1",
+  "zip_bytes": 44036,
+  "zip_sha256": "6351e28615a3f8a07b5088e54faf05d9fa28d2b6175124f6c09247545c5b5c3d",
+  "zip_matches_published_sha256": true,
+  "checks": [
+    {
+      "id": "C1_cocoon_3d_thermal_cuda",
+      "source_path": "src/patched_c1_c2/cocoon_3d_thermal_cuda.cu",
+      "source_bytes": 29843,
+      "source_sha256": "4450bf10f3b9d33d41a1fb8f4470938e870699851db3f228909d194447c6fdaa",
+      "matches_receipt": true,
+      "compilation_rc_reported": 0,
+      "compilation_stdout_reported": "",
+      "compilation_stderr_reported": "",
+      "compiled_binary_verified_locally": false,
+      "binary_sha256_reported": "3d060e813208cc17d7be7a668cb4c06fbafe15fab94b2f58cdb70da9a1a81af6"
+    },
+    {
+      "id": "C2_biceps_impact_3d_cuda",
+      "source_path": "src/patched_c1_c2/biceps_impact_3d_cuda.cu",
+      "source_bytes": 26474,
+      "source_sha256": "2db7d7161d8eb958de062f1c84655160c13444bbb43a80d4a1e36eed88fd9526",
+      "matches_receipt": true,
+      "compilation_rc_reported": 0,
+      "compilation_stdout_reported": "",
+      "compilation_stderr_reported": "",
+      "compiled_binary_verified_locally": false,
+      "binary_sha256_reported": "1510148ce28c9ed5ea9102b85fc87b3398816b8aaf388b8f5479bd3792a839b6"
+    },
+    {
+      "id": "C3_dawt_chimney_lbm3d_cuda",
+      "source_path": "src/patched_c3/proposta/src/dawt_chimney_lbm3d_cuda.cu",
+      "source_bytes": 36611,
+      "source_sha256": "7dd97d381c12b67f3e85e84209d08f749c07e7ba93f3f7e14c5c9038c92d90b6",
+      "matches_receipt": true,
+      "compilation_rc_reported": 0,
+      "compilation_stdout_reported": "",
+      "compilation_stderr_reported": "",
+      "compiled_binary_verified_locally": false,
+      "binary_sha256_reported": "81b655a67afcd1e3d560715abf48dd837e43896d077ef8254c0c1e4fe0f4395b"
+    },
+    {
+      "id": "C3_microensaio_startup_r016",
+      "source_path": "src/patched_c3/microensaio_startup_r016.cu",
+      "source_bytes": 4099,
+      "source_sha256": "5336c96943b87b3829a1b270f9aaee99e477c783c3d2934ea82de7d828858dd1",
+      "matches_receipt": true,
+      "compilation_rc_reported": 0,
+      "compilation_stdout_reported": "",
+      "compilation_stderr_reported": "",
+      "compiled_binary_verified_locally": false,
+      "binary_sha256_reported": "4008ad56889eca0bf7479dc5ebddfbbf137ba07074b6aadc834caabf3df5d603"
+    }
+  ],
+  "all_4_source_hashes_match": true,
+  "compilation_evidence": "comandos, rc, stdout/stderr e hashes declarados pelo executor; nao compilado nesta sessao",
+  "micro_run_evidence": "dois logs recebidos, normal e negativo sem sanitizer; rc=0 em ambos",
+  "negative_control_instrumented": "nao_executado_ferramenta_ausente",
+  "full_C1_C2_C3_runs": "nao_executados_neste_retorno",
+  "C1_arrays": "nao_exportados_na_execucao_original",
+  "host_suite_counts_reported": [
+    40,
+    32,
+    6,
+    70
+  ],
+  "additional_scripts_rc1": [
+    "conferir_independente.py",
+    "conferir_momentos_c3.py"
+  ],
+  "additional_scripts_reason_reported": "caminhos relativos a R015; paridade verificada por hash diretamente",
+  "additional_scripts_stderr_preserved": false,
+  "physical_validation": false,
+  "remote_actions_this_session": false
+}

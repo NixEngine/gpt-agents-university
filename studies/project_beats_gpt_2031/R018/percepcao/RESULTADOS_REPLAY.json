@@ -1,0 +1,2219 @@
+{
+  "schema": "GPT2031-R018/synthetic-replay/v1",
+  "physical_validation": false,
+  "measured_latency_s": null,
+  "measured_energy_J": null,
+  "thresholds": "Constructed examples; not calibrated for the roupagem",
+  "source_of_fault_cases": [
+    "DJI OSDK telemetry held values and filtered RAW",
+    "R017 target observability and independent age bounds"
+  ],
+  "total": 46,
+  "passed": 46,
+  "no_actuator_authority": true,
+  "scenarios": [
+    {
+      "name": "fresh_filtered_measurement",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "qualified_conditionally",
+        "reason": "declared_contract_satisfied",
+        "actuator_authority": false,
+        "value": 0.0,
+        "radius": 0.0074,
+        "age_upper_ns": 6000000,
+        "processing": "filtered"
+      },
+      "expected_status": "qualified_conditionally",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "healthy_repeated_value_new_acquisition",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 9,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "qualified_conditionally",
+        "reason": "declared_contract_satisfied",
+        "actuator_authority": false,
+        "value": 0.0,
+        "radius": 0.0074,
+        "age_upper_ns": 6000000,
+        "processing": "filtered"
+      },
+      "expected_status": "qualified_conditionally",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "new_packet_old_acquisition",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9900000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ],
+        "received_ns": 10000000000
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "stale",
+        "reason": "component_age_limit",
+        "actuator_authority": false,
+        "age_upper_ns": 101000000
+      },
+      "expected_status": "stale",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "held_height_with_new_packet",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": true,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ],
+        "received_ns": 10000000000
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "held_value_or_unknown_hold_semantics",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "fresh_height_synthetic",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m",
+        "target": "height-above-ground",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 2.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m",
+        "target": "height-above-ground",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "qualified_conditionally",
+        "reason": "declared_contract_satisfied",
+        "actuator_authority": false,
+        "value": 2.0,
+        "radius": 0.0074,
+        "age_upper_ns": 6000000,
+        "processing": "filtered"
+      },
+      "expected_status": "qualified_conditionally",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "longitude_stopped_while_height_updates_synthetic",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "rad",
+        "target": "longitude",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 7,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "rad",
+        "target": "longitude",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "acquisition_sequence_not_advanced",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": "acquisition_sequence_not_advanced",
+      "passed": true
+    },
+    {
+      "name": "packet_counter_misused",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "packet_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "packet_freshness_is_not_acquisition",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "unknown_hold_semantics",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": null,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "held_value_or_unknown_hold_semantics",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "unknown_processing_even_when_named_raw",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "RAW",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "processing_unknown",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "raw_claim_without_evidence",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "physical_unfiltered",
+        "processing_evidence": false,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "processing_semantics_unverified",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "unmapped_clock",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-0",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "mismatch_clock_map",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "reboot_epoch",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-0",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "mismatch_epoch",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "sensor_remounted",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-0",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "mismatch_module_version",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "different_sensor_same_metadata",
+      "input": {
+        "component_id": "another-sensor",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "mismatch_component_id",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": "mismatch_component_id",
+      "passed": true
+    },
+    {
+      "name": "frd_neu_not_converted",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "FRD",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "mismatch_frame",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "unknown_validity",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": null,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "provider_validity_missing_or_false",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "dark_textureless_vision",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": false,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "operating_envelope_unverified",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "absent_not_zero",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": null,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "nonfinite_or_missing_value",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "future_clock_error",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 10002000000,
+        "uncertainty_ns": 1,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "acquisition_demonstrably_in_future",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "clock_uncertainty_crosses_age_limit",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 20000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "stale",
+        "reason": "component_age_limit",
+        "actuator_authority": false,
+        "age_upper_ns": 25000000
+      },
+      "expected_status": "stale",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "negative_bound",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": -1.0,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "invalid",
+        "reason": "negative_bound",
+        "actuator_authority": false
+      },
+      "expected_status": "invalid",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "unqualified_noise_sigma",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": false,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "unqualified_bound",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "boolean_sequence_rejected",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": true,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "acquisition_sequence_unknown",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "epoch_nanoseconds_remain_exact",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9999999999,
+        "uncertainty_ns": 0,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 20000000
+      },
+      "now_ns": 10000000000,
+      "output": {
+        "status": "qualified_conditionally",
+        "reason": "declared_contract_satisfied",
+        "actuator_authority": false,
+        "value": 0.0,
+        "radius": 0.0050000004,
+        "age_upper_ns": 1,
+        "processing": "filtered"
+      },
+      "expected_status": "qualified_conditionally",
+      "expected_reason": null,
+      "passed": true
+    },
+    {
+      "name": "direct_foot_ground",
+      "input": [
+        {
+          "component_id": "direct-foot-ground",
+          "epoch": "boot-1",
+          "module_version": "body-1",
+          "frame": "ground",
+          "unit": "m/s",
+          "target": "foot-ground-speed",
+          "clock_map": "map-1",
+          "valid": true,
+          "envelope_verified": true,
+          "processing": "filtered",
+          "processing_evidence": true,
+          "freshness_evidence": "acquisition_counter",
+          "held_last_value": false,
+          "acquired_ns": 9995000000,
+          "uncertainty_ns": 1000000,
+          "acquisition_seq": 8,
+          "previous_acquisition_seq": 7,
+          "value": 0.0,
+          "error_bound": 0.005,
+          "derivative_bound": 0.4,
+          "bounds_qualified": true,
+          "coefficients": [
+            0,
+            1,
+            -1
+          ]
+        }
+      ],
+      "output": {
+        "status": "within_bound",
+        "reason": "conditional_interval",
+        "actuator_authority": false,
+        "estimate": 0.0,
+        "radius": 0.0074,
+        "absolute_bounds": [
+          0.0,
+          0.0074
+        ],
+        "components": [
+          {
+            "status": "qualified_conditionally",
+            "reason": "declared_contract_satisfied",
+            "actuator_authority": false,
+            "value": 0.0,
+            "radius": 0.0074,
+            "age_upper_ns": 6000000,
+            "processing": "filtered"
+          }
+        ]
+      },
+      "expected_status": "within_bound",
+      "passed": true
+    },
+    {
+      "name": "encoder_duplicated_still_unobservable",
+      "input": [
+        {
+          "component_id": "direct-foot-ground",
+          "epoch": "boot-1",
+          "module_version": "body-1",
+          "frame": "ground",
+          "unit": "m/s",
+          "target": "foot-ground-speed",
+          "clock_map": "map-1",
+          "valid": true,
+          "envelope_verified": true,
+          "processing": "filtered",
+          "processing_evidence": true,
+          "freshness_evidence": "acquisition_counter",
+          "held_last_value": false,
+          "acquired_ns": 9995000000,
+          "uncertainty_ns": 1000000,
+          "acquisition_seq": 8,
+          "previous_acquisition_seq": 7,
+          "value": 0.0,
+          "error_bound": 0.005,
+          "derivative_bound": 0.4,
+          "bounds_qualified": true,
+          "coefficients": [
+            -1,
+            1,
+            0
+          ]
+        },
+        {
+          "component_id": "direct-foot-ground",
+          "epoch": "boot-1",
+          "module_version": "body-1",
+          "frame": "ground",
+          "unit": "m/s",
+          "target": "foot-ground-speed",
+          "clock_map": "map-1",
+          "valid": true,
+          "envelope_verified": true,
+          "processing": "filtered",
+          "processing_evidence": true,
+          "freshness_evidence": "acquisition_counter",
+          "held_last_value": false,
+          "acquired_ns": 9995000000,
+          "uncertainty_ns": 1000000,
+          "acquisition_seq": 8,
+          "previous_acquisition_seq": 7,
+          "value": 0.0,
+          "error_bound": 0.005,
+          "derivative_bound": 0.4,
+          "bounds_qualified": true,
+          "coefficients": [
+            -1,
+            1,
+            0
+          ]
+        }
+      ],
+      "output": {
+        "status": "inconclusive",
+        "reason": "same_component_counted_twice",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "complementary_encoder_vision",
+      "input": [
+        {
+          "component_id": "encoder",
+          "epoch": "boot-1",
+          "module_version": "body-1",
+          "frame": "ground",
+          "unit": "m/s",
+          "target": "foot-ground-speed",
+          "clock_map": "map-1",
+          "valid": true,
+          "envelope_verified": true,
+          "processing": "filtered",
+          "processing_evidence": true,
+          "freshness_evidence": "acquisition_counter",
+          "held_last_value": false,
+          "acquired_ns": 9995000000,
+          "uncertainty_ns": 1000000,
+          "acquisition_seq": 8,
+          "previous_acquisition_seq": 7,
+          "value": 0.0,
+          "error_bound": 0.005,
+          "derivative_bound": 0.4,
+          "bounds_qualified": true,
+          "coefficients": [
+            -1,
+            1,
+            0
+          ]
+        },
+        {
+          "component_id": "body-vision",
+          "epoch": "boot-1",
+          "module_version": "body-1",
+          "frame": "ground",
+          "unit": "m/s",
+          "target": "foot-ground-speed",
+          "clock_map": "map-1",
+          "valid": true,
+          "envelope_verified": true,
+          "processing": "filtered",
+          "processing_evidence": true,
+          "freshness_evidence": "acquisition_counter",
+          "held_last_value": false,
+          "acquired_ns": 9995000000,
+          "uncertainty_ns": 1000000,
+          "acquisition_seq": 8,
+          "previous_acquisition_seq": 7,
+          "value": 0.0,
+          "error_bound": 0.005,
+          "derivative_bound": 0.4,
+          "bounds_qualified": true,
+          "coefficients": [
+            1,
+            0,
+            -1
+          ]
+        }
+      ],
+      "output": {
+        "status": "within_bound",
+        "reason": "conditional_interval",
+        "actuator_authority": false,
+        "estimate": 0.0,
+        "radius": 0.0148,
+        "absolute_bounds": [
+          0.0,
+          0.0148
+        ],
+        "components": [
+          {
+            "status": "qualified_conditionally",
+            "reason": "declared_contract_satisfied",
+            "actuator_authority": false,
+            "value": 0.0,
+            "radius": 0.0074,
+            "age_upper_ns": 6000000,
+            "processing": "filtered"
+          },
+          {
+            "status": "qualified_conditionally",
+            "reason": "declared_contract_satisfied",
+            "actuator_authority": false,
+            "value": 0.0,
+            "radius": 0.0074,
+            "age_upper_ns": 6000000,
+            "processing": "filtered"
+          }
+        ]
+      },
+      "expected_status": "within_bound",
+      "passed": true
+    },
+    {
+      "name": "one_stale_route_term",
+      "input": [
+        {
+          "component_id": "direct-foot-ground",
+          "epoch": "boot-1",
+          "module_version": "body-1",
+          "frame": "ground",
+          "unit": "m/s",
+          "target": "foot-ground-speed",
+          "clock_map": "map-1",
+          "valid": true,
+          "envelope_verified": true,
+          "processing": "filtered",
+          "processing_evidence": true,
+          "freshness_evidence": "acquisition_counter",
+          "held_last_value": false,
+          "acquired_ns": 9500000000,
+          "uncertainty_ns": 1000000,
+          "acquisition_seq": 8,
+          "previous_acquisition_seq": 7,
+          "value": 0.0,
+          "error_bound": 0.005,
+          "derivative_bound": 0.4,
+          "bounds_qualified": true,
+          "coefficients": [
+            0,
+            1,
+            -1
+          ]
+        }
+      ],
+      "output": {
+        "status": "inconclusive",
+        "reason": "component_not_qualified",
+        "actuator_authority": false,
+        "components": [
+          {
+            "status": "stale",
+            "reason": "component_age_limit",
+            "actuator_authority": false,
+            "age_upper_ns": 501000000
+          }
+        ]
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "observed_slip_above_threshold",
+      "input": [
+        {
+          "component_id": "direct-foot-ground",
+          "epoch": "boot-1",
+          "module_version": "body-1",
+          "frame": "ground",
+          "unit": "m/s",
+          "target": "foot-ground-speed",
+          "clock_map": "map-1",
+          "valid": true,
+          "envelope_verified": true,
+          "processing": "filtered",
+          "processing_evidence": true,
+          "freshness_evidence": "acquisition_counter",
+          "held_last_value": false,
+          "acquired_ns": 9995000000,
+          "uncertainty_ns": 1000000,
+          "acquisition_seq": 8,
+          "previous_acquisition_seq": 7,
+          "value": 0.12,
+          "error_bound": 0.005,
+          "derivative_bound": 0.4,
+          "bounds_qualified": true,
+          "coefficients": [
+            0,
+            1,
+            -1
+          ]
+        }
+      ],
+      "output": {
+        "status": "outside_bound",
+        "reason": "conditional_interval",
+        "actuator_authority": false,
+        "estimate": 0.12,
+        "radius": 0.0074,
+        "absolute_bounds": [
+          0.11259999999999999,
+          0.12739999999999999
+        ],
+        "components": [
+          {
+            "status": "qualified_conditionally",
+            "reason": "declared_contract_satisfied",
+            "actuator_authority": false,
+            "value": 0.12,
+            "radius": 0.0074,
+            "age_upper_ns": 6000000,
+            "processing": "filtered"
+          }
+        ]
+      },
+      "expected_status": "outside_bound",
+      "passed": true
+    },
+    {
+      "name": "different_brand_common_mount_and_power",
+      "input": [
+        {
+          "sensors": [
+            "imu-a"
+          ],
+          "power": [
+            "rail-a"
+          ],
+          "clock": [
+            "clk-a"
+          ],
+          "compute": [
+            "mcu-a"
+          ],
+          "link": [
+            "bus-a"
+          ],
+          "mounting": [
+            "mount-a"
+          ],
+          "environment": [
+            "ice"
+          ]
+        },
+        {
+          "sensors": [
+            "imu-a-b"
+          ],
+          "power": [
+            "rail-a"
+          ],
+          "clock": [
+            "clk-a-b"
+          ],
+          "compute": [
+            "mcu-a-b"
+          ],
+          "link": [
+            "bus-a-b"
+          ],
+          "mounting": [
+            "mount-a"
+          ],
+          "environment": [
+            "ice-b"
+          ]
+        }
+      ],
+      "output": {
+        "status": "shared_dependencies",
+        "reason": "declaration_review_only",
+        "actuator_authority": false,
+        "overlaps": {
+          "power": [
+            "rail-a"
+          ],
+          "mounting": [
+            "mount-a"
+          ]
+        },
+        "independence_proven": false,
+        "common_cause_probability": null
+      },
+      "expected_status": "shared_dependencies",
+      "passed": true
+    },
+    {
+      "name": "disjoint_declarations_not_proof",
+      "input": [
+        {
+          "sensors": [
+            "imu-a"
+          ],
+          "power": [
+            "rail-a"
+          ],
+          "clock": [
+            "clk-a"
+          ],
+          "compute": [
+            "mcu-a"
+          ],
+          "link": [
+            "bus-a"
+          ],
+          "mounting": [
+            "mount-a"
+          ],
+          "environment": [
+            "ice"
+          ]
+        },
+        {
+          "sensors": [
+            "imu-a-b"
+          ],
+          "power": [
+            "rail-a-b"
+          ],
+          "clock": [
+            "clk-a-b"
+          ],
+          "compute": [
+            "mcu-a-b"
+          ],
+          "link": [
+            "bus-a-b"
+          ],
+          "mounting": [
+            "mount-a-b"
+          ],
+          "environment": [
+            "ice-b"
+          ]
+        }
+      ],
+      "output": {
+        "status": "no_declared_overlap",
+        "reason": "declaration_review_only",
+        "actuator_authority": false,
+        "overlaps": {},
+        "independence_proven": false,
+        "common_cause_probability": null
+      },
+      "expected_status": "no_declared_overlap",
+      "passed": true
+    },
+    {
+      "name": "unknown_dependency_not_independent",
+      "input": [
+        {
+          "sensors": [
+            "imu-a"
+          ],
+          "power": [
+            "rail-a"
+          ],
+          "clock": [
+            "clk-a"
+          ],
+          "compute": [
+            "mcu-a"
+          ],
+          "link": [
+            "bus-a"
+          ],
+          "mounting": [
+            "mount-a"
+          ],
+          "environment": [
+            "ice"
+          ]
+        },
+        {
+          "sensors": [
+            "imu-a-b"
+          ],
+          "power": [
+            "rail-a-b"
+          ],
+          "clock": [],
+          "compute": [
+            "mcu-a-b"
+          ],
+          "link": [
+            "bus-a-b"
+          ],
+          "mounting": [
+            "mount-a-b"
+          ],
+          "environment": [
+            "ice-b"
+          ]
+        }
+      ],
+      "output": {
+        "status": "independence_unknown",
+        "reason": "missing_domain_clock",
+        "actuator_authority": false
+      },
+      "expected_status": "independence_unknown",
+      "passed": true
+    },
+    {
+      "name": "same_environment_common_failure",
+      "input": [
+        {
+          "sensors": [
+            "imu-a"
+          ],
+          "power": [
+            "rail-a"
+          ],
+          "clock": [
+            "clk-a"
+          ],
+          "compute": [
+            "mcu-a"
+          ],
+          "link": [
+            "bus-a"
+          ],
+          "mounting": [
+            "mount-a"
+          ],
+          "environment": [
+            "ice"
+          ]
+        },
+        {
+          "sensors": [
+            "imu-a-b"
+          ],
+          "power": [
+            "rail-a-b"
+          ],
+          "clock": [
+            "clk-a-b"
+          ],
+          "compute": [
+            "mcu-a-b"
+          ],
+          "link": [
+            "bus-a-b"
+          ],
+          "mounting": [
+            "mount-a-b"
+          ],
+          "environment": [
+            "ice"
+          ]
+        }
+      ],
+      "output": {
+        "status": "shared_dependencies",
+        "reason": "declaration_review_only",
+        "actuator_authority": false,
+        "overlaps": {
+          "environment": [
+            "ice"
+          ]
+        },
+        "independence_proven": false,
+        "common_cause_probability": null
+      },
+      "expected_status": "shared_dependencies",
+      "passed": true
+    },
+    {
+      "name": "qualified_synthetic_budget",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": true,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": true,
+        "phase": "supported",
+        "preserves_support": true
+      },
+      "output": {
+        "status": "budget_consistent",
+        "reason": "conditional_ledger_only",
+        "actuator_authority": false,
+        "timing_ok": true,
+        "energy_ok": true,
+        "energy_required_J": 178.0,
+        "transition_time_upper_s": 0.30000000000000004
+      },
+      "expected_status": "budget_consistent",
+      "passed": true
+    },
+    {
+      "name": "nameplate_not_deliverable_energy",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": false,
+        "transition_energy_complete": true,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": true,
+        "phase": "supported",
+        "preserves_support": true
+      },
+      "output": {
+        "status": "inconclusive",
+        "reason": "energy_boundary_unqualified",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "transition_background_load_missing",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": false,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": true,
+        "phase": "supported",
+        "preserves_support": true
+      },
+      "output": {
+        "status": "inconclusive",
+        "reason": "concurrent_transition_loads_unaccounted",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "wake_cost_unknown_not_zero",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": null,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": true,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": true,
+        "phase": "supported",
+        "preserves_support": true
+      },
+      "output": {
+        "status": "inconclusive",
+        "reason": "missing_or_invalid_wake_energy_J",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "late_fallback",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 1.1,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": true,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": true,
+        "phase": "supported",
+        "preserves_support": true
+      },
+      "output": {
+        "status": "budget_insufficient",
+        "reason": "conditional_ledger_only",
+        "actuator_authority": false,
+        "timing_ok": false,
+        "energy_ok": true,
+        "energy_required_J": 178.0,
+        "transition_time_upper_s": 1.2000000000000002
+      },
+      "expected_status": "budget_insufficient",
+      "passed": true
+    },
+    {
+      "name": "energy_insufficient",
+      "input": {
+        "energy_lower_J": 100.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": true,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": true,
+        "phase": "supported",
+        "preserves_support": true
+      },
+      "output": {
+        "status": "budget_insufficient",
+        "reason": "conditional_ledger_only",
+        "actuator_authority": false,
+        "timing_ok": true,
+        "energy_ok": false,
+        "energy_required_J": 178.0,
+        "transition_time_upper_s": 0.30000000000000004
+      },
+      "expected_status": "budget_insufficient",
+      "passed": true
+    },
+    {
+      "name": "support_cannot_drop_during_motion",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": true,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": true,
+        "phase": "moving",
+        "preserves_support": false
+      },
+      "output": {
+        "status": "inconclusive",
+        "reason": "support_during_transition_unproven",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "stationary_does_not_prove_passive_support",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": true,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": true,
+        "phase": "supported",
+        "preserves_support": false
+      },
+      "output": {
+        "status": "inconclusive",
+        "reason": "support_during_transition_unproven",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "transition_service_not_proved",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": true,
+        "transition_service_valid": false,
+        "post_transfer_service_valid": true,
+        "phase": "supported",
+        "preserves_support": true
+      },
+      "output": {
+        "status": "inconclusive",
+        "reason": "transition_service_unproven",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "after_transfer_service_unknown",
+      "input": {
+        "energy_lower_J": 200.0,
+        "power_upper_W": 3.0,
+        "wake_energy_J": 5.0,
+        "transfer_energy_J": 3.0,
+        "time_remaining_s": 1.0,
+        "wake_time_upper_s": 0.2,
+        "transfer_time_upper_s": 0.1,
+        "service_duration_s": 50.0,
+        "reserve_J": 20.0,
+        "energy_boundary_qualified": true,
+        "transition_energy_complete": true,
+        "transition_service_valid": true,
+        "post_transfer_service_valid": null,
+        "phase": "supported",
+        "preserves_support": true
+      },
+      "output": {
+        "status": "inconclusive",
+        "reason": "post_transfer_service_unproven",
+        "actuator_authority": false
+      },
+      "expected_status": "inconclusive",
+      "passed": true
+    },
+    {
+      "name": "integer_ns_above_2pow53",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9007199254741000,
+        "uncertainty_ns": 0,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "now_ns": 9007199254741001,
+      "output": {
+        "status": "qualified_conditionally",
+        "reason": "declared_contract_satisfied",
+        "actuator_authority": false,
+        "value": 0.0,
+        "radius": 0.0050000004,
+        "age_upper_ns": 1,
+        "processing": "filtered"
+      },
+      "passed": true
+    },
+    {
+      "name": "unrepresentable_numeric_input",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 9995000000,
+        "uncertainty_ns": 1000000,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "output": {
+        "status": "inconclusive",
+        "reason": "nonfinite_or_missing_value",
+        "actuator_authority": false
+      },
+      "passed": true
+    },
+    {
+      "name": "integer_age_to_float_overflow",
+      "input": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "valid": true,
+        "envelope_verified": true,
+        "processing": "filtered",
+        "processing_evidence": true,
+        "freshness_evidence": "acquisition_counter",
+        "held_last_value": false,
+        "acquired_ns": 0,
+        "uncertainty_ns": 0,
+        "acquisition_seq": 8,
+        "previous_acquisition_seq": 7,
+        "value": 0.0,
+        "error_bound": 0.005,
+        "derivative_bound": 0.4,
+        "bounds_qualified": true,
+        "coefficients": [
+          0,
+          1,
+          -1
+        ]
+      },
+      "expectation": {
+        "component_id": "direct-foot-ground",
+        "epoch": "boot-1",
+        "module_version": "body-1",
+        "frame": "ground",
+        "unit": "m/s",
+        "target": "foot-ground-speed",
+        "clock_map": "map-1",
+        "max_age_ns": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      },
+      "now_ns": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "output": {
+        "status": "inconclusive",
+        "reason": "bound_overflow",
+        "actuator_authority": false
+      },
+      "passed": true
+    }
+  ]
+}
