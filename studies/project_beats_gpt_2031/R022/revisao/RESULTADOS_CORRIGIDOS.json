@@ -1,0 +1,351 @@
+{
+  "kind": "focused_independent_synthetic_review",
+  "physical_validation": false,
+  "source": "/workspace/scratch/6cf1ec619e6f/work/R022/revisao/event_control_corrected_snapshot.py",
+  "source_sha256": "bc484391bbac8dba6926f3e6a22c8c183a19454b6886defc75a0400452b73fb2",
+  "probe_sha256": "93c9e5e2696079b685328dc63abe154172db8764fd2017bd0a49f8b9a6224072",
+  "vendor_sha256": "fcc2813bcd4dbfba250ba390caca2a82aa3ede2906112debd03b254a453dbd93",
+  "requirements_sha256": "0649066b5db63e01084ec862eaab19a270df8cf8f96523df8dabbf875088a000",
+  "cases": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07"
+  ],
+  "checks": [
+    {
+      "case": "A01",
+      "name": "loss_then_common_event_preserves_phase_offset",
+      "actual": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "expected": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "name": "analytic_modulo_four_aligned_masks",
+      "actual": 72,
+      "expected": 72,
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "two_unprotected_conversions_advance_twice",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "identical_pending_duplicate_applied_once",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "one_byte_chunks_preserve_complete_frames",
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "valid_prefix_survives_same_stream_any_partition",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "framing_fault_requires_explicit_reset",
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "inclusive_deadline_at_application",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "one_ns_later_is_expired",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "new_sequence_does_not_refresh_acquisition",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "fresh_new_sequence_old_reference",
+      "actual": "REFERENCE_MISMATCH",
+      "expected": "REFERENCE_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "reference_changed_after_admission_rechecked",
+      "actual": "REFERENCE_MISMATCH",
+      "expected": "REFERENCE_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "conflict_after_admission_rechecked",
+      "actual": "CONFLICT_AT_USE",
+      "expected": "CONFLICT_AT_USE",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "unknown_clock_cannot_admit",
+      "actual": "CLOCK_UNRESOLVED",
+      "expected": "CLOCK_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "boolean_sequence_does_not_quarantine_valid_record",
+      "actual": [
+        "INVALID_SCHEMA",
+        0,
+        "APPLIED_IN_MODEL"
+      ],
+      "expected": [
+        "INVALID_SCHEMA",
+        0,
+        "APPLIED_IN_MODEL"
+      ],
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "name": "two_neutrals_have_opposite_next_motion",
+      "actual": [
+        true,
+        -1,
+        1
+      ],
+      "expected": [
+        true,
+        -1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "name": "restored_phase_not_restored_state_or_history",
+      "actual": [
+        0,
+        -1,
+        [
+          -1,
+          -2,
+          -2,
+          -1,
+          -1
+        ],
+        -7
+      ],
+      "expected": [
+        0,
+        -1,
+        [
+          -1,
+          -2,
+          -2,
+          -1,
+          -1
+        ],
+        -7
+      ],
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "old_pending_rejected_after_reconnect",
+      "actual": "SESSION_MISMATCH",
+      "expected": "SESSION_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "fresh_command_after_reconnect_still_needs_grant",
+      "actual": [
+        "LOGICAL_GRANT_UNAVAILABLE",
+        0,
+        false
+      ],
+      "expected": [
+        "LOGICAL_GRANT_UNAVAILABLE",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "retired_session_cannot_reactivate_old_pending",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "A06",
+      "name": "each_declared_fault_row_matches_boolean_oracle",
+      "actual": [
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "expected": [
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "A07",
+      "name": "qualified_inputs_are_not_a_controller",
+      "actual": [
+        "INPUTS_QUALIFIED_ONLY",
+        "controller_not_implemented",
+        false
+      ],
+      "expected": [
+        "INPUTS_QUALIFIED_ONLY",
+        "controller_not_implemented",
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "A07",
+      "name": "reference_generation_is_checked_locally",
+      "actual": "reference_IDENTITY_OR_EPOCH_MISMATCH",
+      "expected": "reference_IDENTITY_OR_EPOCH_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "A07",
+      "name": "shared_state_conflict_blocks_fallback_qualification",
+      "actual": "state_CONFLICT_AT_USE",
+      "expected": "state_CONFLICT_AT_USE",
+      "passed": true
+    }
+  ],
+  "checks_passed": 24,
+  "checks_total": 24,
+  "framing_errors": [
+    "FramingError",
+    "FramingError"
+  ],
+  "retired_session_reuse_denied": true,
+  "limits": [
+    "No device, Ethernet stack, authenticated grant, concurrent atomicity or hydrodynamics",
+    "A06 is a declared independent dependency table; no end-to-end coupling is asserted",
+    "A07 qualifies inputs only; it implements neither steering nor stability",
+    "Current source/reference/configuration epochs are supplied premises"
+  ]
+}

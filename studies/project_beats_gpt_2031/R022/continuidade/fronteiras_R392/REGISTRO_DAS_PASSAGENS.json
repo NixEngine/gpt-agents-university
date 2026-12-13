@@ -1,0 +1,94 @@
+{
+  "kind": "two_passes_of_four_unique_boundary_cases",
+  "unique_cases": 4,
+  "passes": 2,
+  "phase_executions_total": 8,
+  "messages_processed_total": 1600,
+  "independent_replications_claimed": false,
+  "new_100000_phase_sweep": false,
+  "summary_results_identical": true,
+  "phase_counts": [
+    [
+      7889,
+      17
+    ],
+    [
+      7890,
+      16
+    ],
+    [
+      28830,
+      16
+    ],
+    [
+      28831,
+      17
+    ]
+  ],
+  "complete_message_rows_run02": 800,
+  "complete_service_segments_run02": 801,
+  "original_run01_invocation": "python work/R022/continuidade/fronteiras_R392/verificar_4_fases.py",
+  "run01_script_snapshot_is_archival_original_relative_path_retained": true,
+  "files": [
+    {
+      "path": "ORACULO_ANALITICO.md",
+      "bytes": 3425,
+      "sha256": "985372b9078787882d7cd28423123d0fcce9166d4b1b6a798403c2e8f4c98024"
+    },
+    {
+      "path": "RESULTADOS_4_FASES.json",
+      "bytes": 8146,
+      "sha256": "9191ebfc59ed7585c34a70bcbd48b918d62f520ad0a20742a40829ae44c69c29"
+    },
+    {
+      "path": "run01_summary/ORACULO_ANALITICO.md",
+      "bytes": 2722,
+      "sha256": "125344ab2b4073a315c8a918be809426b2540e20395162b98ee693896d327dca"
+    },
+    {
+      "path": "run01_summary/RESULTADOS_4_FASES.json",
+      "bytes": 8146,
+      "sha256": "9191ebfc59ed7585c34a70bcbd48b918d62f520ad0a20742a40829ae44c69c29"
+    },
+    {
+      "path": "run01_summary/verificar_4_fases.py",
+      "bytes": 2603,
+      "sha256": "7789a8a72757c5375b0b2978ac04bffd5df310cc5efc0368e76fe7ab55b25807"
+    },
+    {
+      "path": "run02_full/RESULTADOS_4_FASES.json",
+      "bytes": 8319,
+      "sha256": "8fafc6ce6f37e10dc51358c2cdf2bbd5a86b3aa68143462cf5dc7ba3ccfcf444"
+    },
+    {
+      "path": "run02_full/mensagens_completas.csv",
+      "bytes": 86585,
+      "sha256": "237ef443877ad313e3092a5b314d8de5a65938dd1b393eeb61d9cbb14437b7da"
+    },
+    {
+      "path": "run02_full/mensagens_completas.jsonl",
+      "bytes": 324754,
+      "sha256": "d002b4956125d11a372c95cd478511c4b49b1422a11a33e53c57f4ab9df90246"
+    },
+    {
+      "path": "run02_full/segmentos_servico_completos.csv",
+      "bytes": 21590,
+      "sha256": "6e21640fe7c5f11ecb58f87437150bab563c594d77891204a98e385b45bdfc17"
+    },
+    {
+      "path": "run02_full/segmentos_servico_completos.jsonl",
+      "bytes": 57605,
+      "sha256": "1de109052e4f56b3f0d8403bd402092d73e1b602cbbdcb2ee60abbbb54d74402"
+    },
+    {
+      "path": "run02_full/verificar_4_fases_completo.py",
+      "bytes": 3546,
+      "sha256": "4bee7dc542b7a3b1cc76dafefad1df03f97e83d03c8bf28569d953d60ee2a453"
+    },
+    {
+      "path": "verificar_4_fases.py",
+      "bytes": 2603,
+      "sha256": "7789a8a72757c5375b0b2978ac04bffd5df310cc5efc0368e76fe7ab55b25807"
+    }
+  ]
+}

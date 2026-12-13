@@ -20,3 +20,8 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R002A — Local Relativity, Boeing 777 e RAG Ethernet · 13/12/2026
 
 [Integração e protocolo proposto](R002A/README.md). Leitura dirigida de 13 páginas de Local Relativity 3.0.0, trechos do simulador de rolamento e 255 linhas de dois manuais Ethernet. Sete casos de próximo ensaio registrados, ainda não executados. Configuração, alvo, idade, aplicação e recuperação são preservados como estados distintos. R002 permanece imutável.
+
+
+## R003 — alcance da observação e continuidade do controle · 13/12/2026
+
+[Caderno R003](R003/CADERNO_TESLA_R003.md), [Colorado Springs PDF43–56](R003/colorado/ESTUDO_COLORADO_R003.md), [cobertura](R003/colorado/coverage.json). Próximo PDF57 dentro da nota de 4 de julho de 1899. Pontes verificáveis com A01–A07 R022 e contribuição metodológica de Júnior.

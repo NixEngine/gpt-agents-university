@@ -1,0 +1,368 @@
+{
+  "schema": "tesla_r003.colorado_coverage.v1",
+  "study_date": "2026-12-13",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R001/originais/13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer.pdf",
+  "planned_pdf_range": [
+    43,
+    54
+  ],
+  "extension_limit": 56,
+  "completed_pdf_range": [
+    43,
+    56
+  ],
+  "extension_reason": "The July 3 note begun on PDF 54 concludes at the top of PDF 56. The rest of PDF 56 was read, but its July 4 note continues beyond the allowed boundary.",
+  "complete_embedded_text_pages": [
+    43,
+    44,
+    45,
+    47,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "supplemental_ocr_plus_visual_pages": [
+    46
+  ],
+  "facsimile_with_paired_transcription_pages": [
+    49
+  ],
+  "whole_page_images_inspected": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "text_line_count_in_complete_embedded_pages": 499,
+  "pages": [
+    {
+      "pdf_page": 43,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_043.txt",
+      "text_sha256": "d6f27844a73a47e116148a0930bcdde881b562776f3803b159ed86b471ff9149",
+      "text_lines": 22,
+      "text_bytes": 1200,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_043.png",
+      "image_sha256": "eb353582d33e380d42211914b726668cbfc25f6a640ad9288ed8cf6ee386d94a",
+      "printed_page_visible": "48",
+      "dates_and_continuity": "1899-06-27 begins",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 4,
+      "reading_note": "Three transmitter arrangements and a receiver requiring two tuned channels. Claimed selectivity; three-channel immunity conjectural.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        22
+      ]
+    },
+    {
+      "pdf_page": 44,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_044.txt",
+      "text_sha256": "82653794ae8c9c3e30547476f1775cd1feecd196c3bb61f757eb55721d9f8755",
+      "text_lines": 54,
+      "text_bytes": 2700,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_044.png",
+      "image_sha256": "b51f8b9217510c7bf1cc333d68cba88e3eb6404916cf98549684d73b85edbc1e",
+      "printed_page_visible": "49",
+      "dates_and_continuity": "1899-06-27 concludes; 1899-06-28 begins",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 0,
+      "reading_note": "Alternating two pitches, then approximate capacity/inductance scaling for 20 versus 36 turns; terminal sphere slows estimated oscillation.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        54
+      ]
+    },
+    {
+      "pdf_page": 45,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_045.txt",
+      "text_sha256": "0e35b89d23ddb12759c5180b444e870ed8c4153e39a9aea2e1eded202477e540",
+      "text_lines": 48,
+      "text_bytes": 2465,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_045.png",
+      "image_sha256": "9eec061a73c1abf6cab3038625816c9f6d12b3bf9a7636ac01633a2f528b3407",
+      "printed_page_visible": "50",
+      "dates_and_continuity": "1899-06-28 concludes; 1899-06-29 begins",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 2,
+      "reading_note": "Extra coil, 36-turn secondary, approximate primary capacitor requirement; visible numerical inconsistency. Condenser-method diagrams 1–2.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        48
+      ]
+    },
+    {
+      "pdf_page": 46,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_046.txt",
+      "text_sha256": "026871197adcced435c9d70759255364a0f04c8b7bd09b342695d33a64da2acf",
+      "text_lines": 2,
+      "text_bytes": 4,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_046.png",
+      "image_sha256": "63056a36cbe623c3a15a415e031b2ade14e301c4ee649dae107b07c5a1ef6896",
+      "printed_page_visible": "51",
+      "dates_and_continuity": "1899-06-29 diagrams continue; 1899-06-30 begins",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 7,
+      "reading_note": "Condenser-method diagrams 3–9 and formulas with L in electromagnetic cm and C in mfd. Embedded text almost absent; supplemental OCR and full visual reading.",
+      "embedded_text_status": "Page number and form feed only; not counted as substantive text reading.",
+      "supplemental_ocr_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_046_ocr.txt",
+      "supplemental_ocr_sha256": "57d4dd208d3b74f9700d8b64466d5f1c88ee0d133aaf6f60da74ecbedac1ce24",
+      "supplemental_ocr_lines": 21,
+      "text_reading": "Complete supplemental OCR read; prose, diagrams and central equations independently checked against full image."
+    },
+    {
+      "pdf_page": 47,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_047.txt",
+      "text_sha256": "3726b0a2c17a1043670ef0eec26f63cec8cb5b1bcffbb0eea52b5a4199e1bdec",
+      "text_lines": 50,
+      "text_bytes": 2749,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_047.png",
+      "image_sha256": "ac224b6ffa42e81a5fe1fcfabf817a538c8b4835ee129c42c135d2b839154cef",
+      "printed_page_visible": "52",
+      "dates_and_continuity": "1899-06-30 concludes",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 0,
+      "reading_note": "Approximate formulas and comparison of forced versus natural oscillation. Extra inductance considered for decoupling; another inductance proposal explicitly remains to be ascertained.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        50
+      ]
+    },
+    {
+      "pdf_page": 48,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_048.txt",
+      "text_sha256": "0eb28105680c0ff4febe9ac31f5592efc67cb9d6e7e0ea74e7250e6d9431b8ea",
+      "text_lines": 9,
+      "text_bytes": 194,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_048.png",
+      "image_sha256": "c81f384b5d216012784e623ee696730361169cb5619935b76d1a886e14cd813f",
+      "printed_page_visible": null,
+      "dates_and_continuity": "Section title: July 1–31, 1899",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 0,
+      "reading_note": "Section divider and note about adding patent matters. No experiment on this page.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        9
+      ]
+    },
+    {
+      "pdf_page": 49,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_049.txt",
+      "text_sha256": "704e0d244a6d162874fc39c9e6655b24a60aef89ed2b66f2f694f788513156cf",
+      "text_lines": 39,
+      "text_bytes": 1601,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_049.png",
+      "image_sha256": "9f21ac2cc8ad8afee8ac634917bb7a372cf9909a6c28fb926cdb0f6170a68d16",
+      "printed_page_visible": null,
+      "dates_and_continuity": "1899-07-01 manuscript facsimile",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 6,
+      "reading_note": "Whole handwritten page inspected against typed PDF 50. Six corresponding sketches. Not an independent certified glyph-by-glyph transcription.",
+      "embedded_text_status": "Corrupted OCR of manuscript; preserved but not counted as a usable full transcription.",
+      "text_reading": "Full visual facsimile reading paired with complete typed transcription on PDF 50; not independently certified for every handwritten glyph.",
+      "same_entry_as_pdf_page": 50
+    },
+    {
+      "pdf_page": 50,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_050.txt",
+      "text_sha256": "1798abd8c82d26ad464c52e18e28c6fa1a680bc7a36f21fc3b1792366b59ac50",
+      "text_lines": 34,
+      "text_bytes": 1557,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_050.png",
+      "image_sha256": "1ead3bc61663585047f2b4cedc0f1aaacb692489b6e838ea554ebc9d0ed4dc55",
+      "printed_page_visible": "55",
+      "dates_and_continuity": "1899-07-01 complete typed note",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 6,
+      "reading_note": "Six secondary-circuit arrangements; omitted primary explicitly includes sensitive device, battery, condenser and make-and-break device.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        34
+      ]
+    },
+    {
+      "pdf_page": 51,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_051.txt",
+      "text_sha256": "512f527efc90f8b62e0bc9a6368bada1546a3d042fc6dc5e77be205f03eccd66",
+      "text_lines": 41,
+      "text_bytes": 2171,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_051.png",
+      "image_sha256": "e73e743b0b2a4af5fd6a4080abe8557266046211c2684b44d0f5bf0295b41154",
+      "printed_page_visible": "56",
+      "dates_and_continuity": "1899-07-02 begins",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 1,
+      "reading_note": "Ground standing waves stated as an investigation to be made. Tuning conditions with resistance and approximate LC relation. Figure 1 shows primary discharge through break.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        41
+      ]
+    },
+    {
+      "pdf_page": 52,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_052.txt",
+      "text_sha256": "a7419a85a8707ac176526e37d3836f7db179af440811a164081f9618e5eda718",
+      "text_lines": 33,
+      "text_bytes": 1731,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_052.png",
+      "image_sha256": "2b518931fb4dd6df4ac6775aa46dbad47bbc1192e012a9a0b32295388f717e31",
+      "printed_page_visible": "57",
+      "dates_and_continuity": "1899-07-02 continues",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 2,
+      "reading_note": "Figures 2–3 move break from oscillating primary branch; smaller break current and longer oscillations proposed. Current magnification formula visually checked.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        33
+      ]
+    },
+    {
+      "pdf_page": 53,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_053.txt",
+      "text_sha256": "fbcd8220eb195b02657a00b26e7f2107445f174df3f903093e5d7d3295dc69b7",
+      "text_lines": 43,
+      "text_bytes": 2138,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_053.png",
+      "image_sha256": "beec03e65cb2235b7440a2da097ca960b768120bb0c0f66877992b6927fc2ba4",
+      "printed_page_visible": "58",
+      "dates_and_continuity": "1899-07-02 continues",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 1,
+      "reading_note": "Figure 4; equality of three LC products and explicit source-energy/charging-rate budget. Historical p1=4πn convention preserved.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        43
+      ]
+    },
+    {
+      "pdf_page": 54,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_054.txt",
+      "text_sha256": "98769c7883041d6dc2859c1d614f07a0eeccedc76d9577eaa0553a6c8770d7ea",
+      "text_lines": 57,
+      "text_bytes": 2681,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_054.png",
+      "image_sha256": "49b321826460d87510c4f0e314491291276bf037c465f4d148072e326ac101e3",
+      "printed_page_visible": "59",
+      "dates_and_continuity": "1899-07-02 concludes; 1899-07-03 begins",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 0,
+      "reading_note": "Remaining circuit parameters; reported resonance, streamers, distributed-capacitance inference and second approximate capacitance model.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        57
+      ]
+    },
+    {
+      "pdf_page": 55,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_055.txt",
+      "text_sha256": "c73d7f42e3c7f2ed085d287d4ebd8052a8be428dccdbce8130be85291ae9ebfd",
+      "text_lines": 57,
+      "text_bytes": 3684,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_055.png",
+      "image_sha256": "31d2b01a69fb0340ef61d5959c716521ab7e6701b0a6a4618c54466226d695c8",
+      "reason_for_materializing": "July 3 note started on PDF 54 and continues beyond planned boundary; extension capped at 56.",
+      "printed_page_visible": "60",
+      "dates_and_continuity": "1899-07-03 continues",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 0,
+      "reading_note": "Transformer failure, repair and repeated experiment reported. 40-turn secondary plus 260-turn extra coil; charging limits force higher frequency or more primary turns.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        57
+      ]
+    },
+    {
+      "pdf_page": 56,
+      "text_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/raw/pdf_page_056.txt",
+      "text_sha256": "23e59d49b8dfd4eb763a92a92812afa2ab68e04ce38647d6f2907650253d869e",
+      "text_lines": 51,
+      "text_bytes": 3654,
+      "image_path": "/workspace/scratch/6cf1ec619e6f/work/Tesla_R003/colorado/images/pdf_page_056.png",
+      "image_sha256": "4d07efe6ed2b82e9e9b92bf06d38e3f8e002cd2bae4bd2e5a08be72907272889",
+      "reason_for_materializing": "July 3 note started on PDF 54 and continues beyond planned boundary; extension capped at 56.",
+      "printed_page_visible": "61",
+      "dates_and_continuity": "1899-07-03 concludes at top; 1899-07-04 begins and remains incomplete",
+      "whole_image_inspected": true,
+      "diagram_count_as_visible": 0,
+      "reading_note": "About ten primary turns concluded. Storm observations begin; detector sensitivity repeatedly adjusted. Last paragraph continues beyond this page.",
+      "embedded_text_status": "Complete extracted text actually read in nontruncated blocks.",
+      "text_read_line_range": [
+        1,
+        51
+      ]
+    }
+  ],
+  "reading_order": [
+    {
+      "pages": [
+        43,
+        44
+      ],
+      "scope": "Full extracted text and both full images."
+    },
+    {
+      "pages": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "scope": "Full extracted text; all images. PDF 46 required supplemental OCR, read afterward, with equations checked visually."
+    },
+    {
+      "pages": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "scope": "Full extracted text. Corrupted manuscript OCR was not treated as a reliable transcription; image 49 paired with typed page 50. All six images inspected."
+    },
+    {
+      "pages": [
+        55,
+        56
+      ],
+      "scope": "Bounded extension: full extracted text and both images."
+    }
+  ],
+  "voice_separation": "Dated entries as presented in this edition; no later editorial commentary or later Tesla writings substituted. Manuscript facsimile 49 is a second representation of entry 50, not independent evidence.",
+  "mathematical_checks": "See quantities_audit.json and VISUAL_NOTES.md. Verified printed equations are distinguished from independently validated physical models.",
+  "last_complete_note_date": "1899-07-03",
+  "incomplete_note_date": "1899-07-04",
+  "next_pdf_page": 57,
+  "cutoff_text": "By readjusting the instrument and setting it again so as to be very sensitive, after some time",
+  "next_page_read_or_inferred": false,
+  "remote_writes": false,
+  "prior_round_artifacts_modified": false,
+  "physical_experiments_reproduced": false,
+  "historical_instructions_executed": false
+}

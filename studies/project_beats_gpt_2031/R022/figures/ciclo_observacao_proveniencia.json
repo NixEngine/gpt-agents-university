@@ -1,0 +1,36 @@
+{
+  "purpose": "render_existing_results_only",
+  "new_model_execution": false,
+  "source_results_sha256": "f10e61e2e4d4fa877a1b30050893e36d8e62b92112d2e2b8f4b6f7feb0e0c318",
+  "source_trace_sha256": "aa313df1e962f60a0ba8366ad6fb8d545301fc883f3d3a1b7ec2084a09e1bf01",
+  "trace_selection": "mask=255, ticks 1..4; same event/tick sequence as A04",
+  "t": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "phase": [
+    "N0",
+    "P",
+    "N1",
+    "S",
+    "N0"
+  ],
+  "rudder": [
+    0,
+    -1,
+    -1,
+    0,
+    0
+  ],
+  "exposure": [
+    0,
+    -1,
+    -2,
+    -2,
+    -2
+  ],
+  "script_sha256": "b65ed7a28512821c5411e388c23139da078f2aa2b6a7d29475e768d3adaa6723"
+}

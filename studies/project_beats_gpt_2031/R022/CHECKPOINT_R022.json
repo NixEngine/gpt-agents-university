@@ -1,0 +1,36 @@
+{
+  "round": "R022",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "base_commit": "2d6d2dd9a4ce66612bbabf65f78cfe02a7470d33",
+  "model_sha256": "bc484391bbac8dba6926f3e6a22c8c183a19454b6886defc75a0400452b73fb2",
+  "producer_checks": 32,
+  "review_initial": {
+    "passed": 22,
+    "total": 24
+  },
+  "review_corrected": {
+    "passed": 24,
+    "total": 24
+  },
+  "unique_phase_boundary_cases": 4,
+  "new_full_100000_phase_sweep": false,
+  "next": [
+    "Bind parser buffers to session epochs and define reconnection adapter",
+    "Specify sequence-gap recovery using new observation/reference",
+    "Couple shared resource dependencies to controller validity",
+    "Implement and evaluate local-control dynamics",
+    "Read Colorado Springs PDF57, continuing 4 July1899",
+    "Resolve RAP1 C13/C14, C18 and C20 source gaps"
+  ],
+  "hardware_actuation": false,
+  "new_hardware_authority": false,
+  "received_temporal_ev1_zip_sha256": "9105d24c0f8101737e4dd7df36e22e6fa0f42661978fc83c86c9eef548880161",
+  "received_temporal_ev1_drive_id": "1bUYvW14Khs11UTDNN64kv34tpHNZ7upN",
+  "publication_receipts": "A final external receipt records the actual commit and upload metadata.",
+  "boundary_passes": 2,
+  "boundary_phase_executions": 8,
+  "boundary_messages_processed": 1600,
+  "boundary_complete_message_rows": 800,
+  "boundary_complete_service_segments": 801
+}

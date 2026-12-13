@@ -1,0 +1,21 @@
+{
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "completed_pdf_pages": [
+    43,
+    56
+  ],
+  "last_complete_note": "1899-07-03",
+  "open_note": "1899-07-04",
+  "next_pdf_page": 57,
+  "next_printed_page_expected_not_inspected": "62",
+  "cutoff": "By readjusting the instrument and setting it again so as to be very sensitive, after some time",
+  "instruction": "Resume at PDF 57, continuing July 4. Do not infer the unobserved conclusion from indexes or later histories.",
+  "open_questions": [
+    "Combined-tuning detector selectivity is not quantified against common disturbances.",
+    "Printed June 29 capacitance discrepancy remains unresolved in provenance.",
+    "Three-circuit tuning and low-loss approximations need explicit coupling and loading for modern analysis.",
+    "Transformer repair is reported; cause of failure and durable operating margin not determined here.",
+    "July 4 storm record changes detector sensitivity; passage remains incomplete."
+  ],
+  "remote_persistence": "Not performed by child agent; parent integrates this local package."
+}

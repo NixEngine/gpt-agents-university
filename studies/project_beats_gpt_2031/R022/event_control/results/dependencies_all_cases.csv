@@ -1,0 +1,7 @@
+failed,A,B
+,True,True
+path_a,False,True
+path_b,True,False
+"path_a,path_b",False,False
+power_shared,False,False
+clock_shared,False,False

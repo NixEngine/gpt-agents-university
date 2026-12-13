@@ -1,0 +1,111 @@
+{
+  "schema": "tesla_r003.quantity_audit.v1",
+  "status": "Arithmetic on explicit historical assumptions; no physical reproduction.",
+  "historical_unit_normalization": {
+    "L_cm_to_H": "1e-9 H per electromagnetic centimetre, consistent with the edition's conversions.",
+    "C_cm_to_F": "The historical estimate uses C_F=C_cm/(9e11).",
+    "mfd": "Microfarad in the calculations studied.",
+    "p1": "PDF 53 explicitly defines p1=4πn for n charges per second; this convention is preserved rather than silently replaced by 2πn."
+  },
+  "checks": [
+    {
+      "id": "june28_scaling",
+      "pdf_pages": [
+        44,
+        45
+      ],
+      "C_ratio": 0.23809523809523808,
+      "L_ratio": 0.2380952380952381,
+      "C_cm_unrounded": 285.7142857142857,
+      "source_C_cm_rounded": 290,
+      "source_L_cm_rounded": 9000000.0,
+      "frequency_ratio_after_sphere": 0.9402905622537188,
+      "estimated_frequency_from_source_93460_Hz": 87879.55594823256,
+      "limitation": "Lumped approximate scaling; no direct capacitance or frequency measurement is established by this arithmetic."
+    },
+    {
+      "id": "june29_primary_capacitance",
+      "pdf_page": 45,
+      "visible_source": "sqrt(Cp)≈0.5 is followed by Cp=0.7 mfd.",
+      "square_of_source_sqrt": 0.25,
+      "C_microF_for_L70microH_f37400Hz": 0.25870154290314734,
+      "source_C_microF": 0.7,
+      "status": "Visible internal numerical inconsistency. Its authorial or editorial origin is not assigned without autograph comparison."
+    },
+    {
+      "id": "june30_unit_coefficient",
+      "pdf_pages": [
+        46,
+        47
+      ],
+      "source_approximate_T_coefficient": 2e-07,
+      "SI_derived_coefficient_for_Lcm_CmicroF": 1.9869176531592202e-07,
+      "relative_approximation_error": 0.006584242089740622,
+      "source_forms": [
+        "T≈(2/1e7)sqrt(LC)",
+        "L=T²×1e14/(4C)",
+        "C=T²×1e14/(4L)",
+        "n_jars=T²×1e17/(12L)"
+      ],
+      "scope": "L in historical electromagnetic cm; C in microfarads; one jar assumed 0.003 microfarad. Formula consistency is not an experiment."
+    },
+    {
+      "id": "july2_source_energy",
+      "pdf_pages": [
+        53,
+        54
+      ],
+      "normalized_identity": "E_event=0.5*C_F*V²; P_average=n_events_per_second*E_event.",
+      "historical_identity": "M=(P′² C1/2)*(p1/(4π)); C1=8πM/(P′²p1).",
+      "limitation": "Full charging and relevant voltage/energy definition are assumed; measured losses, changing arc state and loading are not supplied here."
+    },
+    {
+      "id": "july3_resonance_estimate",
+      "pdf_pages": [
+        54,
+        55
+      ],
+      "source_inputs": {
+        "primary_L_H": 0.00252,
+        "primary_C_F": 2.25e-08,
+        "source_T_s": 4.836e-05,
+        "secondary_L_H": 0.05
+      },
+      "recomputed_T_s": 4.7312009872410476e-05,
+      "source_frequency_Hz": 20700,
+      "Csecondary_F_from_source_T": 1.1847939922201275e-09,
+      "pair_estimate_C_cm": 1018.5916357881301,
+      "source_pair_estimate_C_cm": 1040,
+      "author_caveat": "Probably accidentally close.",
+      "limitation": "Both capacitance estimates depend on models and approximate inputs. Their numerical proximity does not prove a unique distributed model."
+    },
+    {
+      "id": "july3_combined_coil",
+      "pdf_page": 55,
+      "source_L_H": 0.062,
+      "source_C_cm": 2612,
+      "recomputed_T_s": 8.428320552702761e-05,
+      "recomputed_frequency_Hz": 11864.75993345227,
+      "source_T_s": 8.5e-05,
+      "source_frequency_Hz": 11800,
+      "Cprimary_microF_from_T85microsec_L2p52mH": 0.07262356664840185,
+      "source_Cprimary_microF": 0.0717,
+      "source_status": "Estimate for first approximate trials; author expressly says the capacitance determination is far from exact."
+    },
+    {
+      "id": "july3_turns_and_charge_budget",
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "eight_turns_jars_per_side": 27.0,
+      "visible_source_eight_turns_result": 27,
+      "embedded_OCR_wrong_result": 21,
+      "ten_turns_jars_per_side_under_same_scaling": 17.28,
+      "source_preferred_max_jars_per_side": 16,
+      "source_conclusion": "Used about 10 turns in the primary.",
+      "limitation": "Approximate N² scaling does not certify a safe threshold. No construction or operation recommendation is made.",
+      "doubling_frequency_at_fixed_L": "Requires C/4 in ideal LC model; stored energy also becomes E/4 only if charging voltage is unchanged."
+    }
+  ]
+}

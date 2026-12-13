@@ -1,0 +1,433 @@
+{
+  "kind": "finite_synthetic_event_and_command_model",
+  "physical_validation": false,
+  "historical_device_reproduction": false,
+  "cases": {
+    "A01": {
+      "nominal": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": -4,
+        "events_applied": 8,
+        "phase_name": "N0"
+      },
+      "one_loss": {
+        "mask": 254,
+        "phase": 3,
+        "rudder_step": 0,
+        "steering_exposure": -4,
+        "events_applied": 7,
+        "phase_name": "S",
+        "phase_equal_nominal": false,
+        "rudder_equal_nominal": true,
+        "exposure_equal_nominal": true
+      },
+      "exhaustive_masks": 256
+    },
+    "A04": {
+      "initial": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      },
+      "after_four": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": -2,
+        "events_applied": 4,
+        "phase_name": "N0"
+      },
+      "exposure_units": "synthetic sum of rudder_step per tick; not physical trajectory"
+    },
+    "A02": {
+      "split_positions": 423,
+      "final_state": {
+        "phase": 2,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 2,
+        "phase_name": "N1"
+      }
+    },
+    "A03": {
+      "physical_actuation": false,
+      "sequence_gap_requires_explicit_recovery_not_implemented": true
+    },
+    "A05": {
+      "last_state": {
+        "phase": 1,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 1,
+        "phase_name": "P"
+      },
+      "hardware_authority": false
+    },
+    "A06": {
+      "dependencies": {
+        "A": [
+          "clock_shared",
+          "path_a",
+          "power_shared"
+        ],
+        "B": [
+          "clock_shared",
+          "path_b",
+          "power_shared"
+        ]
+      },
+      "rows": [
+        {
+          "failed": "",
+          "A": true,
+          "B": true
+        },
+        {
+          "failed": "path_a",
+          "A": false,
+          "B": true
+        },
+        {
+          "failed": "path_b",
+          "A": true,
+          "B": false
+        },
+        {
+          "failed": "path_a,path_b",
+          "A": false,
+          "B": false
+        },
+        {
+          "failed": "power_shared",
+          "A": false,
+          "B": false
+        },
+        {
+          "failed": "clock_shared",
+          "A": false,
+          "B": false
+        }
+      ],
+      "probability_estimated": false
+    },
+    "A07": {
+      "decisions": [
+        {
+          "status": "NO_LOCAL_DECISION",
+          "reason": "state_missing",
+          "hardware_authority": false
+        },
+        {
+          "status": "NO_LOCAL_DECISION",
+          "reason": "reference_missing",
+          "hardware_authority": false
+        },
+        {
+          "status": "NO_LOCAL_DECISION",
+          "reason": "state_EXPIRED",
+          "hardware_authority": false
+        },
+        {
+          "status": "INPUTS_QUALIFIED_ONLY",
+          "reason": "controller_not_implemented",
+          "hardware_authority": false
+        }
+      ],
+      "controller_implemented": false
+    }
+  },
+  "checks": [
+    {
+      "case": "A01",
+      "name": "phase_aligned_masks",
+      "actual": 72,
+      "expected": 72,
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "name": "one_loss_phase",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "name": "neutral_outputs_equal",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "name": "next_directions",
+      "actual": [
+        -1,
+        1
+      ],
+      "expected": [
+        -1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "name": "cycle_returns_phase",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "name": "cycle_returns_rudder",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "name": "exposure_not_restored",
+      "actual": -2,
+      "expected": -2,
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "all_split_positions",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "duplicate_applied_once",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "next_distinct_applied",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "conflict_quarantined",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "invalid_frame_poisoned",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "explicit_parser_reset",
+      "actual": [
+        {
+          "origin": "operator",
+          "source_epoch": "s1",
+          "session_epoch": "link1",
+          "config": "c1",
+          "clock_epoch": "clk1",
+          "reference_epoch": "r1",
+          "seq": 0,
+          "acquired_lo_ns": 0,
+          "acquired_hi_ns": 0,
+          "expected_phase": 0,
+          "action": "advance"
+        }
+      ],
+      "expected": [
+        {
+          "origin": "operator",
+          "source_epoch": "s1",
+          "session_epoch": "link1",
+          "config": "c1",
+          "clock_epoch": "clk1",
+          "reference_epoch": "r1",
+          "seq": 0,
+          "acquired_lo_ns": 0,
+          "acquired_hi_ns": 0,
+          "expected_phase": 0,
+          "action": "advance"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A02",
+      "name": "valid_prefix_survives_later_framing_error",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "new_sequence_old_reference",
+      "actual": "REFERENCE_MISMATCH",
+      "expected": "REFERENCE_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "new_sequence_old_acquisition",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "expired_after_admission",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "relative_event_gap_stops",
+      "actual": "SEQUENCE_GAP_OR_OLD",
+      "expected": "SEQUENCE_GAP_OR_OLD",
+      "passed": true
+    },
+    {
+      "case": "A03",
+      "name": "time_cannot_move_backwards",
+      "actual": "NONMONOTONIC_OR_INVALID_TIME",
+      "expected": "NONMONOTONIC_OR_INVALID_TIME",
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "old_pending_session",
+      "actual": "SESSION_MISMATCH",
+      "expected": "SESSION_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "reconnect_no_grant",
+      "actual": "LOGICAL_GRANT_UNAVAILABLE",
+      "expected": "LOGICAL_GRANT_UNAVAILABLE",
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "retry_keeps_first_receipt",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "explicit_grant_allows_model",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "reference_changed_after_admission",
+      "actual": "REFERENCE_MISMATCH",
+      "expected": "REFERENCE_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "session_label_cannot_return",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "name": "rejected_reuse_preserves_current_session",
+      "actual": "link2",
+      "expected": "link2",
+      "passed": true
+    },
+    {
+      "case": "A06",
+      "name": "one_path_survives",
+      "actual": [
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06",
+      "name": "shared_power_stops_both",
+      "actual": [
+        false,
+        false
+      ],
+      "expected": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "A07",
+      "name": "missing_state",
+      "actual": "state_missing",
+      "expected": "state_missing",
+      "passed": true
+    },
+    {
+      "case": "A07",
+      "name": "missing_reference",
+      "actual": "reference_missing",
+      "expected": "reference_missing",
+      "passed": true
+    },
+    {
+      "case": "A07",
+      "name": "expired_state",
+      "actual": "state_EXPIRED",
+      "expected": "state_EXPIRED",
+      "passed": true
+    },
+    {
+      "case": "A07",
+      "name": "fresh_inputs_not_controller",
+      "actual": "INPUTS_QUALIFIED_ONLY",
+      "expected": "INPUTS_QUALIFIED_ONLY",
+      "passed": true
+    }
+  ],
+  "checks_passed": 32,
+  "trace_rows": 2048,
+  "mask_rows": 256,
+  "event_log_rows": 43,
+  "framing_rows": 423,
+  "limitations": [
+    "No network sockets or physical clock synchronization",
+    "No patent detector dynamics, hydrodynamics or actual rudder geometry",
+    "Logical grant is supplied, not authenticated",
+    "No atomic hardware check-and-act",
+    "Fallback control law and physical stability not implemented",
+    "Dependencies are declared assumptions, not measured independence",
+    "Sequence-gap recovery protocol remains open"
+  ]
+}
