@@ -1,0 +1,702 @@
+{
+  "kind": "independent_context_recovery_api_review",
+  "source": "/workspace/scratch/6cf1ec619e6f/work/R025/context_recovery/context_recovery.py",
+  "source_sha256": "60cdaafe0a640873f0bc4d8b1f46565b6e58ac25e06213c2decaba2a8748d30b",
+  "producer_tests_imported": false,
+  "checks": [
+    {
+      "case": "late_fragment_amid_new_prefix",
+      "name": "old_generation_rejected",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH"
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH"
+      ],
+      "passed": true
+    },
+    {
+      "case": "late_fragment_amid_new_prefix",
+      "name": "new_prefix_preserved",
+      "actual": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "late_fragment_amid_new_prefix",
+      "name": "fresh_suffix_completes",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "late_fragment_amid_new_prefix",
+      "name": "one_effect",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "invalid_time_0",
+      "name": "reject_time",
+      "actual": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "expected": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_0",
+      "name": "state_unchanged",
+      "actual": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_1",
+      "name": "reject_time",
+      "actual": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "expected": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_1",
+      "name": "state_unchanged",
+      "actual": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_2",
+      "name": "reject_time",
+      "actual": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "expected": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_2",
+      "name": "state_unchanged",
+      "actual": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_3",
+      "name": "reject_time",
+      "actual": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "expected": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_3",
+      "name": "state_unchanged",
+      "actual": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_4",
+      "name": "reject_time",
+      "actual": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "expected": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_4",
+      "name": "state_unchanged",
+      "actual": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_5",
+      "name": "reject_time",
+      "actual": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "expected": [
+        0,
+        "NONMONOTONIC_OR_INVALID_TIME"
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_time_5",
+      "name": "state_unchanged",
+      "actual": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        "000000cf7b2261637175697265645f68695f6e",
+        false,
+        0,
+        [
+          "link1",
+          "s1",
+          "c1",
+          "clk1",
+          "r1",
+          0
+        ],
+        false,
+        true,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation_0",
+      "name": "reject_without_parser_mutation",
+      "actual": [
+        0,
+        19,
+        false
+      ],
+      "expected": [
+        0,
+        19,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation_1",
+      "name": "reject_without_parser_mutation",
+      "actual": [
+        0,
+        19,
+        false
+      ],
+      "expected": [
+        0,
+        19,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation_2",
+      "name": "reject_without_parser_mutation",
+      "actual": [
+        0,
+        19,
+        false
+      ],
+      "expected": [
+        0,
+        19,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation_3",
+      "name": "reject_without_parser_mutation",
+      "actual": [
+        0,
+        19,
+        false
+      ],
+      "expected": [
+        0,
+        19,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation_4",
+      "name": "reject_without_parser_mutation",
+      "actual": [
+        0,
+        19,
+        false
+      ],
+      "expected": [
+        0,
+        19,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation_5",
+      "name": "reject_without_parser_mutation",
+      "actual": [
+        0,
+        19,
+        false
+      ],
+      "expected": [
+        0,
+        19,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation_6",
+      "name": "reject_without_parser_mutation",
+      "actual": [
+        0,
+        19,
+        false
+      ],
+      "expected": [
+        0,
+        19,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "reconnect",
+      "name": "new_binding",
+      "actual": [
+        "link2",
+        1,
+        0,
+        true,
+        false
+      ],
+      "expected": [
+        "link2",
+        1,
+        0,
+        true,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "reconnect",
+      "name": "old_session_rejected",
+      "actual": [
+        0,
+        "BUFFER_SESSION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "BUFFER_SESSION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "reconnect",
+      "name": "reuse_rejected",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "case": "reconnect",
+      "name": "new_session_applies",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "same_label",
+      "name": "same_value_new_generation",
+      "actual": [
+        1,
+        0,
+        true,
+        false
+      ],
+      "expected": [
+        1,
+        0,
+        true,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "same_label",
+      "name": "old_suffix_no_poison",
+      "actual": [
+        0,
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "detection_reason",
+      "actual": "BUFFER_CONTEXT_MISMATCH_LATCHED",
+      "expected": "BUFFER_CONTEXT_MISMATCH_LATCHED",
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "observed_mismatch_invalidates_grant",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "observed_mismatch_requires_base",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "observed_mismatch_discards_prefix",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "no_effect_after_unregistered_return",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "new_snapshot_alone_cannot_grant",
+      "actual": "CONTEXT_FAULT_LATCHED",
+      "expected": "CONTEXT_FAULT_LATCHED",
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "explicit_api_creates_new_generation",
+      "actual": [
+        1,
+        true,
+        false
+      ],
+      "expected": [
+        1,
+        true,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "explicit_api_still_requires_new_base",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "new_observation_and_grant_readmit",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "detected_direct_mutation_return",
+      "name": "explicit_recovery_applies",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "unobserved_direct_mutation",
+      "name": "documented_between_calls_limit",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "dishonest_generation",
+      "name": "documented_non_authentication",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "direct_receive_outside_byte_binding",
+      "name": "documented_direct_path",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "parser_fault",
+      "name": "latched_before_barrier",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "parser_fault",
+      "name": "reset_only_with_recovery_needed",
+      "actual": [
+        false,
+        true,
+        false
+      ],
+      "expected": [
+        false,
+        true,
+        false
+      ],
+      "passed": true
+    }
+  ],
+  "checks_passed": 44,
+  "checks_total": 44,
+  "instances": 21,
+  "receipt_rows": 245,
+  "declared_limits": [
+    {
+      "case": "unobserved_direct_mutation",
+      "reason": "Public fields can change and return between checks; no intervening API observation exists.",
+      "actual_effects": 1
+    },
+    {
+      "case": "dishonest_generation",
+      "reason": "Caller supplies generation; complete old frame truthfully fresh enough under age gate can be relabelled.",
+      "actual_effects": 1
+    }
+  ]
+}

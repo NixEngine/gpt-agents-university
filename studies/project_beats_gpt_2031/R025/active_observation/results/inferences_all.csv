@@ -1,0 +1,385 @@
+action,state_before_id,mode,target_stage,true_target_id,candidate_ids,candidate_count,truth_retained
+no_observation,0,correct_before,before_action,0,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,0,ignore_change_before,before_action,0,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,0,correct_after,after_action,0,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,1,correct_before,before_action,1,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,1,ignore_change_before,before_action,1,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,1,correct_after,after_action,1,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,2,correct_before,before_action,2,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,2,ignore_change_before,before_action,2,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,2,correct_after,after_action,2,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,3,correct_before,before_action,3,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,3,ignore_change_before,before_action,3,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,3,correct_after,after_action,3,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,4,correct_before,before_action,4,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,4,ignore_change_before,before_action,4,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,4,correct_after,after_action,4,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,5,correct_before,before_action,5,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,5,ignore_change_before,before_action,5,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,5,correct_after,after_action,5,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,6,correct_before,before_action,6,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,6,ignore_change_before,before_action,6,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,6,correct_after,after_action,6,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,7,correct_before,before_action,7,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,7,ignore_change_before,before_action,7,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,7,correct_after,after_action,7,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+no_observation,8,correct_before,before_action,8,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,8,ignore_change_before,before_action,8,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,8,correct_after,after_action,8,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,9,correct_before,before_action,9,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,9,ignore_change_before,before_action,9,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,9,correct_after,after_action,9,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,10,correct_before,before_action,10,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,10,ignore_change_before,before_action,10,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,10,correct_after,after_action,10,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,11,correct_before,before_action,11,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,11,ignore_change_before,before_action,11,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,11,correct_after,after_action,11,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,12,correct_before,before_action,12,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,12,ignore_change_before,before_action,12,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,12,correct_after,after_action,12,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,13,correct_before,before_action,13,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,13,ignore_change_before,before_action,13,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,13,correct_after,after_action,13,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,14,correct_before,before_action,14,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,14,ignore_change_before,before_action,14,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,14,correct_after,after_action,14,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,15,correct_before,before_action,15,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,15,ignore_change_before,before_action,15,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+no_observation,15,correct_after,after_action,15,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,0,correct_before,before_action,0,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,0,ignore_change_before,before_action,0,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,0,correct_after,after_action,0,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,1,correct_before,before_action,1,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,1,ignore_change_before,before_action,1,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,1,correct_after,after_action,1,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,2,correct_before,before_action,2,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,2,ignore_change_before,before_action,2,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,2,correct_after,after_action,2,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,3,correct_before,before_action,3,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,3,ignore_change_before,before_action,3,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,3,correct_after,after_action,3,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,4,correct_before,before_action,4,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,4,ignore_change_before,before_action,4,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,4,correct_after,after_action,4,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,5,correct_before,before_action,5,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,5,ignore_change_before,before_action,5,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,5,correct_after,after_action,5,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,6,correct_before,before_action,6,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,6,ignore_change_before,before_action,6,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,6,correct_after,after_action,6,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,7,correct_before,before_action,7,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,7,ignore_change_before,before_action,7,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,7,correct_after,after_action,7,"[0, 1, 2, 3, 4, 5, 6, 7]",8,True
+repeat_a,8,correct_before,before_action,8,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,8,ignore_change_before,before_action,8,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,8,correct_after,after_action,8,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,9,correct_before,before_action,9,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,9,ignore_change_before,before_action,9,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,9,correct_after,after_action,9,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,10,correct_before,before_action,10,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,10,ignore_change_before,before_action,10,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,10,correct_after,after_action,10,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,11,correct_before,before_action,11,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,11,ignore_change_before,before_action,11,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,11,correct_after,after_action,11,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,12,correct_before,before_action,12,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,12,ignore_change_before,before_action,12,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,12,correct_after,after_action,12,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,13,correct_before,before_action,13,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,13,ignore_change_before,before_action,13,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,13,correct_after,after_action,13,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,14,correct_before,before_action,14,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,14,ignore_change_before,before_action,14,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,14,correct_after,after_action,14,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,15,correct_before,before_action,15,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,15,ignore_change_before,before_action,15,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+repeat_a,15,correct_after,after_action,15,"[8, 9, 10, 11, 12, 13, 14, 15]",8,True
+observe_b,0,correct_before,before_action,0,"[0, 1, 2, 3]",4,True
+observe_b,0,ignore_change_before,before_action,0,"[0, 1, 2, 3]",4,True
+observe_b,0,correct_after,after_action,0,"[0, 1, 2, 3]",4,True
+observe_b,1,correct_before,before_action,1,"[0, 1, 2, 3]",4,True
+observe_b,1,ignore_change_before,before_action,1,"[0, 1, 2, 3]",4,True
+observe_b,1,correct_after,after_action,1,"[0, 1, 2, 3]",4,True
+observe_b,2,correct_before,before_action,2,"[0, 1, 2, 3]",4,True
+observe_b,2,ignore_change_before,before_action,2,"[0, 1, 2, 3]",4,True
+observe_b,2,correct_after,after_action,2,"[0, 1, 2, 3]",4,True
+observe_b,3,correct_before,before_action,3,"[0, 1, 2, 3]",4,True
+observe_b,3,ignore_change_before,before_action,3,"[0, 1, 2, 3]",4,True
+observe_b,3,correct_after,after_action,3,"[0, 1, 2, 3]",4,True
+observe_b,4,correct_before,before_action,4,"[4, 5, 6, 7]",4,True
+observe_b,4,ignore_change_before,before_action,4,"[4, 5, 6, 7]",4,True
+observe_b,4,correct_after,after_action,4,"[4, 5, 6, 7]",4,True
+observe_b,5,correct_before,before_action,5,"[4, 5, 6, 7]",4,True
+observe_b,5,ignore_change_before,before_action,5,"[4, 5, 6, 7]",4,True
+observe_b,5,correct_after,after_action,5,"[4, 5, 6, 7]",4,True
+observe_b,6,correct_before,before_action,6,"[4, 5, 6, 7]",4,True
+observe_b,6,ignore_change_before,before_action,6,"[4, 5, 6, 7]",4,True
+observe_b,6,correct_after,after_action,6,"[4, 5, 6, 7]",4,True
+observe_b,7,correct_before,before_action,7,"[4, 5, 6, 7]",4,True
+observe_b,7,ignore_change_before,before_action,7,"[4, 5, 6, 7]",4,True
+observe_b,7,correct_after,after_action,7,"[4, 5, 6, 7]",4,True
+observe_b,8,correct_before,before_action,8,"[8, 9, 10, 11]",4,True
+observe_b,8,ignore_change_before,before_action,8,"[8, 9, 10, 11]",4,True
+observe_b,8,correct_after,after_action,8,"[8, 9, 10, 11]",4,True
+observe_b,9,correct_before,before_action,9,"[8, 9, 10, 11]",4,True
+observe_b,9,ignore_change_before,before_action,9,"[8, 9, 10, 11]",4,True
+observe_b,9,correct_after,after_action,9,"[8, 9, 10, 11]",4,True
+observe_b,10,correct_before,before_action,10,"[8, 9, 10, 11]",4,True
+observe_b,10,ignore_change_before,before_action,10,"[8, 9, 10, 11]",4,True
+observe_b,10,correct_after,after_action,10,"[8, 9, 10, 11]",4,True
+observe_b,11,correct_before,before_action,11,"[8, 9, 10, 11]",4,True
+observe_b,11,ignore_change_before,before_action,11,"[8, 9, 10, 11]",4,True
+observe_b,11,correct_after,after_action,11,"[8, 9, 10, 11]",4,True
+observe_b,12,correct_before,before_action,12,"[12, 13, 14, 15]",4,True
+observe_b,12,ignore_change_before,before_action,12,"[12, 13, 14, 15]",4,True
+observe_b,12,correct_after,after_action,12,"[12, 13, 14, 15]",4,True
+observe_b,13,correct_before,before_action,13,"[12, 13, 14, 15]",4,True
+observe_b,13,ignore_change_before,before_action,13,"[12, 13, 14, 15]",4,True
+observe_b,13,correct_after,after_action,13,"[12, 13, 14, 15]",4,True
+observe_b,14,correct_before,before_action,14,"[12, 13, 14, 15]",4,True
+observe_b,14,ignore_change_before,before_action,14,"[12, 13, 14, 15]",4,True
+observe_b,14,correct_after,after_action,14,"[12, 13, 14, 15]",4,True
+observe_b,15,correct_before,before_action,15,"[12, 13, 14, 15]",4,True
+observe_b,15,ignore_change_before,before_action,15,"[12, 13, 14, 15]",4,True
+observe_b,15,correct_after,after_action,15,"[12, 13, 14, 15]",4,True
+observe_c,0,correct_before,before_action,0,"[0, 1, 4, 5]",4,True
+observe_c,0,ignore_change_before,before_action,0,"[0, 1, 4, 5]",4,True
+observe_c,0,correct_after,after_action,0,"[0, 1, 4, 5]",4,True
+observe_c,1,correct_before,before_action,1,"[0, 1, 4, 5]",4,True
+observe_c,1,ignore_change_before,before_action,1,"[0, 1, 4, 5]",4,True
+observe_c,1,correct_after,after_action,1,"[0, 1, 4, 5]",4,True
+observe_c,2,correct_before,before_action,2,"[2, 3, 6, 7]",4,True
+observe_c,2,ignore_change_before,before_action,2,"[2, 3, 6, 7]",4,True
+observe_c,2,correct_after,after_action,2,"[2, 3, 6, 7]",4,True
+observe_c,3,correct_before,before_action,3,"[2, 3, 6, 7]",4,True
+observe_c,3,ignore_change_before,before_action,3,"[2, 3, 6, 7]",4,True
+observe_c,3,correct_after,after_action,3,"[2, 3, 6, 7]",4,True
+observe_c,4,correct_before,before_action,4,"[0, 1, 4, 5]",4,True
+observe_c,4,ignore_change_before,before_action,4,"[0, 1, 4, 5]",4,True
+observe_c,4,correct_after,after_action,4,"[0, 1, 4, 5]",4,True
+observe_c,5,correct_before,before_action,5,"[0, 1, 4, 5]",4,True
+observe_c,5,ignore_change_before,before_action,5,"[0, 1, 4, 5]",4,True
+observe_c,5,correct_after,after_action,5,"[0, 1, 4, 5]",4,True
+observe_c,6,correct_before,before_action,6,"[2, 3, 6, 7]",4,True
+observe_c,6,ignore_change_before,before_action,6,"[2, 3, 6, 7]",4,True
+observe_c,6,correct_after,after_action,6,"[2, 3, 6, 7]",4,True
+observe_c,7,correct_before,before_action,7,"[2, 3, 6, 7]",4,True
+observe_c,7,ignore_change_before,before_action,7,"[2, 3, 6, 7]",4,True
+observe_c,7,correct_after,after_action,7,"[2, 3, 6, 7]",4,True
+observe_c,8,correct_before,before_action,8,"[8, 9, 12, 13]",4,True
+observe_c,8,ignore_change_before,before_action,8,"[8, 9, 12, 13]",4,True
+observe_c,8,correct_after,after_action,8,"[8, 9, 12, 13]",4,True
+observe_c,9,correct_before,before_action,9,"[8, 9, 12, 13]",4,True
+observe_c,9,ignore_change_before,before_action,9,"[8, 9, 12, 13]",4,True
+observe_c,9,correct_after,after_action,9,"[8, 9, 12, 13]",4,True
+observe_c,10,correct_before,before_action,10,"[10, 11, 14, 15]",4,True
+observe_c,10,ignore_change_before,before_action,10,"[10, 11, 14, 15]",4,True
+observe_c,10,correct_after,after_action,10,"[10, 11, 14, 15]",4,True
+observe_c,11,correct_before,before_action,11,"[10, 11, 14, 15]",4,True
+observe_c,11,ignore_change_before,before_action,11,"[10, 11, 14, 15]",4,True
+observe_c,11,correct_after,after_action,11,"[10, 11, 14, 15]",4,True
+observe_c,12,correct_before,before_action,12,"[8, 9, 12, 13]",4,True
+observe_c,12,ignore_change_before,before_action,12,"[8, 9, 12, 13]",4,True
+observe_c,12,correct_after,after_action,12,"[8, 9, 12, 13]",4,True
+observe_c,13,correct_before,before_action,13,"[8, 9, 12, 13]",4,True
+observe_c,13,ignore_change_before,before_action,13,"[8, 9, 12, 13]",4,True
+observe_c,13,correct_after,after_action,13,"[8, 9, 12, 13]",4,True
+observe_c,14,correct_before,before_action,14,"[10, 11, 14, 15]",4,True
+observe_c,14,ignore_change_before,before_action,14,"[10, 11, 14, 15]",4,True
+observe_c,14,correct_after,after_action,14,"[10, 11, 14, 15]",4,True
+observe_c,15,correct_before,before_action,15,"[10, 11, 14, 15]",4,True
+observe_c,15,ignore_change_before,before_action,15,"[10, 11, 14, 15]",4,True
+observe_c,15,correct_after,after_action,15,"[10, 11, 14, 15]",4,True
+observe_d,0,correct_before,before_action,0,"[0, 2, 4, 6]",4,True
+observe_d,0,ignore_change_before,before_action,0,"[0, 2, 4, 6]",4,True
+observe_d,0,correct_after,after_action,0,"[0, 2, 4, 6]",4,True
+observe_d,1,correct_before,before_action,1,"[1, 3, 5, 7]",4,True
+observe_d,1,ignore_change_before,before_action,1,"[1, 3, 5, 7]",4,True
+observe_d,1,correct_after,after_action,1,"[1, 3, 5, 7]",4,True
+observe_d,2,correct_before,before_action,2,"[0, 2, 4, 6]",4,True
+observe_d,2,ignore_change_before,before_action,2,"[0, 2, 4, 6]",4,True
+observe_d,2,correct_after,after_action,2,"[0, 2, 4, 6]",4,True
+observe_d,3,correct_before,before_action,3,"[1, 3, 5, 7]",4,True
+observe_d,3,ignore_change_before,before_action,3,"[1, 3, 5, 7]",4,True
+observe_d,3,correct_after,after_action,3,"[1, 3, 5, 7]",4,True
+observe_d,4,correct_before,before_action,4,"[0, 2, 4, 6]",4,True
+observe_d,4,ignore_change_before,before_action,4,"[0, 2, 4, 6]",4,True
+observe_d,4,correct_after,after_action,4,"[0, 2, 4, 6]",4,True
+observe_d,5,correct_before,before_action,5,"[1, 3, 5, 7]",4,True
+observe_d,5,ignore_change_before,before_action,5,"[1, 3, 5, 7]",4,True
+observe_d,5,correct_after,after_action,5,"[1, 3, 5, 7]",4,True
+observe_d,6,correct_before,before_action,6,"[0, 2, 4, 6]",4,True
+observe_d,6,ignore_change_before,before_action,6,"[0, 2, 4, 6]",4,True
+observe_d,6,correct_after,after_action,6,"[0, 2, 4, 6]",4,True
+observe_d,7,correct_before,before_action,7,"[1, 3, 5, 7]",4,True
+observe_d,7,ignore_change_before,before_action,7,"[1, 3, 5, 7]",4,True
+observe_d,7,correct_after,after_action,7,"[1, 3, 5, 7]",4,True
+observe_d,8,correct_before,before_action,8,"[8, 10, 12, 14]",4,True
+observe_d,8,ignore_change_before,before_action,8,"[8, 10, 12, 14]",4,True
+observe_d,8,correct_after,after_action,8,"[8, 10, 12, 14]",4,True
+observe_d,9,correct_before,before_action,9,"[9, 11, 13, 15]",4,True
+observe_d,9,ignore_change_before,before_action,9,"[9, 11, 13, 15]",4,True
+observe_d,9,correct_after,after_action,9,"[9, 11, 13, 15]",4,True
+observe_d,10,correct_before,before_action,10,"[8, 10, 12, 14]",4,True
+observe_d,10,ignore_change_before,before_action,10,"[8, 10, 12, 14]",4,True
+observe_d,10,correct_after,after_action,10,"[8, 10, 12, 14]",4,True
+observe_d,11,correct_before,before_action,11,"[9, 11, 13, 15]",4,True
+observe_d,11,ignore_change_before,before_action,11,"[9, 11, 13, 15]",4,True
+observe_d,11,correct_after,after_action,11,"[9, 11, 13, 15]",4,True
+observe_d,12,correct_before,before_action,12,"[8, 10, 12, 14]",4,True
+observe_d,12,ignore_change_before,before_action,12,"[8, 10, 12, 14]",4,True
+observe_d,12,correct_after,after_action,12,"[8, 10, 12, 14]",4,True
+observe_d,13,correct_before,before_action,13,"[9, 11, 13, 15]",4,True
+observe_d,13,ignore_change_before,before_action,13,"[9, 11, 13, 15]",4,True
+observe_d,13,correct_after,after_action,13,"[9, 11, 13, 15]",4,True
+observe_d,14,correct_before,before_action,14,"[8, 10, 12, 14]",4,True
+observe_d,14,ignore_change_before,before_action,14,"[8, 10, 12, 14]",4,True
+observe_d,14,correct_after,after_action,14,"[8, 10, 12, 14]",4,True
+observe_d,15,correct_before,before_action,15,"[9, 11, 13, 15]",4,True
+observe_d,15,ignore_change_before,before_action,15,"[9, 11, 13, 15]",4,True
+observe_d,15,correct_after,after_action,15,"[9, 11, 13, 15]",4,True
+observe_bc,0,correct_before,before_action,0,"[0, 1]",2,True
+observe_bc,0,ignore_change_before,before_action,0,"[0, 1]",2,True
+observe_bc,0,correct_after,after_action,0,"[0, 1]",2,True
+observe_bc,1,correct_before,before_action,1,"[0, 1]",2,True
+observe_bc,1,ignore_change_before,before_action,1,"[0, 1]",2,True
+observe_bc,1,correct_after,after_action,1,"[0, 1]",2,True
+observe_bc,2,correct_before,before_action,2,"[2, 3]",2,True
+observe_bc,2,ignore_change_before,before_action,2,"[2, 3]",2,True
+observe_bc,2,correct_after,after_action,2,"[2, 3]",2,True
+observe_bc,3,correct_before,before_action,3,"[2, 3]",2,True
+observe_bc,3,ignore_change_before,before_action,3,"[2, 3]",2,True
+observe_bc,3,correct_after,after_action,3,"[2, 3]",2,True
+observe_bc,4,correct_before,before_action,4,"[4, 5]",2,True
+observe_bc,4,ignore_change_before,before_action,4,"[4, 5]",2,True
+observe_bc,4,correct_after,after_action,4,"[4, 5]",2,True
+observe_bc,5,correct_before,before_action,5,"[4, 5]",2,True
+observe_bc,5,ignore_change_before,before_action,5,"[4, 5]",2,True
+observe_bc,5,correct_after,after_action,5,"[4, 5]",2,True
+observe_bc,6,correct_before,before_action,6,"[6, 7]",2,True
+observe_bc,6,ignore_change_before,before_action,6,"[6, 7]",2,True
+observe_bc,6,correct_after,after_action,6,"[6, 7]",2,True
+observe_bc,7,correct_before,before_action,7,"[6, 7]",2,True
+observe_bc,7,ignore_change_before,before_action,7,"[6, 7]",2,True
+observe_bc,7,correct_after,after_action,7,"[6, 7]",2,True
+observe_bc,8,correct_before,before_action,8,"[8, 9]",2,True
+observe_bc,8,ignore_change_before,before_action,8,"[8, 9]",2,True
+observe_bc,8,correct_after,after_action,8,"[8, 9]",2,True
+observe_bc,9,correct_before,before_action,9,"[8, 9]",2,True
+observe_bc,9,ignore_change_before,before_action,9,"[8, 9]",2,True
+observe_bc,9,correct_after,after_action,9,"[8, 9]",2,True
+observe_bc,10,correct_before,before_action,10,"[10, 11]",2,True
+observe_bc,10,ignore_change_before,before_action,10,"[10, 11]",2,True
+observe_bc,10,correct_after,after_action,10,"[10, 11]",2,True
+observe_bc,11,correct_before,before_action,11,"[10, 11]",2,True
+observe_bc,11,ignore_change_before,before_action,11,"[10, 11]",2,True
+observe_bc,11,correct_after,after_action,11,"[10, 11]",2,True
+observe_bc,12,correct_before,before_action,12,"[12, 13]",2,True
+observe_bc,12,ignore_change_before,before_action,12,"[12, 13]",2,True
+observe_bc,12,correct_after,after_action,12,"[12, 13]",2,True
+observe_bc,13,correct_before,before_action,13,"[12, 13]",2,True
+observe_bc,13,ignore_change_before,before_action,13,"[12, 13]",2,True
+observe_bc,13,correct_after,after_action,13,"[12, 13]",2,True
+observe_bc,14,correct_before,before_action,14,"[14, 15]",2,True
+observe_bc,14,ignore_change_before,before_action,14,"[14, 15]",2,True
+observe_bc,14,correct_after,after_action,14,"[14, 15]",2,True
+observe_bc,15,correct_before,before_action,15,"[14, 15]",2,True
+observe_bc,15,ignore_change_before,before_action,15,"[14, 15]",2,True
+observe_bc,15,correct_after,after_action,15,"[14, 15]",2,True
+late_b,0,correct_before,before_action,0,"[0, 1, 2, 3]",4,True
+late_b,0,ignore_change_before,before_action,0,"[4, 5, 6, 7]",4,False
+late_b,0,correct_after,after_action,4,"[4, 5, 6, 7]",4,True
+late_b,1,correct_before,before_action,1,"[0, 1, 2, 3]",4,True
+late_b,1,ignore_change_before,before_action,1,"[4, 5, 6, 7]",4,False
+late_b,1,correct_after,after_action,5,"[4, 5, 6, 7]",4,True
+late_b,2,correct_before,before_action,2,"[0, 1, 2, 3]",4,True
+late_b,2,ignore_change_before,before_action,2,"[4, 5, 6, 7]",4,False
+late_b,2,correct_after,after_action,6,"[4, 5, 6, 7]",4,True
+late_b,3,correct_before,before_action,3,"[0, 1, 2, 3]",4,True
+late_b,3,ignore_change_before,before_action,3,"[4, 5, 6, 7]",4,False
+late_b,3,correct_after,after_action,7,"[4, 5, 6, 7]",4,True
+late_b,4,correct_before,before_action,4,"[4, 5, 6, 7]",4,True
+late_b,4,ignore_change_before,before_action,4,"[0, 1, 2, 3]",4,False
+late_b,4,correct_after,after_action,0,"[0, 1, 2, 3]",4,True
+late_b,5,correct_before,before_action,5,"[4, 5, 6, 7]",4,True
+late_b,5,ignore_change_before,before_action,5,"[0, 1, 2, 3]",4,False
+late_b,5,correct_after,after_action,1,"[0, 1, 2, 3]",4,True
+late_b,6,correct_before,before_action,6,"[4, 5, 6, 7]",4,True
+late_b,6,ignore_change_before,before_action,6,"[0, 1, 2, 3]",4,False
+late_b,6,correct_after,after_action,2,"[0, 1, 2, 3]",4,True
+late_b,7,correct_before,before_action,7,"[4, 5, 6, 7]",4,True
+late_b,7,ignore_change_before,before_action,7,"[0, 1, 2, 3]",4,False
+late_b,7,correct_after,after_action,3,"[0, 1, 2, 3]",4,True
+late_b,8,correct_before,before_action,8,"[8, 9, 10, 11]",4,True
+late_b,8,ignore_change_before,before_action,8,"[12, 13, 14, 15]",4,False
+late_b,8,correct_after,after_action,12,"[12, 13, 14, 15]",4,True
+late_b,9,correct_before,before_action,9,"[8, 9, 10, 11]",4,True
+late_b,9,ignore_change_before,before_action,9,"[12, 13, 14, 15]",4,False
+late_b,9,correct_after,after_action,13,"[12, 13, 14, 15]",4,True
+late_b,10,correct_before,before_action,10,"[8, 9, 10, 11]",4,True
+late_b,10,ignore_change_before,before_action,10,"[12, 13, 14, 15]",4,False
+late_b,10,correct_after,after_action,14,"[12, 13, 14, 15]",4,True
+late_b,11,correct_before,before_action,11,"[8, 9, 10, 11]",4,True
+late_b,11,ignore_change_before,before_action,11,"[12, 13, 14, 15]",4,False
+late_b,11,correct_after,after_action,15,"[12, 13, 14, 15]",4,True
+late_b,12,correct_before,before_action,12,"[12, 13, 14, 15]",4,True
+late_b,12,ignore_change_before,before_action,12,"[8, 9, 10, 11]",4,False
+late_b,12,correct_after,after_action,8,"[8, 9, 10, 11]",4,True
+late_b,13,correct_before,before_action,13,"[12, 13, 14, 15]",4,True
+late_b,13,ignore_change_before,before_action,13,"[8, 9, 10, 11]",4,False
+late_b,13,correct_after,after_action,9,"[8, 9, 10, 11]",4,True
+late_b,14,correct_before,before_action,14,"[12, 13, 14, 15]",4,True
+late_b,14,ignore_change_before,before_action,14,"[8, 9, 10, 11]",4,False
+late_b,14,correct_after,after_action,10,"[8, 9, 10, 11]",4,True
+late_b,15,correct_before,before_action,15,"[12, 13, 14, 15]",4,True
+late_b,15,ignore_change_before,before_action,15,"[8, 9, 10, 11]",4,False
+late_b,15,correct_after,after_action,11,"[8, 9, 10, 11]",4,True
+perturb_b,0,correct_before,before_action,0,"[0, 1, 2, 3]",4,True
+perturb_b,0,ignore_change_before,before_action,0,"[4, 5, 6, 7]",4,False
+perturb_b,0,correct_after,after_action,4,"[4, 5, 6, 7]",4,True
+perturb_b,1,correct_before,before_action,1,"[0, 1, 2, 3]",4,True
+perturb_b,1,ignore_change_before,before_action,1,"[4, 5, 6, 7]",4,False
+perturb_b,1,correct_after,after_action,5,"[4, 5, 6, 7]",4,True
+perturb_b,2,correct_before,before_action,2,"[0, 1, 2, 3]",4,True
+perturb_b,2,ignore_change_before,before_action,2,"[4, 5, 6, 7]",4,False
+perturb_b,2,correct_after,after_action,6,"[4, 5, 6, 7]",4,True
+perturb_b,3,correct_before,before_action,3,"[0, 1, 2, 3]",4,True
+perturb_b,3,ignore_change_before,before_action,3,"[4, 5, 6, 7]",4,False
+perturb_b,3,correct_after,after_action,7,"[4, 5, 6, 7]",4,True
+perturb_b,4,correct_before,before_action,4,"[4, 5, 6, 7]",4,True
+perturb_b,4,ignore_change_before,before_action,4,"[0, 1, 2, 3]",4,False
+perturb_b,4,correct_after,after_action,0,"[0, 1, 2, 3]",4,True
+perturb_b,5,correct_before,before_action,5,"[4, 5, 6, 7]",4,True
+perturb_b,5,ignore_change_before,before_action,5,"[0, 1, 2, 3]",4,False
+perturb_b,5,correct_after,after_action,1,"[0, 1, 2, 3]",4,True
+perturb_b,6,correct_before,before_action,6,"[4, 5, 6, 7]",4,True
+perturb_b,6,ignore_change_before,before_action,6,"[0, 1, 2, 3]",4,False
+perturb_b,6,correct_after,after_action,2,"[0, 1, 2, 3]",4,True
+perturb_b,7,correct_before,before_action,7,"[4, 5, 6, 7]",4,True
+perturb_b,7,ignore_change_before,before_action,7,"[0, 1, 2, 3]",4,False
+perturb_b,7,correct_after,after_action,3,"[0, 1, 2, 3]",4,True
+perturb_b,8,correct_before,before_action,8,"[8, 9, 10, 11]",4,True
+perturb_b,8,ignore_change_before,before_action,8,"[12, 13, 14, 15]",4,False
+perturb_b,8,correct_after,after_action,12,"[12, 13, 14, 15]",4,True
+perturb_b,9,correct_before,before_action,9,"[8, 9, 10, 11]",4,True
+perturb_b,9,ignore_change_before,before_action,9,"[12, 13, 14, 15]",4,False
+perturb_b,9,correct_after,after_action,13,"[12, 13, 14, 15]",4,True
+perturb_b,10,correct_before,before_action,10,"[8, 9, 10, 11]",4,True
+perturb_b,10,ignore_change_before,before_action,10,"[12, 13, 14, 15]",4,False
+perturb_b,10,correct_after,after_action,14,"[12, 13, 14, 15]",4,True
+perturb_b,11,correct_before,before_action,11,"[8, 9, 10, 11]",4,True
+perturb_b,11,ignore_change_before,before_action,11,"[12, 13, 14, 15]",4,False
+perturb_b,11,correct_after,after_action,15,"[12, 13, 14, 15]",4,True
+perturb_b,12,correct_before,before_action,12,"[12, 13, 14, 15]",4,True
+perturb_b,12,ignore_change_before,before_action,12,"[8, 9, 10, 11]",4,False
+perturb_b,12,correct_after,after_action,8,"[8, 9, 10, 11]",4,True
+perturb_b,13,correct_before,before_action,13,"[12, 13, 14, 15]",4,True
+perturb_b,13,ignore_change_before,before_action,13,"[8, 9, 10, 11]",4,False
+perturb_b,13,correct_after,after_action,9,"[8, 9, 10, 11]",4,True
+perturb_b,14,correct_before,before_action,14,"[12, 13, 14, 15]",4,True
+perturb_b,14,ignore_change_before,before_action,14,"[8, 9, 10, 11]",4,False
+perturb_b,14,correct_after,after_action,10,"[8, 9, 10, 11]",4,True
+perturb_b,15,correct_before,before_action,15,"[12, 13, 14, 15]",4,True
+perturb_b,15,ignore_change_before,before_action,15,"[8, 9, 10, 11]",4,False
+perturb_b,15,correct_after,after_action,11,"[8, 9, 10, 11]",4,True

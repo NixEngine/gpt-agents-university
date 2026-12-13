@@ -1,0 +1,129 @@
+action,state_before_id,state_before,prior_a,state_after_id,state_after,observation,acquisition_epoch,acquisition_stage,cause,cost,changed_bits,attributed_intervention_bits
+no_observation,0,"[0, 0, 0, 0]",0,0,"[0, 0, 0, 0]",[],0,after_action,none,0,0,0
+no_observation,1,"[0, 0, 0, 1]",0,1,"[0, 0, 0, 1]",[],0,after_action,none,0,0,0
+no_observation,2,"[0, 0, 1, 0]",0,2,"[0, 0, 1, 0]",[],0,after_action,none,0,0,0
+no_observation,3,"[0, 0, 1, 1]",0,3,"[0, 0, 1, 1]",[],0,after_action,none,0,0,0
+no_observation,4,"[0, 1, 0, 0]",0,4,"[0, 1, 0, 0]",[],0,after_action,none,0,0,0
+no_observation,5,"[0, 1, 0, 1]",0,5,"[0, 1, 0, 1]",[],0,after_action,none,0,0,0
+no_observation,6,"[0, 1, 1, 0]",0,6,"[0, 1, 1, 0]",[],0,after_action,none,0,0,0
+no_observation,7,"[0, 1, 1, 1]",0,7,"[0, 1, 1, 1]",[],0,after_action,none,0,0,0
+no_observation,8,"[1, 0, 0, 0]",1,8,"[1, 0, 0, 0]",[],0,after_action,none,0,0,0
+no_observation,9,"[1, 0, 0, 1]",1,9,"[1, 0, 0, 1]",[],0,after_action,none,0,0,0
+no_observation,10,"[1, 0, 1, 0]",1,10,"[1, 0, 1, 0]",[],0,after_action,none,0,0,0
+no_observation,11,"[1, 0, 1, 1]",1,11,"[1, 0, 1, 1]",[],0,after_action,none,0,0,0
+no_observation,12,"[1, 1, 0, 0]",1,12,"[1, 1, 0, 0]",[],0,after_action,none,0,0,0
+no_observation,13,"[1, 1, 0, 1]",1,13,"[1, 1, 0, 1]",[],0,after_action,none,0,0,0
+no_observation,14,"[1, 1, 1, 0]",1,14,"[1, 1, 1, 0]",[],0,after_action,none,0,0,0
+no_observation,15,"[1, 1, 1, 1]",1,15,"[1, 1, 1, 1]",[],0,after_action,none,0,0,0
+repeat_a,0,"[0, 0, 0, 0]",0,0,"[0, 0, 0, 0]",[0],0,after_action,none,1,0,0
+repeat_a,1,"[0, 0, 0, 1]",0,1,"[0, 0, 0, 1]",[0],0,after_action,none,1,0,0
+repeat_a,2,"[0, 0, 1, 0]",0,2,"[0, 0, 1, 0]",[0],0,after_action,none,1,0,0
+repeat_a,3,"[0, 0, 1, 1]",0,3,"[0, 0, 1, 1]",[0],0,after_action,none,1,0,0
+repeat_a,4,"[0, 1, 0, 0]",0,4,"[0, 1, 0, 0]",[0],0,after_action,none,1,0,0
+repeat_a,5,"[0, 1, 0, 1]",0,5,"[0, 1, 0, 1]",[0],0,after_action,none,1,0,0
+repeat_a,6,"[0, 1, 1, 0]",0,6,"[0, 1, 1, 0]",[0],0,after_action,none,1,0,0
+repeat_a,7,"[0, 1, 1, 1]",0,7,"[0, 1, 1, 1]",[0],0,after_action,none,1,0,0
+repeat_a,8,"[1, 0, 0, 0]",1,8,"[1, 0, 0, 0]",[1],0,after_action,none,1,0,0
+repeat_a,9,"[1, 0, 0, 1]",1,9,"[1, 0, 0, 1]",[1],0,after_action,none,1,0,0
+repeat_a,10,"[1, 0, 1, 0]",1,10,"[1, 0, 1, 0]",[1],0,after_action,none,1,0,0
+repeat_a,11,"[1, 0, 1, 1]",1,11,"[1, 0, 1, 1]",[1],0,after_action,none,1,0,0
+repeat_a,12,"[1, 1, 0, 0]",1,12,"[1, 1, 0, 0]",[1],0,after_action,none,1,0,0
+repeat_a,13,"[1, 1, 0, 1]",1,13,"[1, 1, 0, 1]",[1],0,after_action,none,1,0,0
+repeat_a,14,"[1, 1, 1, 0]",1,14,"[1, 1, 1, 0]",[1],0,after_action,none,1,0,0
+repeat_a,15,"[1, 1, 1, 1]",1,15,"[1, 1, 1, 1]",[1],0,after_action,none,1,0,0
+observe_b,0,"[0, 0, 0, 0]",0,0,"[0, 0, 0, 0]",[0],0,after_action,none,2,0,0
+observe_b,1,"[0, 0, 0, 1]",0,1,"[0, 0, 0, 1]",[0],0,after_action,none,2,0,0
+observe_b,2,"[0, 0, 1, 0]",0,2,"[0, 0, 1, 0]",[0],0,after_action,none,2,0,0
+observe_b,3,"[0, 0, 1, 1]",0,3,"[0, 0, 1, 1]",[0],0,after_action,none,2,0,0
+observe_b,4,"[0, 1, 0, 0]",0,4,"[0, 1, 0, 0]",[1],0,after_action,none,2,0,0
+observe_b,5,"[0, 1, 0, 1]",0,5,"[0, 1, 0, 1]",[1],0,after_action,none,2,0,0
+observe_b,6,"[0, 1, 1, 0]",0,6,"[0, 1, 1, 0]",[1],0,after_action,none,2,0,0
+observe_b,7,"[0, 1, 1, 1]",0,7,"[0, 1, 1, 1]",[1],0,after_action,none,2,0,0
+observe_b,8,"[1, 0, 0, 0]",1,8,"[1, 0, 0, 0]",[0],0,after_action,none,2,0,0
+observe_b,9,"[1, 0, 0, 1]",1,9,"[1, 0, 0, 1]",[0],0,after_action,none,2,0,0
+observe_b,10,"[1, 0, 1, 0]",1,10,"[1, 0, 1, 0]",[0],0,after_action,none,2,0,0
+observe_b,11,"[1, 0, 1, 1]",1,11,"[1, 0, 1, 1]",[0],0,after_action,none,2,0,0
+observe_b,12,"[1, 1, 0, 0]",1,12,"[1, 1, 0, 0]",[1],0,after_action,none,2,0,0
+observe_b,13,"[1, 1, 0, 1]",1,13,"[1, 1, 0, 1]",[1],0,after_action,none,2,0,0
+observe_b,14,"[1, 1, 1, 0]",1,14,"[1, 1, 1, 0]",[1],0,after_action,none,2,0,0
+observe_b,15,"[1, 1, 1, 1]",1,15,"[1, 1, 1, 1]",[1],0,after_action,none,2,0,0
+observe_c,0,"[0, 0, 0, 0]",0,0,"[0, 0, 0, 0]",[0],0,after_action,none,2,0,0
+observe_c,1,"[0, 0, 0, 1]",0,1,"[0, 0, 0, 1]",[0],0,after_action,none,2,0,0
+observe_c,2,"[0, 0, 1, 0]",0,2,"[0, 0, 1, 0]",[1],0,after_action,none,2,0,0
+observe_c,3,"[0, 0, 1, 1]",0,3,"[0, 0, 1, 1]",[1],0,after_action,none,2,0,0
+observe_c,4,"[0, 1, 0, 0]",0,4,"[0, 1, 0, 0]",[0],0,after_action,none,2,0,0
+observe_c,5,"[0, 1, 0, 1]",0,5,"[0, 1, 0, 1]",[0],0,after_action,none,2,0,0
+observe_c,6,"[0, 1, 1, 0]",0,6,"[0, 1, 1, 0]",[1],0,after_action,none,2,0,0
+observe_c,7,"[0, 1, 1, 1]",0,7,"[0, 1, 1, 1]",[1],0,after_action,none,2,0,0
+observe_c,8,"[1, 0, 0, 0]",1,8,"[1, 0, 0, 0]",[0],0,after_action,none,2,0,0
+observe_c,9,"[1, 0, 0, 1]",1,9,"[1, 0, 0, 1]",[0],0,after_action,none,2,0,0
+observe_c,10,"[1, 0, 1, 0]",1,10,"[1, 0, 1, 0]",[1],0,after_action,none,2,0,0
+observe_c,11,"[1, 0, 1, 1]",1,11,"[1, 0, 1, 1]",[1],0,after_action,none,2,0,0
+observe_c,12,"[1, 1, 0, 0]",1,12,"[1, 1, 0, 0]",[0],0,after_action,none,2,0,0
+observe_c,13,"[1, 1, 0, 1]",1,13,"[1, 1, 0, 1]",[0],0,after_action,none,2,0,0
+observe_c,14,"[1, 1, 1, 0]",1,14,"[1, 1, 1, 0]",[1],0,after_action,none,2,0,0
+observe_c,15,"[1, 1, 1, 1]",1,15,"[1, 1, 1, 1]",[1],0,after_action,none,2,0,0
+observe_d,0,"[0, 0, 0, 0]",0,0,"[0, 0, 0, 0]",[0],0,after_action,none,2,0,0
+observe_d,1,"[0, 0, 0, 1]",0,1,"[0, 0, 0, 1]",[1],0,after_action,none,2,0,0
+observe_d,2,"[0, 0, 1, 0]",0,2,"[0, 0, 1, 0]",[0],0,after_action,none,2,0,0
+observe_d,3,"[0, 0, 1, 1]",0,3,"[0, 0, 1, 1]",[1],0,after_action,none,2,0,0
+observe_d,4,"[0, 1, 0, 0]",0,4,"[0, 1, 0, 0]",[0],0,after_action,none,2,0,0
+observe_d,5,"[0, 1, 0, 1]",0,5,"[0, 1, 0, 1]",[1],0,after_action,none,2,0,0
+observe_d,6,"[0, 1, 1, 0]",0,6,"[0, 1, 1, 0]",[0],0,after_action,none,2,0,0
+observe_d,7,"[0, 1, 1, 1]",0,7,"[0, 1, 1, 1]",[1],0,after_action,none,2,0,0
+observe_d,8,"[1, 0, 0, 0]",1,8,"[1, 0, 0, 0]",[0],0,after_action,none,2,0,0
+observe_d,9,"[1, 0, 0, 1]",1,9,"[1, 0, 0, 1]",[1],0,after_action,none,2,0,0
+observe_d,10,"[1, 0, 1, 0]",1,10,"[1, 0, 1, 0]",[0],0,after_action,none,2,0,0
+observe_d,11,"[1, 0, 1, 1]",1,11,"[1, 0, 1, 1]",[1],0,after_action,none,2,0,0
+observe_d,12,"[1, 1, 0, 0]",1,12,"[1, 1, 0, 0]",[0],0,after_action,none,2,0,0
+observe_d,13,"[1, 1, 0, 1]",1,13,"[1, 1, 0, 1]",[1],0,after_action,none,2,0,0
+observe_d,14,"[1, 1, 1, 0]",1,14,"[1, 1, 1, 0]",[0],0,after_action,none,2,0,0
+observe_d,15,"[1, 1, 1, 1]",1,15,"[1, 1, 1, 1]",[1],0,after_action,none,2,0,0
+observe_bc,0,"[0, 0, 0, 0]",0,0,"[0, 0, 0, 0]","[0, 0]",0,after_action,none,3,0,0
+observe_bc,1,"[0, 0, 0, 1]",0,1,"[0, 0, 0, 1]","[0, 0]",0,after_action,none,3,0,0
+observe_bc,2,"[0, 0, 1, 0]",0,2,"[0, 0, 1, 0]","[0, 1]",0,after_action,none,3,0,0
+observe_bc,3,"[0, 0, 1, 1]",0,3,"[0, 0, 1, 1]","[0, 1]",0,after_action,none,3,0,0
+observe_bc,4,"[0, 1, 0, 0]",0,4,"[0, 1, 0, 0]","[1, 0]",0,after_action,none,3,0,0
+observe_bc,5,"[0, 1, 0, 1]",0,5,"[0, 1, 0, 1]","[1, 0]",0,after_action,none,3,0,0
+observe_bc,6,"[0, 1, 1, 0]",0,6,"[0, 1, 1, 0]","[1, 1]",0,after_action,none,3,0,0
+observe_bc,7,"[0, 1, 1, 1]",0,7,"[0, 1, 1, 1]","[1, 1]",0,after_action,none,3,0,0
+observe_bc,8,"[1, 0, 0, 0]",1,8,"[1, 0, 0, 0]","[0, 0]",0,after_action,none,3,0,0
+observe_bc,9,"[1, 0, 0, 1]",1,9,"[1, 0, 0, 1]","[0, 0]",0,after_action,none,3,0,0
+observe_bc,10,"[1, 0, 1, 0]",1,10,"[1, 0, 1, 0]","[0, 1]",0,after_action,none,3,0,0
+observe_bc,11,"[1, 0, 1, 1]",1,11,"[1, 0, 1, 1]","[0, 1]",0,after_action,none,3,0,0
+observe_bc,12,"[1, 1, 0, 0]",1,12,"[1, 1, 0, 0]","[1, 0]",0,after_action,none,3,0,0
+observe_bc,13,"[1, 1, 0, 1]",1,13,"[1, 1, 0, 1]","[1, 0]",0,after_action,none,3,0,0
+observe_bc,14,"[1, 1, 1, 0]",1,14,"[1, 1, 1, 0]","[1, 1]",0,after_action,none,3,0,0
+observe_bc,15,"[1, 1, 1, 1]",1,15,"[1, 1, 1, 1]","[1, 1]",0,after_action,none,3,0,0
+late_b,0,"[0, 0, 0, 0]",0,4,"[0, 1, 0, 0]",[1],1,after_action,known_time_evolution,1,1,0
+late_b,1,"[0, 0, 0, 1]",0,5,"[0, 1, 0, 1]",[1],1,after_action,known_time_evolution,1,1,0
+late_b,2,"[0, 0, 1, 0]",0,6,"[0, 1, 1, 0]",[1],1,after_action,known_time_evolution,1,1,0
+late_b,3,"[0, 0, 1, 1]",0,7,"[0, 1, 1, 1]",[1],1,after_action,known_time_evolution,1,1,0
+late_b,4,"[0, 1, 0, 0]",0,0,"[0, 0, 0, 0]",[0],1,after_action,known_time_evolution,1,1,0
+late_b,5,"[0, 1, 0, 1]",0,1,"[0, 0, 0, 1]",[0],1,after_action,known_time_evolution,1,1,0
+late_b,6,"[0, 1, 1, 0]",0,2,"[0, 0, 1, 0]",[0],1,after_action,known_time_evolution,1,1,0
+late_b,7,"[0, 1, 1, 1]",0,3,"[0, 0, 1, 1]",[0],1,after_action,known_time_evolution,1,1,0
+late_b,8,"[1, 0, 0, 0]",1,12,"[1, 1, 0, 0]",[1],1,after_action,known_time_evolution,1,1,0
+late_b,9,"[1, 0, 0, 1]",1,13,"[1, 1, 0, 1]",[1],1,after_action,known_time_evolution,1,1,0
+late_b,10,"[1, 0, 1, 0]",1,14,"[1, 1, 1, 0]",[1],1,after_action,known_time_evolution,1,1,0
+late_b,11,"[1, 0, 1, 1]",1,15,"[1, 1, 1, 1]",[1],1,after_action,known_time_evolution,1,1,0
+late_b,12,"[1, 1, 0, 0]",1,8,"[1, 0, 0, 0]",[0],1,after_action,known_time_evolution,1,1,0
+late_b,13,"[1, 1, 0, 1]",1,9,"[1, 0, 0, 1]",[0],1,after_action,known_time_evolution,1,1,0
+late_b,14,"[1, 1, 1, 0]",1,10,"[1, 0, 1, 0]",[0],1,after_action,known_time_evolution,1,1,0
+late_b,15,"[1, 1, 1, 1]",1,11,"[1, 0, 1, 1]",[0],1,after_action,known_time_evolution,1,1,0
+perturb_b,0,"[0, 0, 0, 0]",0,4,"[0, 1, 0, 0]",[1],0,after_action,known_intervention,1,1,1
+perturb_b,1,"[0, 0, 0, 1]",0,5,"[0, 1, 0, 1]",[1],0,after_action,known_intervention,1,1,1
+perturb_b,2,"[0, 0, 1, 0]",0,6,"[0, 1, 1, 0]",[1],0,after_action,known_intervention,1,1,1
+perturb_b,3,"[0, 0, 1, 1]",0,7,"[0, 1, 1, 1]",[1],0,after_action,known_intervention,1,1,1
+perturb_b,4,"[0, 1, 0, 0]",0,0,"[0, 0, 0, 0]",[0],0,after_action,known_intervention,1,1,1
+perturb_b,5,"[0, 1, 0, 1]",0,1,"[0, 0, 0, 1]",[0],0,after_action,known_intervention,1,1,1
+perturb_b,6,"[0, 1, 1, 0]",0,2,"[0, 0, 1, 0]",[0],0,after_action,known_intervention,1,1,1
+perturb_b,7,"[0, 1, 1, 1]",0,3,"[0, 0, 1, 1]",[0],0,after_action,known_intervention,1,1,1
+perturb_b,8,"[1, 0, 0, 0]",1,12,"[1, 1, 0, 0]",[1],0,after_action,known_intervention,1,1,1
+perturb_b,9,"[1, 0, 0, 1]",1,13,"[1, 1, 0, 1]",[1],0,after_action,known_intervention,1,1,1
+perturb_b,10,"[1, 0, 1, 0]",1,14,"[1, 1, 1, 0]",[1],0,after_action,known_intervention,1,1,1
+perturb_b,11,"[1, 0, 1, 1]",1,15,"[1, 1, 1, 1]",[1],0,after_action,known_intervention,1,1,1
+perturb_b,12,"[1, 1, 0, 0]",1,8,"[1, 0, 0, 0]",[0],0,after_action,known_intervention,1,1,1
+perturb_b,13,"[1, 1, 0, 1]",1,9,"[1, 0, 0, 1]",[0],0,after_action,known_intervention,1,1,1
+perturb_b,14,"[1, 1, 1, 0]",1,10,"[1, 0, 1, 0]",[0],0,after_action,known_intervention,1,1,1
+perturb_b,15,"[1, 1, 1, 1]",1,11,"[1, 0, 1, 1]",[0],0,after_action,known_intervention,1,1,1

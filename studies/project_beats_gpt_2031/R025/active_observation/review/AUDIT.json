@@ -1,0 +1,449 @@
+{
+  "review_kind": "independent bitmask constraints and mutual-information reconstruction",
+  "producer_imported_or_executed": false,
+  "code_sha256": "a87e200912081ad7717952a02da6542dd9d85dd08bce649778e08ad26f746855",
+  "checks_total": 11,
+  "checks_passed": 11,
+  "checks": [
+    {
+      "name": "producer_identity",
+      "passed": true,
+      "detail": "a87e200912081ad7717952a02da6542dd9d85dd08bce649778e08ad26f746855"
+    },
+    {
+      "name": "complete_denominators",
+      "passed": true,
+      "detail": [
+        128,
+        384,
+        6144,
+        48,
+        160,
+        20
+      ]
+    },
+    {
+      "name": "all128_acquisition_records",
+      "passed": true,
+      "detail": {
+        "violations": []
+      }
+    },
+    {
+      "name": "all384_inferences_by_bit_constraints",
+      "passed": true,
+      "detail": {
+        "violations": []
+      }
+    },
+    {
+      "name": "all6144_candidates_and_complete_domains",
+      "passed": true,
+      "detail": {
+        "violations": [],
+        "unique_rows": 6144
+      }
+    },
+    {
+      "name": "all48_entropy_rows_via_mutual_information",
+      "passed": true,
+      "detail": {
+        "violations": [],
+        "distribution": "independent uniform bits conditional on a; rational weights1/8"
+      }
+    },
+    {
+      "name": "all160_policy_evaluations",
+      "passed": true,
+      "detail": {
+        "violations": []
+      }
+    },
+    {
+      "name": "all20_decisions_and_ties",
+      "passed": true,
+      "detail": {
+        "violations": [],
+        "winners": [
+          {
+            "policy": "global_budget3",
+            "prior_a": 0,
+            "action": "observe_bc"
+          },
+          {
+            "policy": "global_budget3",
+            "prior_a": 1,
+            "action": "observe_bc"
+          },
+          {
+            "policy": "global_budget2_freepert",
+            "prior_a": 0,
+            "action": "perturb_b"
+          },
+          {
+            "policy": "global_budget2_freepert",
+            "prior_a": 1,
+            "action": "perturb_b"
+          },
+          {
+            "policy": "global_budget2_nopert",
+            "prior_a": 0,
+            "action": "observe_b"
+          },
+          {
+            "policy": "global_budget2_nopert",
+            "prior_a": 1,
+            "action": "observe_b"
+          },
+          {
+            "policy": "global_budget2_penalty2",
+            "prior_a": 0,
+            "action": "observe_b"
+          },
+          {
+            "policy": "global_budget2_penalty2",
+            "prior_a": 1,
+            "action": "observe_b"
+          },
+          {
+            "policy": "task_b_instant",
+            "prior_a": 0,
+            "action": "observe_b"
+          },
+          {
+            "policy": "task_b_instant",
+            "prior_a": 1,
+            "action": "observe_b"
+          },
+          {
+            "policy": "task_d_instant",
+            "prior_a": 0,
+            "action": "observe_d"
+          },
+          {
+            "policy": "task_d_instant",
+            "prior_a": 1,
+            "action": "observe_d"
+          },
+          {
+            "policy": "task_b_delay_allowed",
+            "prior_a": 0,
+            "action": "late_b"
+          },
+          {
+            "policy": "task_b_delay_allowed",
+            "prior_a": 1,
+            "action": "late_b"
+          },
+          {
+            "policy": "no_budget",
+            "prior_a": 0,
+            "action": "no_observation"
+          },
+          {
+            "policy": "no_budget",
+            "prior_a": 1,
+            "action": "no_observation"
+          },
+          {
+            "policy": "budget1_forbidpert",
+            "prior_a": 0,
+            "action": "no_observation"
+          },
+          {
+            "policy": "budget1_forbidpert",
+            "prior_a": 1,
+            "action": "no_observation"
+          },
+          {
+            "policy": "task_b_budget1_penalty2",
+            "prior_a": 0,
+            "action": "no_observation"
+          },
+          {
+            "policy": "task_b_budget1_penalty2",
+            "prior_a": 1,
+            "action": "no_observation"
+          }
+        ]
+      }
+    },
+    {
+      "name": "six_csv_jsonl_pairs",
+      "passed": true,
+      "detail": {
+        "violations": []
+      }
+    },
+    {
+      "name": "counterexample_nonuniform_prior",
+      "passed": true,
+      "detail": {
+        "conditional_prior": "a=0; independent b,c haveP(1)=0.99; d fair",
+        "weights": {
+          "0": "1/20000",
+          "1": "1/20000",
+          "2": "99/20000",
+          "3": "99/20000",
+          "4": "99/20000",
+          "5": "99/20000",
+          "6": "9801/20000",
+          "7": "9801/20000"
+        },
+        "gains_bits": {
+          "no_observation": 0.0,
+          "repeat_a": 0.0,
+          "observe_b": 0.08079313589591126,
+          "observe_c": 0.08079313589591126,
+          "observe_d": 1.0,
+          "observe_bc": 0.16158627179182228,
+          "late_b": 0.08079313589591126,
+          "perturb_b": 0.08079313589591126
+        },
+        "policy": "global_budget2_nopert",
+        "selected": "observe_d",
+        "uniform_selected": "observe_b"
+      }
+    },
+    {
+      "name": "counterexample_irreversible_intervention",
+      "passed": true,
+      "detail": {
+        "actual_action": "set b to0, then observe b",
+        "prior": "uniform eight states witha=0",
+        "records": [
+          {
+            "before_id": 0,
+            "after_id": 0,
+            "observed_b": 0,
+            "correct_before_candidates": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_after_candidates": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "assume_flip_before_candidates": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "truth_retained_under_wrong_flip": false
+          },
+          {
+            "before_id": 1,
+            "after_id": 1,
+            "observed_b": 0,
+            "correct_before_candidates": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_after_candidates": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "assume_flip_before_candidates": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "truth_retained_under_wrong_flip": false
+          },
+          {
+            "before_id": 2,
+            "after_id": 2,
+            "observed_b": 0,
+            "correct_before_candidates": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_after_candidates": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "assume_flip_before_candidates": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "truth_retained_under_wrong_flip": false
+          },
+          {
+            "before_id": 3,
+            "after_id": 3,
+            "observed_b": 0,
+            "correct_before_candidates": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_after_candidates": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "assume_flip_before_candidates": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "truth_retained_under_wrong_flip": false
+          },
+          {
+            "before_id": 4,
+            "after_id": 0,
+            "observed_b": 0,
+            "correct_before_candidates": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_after_candidates": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "assume_flip_before_candidates": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "truth_retained_under_wrong_flip": true
+          },
+          {
+            "before_id": 5,
+            "after_id": 1,
+            "observed_b": 0,
+            "correct_before_candidates": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_after_candidates": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "assume_flip_before_candidates": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "truth_retained_under_wrong_flip": true
+          },
+          {
+            "before_id": 6,
+            "after_id": 2,
+            "observed_b": 0,
+            "correct_before_candidates": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_after_candidates": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "assume_flip_before_candidates": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "truth_retained_under_wrong_flip": true
+          },
+          {
+            "before_id": 7,
+            "after_id": 3,
+            "observed_b": 0,
+            "correct_before_candidates": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_after_candidates": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "assume_flip_before_candidates": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "truth_retained_under_wrong_flip": true
+          }
+        ],
+        "information_gain_about_before_bits": 0,
+        "before_state_entropy_bits": 3,
+        "after_state_entropy_bits": 2,
+        "entropy_drop_due_to_state_change_bits": 1,
+        "information_gain_from_constant_observation_about_after_bits": 0
+      }
+    }
+  ],
+  "physical_experiment": false
+}

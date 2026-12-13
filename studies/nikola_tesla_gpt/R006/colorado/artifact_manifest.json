@@ -1,0 +1,123 @@
+{
+  "round": "Tesla_R006",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "files": [
+    {
+      "path": "ESTUDO_COLORADO_R006.md",
+      "size": 9121,
+      "sha256": "aea2a0ae70940564d735e256d0de7fd4c4ed6abbbdda2626e406a91f02ea0dce"
+    },
+    {
+      "path": "VISUAL_NOTES.md",
+      "size": 1868,
+      "sha256": "e881b8ded4601d5018633fc3e7f8de606e3571741db2c7b7188dbe325e69976f"
+    },
+    {
+      "path": "audit_quantities.py",
+      "size": 2725,
+      "sha256": "69eefe0fc51b161a8f3a6bd8f255280ad3d9d868d3a6e26c6e4e60919d4b944a"
+    },
+    {
+      "path": "checkpoint.json",
+      "size": 469,
+      "sha256": "991cc3ccce89964a8de821f34ac751da55ac4bc5afd787b9c8cbb6048c201e07"
+    },
+    {
+      "path": "coverage.csv",
+      "size": 1848,
+      "sha256": "67422ef910d0b9890f30553325b15618f2383ba00ab1d7c8133ee6a6e0b9a20a"
+    },
+    {
+      "path": "coverage.json",
+      "size": 4644,
+      "sha256": "6e46dab7bbb90c0548a0d1dba6472c5a26caddcb783dc2837f4738d016147846"
+    },
+    {
+      "path": "images/pdf_085.png",
+      "size": 95460,
+      "sha256": "4c03b2ec68ea1952bfa80e8654250c914533be57ea501fe989883aa97abbefc2"
+    },
+    {
+      "path": "images/pdf_086.png",
+      "size": 112958,
+      "sha256": "df617571fea0861f5d1c0df81ed16a28de5f9dd877b54b2ecfd03de56cb1ce62"
+    },
+    {
+      "path": "images/pdf_087.png",
+      "size": 116328,
+      "sha256": "a938e597449330cc02faa691f76adbb4fbdee199491a2c650a97ea66efa3bc4b"
+    },
+    {
+      "path": "images/pdf_088.png",
+      "size": 105696,
+      "sha256": "6f2f8eac458ac7ad7630c9ead5e3a70b23694efd60debacb9a46367db2651401"
+    },
+    {
+      "path": "images/pdf_089.png",
+      "size": 137185,
+      "sha256": "041ab653a9d6d80f4b1ee41158ac9f35431c9122beca492c4974084f63b18bf8"
+    },
+    {
+      "path": "images/pdf_090.png",
+      "size": 114167,
+      "sha256": "41804f8eb45bfb8a0336e2a3cc84aebe681041074a5bf95fb32087914b32706c"
+    },
+    {
+      "path": "images/pdf_091.png",
+      "size": 146440,
+      "sha256": "53f27bf2d7ee4bc73d8da0b55404f05c9bece623f00ecb3d28386c65be44693b"
+    },
+    {
+      "path": "images/pdf_092.png",
+      "size": 163514,
+      "sha256": "eb7aa47af99a1a69273d668fa1f2332d18c4fc323d45c7637d8ac40cce4e84a5"
+    },
+    {
+      "path": "quantities_audit.json",
+      "size": 2270,
+      "sha256": "586903ccfd7af040a862466c16bf42c9b059ad16c2eceef8daa0f83d6b134bb0"
+    },
+    {
+      "path": "text/pdf_085.txt",
+      "size": 672,
+      "sha256": "9e7358640c3df2d70eb2cbc4838f722dc94eef025e8f1fdefa3da23617361d7b"
+    },
+    {
+      "path": "text/pdf_086.txt",
+      "size": 1151,
+      "sha256": "9175859f54b5e3a1ba2fe7f40822e19eec752443917117b80f5b266886ac4c2c"
+    },
+    {
+      "path": "text/pdf_087.txt",
+      "size": 1052,
+      "sha256": "b22809bb1f08a24414276452e8c68a417c9cc6d54512ebd784ac1117224e30ba"
+    },
+    {
+      "path": "text/pdf_088.txt",
+      "size": 1061,
+      "sha256": "bfdbdf6cb95724c1dec285ed3227e205e786df442eadeaeb11fc6df8bc798c4b"
+    },
+    {
+      "path": "text/pdf_089.txt",
+      "size": 1604,
+      "sha256": "368ada5eeb8a93f7aa6149f063ba73fd6d2567adc15e77f396cb42b0883a35f0"
+    },
+    {
+      "path": "text/pdf_090.txt",
+      "size": 923,
+      "sha256": "0778d67178794349be1fcf6923191ce267437f8f120b187e8a64f1b77ac822ea"
+    },
+    {
+      "path": "text/pdf_091.txt",
+      "size": 1259,
+      "sha256": "1c8950c4444caa19ecd0570d33eaf9956aebd1828c6e8cc9c433c4ea692b0d45"
+    },
+    {
+      "path": "text/pdf_092.txt",
+      "size": 1862,
+      "sha256": "f5cc21f020a859615a9e9243d4cd665f93319a9ba988b99d56f251ef4a185195"
+    }
+  ],
+  "physical_experiment": false,
+  "remote_writes": false
+}

@@ -1,0 +1,136 @@
+{
+  "source_drive_id": "13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "edition": "1978 edition of notes dated1899",
+  "read_pdf_pages": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+  ],
+  "read_count": 8,
+  "text_lines": 151,
+  "text_mode": "PyMuPDF page.get_text(text), existing embedded text; no fresh OCR",
+  "image_mode": "PyMuPDF matrix2 (144dpi), all8 full-page images inspected",
+  "reading_blocks": [
+    [
+      85,
+      88
+    ],
+    [
+      89,
+      92
+    ]
+  ],
+  "pages": [
+    {
+      "pdf_page": 85,
+      "printed_page": 90,
+      "note_date": "1899-07-17 continuation; 1899-07-18 begins",
+      "text_path": "text/pdf_085.txt",
+      "text_sha256": "9e7358640c3df2d70eb2cbc4838f722dc94eef025e8f1fdefa3da23617361d7b",
+      "text_lines": 10,
+      "image_path": "images/pdf_085.png",
+      "image_sha256": "4c03b2ec68ea1952bfa80e8654250c914533be57ea501fe989883aa97abbefc2",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 86,
+      "printed_page": 91,
+      "note_date": "1899-07-18",
+      "text_path": "text/pdf_086.txt",
+      "text_sha256": "9175859f54b5e3a1ba2fe7f40822e19eec752443917117b80f5b266886ac4c2c",
+      "text_lines": 23,
+      "image_path": "images/pdf_086.png",
+      "image_sha256": "df617571fea0861f5d1c0df81ed16a28de5f9dd877b54b2ecfd03de56cb1ce62",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 87,
+      "printed_page": 92,
+      "note_date": "1899-07-19",
+      "text_path": "text/pdf_087.txt",
+      "text_sha256": "b22809bb1f08a24414276452e8c68a417c9cc6d54512ebd784ac1117224e30ba",
+      "text_lines": 15,
+      "image_path": "images/pdf_087.png",
+      "image_sha256": "a938e597449330cc02faa691f76adbb4fbdee199491a2c650a97ea66efa3bc4b",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 88,
+      "printed_page": 93,
+      "note_date": "1899-07-20",
+      "text_path": "text/pdf_088.txt",
+      "text_sha256": "bfdbdf6cb95724c1dec285ed3227e205e786df442eadeaeb11fc6df8bc798c4b",
+      "text_lines": 24,
+      "image_path": "images/pdf_088.png",
+      "image_sha256": "6f2f8eac458ac7ad7630c9ead5e3a70b23694efd60debacb9a46367db2651401",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 89,
+      "printed_page": 94,
+      "note_date": "1899-07-21",
+      "text_path": "text/pdf_089.txt",
+      "text_sha256": "368ada5eeb8a93f7aa6149f063ba73fd6d2567adc15e77f396cb42b0883a35f0",
+      "text_lines": 21,
+      "image_path": "images/pdf_089.png",
+      "image_sha256": "041ab653a9d6d80f4b1ee41158ac9f35431c9122beca492c4974084f63b18bf8",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 90,
+      "printed_page": 95,
+      "note_date": "1899-07-21 continuation",
+      "text_path": "text/pdf_090.txt",
+      "text_sha256": "0778d67178794349be1fcf6923191ce267437f8f120b187e8a64f1b77ac822ea",
+      "text_lines": 15,
+      "image_path": "images/pdf_090.png",
+      "image_sha256": "41804f8eb45bfb8a0336e2a3cc84aebe681041074a5bf95fb32087914b32706c",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 91,
+      "printed_page": 96,
+      "note_date": "1899-07-22",
+      "text_path": "text/pdf_091.txt",
+      "text_sha256": "1c8950c4444caa19ecd0570d33eaf9956aebd1828c6e8cc9c433c4ea692b0d45",
+      "text_lines": 18,
+      "image_path": "images/pdf_091.png",
+      "image_sha256": "53f27bf2d7ee4bc73d8da0b55404f05c9bece623f00ecb3d28386c65be44693b",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    },
+    {
+      "pdf_page": 92,
+      "printed_page": 97,
+      "note_date": "1899-07-22 continuation; 1899-07-23 begins",
+      "text_path": "text/pdf_092.txt",
+      "text_sha256": "f5cc21f020a859615a9e9243d4cd665f93319a9ba988b99d56f251ef4a185195",
+      "text_lines": 25,
+      "image_path": "images/pdf_092.png",
+      "image_sha256": "eb7aa47af99a1a69273d668fa1f2332d18c4fc323d45c7637d8ac40cce4e84a5",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_glyphs_certified": false
+    }
+  ],
+  "source_extraction_warning": "Date heading1899-07-18 onPDF85 absent from embedded extraction, read visually. Raw text unchanged."
+}

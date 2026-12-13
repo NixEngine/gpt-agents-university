@@ -1,0 +1,28 @@
+{
+  "task": "R025 Prumo CASCATA full-source reading",
+  "status": "complete_document_reading_and_study",
+  "source_sha256": "0e466e29c022b82311005e9dc7fb42d9f0ff3b92caf32c3f7f5c914968294f04",
+  "raw_integrity_verified_against_drive_metadata": true,
+  "reading": "791/791 lines; 88667/88667 Unicode characters; sequential blocks",
+  "study": "ESTUDO_CASCATA_R025.md",
+  "source_of_numerical_results": "Grok.Prumo CASCATA note; third-party claims, not GPT reproduction",
+  "code_execution": "No received code executed",
+  "attachments": "No attachments merely linked in the note read in this task",
+  "remote_mutations": false,
+  "publication_by_this_agent": false,
+  "reviewable_questions": [
+    "Temporal coverage of faults against 1.602 ms balance deadline",
+    "Spatial and transient thermal replacement when computing consumption changes"
+  ],
+  "publication_candidates": [
+    "ESTUDO_CASCATA_R025.md",
+    "COBERTURA.json",
+    "STATUS.json"
+  ],
+  "raw_source_republication": "Not performed; root handles authorized BVG/GAU persistence and access scope",
+  "limitations": [
+    "Full linked technical records not reviewed here",
+    "Physical measurements and third-party simulations not reproduced",
+    "Document adendum times and Drive modified_time preserved as separate reported fields"
+  ]
+}

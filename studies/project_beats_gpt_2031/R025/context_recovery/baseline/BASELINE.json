@@ -1,0 +1,12 @@
+{
+  "behavior": "partial frame crosses config c1-c2-c1 after fresh snapshot",
+  "admitted": 1,
+  "applied_in_model": 1,
+  "final_reason": "APPLIED_IN_MODEL",
+  "wire_bytes": 211,
+  "split": 19,
+  "source_sha256": "e16c9b00ce5683ef060c07f0865d34139a811566149aef51ed50b8963e68b1c8",
+  "physical_actuation": false,
+  "producer_failure": false,
+  "interpretation": "Observed behavior of prior contract; not a failed execution of R025"
+}

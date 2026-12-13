@@ -1,0 +1,11 @@
+{
+  "execution": "first_producer_run",
+  "exit_code": 0,
+  "command": "python work/R025/active_observation/active_observation.py",
+  "checks_passed": 18,
+  "checks_total": 18,
+  "source_sha256": "a87e200912081ad7717952a02da6542dd9d85dd08bce649778e08ad26f746855",
+  "requirements_sha256": "60f8f5699993ccf2f3cf1efe850862f07ada12a6512c9f312b6147c7ac1eabd9",
+  "previous_failed_runs": [],
+  "review_status": "pending independent review"
+}

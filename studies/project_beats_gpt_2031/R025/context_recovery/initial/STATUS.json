@@ -1,0 +1,7 @@
+{
+  "producer_checks": 662,
+  "producer_passed": 662,
+  "independent_review_later_found": "Observed direct context mismatch was not latched; returning old label could complete old fragment",
+  "revision": "initial preserved before repair",
+  "initial_code_sha256": "98ca29bd3d2a1bce53c53096e4fdf7a02bce4770d1ec1bf7872bf227261425d2"
+}

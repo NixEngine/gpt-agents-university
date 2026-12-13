@@ -1,0 +1,43 @@
+{
+  "producer_imported_or_executed": false,
+  "producer_code_sha256": "a87e200912081ad7717952a02da6542dd9d85dd08bce649778e08ad26f746855",
+  "producer_files_unchanged": true,
+  "figure_inspected": true,
+  "files": [
+    {
+      "path": "AUDIT.json",
+      "size": 10592,
+      "sha256": "0ca492330e8e01fe693603f9fb0336aabc6b346b579cabe9742fbb936dd5d830"
+    },
+    {
+      "path": "COUNTEREXAMPLES.json",
+      "size": 5062,
+      "sha256": "f85ae211c576baa4159c40e8b5194e2dd96e8e9cd3ebf234d8a01ebd0182dcd9"
+    },
+    {
+      "path": "REVISAO_INDEPENDENTE.md",
+      "size": 6099,
+      "sha256": "3813ad007fe243c2118c0e77f6721064c3c2417be170606462ea5fc435860055"
+    },
+    {
+      "path": "audit_independent.py",
+      "size": 9825,
+      "sha256": "7f8b9ce459f9330a385e6dc26dfcf4d236af9700ae5946606d268239c134ce25"
+    },
+    {
+      "path": "make_figure.py",
+      "size": 2878,
+      "sha256": "e8ce8e5bd2a2acc28055d826ffe4c32d51f7166cd6e58a6e03a04b049fe791e0"
+    },
+    {
+      "path": "observacao_ativa_r025.png",
+      "size": 231545,
+      "sha256": "7a0f83d09d650e970b13f0bfc69ffd046a28a491945eaca744732690a3d08d25"
+    },
+    {
+      "path": "observacao_ativa_r025.svg",
+      "size": 116299,
+      "sha256": "8722dd4c7f443032d7fdb8b9c61823b74feb2c1c36c0c778ed3247baa4c814b3"
+    }
+  ]
+}

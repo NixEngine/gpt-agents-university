@@ -88,3 +88,8 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R024 — complementaridade, tempo e instrumento
 
 [Relatório](R024/RELATORIO_R024.md) · [Modelos e dados](R024/README.md) · [Retomada](R024/RETOMADA_R024_TESLA_R005.json). Aquisição assíncrona, reprodução creditada à Coordenação R395, carregamento RLC e recortes RAP1/DJI. Proposta de complementaridade de Júnior preservada. Três revisões independentes, sem ensaio físico.
+
+
+## R025 — escolha ativa, contexto e CASCATA
+
+[Relatório](R025/RELATORIO_R025.md) · [Retomada](R025/RETOMADA_R025_TESLA_R006.json). Modelo de seleção da próxima observação; correção de fragmentos através de configuração, com falha inicial preservada; leitura integral de CASCATA Prumo791linhas. Revisões:11 grupos do modelo;44/44 probes do adaptador após34/38 inicial. [BVG completa](https://drive.google.com/drive/folders/1thd3lvlfd4m2o1RqXC0CvhLvaeFHJNKC).

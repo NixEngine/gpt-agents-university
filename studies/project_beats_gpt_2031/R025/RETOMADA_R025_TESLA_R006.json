@@ -1,0 +1,94 @@
+{
+  "round": "GPT2031_R025",
+  "tesla_round": "R006",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "previous_closed_commit": "015ab026f7756d52da171ac61ab47606d13e04fb",
+  "origin": "Júnior: complementaridade entre observadores com capacidades diferentes",
+  "active_observation": {
+    "producer_checks": 18,
+    "independent_review_groups": 11,
+    "actions": 8,
+    "observations": 128,
+    "inferences": 384,
+    "candidate_evaluations": 6144,
+    "gain_rows": 48,
+    "policy_evaluations": 160,
+    "decisions": 20,
+    "physical_test": false,
+    "prior": "uniform in producer; nonuniform and irreversible-action counterexamples in review"
+  },
+  "context_recovery": {
+    "R023_partial_frame_crossing_reproduced": true,
+    "producer_initial_checks": 662,
+    "producer_final_checks": 667,
+    "review_initial": {
+      "passed": 34,
+      "total": 38,
+      "instances": 20,
+      "receipts": 219
+    },
+    "review_final": {
+      "passed": 44,
+      "total": 44,
+      "instances": 21,
+      "receipts": 245
+    },
+    "defects_found_by_review": 1,
+    "producer_initial_receipts": 4775,
+    "producer_final_receipts": 4794,
+    "split_positions": 210,
+    "final_code_sha256": "60cdaafe0a640873f0bc4d8b1f46565b6e58ac25e06213c2decaba2a8748d30b",
+    "limits": [
+      "Caller-declared generation is not authentication",
+      "Completely hidden mutation between calls is not detected",
+      "Direct receive is outside byte-generation binding",
+      "No concurrency or physical actuator"
+    ]
+  },
+  "tesla": {
+    "pdf_pages_read": [
+      85,
+      92
+    ],
+    "printed_pages_read": [
+      90,
+      97
+    ],
+    "text_lines": 151,
+    "extractor": "PyMuPDF",
+    "page_images_inspected": 8,
+    "next_pdf_page": 93,
+    "next_printed_page": 98,
+    "next_note": "1899-07-23 continuation",
+    "next_page_content_read": false
+  },
+  "prumo_cascata": {
+    "source_id": "1wTI8JqMdW4kZZNKcPx3oV9VwUncJURyL",
+    "version": "2026-12-13T21:59:14.666Z",
+    "sha256": "0e466e29c022b82311005e9dc7fb42d9f0ff3b92caf32c3f7f5c914968294f04",
+    "bytes": 91757,
+    "characters": 88667,
+    "lines": 791,
+    "sequential_blocks_read": 6,
+    "full_text_read": true,
+    "scripts_executed": false,
+    "linked_attachments_read": false
+  },
+  "open_threads": [
+    "Tesla PDF93/printed98, continue note23July1899",
+    "Learn/calibrate prior and transition or intervention from external observations",
+    "Connect context generation to actual ingress queue provenance",
+    "Test Prumo fault classes across diagnostic/electrical/mechanical timing, not only sample count",
+    "Test spatial/transient replacement of computing heat by heater",
+    "RAP1 C18 full article access; no pages newly read in R025",
+    "DJI modality/firmware conditions; no new source reading in R025"
+  ],
+  "folders": {
+    "R025": "https://drive.google.com/drive/folders/1thd3lvlfd4m2o1RqXC0CvhLvaeFHJNKC",
+    "Tesla_R006": "https://drive.google.com/drive/folders/1ma0lELI_DY7vUrLn-jsEFy0WP0IInp1W"
+  },
+  "intermediate_snapshot": "https://drive.google.com/file/d/101YchaQhYNb99rgL9Oi94ywRXiA_c5IO/view",
+  "publication_receipt": "RECIBO_FINAL_R025_TESLA_R006.json produced after remote verification",
+  "hardware_authority": false
+}

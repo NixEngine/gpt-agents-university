@@ -1,0 +1,38 @@
+{
+  "version": "R025",
+  "root": "work/R025/prumo_cascata",
+  "self_excluded": "MANIFEST.json",
+  "recorded_at_utc": "2026-12-13T22:51:58.350857+00:00",
+  "files": [
+    {
+      "path": "COBERTURA.json",
+      "bytes": 2912,
+      "sha256": "12dc5b6adcdd515f1f87af2aa44862ff25632b685fb13171943bbf9efa464764"
+    },
+    {
+      "path": "ESTUDO_CASCATA_R025.md",
+      "bytes": 11661,
+      "sha256": "505950aa3588ebbc575f35b870f6d7ada31560e58795790217f3f2fae0faa2e1"
+    },
+    {
+      "path": "METADATA.json",
+      "bytes": 807,
+      "sha256": "ceeed2011ae55975d566ff66ca9ee1fe345c4c511482de359abcfa4129a44e97"
+    },
+    {
+      "path": "PRUMO_CASCATA_SOURCE.md",
+      "bytes": 91757,
+      "sha256": "0e466e29c022b82311005e9dc7fb42d9f0ff3b92caf32c3f7f5c914968294f04"
+    },
+    {
+      "path": "READING_PLAN.json",
+      "bytes": 796,
+      "sha256": "345ba29bca174063d765fa41d1ee75bc27dce5ec9d47f4a98d8c4d0b8d1d3b4e"
+    },
+    {
+      "path": "STATUS.json",
+      "bytes": 1306,
+      "sha256": "9a36854576df35943d57f7c166343463cc5a4f6fb6e0c5042a882ecebb4ca5c6"
+    }
+  ]
+}

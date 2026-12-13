@@ -1,0 +1,20 @@
+[
+  {
+    "source": "work/R023/session_recovery/session_recovery.py",
+    "copy": "work/R025/context_recovery/vendor/session_recovery_r023.py",
+    "sha256": "e16c9b00ce5683ef060c07f0865d34139a811566149aef51ed50b8963e68b1c8",
+    "unchanged": true
+  },
+  {
+    "source": "work/R023/session_recovery/vendor/event_control_r022.py",
+    "copy": "work/R025/context_recovery/vendor/event_control_r022.py",
+    "sha256": "bc484391bbac8dba6926f3e6a22c8c183a19454b6886defc75a0400452b73fb2",
+    "unchanged": true
+  },
+  {
+    "source": "work/R023/session_recovery/vendor/message_age_r021.py",
+    "copy": "work/R025/context_recovery/vendor/message_age_r021.py",
+    "sha256": "fcc2813bcd4dbfba250ba390caca2a82aa3ede2906112debd03b254a453dbd93",
+    "unchanged": true
+  }
+]

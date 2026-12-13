@@ -1,0 +1,6964 @@
+{
+  "kind": "sequential_synthetic_context_binding",
+  "checks": [
+    {
+      "case": "cut_1",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_1",
+      "name": "discarded_exact_prefix",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "cut_1",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_2",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_2",
+      "name": "discarded_exact_prefix",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "case": "cut_2",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_3",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_3",
+      "name": "discarded_exact_prefix",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "case": "cut_3",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_4",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_4",
+      "name": "discarded_exact_prefix",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "case": "cut_4",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_5",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_5",
+      "name": "discarded_exact_prefix",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "case": "cut_5",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_6",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_6",
+      "name": "discarded_exact_prefix",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "case": "cut_6",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_7",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_7",
+      "name": "discarded_exact_prefix",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "case": "cut_7",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_8",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_8",
+      "name": "discarded_exact_prefix",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "case": "cut_8",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_9",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_9",
+      "name": "discarded_exact_prefix",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "case": "cut_9",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_10",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_10",
+      "name": "discarded_exact_prefix",
+      "actual": 10,
+      "expected": 10,
+      "passed": true
+    },
+    {
+      "case": "cut_10",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_11",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_11",
+      "name": "discarded_exact_prefix",
+      "actual": 11,
+      "expected": 11,
+      "passed": true
+    },
+    {
+      "case": "cut_11",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_12",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_12",
+      "name": "discarded_exact_prefix",
+      "actual": 12,
+      "expected": 12,
+      "passed": true
+    },
+    {
+      "case": "cut_12",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_13",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_13",
+      "name": "discarded_exact_prefix",
+      "actual": 13,
+      "expected": 13,
+      "passed": true
+    },
+    {
+      "case": "cut_13",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_14",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_14",
+      "name": "discarded_exact_prefix",
+      "actual": 14,
+      "expected": 14,
+      "passed": true
+    },
+    {
+      "case": "cut_14",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_15",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_15",
+      "name": "discarded_exact_prefix",
+      "actual": 15,
+      "expected": 15,
+      "passed": true
+    },
+    {
+      "case": "cut_15",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_16",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_16",
+      "name": "discarded_exact_prefix",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "case": "cut_16",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_17",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_17",
+      "name": "discarded_exact_prefix",
+      "actual": 17,
+      "expected": 17,
+      "passed": true
+    },
+    {
+      "case": "cut_17",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_18",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_18",
+      "name": "discarded_exact_prefix",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "case": "cut_18",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_19",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_19",
+      "name": "discarded_exact_prefix",
+      "actual": 19,
+      "expected": 19,
+      "passed": true
+    },
+    {
+      "case": "cut_19",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_20",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_20",
+      "name": "discarded_exact_prefix",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "case": "cut_20",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_21",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_21",
+      "name": "discarded_exact_prefix",
+      "actual": 21,
+      "expected": 21,
+      "passed": true
+    },
+    {
+      "case": "cut_21",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_22",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_22",
+      "name": "discarded_exact_prefix",
+      "actual": 22,
+      "expected": 22,
+      "passed": true
+    },
+    {
+      "case": "cut_22",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_23",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_23",
+      "name": "discarded_exact_prefix",
+      "actual": 23,
+      "expected": 23,
+      "passed": true
+    },
+    {
+      "case": "cut_23",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_24",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_24",
+      "name": "discarded_exact_prefix",
+      "actual": 24,
+      "expected": 24,
+      "passed": true
+    },
+    {
+      "case": "cut_24",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_25",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_25",
+      "name": "discarded_exact_prefix",
+      "actual": 25,
+      "expected": 25,
+      "passed": true
+    },
+    {
+      "case": "cut_25",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_26",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_26",
+      "name": "discarded_exact_prefix",
+      "actual": 26,
+      "expected": 26,
+      "passed": true
+    },
+    {
+      "case": "cut_26",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_27",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_27",
+      "name": "discarded_exact_prefix",
+      "actual": 27,
+      "expected": 27,
+      "passed": true
+    },
+    {
+      "case": "cut_27",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_28",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_28",
+      "name": "discarded_exact_prefix",
+      "actual": 28,
+      "expected": 28,
+      "passed": true
+    },
+    {
+      "case": "cut_28",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_29",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_29",
+      "name": "discarded_exact_prefix",
+      "actual": 29,
+      "expected": 29,
+      "passed": true
+    },
+    {
+      "case": "cut_29",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_30",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_30",
+      "name": "discarded_exact_prefix",
+      "actual": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "case": "cut_30",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_31",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_31",
+      "name": "discarded_exact_prefix",
+      "actual": 31,
+      "expected": 31,
+      "passed": true
+    },
+    {
+      "case": "cut_31",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_32",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_32",
+      "name": "discarded_exact_prefix",
+      "actual": 32,
+      "expected": 32,
+      "passed": true
+    },
+    {
+      "case": "cut_32",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_33",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_33",
+      "name": "discarded_exact_prefix",
+      "actual": 33,
+      "expected": 33,
+      "passed": true
+    },
+    {
+      "case": "cut_33",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_34",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_34",
+      "name": "discarded_exact_prefix",
+      "actual": 34,
+      "expected": 34,
+      "passed": true
+    },
+    {
+      "case": "cut_34",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_35",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_35",
+      "name": "discarded_exact_prefix",
+      "actual": 35,
+      "expected": 35,
+      "passed": true
+    },
+    {
+      "case": "cut_35",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_36",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_36",
+      "name": "discarded_exact_prefix",
+      "actual": 36,
+      "expected": 36,
+      "passed": true
+    },
+    {
+      "case": "cut_36",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_37",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_37",
+      "name": "discarded_exact_prefix",
+      "actual": 37,
+      "expected": 37,
+      "passed": true
+    },
+    {
+      "case": "cut_37",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_38",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_38",
+      "name": "discarded_exact_prefix",
+      "actual": 38,
+      "expected": 38,
+      "passed": true
+    },
+    {
+      "case": "cut_38",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_39",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_39",
+      "name": "discarded_exact_prefix",
+      "actual": 39,
+      "expected": 39,
+      "passed": true
+    },
+    {
+      "case": "cut_39",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_40",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_40",
+      "name": "discarded_exact_prefix",
+      "actual": 40,
+      "expected": 40,
+      "passed": true
+    },
+    {
+      "case": "cut_40",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_41",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_41",
+      "name": "discarded_exact_prefix",
+      "actual": 41,
+      "expected": 41,
+      "passed": true
+    },
+    {
+      "case": "cut_41",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_42",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_42",
+      "name": "discarded_exact_prefix",
+      "actual": 42,
+      "expected": 42,
+      "passed": true
+    },
+    {
+      "case": "cut_42",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_43",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_43",
+      "name": "discarded_exact_prefix",
+      "actual": 43,
+      "expected": 43,
+      "passed": true
+    },
+    {
+      "case": "cut_43",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_44",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_44",
+      "name": "discarded_exact_prefix",
+      "actual": 44,
+      "expected": 44,
+      "passed": true
+    },
+    {
+      "case": "cut_44",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_45",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_45",
+      "name": "discarded_exact_prefix",
+      "actual": 45,
+      "expected": 45,
+      "passed": true
+    },
+    {
+      "case": "cut_45",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_46",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_46",
+      "name": "discarded_exact_prefix",
+      "actual": 46,
+      "expected": 46,
+      "passed": true
+    },
+    {
+      "case": "cut_46",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_47",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_47",
+      "name": "discarded_exact_prefix",
+      "actual": 47,
+      "expected": 47,
+      "passed": true
+    },
+    {
+      "case": "cut_47",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_48",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_48",
+      "name": "discarded_exact_prefix",
+      "actual": 48,
+      "expected": 48,
+      "passed": true
+    },
+    {
+      "case": "cut_48",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_49",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_49",
+      "name": "discarded_exact_prefix",
+      "actual": 49,
+      "expected": 49,
+      "passed": true
+    },
+    {
+      "case": "cut_49",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_50",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_50",
+      "name": "discarded_exact_prefix",
+      "actual": 50,
+      "expected": 50,
+      "passed": true
+    },
+    {
+      "case": "cut_50",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_51",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_51",
+      "name": "discarded_exact_prefix",
+      "actual": 51,
+      "expected": 51,
+      "passed": true
+    },
+    {
+      "case": "cut_51",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_52",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_52",
+      "name": "discarded_exact_prefix",
+      "actual": 52,
+      "expected": 52,
+      "passed": true
+    },
+    {
+      "case": "cut_52",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_53",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_53",
+      "name": "discarded_exact_prefix",
+      "actual": 53,
+      "expected": 53,
+      "passed": true
+    },
+    {
+      "case": "cut_53",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_54",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_54",
+      "name": "discarded_exact_prefix",
+      "actual": 54,
+      "expected": 54,
+      "passed": true
+    },
+    {
+      "case": "cut_54",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_55",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_55",
+      "name": "discarded_exact_prefix",
+      "actual": 55,
+      "expected": 55,
+      "passed": true
+    },
+    {
+      "case": "cut_55",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_56",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_56",
+      "name": "discarded_exact_prefix",
+      "actual": 56,
+      "expected": 56,
+      "passed": true
+    },
+    {
+      "case": "cut_56",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_57",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_57",
+      "name": "discarded_exact_prefix",
+      "actual": 57,
+      "expected": 57,
+      "passed": true
+    },
+    {
+      "case": "cut_57",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_58",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_58",
+      "name": "discarded_exact_prefix",
+      "actual": 58,
+      "expected": 58,
+      "passed": true
+    },
+    {
+      "case": "cut_58",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_59",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_59",
+      "name": "discarded_exact_prefix",
+      "actual": 59,
+      "expected": 59,
+      "passed": true
+    },
+    {
+      "case": "cut_59",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_60",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_60",
+      "name": "discarded_exact_prefix",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "case": "cut_60",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_61",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_61",
+      "name": "discarded_exact_prefix",
+      "actual": 61,
+      "expected": 61,
+      "passed": true
+    },
+    {
+      "case": "cut_61",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_62",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_62",
+      "name": "discarded_exact_prefix",
+      "actual": 62,
+      "expected": 62,
+      "passed": true
+    },
+    {
+      "case": "cut_62",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_63",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_63",
+      "name": "discarded_exact_prefix",
+      "actual": 63,
+      "expected": 63,
+      "passed": true
+    },
+    {
+      "case": "cut_63",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_64",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_64",
+      "name": "discarded_exact_prefix",
+      "actual": 64,
+      "expected": 64,
+      "passed": true
+    },
+    {
+      "case": "cut_64",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_65",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_65",
+      "name": "discarded_exact_prefix",
+      "actual": 65,
+      "expected": 65,
+      "passed": true
+    },
+    {
+      "case": "cut_65",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_66",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_66",
+      "name": "discarded_exact_prefix",
+      "actual": 66,
+      "expected": 66,
+      "passed": true
+    },
+    {
+      "case": "cut_66",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_67",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_67",
+      "name": "discarded_exact_prefix",
+      "actual": 67,
+      "expected": 67,
+      "passed": true
+    },
+    {
+      "case": "cut_67",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_68",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_68",
+      "name": "discarded_exact_prefix",
+      "actual": 68,
+      "expected": 68,
+      "passed": true
+    },
+    {
+      "case": "cut_68",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_69",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_69",
+      "name": "discarded_exact_prefix",
+      "actual": 69,
+      "expected": 69,
+      "passed": true
+    },
+    {
+      "case": "cut_69",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_70",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_70",
+      "name": "discarded_exact_prefix",
+      "actual": 70,
+      "expected": 70,
+      "passed": true
+    },
+    {
+      "case": "cut_70",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_71",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_71",
+      "name": "discarded_exact_prefix",
+      "actual": 71,
+      "expected": 71,
+      "passed": true
+    },
+    {
+      "case": "cut_71",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_72",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_72",
+      "name": "discarded_exact_prefix",
+      "actual": 72,
+      "expected": 72,
+      "passed": true
+    },
+    {
+      "case": "cut_72",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_73",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_73",
+      "name": "discarded_exact_prefix",
+      "actual": 73,
+      "expected": 73,
+      "passed": true
+    },
+    {
+      "case": "cut_73",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_74",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_74",
+      "name": "discarded_exact_prefix",
+      "actual": 74,
+      "expected": 74,
+      "passed": true
+    },
+    {
+      "case": "cut_74",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_75",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_75",
+      "name": "discarded_exact_prefix",
+      "actual": 75,
+      "expected": 75,
+      "passed": true
+    },
+    {
+      "case": "cut_75",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_76",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_76",
+      "name": "discarded_exact_prefix",
+      "actual": 76,
+      "expected": 76,
+      "passed": true
+    },
+    {
+      "case": "cut_76",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_77",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_77",
+      "name": "discarded_exact_prefix",
+      "actual": 77,
+      "expected": 77,
+      "passed": true
+    },
+    {
+      "case": "cut_77",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_78",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_78",
+      "name": "discarded_exact_prefix",
+      "actual": 78,
+      "expected": 78,
+      "passed": true
+    },
+    {
+      "case": "cut_78",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_79",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_79",
+      "name": "discarded_exact_prefix",
+      "actual": 79,
+      "expected": 79,
+      "passed": true
+    },
+    {
+      "case": "cut_79",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_80",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_80",
+      "name": "discarded_exact_prefix",
+      "actual": 80,
+      "expected": 80,
+      "passed": true
+    },
+    {
+      "case": "cut_80",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_81",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_81",
+      "name": "discarded_exact_prefix",
+      "actual": 81,
+      "expected": 81,
+      "passed": true
+    },
+    {
+      "case": "cut_81",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_82",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_82",
+      "name": "discarded_exact_prefix",
+      "actual": 82,
+      "expected": 82,
+      "passed": true
+    },
+    {
+      "case": "cut_82",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_83",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_83",
+      "name": "discarded_exact_prefix",
+      "actual": 83,
+      "expected": 83,
+      "passed": true
+    },
+    {
+      "case": "cut_83",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_84",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_84",
+      "name": "discarded_exact_prefix",
+      "actual": 84,
+      "expected": 84,
+      "passed": true
+    },
+    {
+      "case": "cut_84",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_85",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_85",
+      "name": "discarded_exact_prefix",
+      "actual": 85,
+      "expected": 85,
+      "passed": true
+    },
+    {
+      "case": "cut_85",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_86",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_86",
+      "name": "discarded_exact_prefix",
+      "actual": 86,
+      "expected": 86,
+      "passed": true
+    },
+    {
+      "case": "cut_86",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_87",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_87",
+      "name": "discarded_exact_prefix",
+      "actual": 87,
+      "expected": 87,
+      "passed": true
+    },
+    {
+      "case": "cut_87",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_88",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_88",
+      "name": "discarded_exact_prefix",
+      "actual": 88,
+      "expected": 88,
+      "passed": true
+    },
+    {
+      "case": "cut_88",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_89",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_89",
+      "name": "discarded_exact_prefix",
+      "actual": 89,
+      "expected": 89,
+      "passed": true
+    },
+    {
+      "case": "cut_89",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_90",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_90",
+      "name": "discarded_exact_prefix",
+      "actual": 90,
+      "expected": 90,
+      "passed": true
+    },
+    {
+      "case": "cut_90",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_91",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_91",
+      "name": "discarded_exact_prefix",
+      "actual": 91,
+      "expected": 91,
+      "passed": true
+    },
+    {
+      "case": "cut_91",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_92",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_92",
+      "name": "discarded_exact_prefix",
+      "actual": 92,
+      "expected": 92,
+      "passed": true
+    },
+    {
+      "case": "cut_92",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_93",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_93",
+      "name": "discarded_exact_prefix",
+      "actual": 93,
+      "expected": 93,
+      "passed": true
+    },
+    {
+      "case": "cut_93",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_94",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_94",
+      "name": "discarded_exact_prefix",
+      "actual": 94,
+      "expected": 94,
+      "passed": true
+    },
+    {
+      "case": "cut_94",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_95",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_95",
+      "name": "discarded_exact_prefix",
+      "actual": 95,
+      "expected": 95,
+      "passed": true
+    },
+    {
+      "case": "cut_95",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_96",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_96",
+      "name": "discarded_exact_prefix",
+      "actual": 96,
+      "expected": 96,
+      "passed": true
+    },
+    {
+      "case": "cut_96",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_97",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_97",
+      "name": "discarded_exact_prefix",
+      "actual": 97,
+      "expected": 97,
+      "passed": true
+    },
+    {
+      "case": "cut_97",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_98",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_98",
+      "name": "discarded_exact_prefix",
+      "actual": 98,
+      "expected": 98,
+      "passed": true
+    },
+    {
+      "case": "cut_98",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_99",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_99",
+      "name": "discarded_exact_prefix",
+      "actual": 99,
+      "expected": 99,
+      "passed": true
+    },
+    {
+      "case": "cut_99",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_100",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_100",
+      "name": "discarded_exact_prefix",
+      "actual": 100,
+      "expected": 100,
+      "passed": true
+    },
+    {
+      "case": "cut_100",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_101",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_101",
+      "name": "discarded_exact_prefix",
+      "actual": 101,
+      "expected": 101,
+      "passed": true
+    },
+    {
+      "case": "cut_101",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_102",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_102",
+      "name": "discarded_exact_prefix",
+      "actual": 102,
+      "expected": 102,
+      "passed": true
+    },
+    {
+      "case": "cut_102",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_103",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_103",
+      "name": "discarded_exact_prefix",
+      "actual": 103,
+      "expected": 103,
+      "passed": true
+    },
+    {
+      "case": "cut_103",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_104",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_104",
+      "name": "discarded_exact_prefix",
+      "actual": 104,
+      "expected": 104,
+      "passed": true
+    },
+    {
+      "case": "cut_104",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_105",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_105",
+      "name": "discarded_exact_prefix",
+      "actual": 105,
+      "expected": 105,
+      "passed": true
+    },
+    {
+      "case": "cut_105",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_106",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_106",
+      "name": "discarded_exact_prefix",
+      "actual": 106,
+      "expected": 106,
+      "passed": true
+    },
+    {
+      "case": "cut_106",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_107",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_107",
+      "name": "discarded_exact_prefix",
+      "actual": 107,
+      "expected": 107,
+      "passed": true
+    },
+    {
+      "case": "cut_107",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_108",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_108",
+      "name": "discarded_exact_prefix",
+      "actual": 108,
+      "expected": 108,
+      "passed": true
+    },
+    {
+      "case": "cut_108",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_109",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_109",
+      "name": "discarded_exact_prefix",
+      "actual": 109,
+      "expected": 109,
+      "passed": true
+    },
+    {
+      "case": "cut_109",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_110",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_110",
+      "name": "discarded_exact_prefix",
+      "actual": 110,
+      "expected": 110,
+      "passed": true
+    },
+    {
+      "case": "cut_110",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_111",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_111",
+      "name": "discarded_exact_prefix",
+      "actual": 111,
+      "expected": 111,
+      "passed": true
+    },
+    {
+      "case": "cut_111",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_112",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_112",
+      "name": "discarded_exact_prefix",
+      "actual": 112,
+      "expected": 112,
+      "passed": true
+    },
+    {
+      "case": "cut_112",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_113",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_113",
+      "name": "discarded_exact_prefix",
+      "actual": 113,
+      "expected": 113,
+      "passed": true
+    },
+    {
+      "case": "cut_113",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_114",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_114",
+      "name": "discarded_exact_prefix",
+      "actual": 114,
+      "expected": 114,
+      "passed": true
+    },
+    {
+      "case": "cut_114",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_115",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_115",
+      "name": "discarded_exact_prefix",
+      "actual": 115,
+      "expected": 115,
+      "passed": true
+    },
+    {
+      "case": "cut_115",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_116",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_116",
+      "name": "discarded_exact_prefix",
+      "actual": 116,
+      "expected": 116,
+      "passed": true
+    },
+    {
+      "case": "cut_116",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_117",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_117",
+      "name": "discarded_exact_prefix",
+      "actual": 117,
+      "expected": 117,
+      "passed": true
+    },
+    {
+      "case": "cut_117",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_118",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_118",
+      "name": "discarded_exact_prefix",
+      "actual": 118,
+      "expected": 118,
+      "passed": true
+    },
+    {
+      "case": "cut_118",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_119",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_119",
+      "name": "discarded_exact_prefix",
+      "actual": 119,
+      "expected": 119,
+      "passed": true
+    },
+    {
+      "case": "cut_119",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_120",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_120",
+      "name": "discarded_exact_prefix",
+      "actual": 120,
+      "expected": 120,
+      "passed": true
+    },
+    {
+      "case": "cut_120",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_121",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_121",
+      "name": "discarded_exact_prefix",
+      "actual": 121,
+      "expected": 121,
+      "passed": true
+    },
+    {
+      "case": "cut_121",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_122",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_122",
+      "name": "discarded_exact_prefix",
+      "actual": 122,
+      "expected": 122,
+      "passed": true
+    },
+    {
+      "case": "cut_122",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_123",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_123",
+      "name": "discarded_exact_prefix",
+      "actual": 123,
+      "expected": 123,
+      "passed": true
+    },
+    {
+      "case": "cut_123",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_124",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_124",
+      "name": "discarded_exact_prefix",
+      "actual": 124,
+      "expected": 124,
+      "passed": true
+    },
+    {
+      "case": "cut_124",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_125",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_125",
+      "name": "discarded_exact_prefix",
+      "actual": 125,
+      "expected": 125,
+      "passed": true
+    },
+    {
+      "case": "cut_125",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_126",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_126",
+      "name": "discarded_exact_prefix",
+      "actual": 126,
+      "expected": 126,
+      "passed": true
+    },
+    {
+      "case": "cut_126",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_127",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_127",
+      "name": "discarded_exact_prefix",
+      "actual": 127,
+      "expected": 127,
+      "passed": true
+    },
+    {
+      "case": "cut_127",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_128",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_128",
+      "name": "discarded_exact_prefix",
+      "actual": 128,
+      "expected": 128,
+      "passed": true
+    },
+    {
+      "case": "cut_128",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_129",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_129",
+      "name": "discarded_exact_prefix",
+      "actual": 129,
+      "expected": 129,
+      "passed": true
+    },
+    {
+      "case": "cut_129",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_130",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_130",
+      "name": "discarded_exact_prefix",
+      "actual": 130,
+      "expected": 130,
+      "passed": true
+    },
+    {
+      "case": "cut_130",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_131",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_131",
+      "name": "discarded_exact_prefix",
+      "actual": 131,
+      "expected": 131,
+      "passed": true
+    },
+    {
+      "case": "cut_131",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_132",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_132",
+      "name": "discarded_exact_prefix",
+      "actual": 132,
+      "expected": 132,
+      "passed": true
+    },
+    {
+      "case": "cut_132",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_133",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_133",
+      "name": "discarded_exact_prefix",
+      "actual": 133,
+      "expected": 133,
+      "passed": true
+    },
+    {
+      "case": "cut_133",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_134",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_134",
+      "name": "discarded_exact_prefix",
+      "actual": 134,
+      "expected": 134,
+      "passed": true
+    },
+    {
+      "case": "cut_134",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_135",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_135",
+      "name": "discarded_exact_prefix",
+      "actual": 135,
+      "expected": 135,
+      "passed": true
+    },
+    {
+      "case": "cut_135",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_136",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_136",
+      "name": "discarded_exact_prefix",
+      "actual": 136,
+      "expected": 136,
+      "passed": true
+    },
+    {
+      "case": "cut_136",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_137",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_137",
+      "name": "discarded_exact_prefix",
+      "actual": 137,
+      "expected": 137,
+      "passed": true
+    },
+    {
+      "case": "cut_137",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_138",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_138",
+      "name": "discarded_exact_prefix",
+      "actual": 138,
+      "expected": 138,
+      "passed": true
+    },
+    {
+      "case": "cut_138",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_139",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_139",
+      "name": "discarded_exact_prefix",
+      "actual": 139,
+      "expected": 139,
+      "passed": true
+    },
+    {
+      "case": "cut_139",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_140",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_140",
+      "name": "discarded_exact_prefix",
+      "actual": 140,
+      "expected": 140,
+      "passed": true
+    },
+    {
+      "case": "cut_140",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_141",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_141",
+      "name": "discarded_exact_prefix",
+      "actual": 141,
+      "expected": 141,
+      "passed": true
+    },
+    {
+      "case": "cut_141",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_142",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_142",
+      "name": "discarded_exact_prefix",
+      "actual": 142,
+      "expected": 142,
+      "passed": true
+    },
+    {
+      "case": "cut_142",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_143",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_143",
+      "name": "discarded_exact_prefix",
+      "actual": 143,
+      "expected": 143,
+      "passed": true
+    },
+    {
+      "case": "cut_143",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_144",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_144",
+      "name": "discarded_exact_prefix",
+      "actual": 144,
+      "expected": 144,
+      "passed": true
+    },
+    {
+      "case": "cut_144",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_145",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_145",
+      "name": "discarded_exact_prefix",
+      "actual": 145,
+      "expected": 145,
+      "passed": true
+    },
+    {
+      "case": "cut_145",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_146",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_146",
+      "name": "discarded_exact_prefix",
+      "actual": 146,
+      "expected": 146,
+      "passed": true
+    },
+    {
+      "case": "cut_146",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_147",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_147",
+      "name": "discarded_exact_prefix",
+      "actual": 147,
+      "expected": 147,
+      "passed": true
+    },
+    {
+      "case": "cut_147",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_148",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_148",
+      "name": "discarded_exact_prefix",
+      "actual": 148,
+      "expected": 148,
+      "passed": true
+    },
+    {
+      "case": "cut_148",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_149",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_149",
+      "name": "discarded_exact_prefix",
+      "actual": 149,
+      "expected": 149,
+      "passed": true
+    },
+    {
+      "case": "cut_149",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_150",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_150",
+      "name": "discarded_exact_prefix",
+      "actual": 150,
+      "expected": 150,
+      "passed": true
+    },
+    {
+      "case": "cut_150",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_151",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_151",
+      "name": "discarded_exact_prefix",
+      "actual": 151,
+      "expected": 151,
+      "passed": true
+    },
+    {
+      "case": "cut_151",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_152",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_152",
+      "name": "discarded_exact_prefix",
+      "actual": 152,
+      "expected": 152,
+      "passed": true
+    },
+    {
+      "case": "cut_152",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_153",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_153",
+      "name": "discarded_exact_prefix",
+      "actual": 153,
+      "expected": 153,
+      "passed": true
+    },
+    {
+      "case": "cut_153",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_154",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_154",
+      "name": "discarded_exact_prefix",
+      "actual": 154,
+      "expected": 154,
+      "passed": true
+    },
+    {
+      "case": "cut_154",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_155",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_155",
+      "name": "discarded_exact_prefix",
+      "actual": 155,
+      "expected": 155,
+      "passed": true
+    },
+    {
+      "case": "cut_155",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_156",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_156",
+      "name": "discarded_exact_prefix",
+      "actual": 156,
+      "expected": 156,
+      "passed": true
+    },
+    {
+      "case": "cut_156",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_157",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_157",
+      "name": "discarded_exact_prefix",
+      "actual": 157,
+      "expected": 157,
+      "passed": true
+    },
+    {
+      "case": "cut_157",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_158",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_158",
+      "name": "discarded_exact_prefix",
+      "actual": 158,
+      "expected": 158,
+      "passed": true
+    },
+    {
+      "case": "cut_158",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_159",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_159",
+      "name": "discarded_exact_prefix",
+      "actual": 159,
+      "expected": 159,
+      "passed": true
+    },
+    {
+      "case": "cut_159",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_160",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_160",
+      "name": "discarded_exact_prefix",
+      "actual": 160,
+      "expected": 160,
+      "passed": true
+    },
+    {
+      "case": "cut_160",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_161",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_161",
+      "name": "discarded_exact_prefix",
+      "actual": 161,
+      "expected": 161,
+      "passed": true
+    },
+    {
+      "case": "cut_161",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_162",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_162",
+      "name": "discarded_exact_prefix",
+      "actual": 162,
+      "expected": 162,
+      "passed": true
+    },
+    {
+      "case": "cut_162",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_163",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_163",
+      "name": "discarded_exact_prefix",
+      "actual": 163,
+      "expected": 163,
+      "passed": true
+    },
+    {
+      "case": "cut_163",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_164",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_164",
+      "name": "discarded_exact_prefix",
+      "actual": 164,
+      "expected": 164,
+      "passed": true
+    },
+    {
+      "case": "cut_164",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_165",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_165",
+      "name": "discarded_exact_prefix",
+      "actual": 165,
+      "expected": 165,
+      "passed": true
+    },
+    {
+      "case": "cut_165",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_166",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_166",
+      "name": "discarded_exact_prefix",
+      "actual": 166,
+      "expected": 166,
+      "passed": true
+    },
+    {
+      "case": "cut_166",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_167",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_167",
+      "name": "discarded_exact_prefix",
+      "actual": 167,
+      "expected": 167,
+      "passed": true
+    },
+    {
+      "case": "cut_167",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_168",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_168",
+      "name": "discarded_exact_prefix",
+      "actual": 168,
+      "expected": 168,
+      "passed": true
+    },
+    {
+      "case": "cut_168",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_169",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_169",
+      "name": "discarded_exact_prefix",
+      "actual": 169,
+      "expected": 169,
+      "passed": true
+    },
+    {
+      "case": "cut_169",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_170",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_170",
+      "name": "discarded_exact_prefix",
+      "actual": 170,
+      "expected": 170,
+      "passed": true
+    },
+    {
+      "case": "cut_170",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_171",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_171",
+      "name": "discarded_exact_prefix",
+      "actual": 171,
+      "expected": 171,
+      "passed": true
+    },
+    {
+      "case": "cut_171",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_172",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_172",
+      "name": "discarded_exact_prefix",
+      "actual": 172,
+      "expected": 172,
+      "passed": true
+    },
+    {
+      "case": "cut_172",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_173",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_173",
+      "name": "discarded_exact_prefix",
+      "actual": 173,
+      "expected": 173,
+      "passed": true
+    },
+    {
+      "case": "cut_173",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_174",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_174",
+      "name": "discarded_exact_prefix",
+      "actual": 174,
+      "expected": 174,
+      "passed": true
+    },
+    {
+      "case": "cut_174",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_175",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_175",
+      "name": "discarded_exact_prefix",
+      "actual": 175,
+      "expected": 175,
+      "passed": true
+    },
+    {
+      "case": "cut_175",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_176",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_176",
+      "name": "discarded_exact_prefix",
+      "actual": 176,
+      "expected": 176,
+      "passed": true
+    },
+    {
+      "case": "cut_176",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_177",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_177",
+      "name": "discarded_exact_prefix",
+      "actual": 177,
+      "expected": 177,
+      "passed": true
+    },
+    {
+      "case": "cut_177",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_178",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_178",
+      "name": "discarded_exact_prefix",
+      "actual": 178,
+      "expected": 178,
+      "passed": true
+    },
+    {
+      "case": "cut_178",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_179",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_179",
+      "name": "discarded_exact_prefix",
+      "actual": 179,
+      "expected": 179,
+      "passed": true
+    },
+    {
+      "case": "cut_179",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_180",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_180",
+      "name": "discarded_exact_prefix",
+      "actual": 180,
+      "expected": 180,
+      "passed": true
+    },
+    {
+      "case": "cut_180",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_181",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_181",
+      "name": "discarded_exact_prefix",
+      "actual": 181,
+      "expected": 181,
+      "passed": true
+    },
+    {
+      "case": "cut_181",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_182",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_182",
+      "name": "discarded_exact_prefix",
+      "actual": 182,
+      "expected": 182,
+      "passed": true
+    },
+    {
+      "case": "cut_182",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_183",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_183",
+      "name": "discarded_exact_prefix",
+      "actual": 183,
+      "expected": 183,
+      "passed": true
+    },
+    {
+      "case": "cut_183",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_184",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_184",
+      "name": "discarded_exact_prefix",
+      "actual": 184,
+      "expected": 184,
+      "passed": true
+    },
+    {
+      "case": "cut_184",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_185",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_185",
+      "name": "discarded_exact_prefix",
+      "actual": 185,
+      "expected": 185,
+      "passed": true
+    },
+    {
+      "case": "cut_185",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_186",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_186",
+      "name": "discarded_exact_prefix",
+      "actual": 186,
+      "expected": 186,
+      "passed": true
+    },
+    {
+      "case": "cut_186",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_187",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_187",
+      "name": "discarded_exact_prefix",
+      "actual": 187,
+      "expected": 187,
+      "passed": true
+    },
+    {
+      "case": "cut_187",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_188",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_188",
+      "name": "discarded_exact_prefix",
+      "actual": 188,
+      "expected": 188,
+      "passed": true
+    },
+    {
+      "case": "cut_188",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_189",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_189",
+      "name": "discarded_exact_prefix",
+      "actual": 189,
+      "expected": 189,
+      "passed": true
+    },
+    {
+      "case": "cut_189",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_190",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_190",
+      "name": "discarded_exact_prefix",
+      "actual": 190,
+      "expected": 190,
+      "passed": true
+    },
+    {
+      "case": "cut_190",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_191",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_191",
+      "name": "discarded_exact_prefix",
+      "actual": 191,
+      "expected": 191,
+      "passed": true
+    },
+    {
+      "case": "cut_191",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_192",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_192",
+      "name": "discarded_exact_prefix",
+      "actual": 192,
+      "expected": 192,
+      "passed": true
+    },
+    {
+      "case": "cut_192",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_193",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_193",
+      "name": "discarded_exact_prefix",
+      "actual": 193,
+      "expected": 193,
+      "passed": true
+    },
+    {
+      "case": "cut_193",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_194",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_194",
+      "name": "discarded_exact_prefix",
+      "actual": 194,
+      "expected": 194,
+      "passed": true
+    },
+    {
+      "case": "cut_194",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_195",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_195",
+      "name": "discarded_exact_prefix",
+      "actual": 195,
+      "expected": 195,
+      "passed": true
+    },
+    {
+      "case": "cut_195",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_196",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_196",
+      "name": "discarded_exact_prefix",
+      "actual": 196,
+      "expected": 196,
+      "passed": true
+    },
+    {
+      "case": "cut_196",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_197",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_197",
+      "name": "discarded_exact_prefix",
+      "actual": 197,
+      "expected": 197,
+      "passed": true
+    },
+    {
+      "case": "cut_197",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_198",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_198",
+      "name": "discarded_exact_prefix",
+      "actual": 198,
+      "expected": 198,
+      "passed": true
+    },
+    {
+      "case": "cut_198",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_199",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_199",
+      "name": "discarded_exact_prefix",
+      "actual": 199,
+      "expected": 199,
+      "passed": true
+    },
+    {
+      "case": "cut_199",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_200",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_200",
+      "name": "discarded_exact_prefix",
+      "actual": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "case": "cut_200",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_201",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_201",
+      "name": "discarded_exact_prefix",
+      "actual": 201,
+      "expected": 201,
+      "passed": true
+    },
+    {
+      "case": "cut_201",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_202",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_202",
+      "name": "discarded_exact_prefix",
+      "actual": 202,
+      "expected": 202,
+      "passed": true
+    },
+    {
+      "case": "cut_202",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_203",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_203",
+      "name": "discarded_exact_prefix",
+      "actual": 203,
+      "expected": 203,
+      "passed": true
+    },
+    {
+      "case": "cut_203",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_204",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_204",
+      "name": "discarded_exact_prefix",
+      "actual": 204,
+      "expected": 204,
+      "passed": true
+    },
+    {
+      "case": "cut_204",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_205",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_205",
+      "name": "discarded_exact_prefix",
+      "actual": 205,
+      "expected": 205,
+      "passed": true
+    },
+    {
+      "case": "cut_205",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_206",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_206",
+      "name": "discarded_exact_prefix",
+      "actual": 206,
+      "expected": 206,
+      "passed": true
+    },
+    {
+      "case": "cut_206",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_207",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_207",
+      "name": "discarded_exact_prefix",
+      "actual": 207,
+      "expected": 207,
+      "passed": true
+    },
+    {
+      "case": "cut_207",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_208",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_208",
+      "name": "discarded_exact_prefix",
+      "actual": 208,
+      "expected": 208,
+      "passed": true
+    },
+    {
+      "case": "cut_208",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_209",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_209",
+      "name": "discarded_exact_prefix",
+      "actual": 209,
+      "expected": 209,
+      "passed": true
+    },
+    {
+      "case": "cut_209",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "cut_210",
+      "name": "old_suffix_rejected_without_poison",
+      "actual": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        "INGRESS_GENERATION_MISMATCH",
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "cut_210",
+      "name": "discarded_exact_prefix",
+      "actual": 210,
+      "expected": 210,
+      "passed": true
+    },
+    {
+      "case": "cut_210",
+      "name": "fresh_complete_frame_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "dimension_source_epoch",
+      "name": "barrier_clears_all",
+      "actual": [
+        0,
+        0,
+        false,
+        true,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        false,
+        true,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "dimension_source_epoch",
+      "name": "old_pending_rejected",
+      "actual": "PENDING_NOT_CURRENT",
+      "expected": "PENDING_NOT_CURRENT",
+      "passed": true
+    },
+    {
+      "case": "dimension_source_epoch",
+      "name": "base_still_required",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "dimension_config",
+      "name": "barrier_clears_all",
+      "actual": [
+        0,
+        0,
+        false,
+        true,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        false,
+        true,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "dimension_config",
+      "name": "old_pending_rejected",
+      "actual": "PENDING_NOT_CURRENT",
+      "expected": "PENDING_NOT_CURRENT",
+      "passed": true
+    },
+    {
+      "case": "dimension_config",
+      "name": "base_still_required",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "dimension_clock_epoch",
+      "name": "barrier_clears_all",
+      "actual": [
+        0,
+        0,
+        false,
+        true,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        false,
+        true,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "dimension_clock_epoch",
+      "name": "old_pending_rejected",
+      "actual": "PENDING_NOT_CURRENT",
+      "expected": "PENDING_NOT_CURRENT",
+      "passed": true
+    },
+    {
+      "case": "dimension_clock_epoch",
+      "name": "base_still_required",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "dimension_reference_epoch",
+      "name": "barrier_clears_all",
+      "actual": [
+        0,
+        0,
+        false,
+        true,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        false,
+        true,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "dimension_reference_epoch",
+      "name": "old_pending_rejected",
+      "actual": "PENDING_NOT_CURRENT",
+      "expected": "PENDING_NOT_CURRENT",
+      "passed": true
+    },
+    {
+      "case": "dimension_reference_epoch",
+      "name": "base_still_required",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "same_label",
+      "name": "new_epoch_even_same_value",
+      "actual": [
+        1,
+        0,
+        true
+      ],
+      "expected": [
+        1,
+        0,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_change",
+      "name": "0",
+      "actual": [
+        "INVALID_CONTEXT_CHANGE",
+        11,
+        0
+      ],
+      "expected": [
+        "INVALID_CONTEXT_CHANGE",
+        11,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_change",
+      "name": "1",
+      "actual": [
+        "INVALID_CONTEXT_CHANGE",
+        11,
+        0
+      ],
+      "expected": [
+        "INVALID_CONTEXT_CHANGE",
+        11,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_change",
+      "name": "2",
+      "actual": [
+        "INVALID_CONTEXT_CHANGE",
+        11,
+        0
+      ],
+      "expected": [
+        "INVALID_CONTEXT_CHANGE",
+        11,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_change",
+      "name": "3",
+      "actual": [
+        "INVALID_CONTEXT_CHANGE",
+        11,
+        0
+      ],
+      "expected": [
+        "INVALID_CONTEXT_CHANGE",
+        11,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation",
+      "name": "None",
+      "actual": [
+        0,
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation",
+      "name": "True",
+      "actual": [
+        0,
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation",
+      "name": "-1",
+      "actual": [
+        0,
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation",
+      "name": "'0'",
+      "actual": [
+        0,
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "invalid_generation",
+      "name": "1",
+      "actual": [
+        0,
+        0,
+        false
+      ],
+      "expected": [
+        0,
+        0,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "direct_mutation",
+      "name": "unregistered_context_latches",
+      "actual": [
+        "BUFFER_CONTEXT_MISMATCH_LATCHED",
+        0,
+        true,
+        true,
+        false
+      ],
+      "expected": [
+        "BUFFER_CONTEXT_MISMATCH_LATCHED",
+        0,
+        true,
+        true,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "direct_mutation",
+      "name": "label_return_does_not_resume",
+      "actual": [
+        0,
+        "CONTEXT_FAULT_LATCHED"
+      ],
+      "expected": [
+        0,
+        "CONTEXT_FAULT_LATCHED"
+      ],
+      "passed": true
+    },
+    {
+      "case": "direct_mutation",
+      "name": "grant_blocked",
+      "actual": "CONTEXT_FAULT_LATCHED",
+      "expected": "CONTEXT_FAULT_LATCHED",
+      "passed": true
+    },
+    {
+      "case": "direct_mutation",
+      "name": "new_snapshot_alone_not_recovery",
+      "actual": "CONTEXT_FAULT_LATCHED",
+      "expected": "CONTEXT_FAULT_LATCHED",
+      "passed": true
+    },
+    {
+      "case": "direct_mutation",
+      "name": "explicit_barrier_still_needs_snapshot",
+      "actual": [
+        false,
+        true,
+        1
+      ],
+      "expected": [
+        false,
+        true,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "direct_mutation",
+      "name": "explicit_recovery_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "poison",
+      "name": "fault_latched",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "poison",
+      "name": "explicit_context_barrier_resets",
+      "actual": [
+        false,
+        true,
+        false
+      ],
+      "expected": [
+        false,
+        true,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "reconnect",
+      "name": "new_binding",
+      "actual": [
+        1,
+        "link2",
+        0
+      ],
+      "expected": [
+        1,
+        "link2",
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "reconnect",
+      "name": "new_session_works",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "reconnect",
+      "name": "old_session_reuse_rejected",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "case": "nominal",
+      "name": "same_generation_fragment_works",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "nominal",
+      "name": "apply_once",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "nominal",
+      "name": "duplicate_not_reapplied",
+      "actual": "ALREADY_APPLIED",
+      "expected": "ALREADY_APPLIED",
+      "passed": true
+    },
+    {
+      "case": "label_not_authentication",
+      "name": "old_complete_frame_relabelled_can_enter",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    }
+  ],
+  "checks_passed": 667,
+  "checks_total": 667,
+  "split_positions": 210,
+  "instances": 222,
+  "receipt_rows": 4794,
+  "hardware_authority": false,
+  "source_sha256": "60cdaafe0a640873f0bc4d8b1f46565b6e58ac25e06213c2decaba2a8748d30b",
+  "limits": [
+    "No sockets, physical clock, actuator, authentication or concurrency",
+    "Generation is caller-declared at ingress; dishonest relabeling remains possible",
+    "Direct receive API is outside byte-generation binding",
+    "State snapshot remains external claim, not physical proof",
+    "Generations and used session names persist within this process only"
+  ]
+}

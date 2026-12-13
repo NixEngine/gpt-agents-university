@@ -1,0 +1,61 @@
+{
+  "source_sha256": "0e466e29c022b82311005e9dc7fb42d9f0ff3b92caf32c3f7f5c914968294f04",
+  "bytes": 91757,
+  "characters": 88667,
+  "lines": 791,
+  "planned_sequential_blocks": [
+    [
+      1,
+      150
+    ],
+    [
+      151,
+      300
+    ],
+    [
+      301,
+      450
+    ],
+    [
+      451,
+      600
+    ],
+    [
+      601,
+      750
+    ],
+    [
+      751,
+      791
+    ]
+  ],
+  "read_blocks": [
+    [
+      1,
+      150
+    ],
+    [
+      151,
+      300
+    ],
+    [
+      301,
+      450
+    ],
+    [
+      451,
+      600
+    ],
+    [
+      601,
+      700
+    ],
+    [
+      701,
+      791
+    ]
+  ],
+  "reading_complete": true,
+  "coverage_record": "COBERTURA.json",
+  "plan_adjustment": "Final planned ranges split as 601–700 and 701–791; sequence and total coverage preserved."
+}

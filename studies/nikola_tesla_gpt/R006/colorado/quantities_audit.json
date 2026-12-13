@@ -1,0 +1,49 @@
+{
+  "source_pdf_page": 88,
+  "printed_page": 93,
+  "note_date": "1899-07-20",
+  "kind": "conditional circuit reconstruction and printed arithmetic audit",
+  "assumptions": [
+    "Ideal1.43V source",
+    "Exact displayed resistor values10000 and2530 ohms for arithmetic",
+    "Shunt100 or1000 ohms parallel to galvanometer",
+    "No source internal resistance or additional branches in model",
+    "Scale units not identified with geometric angle"
+  ],
+  "attribution": "Possible total-versus-branch current mismatch in examined edition; no autograph consulted",
+  "printed_literal_first_current_A": 5.598319358002617e-06,
+  "printed_literal_K_A_per_scale_unit": 4.146903228150086e-07,
+  "printed_reciprocal_K_A_per_scale_unit": 4.146903217084578e-07,
+  "cases": [
+    {
+      "shunt_ohm": 100.0,
+      "recorded_scale_deflection": 13.5,
+      "total_current_A": 0.0001416374797574662,
+      "network_galvanometer_current_A": 5.385455504086168e-06,
+      "printed_rule_current_A": 5.598319358002617e-06,
+      "printed_rule_vs_network": 1.0395256916996047,
+      "network_current_per_scale_unit_A": 3.989226299323087e-07,
+      "printed_rule_current_per_scale_unit_A": 4.146903228150086e-07,
+      "exact_network_current_fraction_A": "143/26553000"
+    },
+    {
+      "shunt_ohm": 1000.0,
+      "recorded_scale_deflection": 98.0,
+      "total_current_A": 0.0001334364261168385,
+      "network_galvanometer_current_A": 3.7800687285223366e-05,
+      "printed_rule_current_A": 5.2741670401912446e-05,
+      "printed_rule_vs_network": 1.3952569169960474,
+      "network_current_per_scale_unit_A": 3.8572129882880987e-07,
+      "printed_rule_current_per_scale_unit_A": 5.381803102235964e-07,
+      "exact_network_current_fraction_A": "11/291000"
+    }
+  ],
+  "network_current_ratio_second_first": 7.019032513877875,
+  "printed_rule_current_ratio_second_first": 9.42098280379806,
+  "recorded_deflection_ratio_second_first": 7.2592592592592595,
+  "deflection_ratio_over_network_ratio_minus1_percent": 3.422505094632538,
+  "printed_current_ratio_first_second": 0.10614598180105565,
+  "physical_experiment": false,
+  "uncertainty_budget_available": false,
+  "interpretation": "3.42% is discrepancy conditional on ideal circuit, not an isolated empirical nonlinearity estimate."
+}

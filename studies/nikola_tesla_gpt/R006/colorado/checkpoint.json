@@ -1,0 +1,14 @@
+{
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "completed_pdf_pages": [
+    85,
+    92
+  ],
+  "next_pdf_page": 93,
+  "next_printed_page": 98,
+  "note_date": "1899-07-23",
+  "note_status": "incomplete",
+  "resume_context": "Description of sensitive device for oscillator/lightning disturbances begins; last phrase glass tube3/8inch inside diameter; nextpage not read",
+  "unread_from_pdf_page": 93,
+  "remote_writes": false
+}

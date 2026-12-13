@@ -1,0 +1,78 @@
+{
+  "source_id": "1wTI8JqMdW4kZZNKcPx3oV9VwUncJURyL",
+  "source_title": "NOTA_PUBLICA_GROK_PRUMO_SISTEMA_EOLICO_DATABANK_CASCATA_20261212.md",
+  "source_url": "https://drive.google.com/file/d/1wTI8JqMdW4kZZNKcPx3oV9VwUncJURyL/view",
+  "source_modified_time": "2026-12-13T21:59:14.666Z",
+  "source_sha256": "0e466e29c022b82311005e9dc7fb42d9f0ff3b92caf32c3f7f5c914968294f04",
+  "recorded_at_utc": "2026-12-13T22:51:58.350857+00:00",
+  "reader": "GPT /root/rap1_c18_r024",
+  "bytes": 91757,
+  "unicode_characters": 88667,
+  "lines": 791,
+  "crlf_count": 0,
+  "source_normalization": "none",
+  "read_method": "sequential full blocks printed with line numbers; all content reviewed, not search-only",
+  "blocks": [
+    {
+      "start_line": 1,
+      "end_line": 150,
+      "line_count": 150,
+      "characters_including_line_endings": 12556,
+      "utf8_bytes": 12977,
+      "sha256": "c41945c729ceecff439a67feecf25ac22435480069891f13bcc2986c3e04563d",
+      "status": "read_sequentially_complete_without_output_truncation"
+    },
+    {
+      "start_line": 151,
+      "end_line": 300,
+      "line_count": 150,
+      "characters_including_line_endings": 9514,
+      "utf8_bytes": 9890,
+      "sha256": "6dbe43ff39d9140f37dd4f9db81fa9ddb38d4928129da33b3b84de44214256af",
+      "status": "read_sequentially_complete_without_output_truncation"
+    },
+    {
+      "start_line": 301,
+      "end_line": 450,
+      "line_count": 150,
+      "characters_including_line_endings": 16472,
+      "utf8_bytes": 17050,
+      "sha256": "e963dce3c4d8a1267f93e1a47a882c7bf3ae9ae397973e38466884f8ce40d0bb",
+      "status": "read_sequentially_complete_without_output_truncation"
+    },
+    {
+      "start_line": 451,
+      "end_line": 600,
+      "line_count": 150,
+      "characters_including_line_endings": 15830,
+      "utf8_bytes": 16354,
+      "sha256": "883011b84fc251c03bb0fe5fefbb6ad6811aa040904ee0f43f89fb03cabb7ff7",
+      "status": "read_sequentially_complete_without_output_truncation"
+    },
+    {
+      "start_line": 601,
+      "end_line": 700,
+      "line_count": 100,
+      "characters_including_line_endings": 16508,
+      "utf8_bytes": 17120,
+      "sha256": "d8753b9be58a2a8e175aae67e85d52a64ba3e6817d4019d60db5d5889c27a45d",
+      "status": "read_sequentially_complete_without_output_truncation"
+    },
+    {
+      "start_line": 701,
+      "end_line": 791,
+      "line_count": 91,
+      "characters_including_line_endings": 17787,
+      "utf8_bytes": 18366,
+      "sha256": "1c4e20b0e1ba247a66a6f1800a3d9431da9076c50a8309b988e01247b7f30d2f",
+      "status": "read_sequentially_complete_without_output_truncation"
+    }
+  ],
+  "coverage_complete": true,
+  "covered_lines": 791,
+  "unread_lines": 0,
+  "linked_attachments_read": 0,
+  "linked_code_executed": 0,
+  "independent_simulation_performed": false,
+  "observational_scope": "document text and source provenance only; third-party numerical claims not reproduced"
+}

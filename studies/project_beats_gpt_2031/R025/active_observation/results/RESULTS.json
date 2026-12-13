@@ -1,0 +1,833 @@
+{
+  "round": "R025",
+  "kind": "finite_active_observation",
+  "physical_experiment": false,
+  "empirical_parameters": false,
+  "uniform_distribution_declared": true,
+  "target_default": "before_action_at_epoch0",
+  "actions": [
+    {
+      "id": "no_observation",
+      "channels": [],
+      "cost": 0,
+      "delay": 0,
+      "perturbation": 0,
+      "cause": "none"
+    },
+    {
+      "id": "repeat_a",
+      "channels": [
+        0
+      ],
+      "cost": 1,
+      "delay": 0,
+      "perturbation": 0,
+      "cause": "none"
+    },
+    {
+      "id": "observe_b",
+      "channels": [
+        1
+      ],
+      "cost": 2,
+      "delay": 0,
+      "perturbation": 0,
+      "cause": "none"
+    },
+    {
+      "id": "observe_c",
+      "channels": [
+        2
+      ],
+      "cost": 2,
+      "delay": 0,
+      "perturbation": 0,
+      "cause": "none"
+    },
+    {
+      "id": "observe_d",
+      "channels": [
+        3
+      ],
+      "cost": 2,
+      "delay": 0,
+      "perturbation": 0,
+      "cause": "none"
+    },
+    {
+      "id": "observe_bc",
+      "channels": [
+        1,
+        2
+      ],
+      "cost": 3,
+      "delay": 0,
+      "perturbation": 0,
+      "cause": "none"
+    },
+    {
+      "id": "late_b",
+      "channels": [
+        1
+      ],
+      "cost": 1,
+      "delay": 1,
+      "perturbation": 0,
+      "cause": "known_time_evolution"
+    },
+    {
+      "id": "perturb_b",
+      "channels": [
+        1
+      ],
+      "cost": 1,
+      "delay": 0,
+      "perturbation": 1,
+      "cause": "known_intervention"
+    }
+  ],
+  "policies": [
+    {
+      "id": "global_budget3",
+      "target": "state",
+      "budget": 3,
+      "max_delay": 0,
+      "max_perturbation": 1,
+      "penalty": 0
+    },
+    {
+      "id": "global_budget2_freepert",
+      "target": "state",
+      "budget": 2,
+      "max_delay": 0,
+      "max_perturbation": 1,
+      "penalty": 0
+    },
+    {
+      "id": "global_budget2_nopert",
+      "target": "state",
+      "budget": 2,
+      "max_delay": 0,
+      "max_perturbation": 0,
+      "penalty": 0
+    },
+    {
+      "id": "global_budget2_penalty2",
+      "target": "state",
+      "budget": 2,
+      "max_delay": 0,
+      "max_perturbation": 1,
+      "penalty": 2
+    },
+    {
+      "id": "task_b_instant",
+      "target": "b",
+      "budget": 2,
+      "max_delay": 0,
+      "max_perturbation": 1,
+      "penalty": 2
+    },
+    {
+      "id": "task_d_instant",
+      "target": "d",
+      "budget": 2,
+      "max_delay": 0,
+      "max_perturbation": 1,
+      "penalty": 2
+    },
+    {
+      "id": "task_b_delay_allowed",
+      "target": "b",
+      "budget": 2,
+      "max_delay": 1,
+      "max_perturbation": 1,
+      "penalty": 2
+    },
+    {
+      "id": "no_budget",
+      "target": "state",
+      "budget": 0,
+      "max_delay": 0,
+      "max_perturbation": 1,
+      "penalty": 0
+    },
+    {
+      "id": "budget1_forbidpert",
+      "target": "state",
+      "budget": 1,
+      "max_delay": 0,
+      "max_perturbation": 0,
+      "penalty": 0
+    },
+    {
+      "id": "task_b_budget1_penalty2",
+      "target": "b",
+      "budget": 1,
+      "max_delay": 0,
+      "max_perturbation": 1,
+      "penalty": 2
+    }
+  ],
+  "tie_break": [
+    "maximum score",
+    "minimum cost",
+    "minimum delay",
+    "lexicographic action ID"
+  ],
+  "counts": {
+    "observations": 128,
+    "inferences": 384,
+    "candidate_checks": 6144,
+    "gain_rows": 48,
+    "policy_evaluations": 160,
+    "decisions": 20
+  },
+  "checks": [
+    {
+      "name": "global_budget3_choice",
+      "actual": [
+        "observe_bc",
+        "observe_bc"
+      ],
+      "expected": [
+        "observe_bc",
+        "observe_bc"
+      ],
+      "passed": true
+    },
+    {
+      "name": "global_budget2_freepert_choice",
+      "actual": [
+        "perturb_b",
+        "perturb_b"
+      ],
+      "expected": [
+        "perturb_b",
+        "perturb_b"
+      ],
+      "passed": true
+    },
+    {
+      "name": "global_budget2_nopert_choice",
+      "actual": [
+        "observe_b",
+        "observe_b"
+      ],
+      "expected": [
+        "observe_b",
+        "observe_b"
+      ],
+      "passed": true
+    },
+    {
+      "name": "global_budget2_penalty2_choice",
+      "actual": [
+        "observe_b",
+        "observe_b"
+      ],
+      "expected": [
+        "observe_b",
+        "observe_b"
+      ],
+      "passed": true
+    },
+    {
+      "name": "task_b_instant_choice",
+      "actual": [
+        "observe_b",
+        "observe_b"
+      ],
+      "expected": [
+        "observe_b",
+        "observe_b"
+      ],
+      "passed": true
+    },
+    {
+      "name": "task_d_instant_choice",
+      "actual": [
+        "observe_d",
+        "observe_d"
+      ],
+      "expected": [
+        "observe_d",
+        "observe_d"
+      ],
+      "passed": true
+    },
+    {
+      "name": "task_b_delay_allowed_choice",
+      "actual": [
+        "late_b",
+        "late_b"
+      ],
+      "expected": [
+        "late_b",
+        "late_b"
+      ],
+      "passed": true
+    },
+    {
+      "name": "no_budget_choice",
+      "actual": [
+        "no_observation",
+        "no_observation"
+      ],
+      "expected": [
+        "no_observation",
+        "no_observation"
+      ],
+      "passed": true
+    },
+    {
+      "name": "budget1_forbidpert_choice",
+      "actual": [
+        "no_observation",
+        "no_observation"
+      ],
+      "expected": [
+        "no_observation",
+        "no_observation"
+      ],
+      "passed": true
+    },
+    {
+      "name": "task_b_budget1_penalty2_choice",
+      "actual": [
+        "no_observation",
+        "no_observation"
+      ],
+      "expected": [
+        "no_observation",
+        "no_observation"
+      ],
+      "passed": true
+    },
+    {
+      "name": "all_global_gains",
+      "actual": [
+        [
+          "no_observation",
+          0,
+          0.0
+        ],
+        [
+          "no_observation",
+          1,
+          0.0
+        ],
+        [
+          "repeat_a",
+          0,
+          0.0
+        ],
+        [
+          "repeat_a",
+          1,
+          0.0
+        ],
+        [
+          "observe_b",
+          0,
+          1.0
+        ],
+        [
+          "observe_b",
+          1,
+          1.0
+        ],
+        [
+          "observe_c",
+          0,
+          1.0
+        ],
+        [
+          "observe_c",
+          1,
+          1.0
+        ],
+        [
+          "observe_d",
+          0,
+          1.0
+        ],
+        [
+          "observe_d",
+          1,
+          1.0
+        ],
+        [
+          "observe_bc",
+          0,
+          2.0
+        ],
+        [
+          "observe_bc",
+          1,
+          2.0
+        ],
+        [
+          "late_b",
+          0,
+          1.0
+        ],
+        [
+          "late_b",
+          1,
+          1.0
+        ],
+        [
+          "perturb_b",
+          0,
+          1.0
+        ],
+        [
+          "perturb_b",
+          1,
+          1.0
+        ]
+      ],
+      "expected": [
+        [
+          "no_observation",
+          0,
+          0
+        ],
+        [
+          "no_observation",
+          1,
+          0
+        ],
+        [
+          "repeat_a",
+          0,
+          0
+        ],
+        [
+          "repeat_a",
+          1,
+          0
+        ],
+        [
+          "observe_b",
+          0,
+          1
+        ],
+        [
+          "observe_b",
+          1,
+          1
+        ],
+        [
+          "observe_c",
+          0,
+          1
+        ],
+        [
+          "observe_c",
+          1,
+          1
+        ],
+        [
+          "observe_d",
+          0,
+          1
+        ],
+        [
+          "observe_d",
+          1,
+          1
+        ],
+        [
+          "observe_bc",
+          0,
+          2
+        ],
+        [
+          "observe_bc",
+          1,
+          2
+        ],
+        [
+          "late_b",
+          0,
+          1
+        ],
+        [
+          "late_b",
+          1,
+          1
+        ],
+        [
+          "perturb_b",
+          0,
+          1
+        ],
+        [
+          "perturb_b",
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "task_changes_utility_equal_global_gain",
+      "actual": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "expected": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "correct_inference_keeps_truth",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "ignoring_time_or_intervention_excludes_before_truth",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "no_change_naive_inference_keeps_truth",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "complete_denominators",
+      "actual": [
+        128,
+        384,
+        6144,
+        48,
+        160,
+        20
+      ],
+      "expected": [
+        128,
+        384,
+        6144,
+        48,
+        160,
+        20
+      ],
+      "passed": true
+    },
+    {
+      "name": "eight_prior_candidates",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "one_selected_per_policy_and_prior",
+      "actual": [
+        [
+          [
+            "budget1_forbidpert",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "budget1_forbidpert",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_freepert",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_freepert",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_nopert",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_nopert",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_penalty2",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_penalty2",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget3",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget3",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "no_budget",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "no_budget",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_budget1_penalty2",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_budget1_penalty2",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_delay_allowed",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_delay_allowed",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_instant",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_instant",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "task_d_instant",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "task_d_instant",
+            1
+          ],
+          1
+        ]
+      ],
+      "expected": [
+        [
+          [
+            "budget1_forbidpert",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "budget1_forbidpert",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_freepert",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_freepert",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_nopert",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_nopert",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_penalty2",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget2_penalty2",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget3",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "global_budget3",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "no_budget",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "no_budget",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_budget1_penalty2",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_budget1_penalty2",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_delay_allowed",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_delay_allowed",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_instant",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "task_b_instant",
+            1
+          ],
+          1
+        ],
+        [
+          [
+            "task_d_instant",
+            0
+          ],
+          1
+        ],
+        [
+          [
+            "task_d_instant",
+            1
+          ],
+          1
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "checks_passed": 18,
+  "checks_total": 18,
+  "code_sha256": "a87e200912081ad7717952a02da6542dd9d85dd08bce649778e08ad26f746855",
+  "requirements_sha256": "60f8f5699993ccf2f3cf1efe850862f07ada12a6512c9f312b6147c7ac1eabd9",
+  "limitations": [
+    "Synthetic arbitrary costs and utility tradeoffs",
+    "Known reversible transformations and exact references",
+    "No calibration learning, observation noise, variable sensor availability or hardware actuation",
+    "Entropy concerns the declared pre-action variables; does not rank subjective experience"
+  ]
+}

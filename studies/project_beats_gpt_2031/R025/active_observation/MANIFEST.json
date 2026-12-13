@@ -1,0 +1,92 @@
+{
+  "root": "R025/active_observation",
+  "producer_frozen": true,
+  "files": [
+    {
+      "path": "ESTUDO_OBSERVACAO_ATIVA_R025.md",
+      "bytes": 7134,
+      "sha256": "101061b9a22d0c58afc4a79e82b16285ee514c28507041ee2f7a7d7cea4b88e8"
+    },
+    {
+      "path": "EXECUTION.json",
+      "bytes": 436,
+      "sha256": "7b6cec2faeddba095cf28a632a1f04743f988eb9fb9b3dd2aa79ed3f932ef337"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 2120,
+      "sha256": "60f8f5699993ccf2f3cf1efe850862f07ada12a6512c9f312b6147c7ac1eabd9"
+    },
+    {
+      "path": "active_observation.py",
+      "bytes": 12004,
+      "sha256": "a87e200912081ad7717952a02da6542dd9d85dd08bce649778e08ad26f746855"
+    },
+    {
+      "path": "results/RESULTS.json",
+      "bytes": 13996,
+      "sha256": "cd760e10803b92834692137da77d913066abaf190c2f276d6a2d1e614fa95407"
+    },
+    {
+      "path": "results/candidate_checks_all_including_rejected.csv",
+      "bytes": 345514,
+      "sha256": "19b382f41671345e709084f126ee3ca12ebb81fa5c1060e9b12d4a7c205d0ceb"
+    },
+    {
+      "path": "results/candidate_checks_all_including_rejected.jsonl",
+      "bytes": 1431328,
+      "sha256": "cf69a3d3d26d5fbd63c24df844d859f07317cd60f66abe003efc6306e77447fe"
+    },
+    {
+      "path": "results/inferences_all.csv",
+      "bytes": 27922,
+      "sha256": "6f2b6b7c5cedcc3a46ae500670f7ff79316125ebca1e53cf7dbf599a45a78af9"
+    },
+    {
+      "path": "results/inferences_all.jsonl",
+      "bytes": 80428,
+      "sha256": "d21e222a2c0617ffdd77c2c4a8c3ab4c20af51a441f20b5ef15e087a69aab6ab"
+    },
+    {
+      "path": "results/information_gains_all.csv",
+      "bytes": 3788,
+      "sha256": "84490aa40da1ecf8183fa8c8112e31877fe0ae3902a382dd704c4a0b14f07e68"
+    },
+    {
+      "path": "results/information_gains_all.jsonl",
+      "bytes": 13468,
+      "sha256": "e2d547ff148cfd3a8aeb77acff7ff62b199bfcaa6589bc5d43bf6982c6d6d99b"
+    },
+    {
+      "path": "results/observations_all.csv",
+      "bytes": 10701,
+      "sha256": "46b48f588a4b10164382a61462238afe3899f259ec9ad765a375101762d01ef3"
+    },
+    {
+      "path": "results/observations_all.jsonl",
+      "bytes": 39424,
+      "sha256": "baa44da00b1c352df40366d82c387a4c71e43f1aa94b53aa2e92a0c56cb0a9fa"
+    },
+    {
+      "path": "results/policy_decisions_all.csv",
+      "bytes": 1111,
+      "sha256": "a1af2a100605f5e92b4f5237d22d53c9263df0da5fd81615e90c61206455ad37"
+    },
+    {
+      "path": "results/policy_decisions_all.jsonl",
+      "bytes": 3432,
+      "sha256": "f1df45759050f22fe19f992cd23a455c0103b97476b88af09dfacdeb3895553a"
+    },
+    {
+      "path": "results/policy_evaluations_all_including_ineligible.csv",
+      "bytes": 12513,
+      "sha256": "ddb58ae4fb5715bb57815f5f7f00d4435f8942d5e6dc097e315b9f25699e04b5"
+    },
+    {
+      "path": "results/policy_evaluations_all_including_ineligible.jsonl",
+      "bytes": 43482,
+      "sha256": "bbc2b37f29653d3d3676026357ef38407033bafb74c958f0fce2b5d6f6f22ecc"
+    }
+  ],
+  "physical_experiment": false
+}
