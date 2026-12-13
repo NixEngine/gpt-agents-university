@@ -1,0 +1,17 @@
+{
+  "changes": [
+    {
+      "run": 1,
+      "issue": "Export used a.events; actual documented list is a.log",
+      "changed": "reviewer exporter only"
+    },
+    {
+      "run": 2,
+      "issue": "Expected duplicate-replay status literal DUPLICATE_ALREADY_APPLIED; adapter contract returns ALREADY_APPLIED",
+      "behavior": "events_applied remained1; rejection of second effect already passed",
+      "changed": "reviewer expected literal only"
+    }
+  ],
+  "adapter_source_changed": false,
+  "independent_repeated_runs": false
+}

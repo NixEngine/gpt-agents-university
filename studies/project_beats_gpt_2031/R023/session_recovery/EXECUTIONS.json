@@ -1,0 +1,28 @@
+{
+  "final_status": "PRODUCER_COMPLETE_INDEPENDENT_REVIEW_PENDING",
+  "checks": 83,
+  "instances": 15,
+  "log_rows": 201,
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "FAILED_ORACLE",
+      "detail_file": "INITIAL_EXECUTION.json"
+    },
+    {
+      "attempt": 2,
+      "status": "PASSED_INTERMEDIATE",
+      "checks": 82,
+      "log_rows": 197,
+      "full_logs_retained": false
+    },
+    {
+      "attempt": 3,
+      "status": "PASSED_FINAL",
+      "checks": 83,
+      "log_rows": 201,
+      "full_logs_retained": true
+    }
+  ],
+  "written_utc": "2026-12-13T21:22:46.654493+00:00"
+}

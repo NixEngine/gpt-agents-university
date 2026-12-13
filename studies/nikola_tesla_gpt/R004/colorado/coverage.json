@@ -1,0 +1,249 @@
+{
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "edition": "1978 edition of notes dated 1899",
+  "source_drive_id": "13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer",
+  "read_pdf_pages": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "read_count": 14,
+  "read_printed_pages": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "text_mode": "existing embedded text; pdftotext -layout; no fresh OCR",
+  "image_mode": "full-page rendering at 240 dpi, individually inspected in groups of two",
+  "reading_blocks": [
+    [
+      57,
+      60
+    ],
+    [
+      61,
+      64
+    ],
+    [
+      65,
+      68
+    ],
+    [
+      69,
+      70
+    ]
+  ],
+  "truncated_tool_output_not_counted": "One combined call returning images65–66/text69–70 was truncated; these were reread in subsequent dedicated calls.",
+  "pages": [
+    {
+      "pdf_page": 57,
+      "printed_page": 62,
+      "note_date": "1899-07-04 continuation",
+      "text_path": "raw/pdf_page_057.txt",
+      "text_sha256": "c12f0ede1214996fa1f6e779e5c217adb88e28075b8af2e1de32d59e64b360fb",
+      "text_lines": 46,
+      "image_path": "images/pdf_page_057.png",
+      "image_sha256": "abbba00853032cca9d455c15f86dc1af96ccda91b8c15ac57f7c4609e400a2e7",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 58,
+      "printed_page": 63,
+      "note_date": "1899-07-04 end",
+      "text_path": "raw/pdf_page_058.txt",
+      "text_sha256": "e64069941e689263a3f1c655f076f98ae69afe91e61bc1ba562b12f08e43b774",
+      "text_lines": 34,
+      "image_path": "images/pdf_page_058.png",
+      "image_sha256": "ef238c41a7df145dc25fccd22f05c29583cc62ed17862a91311169e414155377",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 59,
+      "printed_page": 64,
+      "note_date": "1899-07-05; 1899-07-06 begins",
+      "text_path": "raw/pdf_page_059.txt",
+      "text_sha256": "38c1b090650c0f9aac0adeca057239f5f2a791006359e6fa643a9bf03b33e4ac",
+      "text_lines": 54,
+      "image_path": "images/pdf_page_059.png",
+      "image_sha256": "7b320abd17a23bdbea4f42bfb2ba3e6c81631bf83a23b1d477665cf68b99c30d",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 60,
+      "printed_page": 65,
+      "note_date": "1899-07-06 end; 1899-07-07 begins",
+      "text_path": "raw/pdf_page_060.txt",
+      "text_sha256": "778e5004b787e349dc2b2ec693c110d0fbdd8a4f8e0948371ba97f2f0aaae1ad",
+      "text_lines": 53,
+      "image_path": "images/pdf_page_060.png",
+      "image_sha256": "1a395a0cd67007801dfd1d6a84b697cd9f48c303ff16fa891eff023c56bbf277",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 61,
+      "printed_page": 66,
+      "note_date": "1899-07-07 end",
+      "text_path": "raw/pdf_page_061.txt",
+      "text_sha256": "590cfba26c18d85a9a9589326d1c5323895fc3966164d7f943476d6bd0078af5",
+      "text_lines": 54,
+      "image_path": "images/pdf_page_061.png",
+      "image_sha256": "27fe8ba9875ee88272886808456e4ee0fbcab4a5a27f56182dbe881002b74db8",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 62,
+      "printed_page": 67,
+      "note_date": "1899-07-08 begins",
+      "text_path": "raw/pdf_page_062.txt",
+      "text_sha256": "2ded9294c2c57bd17e6fba1f78f9c3aaaf18216d1d469bf6fafb453c484bf0ff",
+      "text_lines": 51,
+      "image_path": "images/pdf_page_062.png",
+      "image_sha256": "c8298496653080d3f7623a54f10b25b54c7b9b33c0f397324152f73d710daacd",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 63,
+      "printed_page": 68,
+      "note_date": "1899-07-08 continuation",
+      "text_path": "raw/pdf_page_063.txt",
+      "text_sha256": "32bd7ce330639329be7f0c969bb9896e92907a6b716c3e2375c6d523ddb7efb7",
+      "text_lines": 51,
+      "image_path": "images/pdf_page_063.png",
+      "image_sha256": "416261703243819ab8dbe60054d8ba1057e1410b38c6cb753d3c17096d77a0cf",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 64,
+      "printed_page": 69,
+      "note_date": "1899-07-08 continuation",
+      "text_path": "raw/pdf_page_064.txt",
+      "text_sha256": "8d0e45012ae3eed31fc246a84abd31668c8571efc7ec880a9caeb78b5fc16f7a",
+      "text_lines": 39,
+      "image_path": "images/pdf_page_064.png",
+      "image_sha256": "574b30b7791bfc78be3d239b9842c9795d72b6af606f221c88d6cf79ad80ff34",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 65,
+      "printed_page": 70,
+      "note_date": "1899-07-08 end; 1899-07-09 begins",
+      "text_path": "raw/pdf_page_065.txt",
+      "text_sha256": "83a79ec5db06bebd08dbc645b9f53ce6edff2e069dda4975f2995127bb6e3ffc",
+      "text_lines": 36,
+      "image_path": "images/pdf_page_065.png",
+      "image_sha256": "d7981b947a6de5576f0a374180b99b9cd68e56b50fbf810066f1d273aa62230d",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 66,
+      "printed_page": 71,
+      "note_date": "1899-07-09 continuation",
+      "text_path": "raw/pdf_page_066.txt",
+      "text_sha256": "f112daaa72f32de280b8a5e27affb8d413b82bdf4db2bc5bc9afe6d9454a5b9e",
+      "text_lines": 58,
+      "image_path": "images/pdf_page_066.png",
+      "image_sha256": "c2e5e72cc715bfed677739d23151f535cfde3bbe4353b06dd9240ad623422034",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 67,
+      "printed_page": 72,
+      "note_date": "1899-07-09 continuation",
+      "text_path": "raw/pdf_page_067.txt",
+      "text_sha256": "19720700cb08e911df899618b3bd9f2a675a1c7738117d8448ef7ee5ae326442",
+      "text_lines": 59,
+      "image_path": "images/pdf_page_067.png",
+      "image_sha256": "be95c3b48277d301f7058ce6bcafa1e555036a1b23249d2972b2023146391205",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 68,
+      "printed_page": 73,
+      "note_date": "1899-07-09 continuation",
+      "text_path": "raw/pdf_page_068.txt",
+      "text_sha256": "ae9c08dd4c4574cc6cb9408d457cf44a30572e51fc04de2ce217704277f8ef67",
+      "text_lines": 19,
+      "image_path": "images/pdf_page_068.png",
+      "image_sha256": "045a8837d1bb8a0157150991f1bf63c1c87aac5eb9df81027afbd8be464568f8",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 69,
+      "printed_page": 74,
+      "note_date": "1899-07-09 end; 1899-07-10 begins",
+      "text_path": "raw/pdf_page_069.txt",
+      "text_sha256": "0e2e8c3acd7d1e10e1b98523cf33087965fe8a07e852756bfa556a3d81c2d69c",
+      "text_lines": 59,
+      "image_path": "images/pdf_page_069.png",
+      "image_sha256": "c75ee5679319c533679aa6a90f10a49bd5099918806f02ee13ed7a85815ca4ef",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    },
+    {
+      "pdf_page": 70,
+      "printed_page": 75,
+      "note_date": "1899-07-10 partial",
+      "text_path": "raw/pdf_page_070.txt",
+      "text_sha256": "b212d198ca5a7fd653648fe562cc4eea7964411e2571fb2f2d51274277f3c513",
+      "text_lines": 53,
+      "image_path": "images/pdf_page_070.png",
+      "image_sha256": "11db9ee2130c03be7360680f9336007fbca68b30daef21c4ed22814bbe6877d0",
+      "full_text_read": true,
+      "page_image_inspected": true,
+      "all_handwritten_glyphs_certified": false
+    }
+  ],
+  "limitations": [
+    "No independent verification against Tesla autograph manuscript",
+    "Marginal handwriting not completely transcribed; no authorship assigned",
+    "No physical reproduction or execution of historical instructions",
+    "July10 note remains incomplete; next PDF71"
+  ]
+}

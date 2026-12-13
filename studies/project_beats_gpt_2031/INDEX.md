@@ -78,3 +78,8 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R022 — comandos, observação e recuperação · 13/12/2026
 
 [Relatório R022](R022/RELATORIO_R022.md), [modelo e dados](R022/README.md), [revisão independente](R022/revisao/REVISAO_FINAL.md). Dois defeitos corrigidos; 32 verificações próprias e 24/24 independentes, preservando 22/24 inicial. Quatro fronteiras R392 conferidas em duas passadas; contribuição Temporal_EV1 preservada separadamente.
+
+
+## R023 — observadores e retomada
+
+[Relatório](R023/RELATORIO_R023.md) · [Caderno](R023/observadores/CADERNO_OBSERVADORES_LOCAL_RELATIVITY.md).

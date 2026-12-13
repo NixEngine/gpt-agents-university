@@ -1,0 +1,12 @@
+{
+  "execution": "producer_attempt_1",
+  "completed": false,
+  "failure_kind": "oracle_error",
+  "case": "T10",
+  "name": "one_ns_over",
+  "actual": "SNAPSHOT_DEADLINE_UNRESOLVED",
+  "expected_in_initial_harness": "SNAPSHOT_EXPIRED",
+  "explanation": "At use12 with acquisition[1,2] and deadline10, age is[10,11]; bound unresolved, not definitely expired. Implementation preserved; oracle corrected. Earlier assertions passed but no completed campaign is claimed.",
+  "implementation_sha256": "b9a5e8d6fb1df32dc99f858d5d6b4c9605ed15a950df1519e710abd9f69af98e",
+  "harness_sha256": "f79df1d69385f12ab6d9e3ccd98084c7c101ed678074749b380a126750dc28a7"
+}

@@ -1,0 +1,222 @@
+{
+  "review_kind": "independent closed-form and complete artifact audit",
+  "producer_code_executed": false,
+  "producer_checks_unchanged": 19,
+  "audit_groups": 9,
+  "audit_groups_passed": 9,
+  "denominators": {
+    "world_states": 16,
+    "finite_rows": 192,
+    "noise_rows": 48,
+    "noise_positive": 36,
+    "noise_zero": 12,
+    "reference_rows": 48
+  },
+  "checks": [
+    {
+      "name": "source_identity",
+      "passed": true,
+      "detail": "0d4ef9fbddeb4fdff7b3c95bcaadd221b67e940e813039748ba2a73158f87055"
+    },
+    {
+      "name": "all192_compatible_sets",
+      "passed": true,
+      "detail": {
+        "rows": 192,
+        "violations": []
+      }
+    },
+    {
+      "name": "entropy_closed_form",
+      "passed": true,
+      "detail": "Balanced coordinate classes: I=log2(number of classes)."
+    },
+    {
+      "name": "xor_target_distributions",
+      "passed": true,
+      "detail": [
+        [
+          {
+            "1": 4,
+            "0": 4
+          },
+          {
+            "0": 4,
+            "1": 4
+          }
+        ],
+        [
+          {
+            "1": 4,
+            "0": 4
+          },
+          {
+            "0": 4,
+            "1": 4
+          }
+        ],
+        [
+          {
+            "0": 4
+          },
+          {
+            "1": 4
+          },
+          {
+            "0": 4
+          },
+          {
+            "1": 4
+          }
+        ]
+      ]
+    },
+    {
+      "name": "all48_exact_weights_and_predictions",
+      "passed": true,
+      "detail": {
+        "rows": 48,
+        "violations": []
+      }
+    },
+    {
+      "name": "noise_mass_and_support",
+      "passed": true,
+      "detail": {
+        "mass": {
+          "homogeneous_independent": "1",
+          "homogeneous_shared_error": "1",
+          "unequal_channels_independent": "1"
+        },
+        "positive": {
+          "homogeneous_independent": 16,
+          "homogeneous_shared_error": 4,
+          "unequal_channels_independent": 16
+        },
+        "zero": {
+          "homogeneous_independent": 0,
+          "homogeneous_shared_error": 12,
+          "unequal_channels_independent": 0
+        }
+      }
+    },
+    {
+      "name": "closed_majority_risks",
+      "passed": true,
+      "detail": {
+        "heterogeneous": "26/125",
+        "homogeneous": "7/250"
+      }
+    },
+    {
+      "name": "calibrated_optimal_dominance",
+      "passed": true,
+      "detail": "log odds of first channel exceeds sum of both remaining log odds."
+    },
+    {
+      "name": "all48_reference_cases",
+      "passed": true,
+      "detail": {
+        "coverage": {
+          "correct_transform": 16,
+          "wrong_transform": 0,
+          "unknown_transform_retained": 16
+        },
+        "violations": []
+      }
+    }
+  ],
+  "risks": {
+    "homogeneous_independent": {
+      "first_channel_prediction": "1/10",
+      "majority_prediction": "7/250",
+      "optimal_prediction": "7/250"
+    },
+    "homogeneous_shared_error": {
+      "first_channel_prediction": "1/10",
+      "majority_prediction": "1/10",
+      "optimal_prediction": "1/10"
+    },
+    "unequal_channels_independent": {
+      "first_channel_prediction": "1/10",
+      "majority_prediction": "26/125",
+      "optimal_prediction": "1/10"
+    }
+  },
+  "counterexamples_to_unqualified_claims": {
+    "nonstationary_active_observer": {
+      "worlds_at_t1_t2_t3": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "settings": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sequential_result": [
+        0,
+        1,
+        1
+      ],
+      "abc_simultaneous_at_each_time": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "conclusion": "No instant has observed tuple011; stationarity cannot be dropped."
+    },
+    "wrong_noise_calibration": {
+      "true_rates": [
+        "1/10",
+        "2/5",
+        "2/5"
+      ],
+      "assumed_rates": [
+        "2/5",
+        "1/10",
+        "2/5"
+      ],
+      "mistaken_MAP_selects": "second channel",
+      "actual_error": "2/5",
+      "best_single_error": "1/10",
+      "conclusion": "Optimal under wrong model is not optimal under truth."
+    }
+  },
+  "reviewed_files": {
+    "REQUIREMENTS.md": "a8df50835fe7f161791c2cbece766d531e00380cd260c07ed36aaee96ada11f5",
+    "observadores.py": "0d4ef9fbddeb4fdff7b3c95bcaadd221b67e940e813039748ba2a73158f87055",
+    "results/RESULTS.json": "5141f1e3ce76ef50793953b9307f304e0fcc61d6d1c347997a0eab4ff4d57788",
+    "results/finite_observations_all.jsonl": "b4d2162115e20b4409ae1cda035f7fd4512b42be9031a2218e22f0b0c46ab360",
+    "results/noise_all_weighted_cases.jsonl": "9a549dddb8c4a60e4056f5a07564c8ef92daad41a109c250d90e0f86ea8be9c8",
+    "results/reference_all_cases.jsonl": "751c44a4634f626429830918345b4b1d7f242117b4b284266346da4eb1012ac0"
+  }
+}

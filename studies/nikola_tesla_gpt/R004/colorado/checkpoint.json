@@ -1,0 +1,15 @@
+{
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "completed_pdf_pages": [
+    57,
+    70
+  ],
+  "next_pdf_page": 71,
+  "next_printed_page": 76,
+  "note_date": "1899-07-10",
+  "note_status": "incomplete",
+  "resume_context": "Continuation of resonant rise on the free terminal after additional coil connected; PDF70 ends mid-sentence",
+  "unread_from_pdf_page": 71,
+  "limit_respected": 70,
+  "remote_writes": false
+}

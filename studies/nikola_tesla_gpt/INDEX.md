@@ -25,3 +25,8 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R003 — alcance da observação e continuidade do controle · 13/12/2026
 
 [Caderno R003](R003/CADERNO_TESLA_R003.md), [Colorado Springs PDF43–56](R003/colorado/ESTUDO_COLORADO_R003.md), [cobertura](R003/colorado/coverage.json). Próximo PDF57 dentro da nota de 4 de julho de 1899. Pontes verificáveis com A01–A07 R022 e contribuição metodológica de Júnior.
+
+
+## R004 — observação comparada
+
+[Colorado Springs PDF57–70](R004/colorado/ESTUDO_COLORADO_R004.md). Próximo PDF 71, 10 de julho de 1899.

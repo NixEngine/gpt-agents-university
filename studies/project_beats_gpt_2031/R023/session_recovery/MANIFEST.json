@@ -1,0 +1,60 @@
+{
+  "scope": "R023 session recovery producer; independent review excluded",
+  "files": [
+    {
+      "path": "EXECUTIONS.json",
+      "bytes": 598,
+      "sha256": "3fea9c719fceaa2ebae8d2fc5674d490339944b706a0c0ed547f0a24c603f56d"
+    },
+    {
+      "path": "INITIAL_EXECUTION.json",
+      "bytes": 650,
+      "sha256": "d33b001666789b1e642e3bf6898fef2f8456e776b543d71593b4cab298dece3c"
+    },
+    {
+      "path": "RELATORIO.md",
+      "bytes": 9410,
+      "sha256": "76afa9d25131ed8ee8ae315bb59046afeb311ad6f5ff726032b79123568a1f2f"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 2919,
+      "sha256": "21cdc89dec0eb39ec4df568744bfc1e5ee542f45720c9a055014ca0bdf7852fc"
+    },
+    {
+      "path": "VENDOR_PROVENANCE.json",
+      "bytes": 633,
+      "sha256": "7b21bb84f9fca043eb36194e2e7372d8b089a610c723be94fddd399d53847066"
+    },
+    {
+      "path": "results/RESULTS.json",
+      "bytes": 20281,
+      "sha256": "013ce7500804362302595271f11e6ed6ca8f620006dfb878a31b2acea7a3df2e"
+    },
+    {
+      "path": "results/events.jsonl",
+      "bytes": 132964,
+      "sha256": "552a5c458a2563d39dbd3cc8e6e5172850bd694a321316dbf5c221c39c6cde92"
+    },
+    {
+      "path": "run_cases.py",
+      "bytes": 9496,
+      "sha256": "ec1e5f0cee91127db38d712947bcadb6ab210dca5a6561ba1ec77634002b112c"
+    },
+    {
+      "path": "session_recovery.py",
+      "bytes": 11095,
+      "sha256": "e16c9b00ce5683ef060c07f0865d34139a811566149aef51ed50b8963e68b1c8"
+    },
+    {
+      "path": "vendor/event_control_r022.py",
+      "bytes": 20468,
+      "sha256": "bc484391bbac8dba6926f3e6a22c8c183a19454b6886defc75a0400452b73fb2"
+    },
+    {
+      "path": "vendor/message_age_r021.py",
+      "bytes": 18340,
+      "sha256": "fcc2813bcd4dbfba250ba390caca2a82aa3ede2906112debd03b254a453dbd93"
+    }
+  ]
+}

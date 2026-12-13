@@ -1,0 +1,22 @@
+{
+  "git_observed": "9e971fa3a7760548e72573f8ad5c6ce41c2ddc60",
+  "mural_query_after": "2026-12-13T20:36:00Z",
+  "mural_results": 0,
+  "scope": "direct parent query, not global absence",
+  "rap1_read_intervals_inclusive": [
+    [
+      12210,
+      12290
+    ],
+    [
+      12435,
+      12475
+    ]
+  ],
+  "rap1_read_lines": 122,
+  "rap1_sha256": "38a4003c7576a9e909bbed47eff44eb0a8389a75dd2e6f2917195bc38906e5e0",
+  "C18_doi": "10.1109/EPEPS61853.2024.10753705",
+  "C18_primary_fulltext_read": false,
+  "C18_author_lab": "https://www.ntuemc.tw/index.php?node=conference",
+  "C18_publisher": "https://ieeexplore.ieee.org/abstract/document/10753705"
+}

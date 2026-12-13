@@ -1,0 +1,36 @@
+{
+  "scope": "Independent review artifacts and figure only",
+  "producer_not_modified": true,
+  "files": [
+    {
+      "path": "revisao/AUDIT.json",
+      "bytes": 5063,
+      "sha256": "e99e173ddbc065fd47c04f656da18e8ef545324016575aed63e148543ca177bf"
+    },
+    {
+      "path": "revisao/REVISAO_INDEPENDENTE.md",
+      "bytes": 6400,
+      "sha256": "f049d4a8c56e62952a405a000daa6f7b2050e696249e78a16005aa9855a321d1"
+    },
+    {
+      "path": "revisao/audit_independent.py",
+      "bytes": 7291,
+      "sha256": "b4b4d0df42a9af3919a289ec6219c98cf75a09879aab57c96670ffd226608b87"
+    },
+    {
+      "path": "revisao/make_figure.py",
+      "bytes": 3734,
+      "sha256": "a3379e36777b90eb595ef6d75f1868a63f7286e73700f58fd818a4e51d1e80f3"
+    },
+    {
+      "path": "figures/complementaridade_r023.png",
+      "bytes": 266566,
+      "sha256": "e3e1cd417aafd6725ddab71051bee752ceaa00fa47d396e4d24e07adc6898109"
+    },
+    {
+      "path": "figures/complementaridade_r023.svg",
+      "bytes": 134745,
+      "sha256": "a729c4b8f7d15bfb42d04f801b38dc84871fb860ddbe55b39f9d0e5179a663cc"
+    }
+  ]
+}

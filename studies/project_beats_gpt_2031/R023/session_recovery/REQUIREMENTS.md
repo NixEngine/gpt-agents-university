@@ -1,0 +1,14 @@
+# R023 — contrato do adaptador de sessão
+
+Escrito antes da implementação. Escopo: modelo sequencial local, sem socket, dispositivo, autenticação ou verdade física garantida.
+
+1. Incorporar R022/event_control.py e seu módulo R021 byte a byte. Não alterar fontes R022.
+2. O buffer pertence à sessão corrente. Feed exige a sessão explícita; sessão errada é rejeitada antes de tocar nos bytes. Reconexão com nome nunca usado descarta buffer e pendências, revoga concessão e remove snapshot. Sessão usada não pode retornar nesta instância.
+3. Estado inicial e toda reconexão exigem snapshot externo explícito. Snapshot contém origem, source/session/config/clock/reference epochs, identidade própria, fase, sequência de referência e intervalo de aquisição. Sua admissão usa EvidenceStore/qualify_use R021. O marcador temporal da recuperação exige aquisição estritamente posterior ao evento que invalidou a base; mesma marca temporal não prova ordem.
+4. Receber snapshot não concede autoridade. Uma concessão lógica separada só pode ocorrer com snapshot qualificado. Cada uso revalida snapshot, comando, identidades, referência, conflitos e idade.
+5. Gap de sequência é latente: receber a sequência ausente não o cura. Ao detectar gap, revogar concessão, descartar pendências e exigir snapshot explicitamente novo, adquirido depois do gap e sem identidade em conflito. Snapshot não pode fazer a sequência retroceder na mesma sessão. Pendências são descartadas ao aceitar nova base.
+6. Snapshot conflitante sob a mesma identidade invalida a base para uso; novo snapshot deve ter identidade crescente e aquisição posterior ao evento de conflito. Snapshot duplicado não renova aquisição nem restaura base invalidada.
+7. Aplicação de comando ocorre uma vez por identidade e apenas se a sequência for a próxima e a fase esperada concordar com a base sintética. Snapshot atualiza fase/seq como declaração externa, não como evento físico; não zera contadores de eventos ou exposição.
+8. FramingError.completed_frames é consumido. Prefixo completo anterior ao quadro inválido continua observável e pode gerar pendência válida, independentemente da partição dos bytes. Parser em falha requer reconexão; não há ressincronização silenciosa.
+9. Casos mínimos: fragmento antigo não completa mensagem nova; sessão antiga não retorna; snapshot e comando expiram ou mudam referência antes do uso; snapshot antigo não cura gap; duplicata não reaplica; prefixo válido sobrevive ao erro posterior. Incluir conflito no snapshot e mudança de configuração/relógio/fonte.
+10. Logs JSONL registram entradas, digests/bytes de framing, decisões e estado final, com hardware_authority=false. Resultados são testes determinísticos do modelo. Não há atomização concorrente check-and-act, persistência entre processos ou calibração do relógio físico.

@@ -1,0 +1,112 @@
+{
+  "status": "local arithmetic checks; no experiment or fresh metrology",
+  "historical_capacitance_conversion": "1 cm approximated as1/(9e11)F, matching calculations in edition",
+  "audits": [
+    {
+      "id": "Q01",
+      "pages": [
+        57
+      ],
+      "subject": "Inductance from E,I,R,omega",
+      "premises": {
+        "E_V": 211.33,
+        "I_A": 6.17,
+        "R_ohm": 5.55,
+        "omega_rad_s": 883.42
+      },
+      "recalculated_L_H": 0.0382587772659772,
+      "source_L_H": 0.03826,
+      "status": "consistent within printed rounding; not a direct inductance meter reading"
+    },
+    {
+      "id": "Q02",
+      "pages": [
+        58
+      ],
+      "subject": "All six rows versus selected three",
+      "generator_all_six_mean_rpm": 1710.3333333333333,
+      "motor_converted_all_six_mean_rpm": 1726.6666666666667,
+      "source_selected_means_rpm": [
+        1719,
+        1722
+      ],
+      "status": "Different denominators/selection; exact selected subset not explicitly enumerated; these means are not substituted for source means"
+    },
+    {
+      "id": "Q03",
+      "pages": [
+        61
+      ],
+      "subject": "Conditional charge-energy budget",
+      "premises": {
+        "P_W": 37500,
+        "V_V": 60000,
+        "charging_events_per_s": 300
+      },
+      "C_F": 6.944444444444444e-08,
+      "C_historical_cm": 62499.99999999999,
+      "status": "Arithmetic audit of assumed budget, not measured efficiency"
+    },
+    {
+      "id": "Q04",
+      "pages": [
+        61
+      ],
+      "subject": "70uH and60nF free oscillation",
+      "f_Hz": 77659.66028675016,
+      "status": "Conditional LC calculation; distinct from charging and break rates"
+    },
+    {
+      "id": "Q05",
+      "pages": [
+        66,
+        67
+      ],
+      "subject": "Period ratio versus frequency ratio",
+      "printed_period_ratio": "Tnew/Told=0.07D",
+      "printed_frequency_step": "0.07D*21000=122000; D=83",
+      "conditional_D_if_period_ratio_retained": 2.459016393442623,
+      "status": "Internal inconsistency visible in edition; spacing definitions also need reconsideration. No claim about which historical/editorial stage introduced it"
+    },
+    {
+      "id": "Q06",
+      "pages": [
+        67
+      ],
+      "subject": "Terminal capacitance at D=1",
+      "premises": {
+        "L_H": 0.005746913580246913,
+        "f_Hz": 122000,
+        "C_existing_cm": 39.72194637537239
+      },
+      "conditional_extra_C_cm": 226.7972192222714,
+      "printed_extra_C_cm": 10000,
+      "status": "Literal substitution into stated LC premises differs from printed result; not an apparatus calibration"
+    },
+    {
+      "id": "Q07",
+      "pages": [
+        67,
+        68
+      ],
+      "subject": "Resonant probe estimates",
+      "wire_length_from_R_ft": 1137.7777777777778,
+      "quarter_wave_frequency_from_rounded_1140ft_Hz": 215368.42105263157,
+      "source_circuit_estimate_Hz": 219800,
+      "relative_difference_source_estimates_percent": 2.0569252913590566,
+      "L_from_215370Hz_and12p5nF_H": 4.368776567814476e-05,
+      "source_inferred_L_cm": 43120,
+      "status": "Frequency estimates depend on distinct models, not two direct independent counters; inferred inductance has additional small arithmetic discrepancy"
+    },
+    {
+      "id": "Q08",
+      "pages": [
+        70
+      ],
+      "subject": "15mH and40 historical capacitance cm",
+      "f_Hz": 194924.20030841904,
+      "source_f_Hz": 195000,
+      "status": "Text and final result agree; first printed radicand appears10/1000 whereas following600 and stated inductance correspond15/1000. Retain image, no silent correction"
+    }
+  ]
+}

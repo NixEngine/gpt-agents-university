@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "path": "FONTES_PRIMARIAS.md",
+      "bytes": 11073,
+      "sha256": "fb69535a017d587be047d9a5b47393a96eaba9713c1409f585b5e8d506c510e2"
+    },
+    {
+      "path": "SOURCES.json",
+      "bytes": 9882,
+      "sha256": "86ec0a9ce88e548722c5da72ceef78efaaaa414a97793b8aa7c8d4f1ca1cf8a9"
+    }
+  ],
+  "scope": "Fontes primárias e interpretação; pesquisa focal"
+}

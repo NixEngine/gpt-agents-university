@@ -1,0 +1,49 @@
+policy,state_id,state,observation_A,observation_B_other_reference,compatible_state_ids,truth_retained
+correct_transform,0,"[0, 0, 0, 0]",0,1,"[0, 1, 2, 3]",True
+correct_transform,1,"[0, 0, 0, 1]",0,1,"[0, 1, 2, 3]",True
+correct_transform,2,"[0, 0, 1, 0]",0,1,"[0, 1, 2, 3]",True
+correct_transform,3,"[0, 0, 1, 1]",0,1,"[0, 1, 2, 3]",True
+correct_transform,4,"[0, 1, 0, 0]",0,0,"[4, 5, 6, 7]",True
+correct_transform,5,"[0, 1, 0, 1]",0,0,"[4, 5, 6, 7]",True
+correct_transform,6,"[0, 1, 1, 0]",0,0,"[4, 5, 6, 7]",True
+correct_transform,7,"[0, 1, 1, 1]",0,0,"[4, 5, 6, 7]",True
+correct_transform,8,"[1, 0, 0, 0]",1,1,"[8, 9, 10, 11]",True
+correct_transform,9,"[1, 0, 0, 1]",1,1,"[8, 9, 10, 11]",True
+correct_transform,10,"[1, 0, 1, 0]",1,1,"[8, 9, 10, 11]",True
+correct_transform,11,"[1, 0, 1, 1]",1,1,"[8, 9, 10, 11]",True
+correct_transform,12,"[1, 1, 0, 0]",1,0,"[12, 13, 14, 15]",True
+correct_transform,13,"[1, 1, 0, 1]",1,0,"[12, 13, 14, 15]",True
+correct_transform,14,"[1, 1, 1, 0]",1,0,"[12, 13, 14, 15]",True
+correct_transform,15,"[1, 1, 1, 1]",1,0,"[12, 13, 14, 15]",True
+wrong_transform,0,"[0, 0, 0, 0]",0,1,"[4, 5, 6, 7]",False
+wrong_transform,1,"[0, 0, 0, 1]",0,1,"[4, 5, 6, 7]",False
+wrong_transform,2,"[0, 0, 1, 0]",0,1,"[4, 5, 6, 7]",False
+wrong_transform,3,"[0, 0, 1, 1]",0,1,"[4, 5, 6, 7]",False
+wrong_transform,4,"[0, 1, 0, 0]",0,0,"[0, 1, 2, 3]",False
+wrong_transform,5,"[0, 1, 0, 1]",0,0,"[0, 1, 2, 3]",False
+wrong_transform,6,"[0, 1, 1, 0]",0,0,"[0, 1, 2, 3]",False
+wrong_transform,7,"[0, 1, 1, 1]",0,0,"[0, 1, 2, 3]",False
+wrong_transform,8,"[1, 0, 0, 0]",1,1,"[12, 13, 14, 15]",False
+wrong_transform,9,"[1, 0, 0, 1]",1,1,"[12, 13, 14, 15]",False
+wrong_transform,10,"[1, 0, 1, 0]",1,1,"[12, 13, 14, 15]",False
+wrong_transform,11,"[1, 0, 1, 1]",1,1,"[12, 13, 14, 15]",False
+wrong_transform,12,"[1, 1, 0, 0]",1,0,"[8, 9, 10, 11]",False
+wrong_transform,13,"[1, 1, 0, 1]",1,0,"[8, 9, 10, 11]",False
+wrong_transform,14,"[1, 1, 1, 0]",1,0,"[8, 9, 10, 11]",False
+wrong_transform,15,"[1, 1, 1, 1]",1,0,"[8, 9, 10, 11]",False
+unknown_transform_retained,0,"[0, 0, 0, 0]",0,1,"[0, 1, 2, 3, 4, 5, 6, 7]",True
+unknown_transform_retained,1,"[0, 0, 0, 1]",0,1,"[0, 1, 2, 3, 4, 5, 6, 7]",True
+unknown_transform_retained,2,"[0, 0, 1, 0]",0,1,"[0, 1, 2, 3, 4, 5, 6, 7]",True
+unknown_transform_retained,3,"[0, 0, 1, 1]",0,1,"[0, 1, 2, 3, 4, 5, 6, 7]",True
+unknown_transform_retained,4,"[0, 1, 0, 0]",0,0,"[0, 1, 2, 3, 4, 5, 6, 7]",True
+unknown_transform_retained,5,"[0, 1, 0, 1]",0,0,"[0, 1, 2, 3, 4, 5, 6, 7]",True
+unknown_transform_retained,6,"[0, 1, 1, 0]",0,0,"[0, 1, 2, 3, 4, 5, 6, 7]",True
+unknown_transform_retained,7,"[0, 1, 1, 1]",0,0,"[0, 1, 2, 3, 4, 5, 6, 7]",True
+unknown_transform_retained,8,"[1, 0, 0, 0]",1,1,"[8, 9, 10, 11, 12, 13, 14, 15]",True
+unknown_transform_retained,9,"[1, 0, 0, 1]",1,1,"[8, 9, 10, 11, 12, 13, 14, 15]",True
+unknown_transform_retained,10,"[1, 0, 1, 0]",1,1,"[8, 9, 10, 11, 12, 13, 14, 15]",True
+unknown_transform_retained,11,"[1, 0, 1, 1]",1,1,"[8, 9, 10, 11, 12, 13, 14, 15]",True
+unknown_transform_retained,12,"[1, 1, 0, 0]",1,0,"[8, 9, 10, 11, 12, 13, 14, 15]",True
+unknown_transform_retained,13,"[1, 1, 0, 1]",1,0,"[8, 9, 10, 11, 12, 13, 14, 15]",True
+unknown_transform_retained,14,"[1, 1, 1, 0]",1,0,"[8, 9, 10, 11, 12, 13, 14, 15]",True
+unknown_transform_retained,15,"[1, 1, 1, 1]",1,0,"[8, 9, 10, 11, 12, 13, 14, 15]",True

@@ -1,0 +1,858 @@
+{
+  "kind": "finite_sequential_synthetic_session_recovery",
+  "physical_validation": false,
+  "hardware_authority": false,
+  "checks": [
+    {
+      "case": "T01",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "fragment_discarded",
+      "actual": 19,
+      "expected": 19,
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "pending_discarded",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "empty_new_buffer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "no_implicit_grant",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "no_implicit_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "old_session_fragment_rejected",
+      "actual": "BUFFER_SESSION_MISMATCH",
+      "expected": "BUFFER_SESSION_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "old_fragment_did_not_touch_new_buffer",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "old_pending_cannot_apply",
+      "actual": "PENDING_NOT_CURRENT",
+      "expected": "PENDING_NOT_CURRENT",
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "new_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "new_message_complete",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "one_new_event",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "session_cannot_return",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "case": "T01",
+      "name": "session_preserved",
+      "actual": "link2",
+      "expected": "link2",
+      "passed": true
+    },
+    {
+      "case": "T02",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T02",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T02",
+      "name": "suffix_not_a_new_command",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T02",
+      "name": "suffix_does_not_advance",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T02",
+      "name": "bad_suffix_poisoned",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "T03_reference_epoch",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T03_reference_epoch",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T03_reference_epoch",
+      "name": "identity_revalidated",
+      "actual": "SNAPSHOT_REFERENCE_MISMATCH",
+      "expected": "SNAPSHOT_REFERENCE_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "T03_reference_epoch",
+      "name": "no_event",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T03_source_epoch",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T03_source_epoch",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T03_source_epoch",
+      "name": "identity_revalidated",
+      "actual": "SNAPSHOT_IDENTITY_OR_EPOCH_MISMATCH",
+      "expected": "SNAPSHOT_IDENTITY_OR_EPOCH_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "T03_source_epoch",
+      "name": "no_event",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T03_config",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T03_config",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T03_config",
+      "name": "identity_revalidated",
+      "actual": "SNAPSHOT_IDENTITY_OR_EPOCH_MISMATCH",
+      "expected": "SNAPSHOT_IDENTITY_OR_EPOCH_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "T03_config",
+      "name": "no_event",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T03_clock_epoch",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T03_clock_epoch",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T03_clock_epoch",
+      "name": "identity_revalidated",
+      "actual": "SNAPSHOT_IDENTITY_OR_EPOCH_MISMATCH",
+      "expected": "SNAPSHOT_IDENTITY_OR_EPOCH_MISMATCH",
+      "passed": true
+    },
+    {
+      "case": "T03_clock_epoch",
+      "name": "no_event",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T04_snapshot",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T04_snapshot",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T04_snapshot",
+      "name": "base_expires_after_admission",
+      "actual": "SNAPSHOT_EXPIRED",
+      "expected": "SNAPSHOT_EXPIRED",
+      "passed": true
+    },
+    {
+      "case": "T04_command",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T04_command",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T04_command",
+      "name": "command_expires_after_admission",
+      "actual": "EXPIRED",
+      "expected": "EXPIRED",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "gap_latched",
+      "actual": "SEQUENCE_GAP_LATCHED",
+      "expected": "SEQUENCE_GAP_LATCHED",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "grant_revoked",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "late_missing_seq_not_recovery",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "duplicate_snapshot_no_recovery",
+      "actual": "SNAPSHOT_DUPLICATE_NO_RENEWAL",
+      "expected": "SNAPSHOT_DUPLICATE_NO_RENEWAL",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "new_id_old_acquisition_rejected",
+      "actual": "SNAPSHOT_NOT_AFTER_RECOVERY_BARRIER",
+      "expected": "SNAPSHOT_NOT_AFTER_RECOVERY_BARRIER",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "fresh_snapshot_can_rebase",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "snapshot_not_an_event",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "snapshot_does_not_grant",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "after_snapshot_next_seq",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "case": "T05",
+      "name": "snapshot_phase_then_one_event",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "case": "T06",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T06",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T06",
+      "name": "same_handle",
+      "actual": "ALREADY_APPLIED",
+      "expected": "ALREADY_APPLIED",
+      "passed": true
+    },
+    {
+      "case": "T06",
+      "name": "same_frame",
+      "actual": "ALREADY_APPLIED",
+      "expected": "ALREADY_APPLIED",
+      "passed": true
+    },
+    {
+      "case": "T06",
+      "name": "only_once",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "case": "T07_0",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T07_0",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T07_0",
+      "name": "parser_poisoned",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "T07_1",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T07_1",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T07_1",
+      "name": "parser_poisoned",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "T07",
+      "name": "partition_independent_prefix",
+      "actual": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "case": "T08",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T08",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T08",
+      "name": "snapshot_conflict",
+      "actual": "SNAPSHOT_CONFLICT_REQUIRES_NEW_BASE",
+      "expected": "SNAPSHOT_CONFLICT_REQUIRES_NEW_BASE",
+      "passed": true
+    },
+    {
+      "case": "T08",
+      "name": "conflict_rejects_pending",
+      "actual": "PENDING_NOT_CURRENT",
+      "expected": "PENDING_NOT_CURRENT",
+      "passed": true
+    },
+    {
+      "case": "T08",
+      "name": "quarantine_cannot_be_overridden",
+      "actual": "SNAPSHOT_CONFLICT_REQUIRES_NEW_BASE",
+      "expected": "SNAPSHOT_CONFLICT_REQUIRES_NEW_BASE",
+      "passed": true
+    },
+    {
+      "case": "T08",
+      "name": "new_id_after_conflict",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T09",
+      "name": "initial_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T09",
+      "name": "initial_base",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T09",
+      "name": "context_return_still_requires_snapshot",
+      "actual": "SNAPSHOT_REQUIRED",
+      "expected": "SNAPSHOT_REQUIRED",
+      "passed": true
+    },
+    {
+      "case": "T10",
+      "name": "bool_phase_invalid",
+      "actual": "INVALID_SCHEMA",
+      "expected": "INVALID_SCHEMA",
+      "passed": true
+    },
+    {
+      "case": "T10",
+      "name": "unknown_clock",
+      "actual": "SNAPSHOT_CLOCK_UNRESOLVED",
+      "expected": "SNAPSHOT_CLOCK_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "case": "T10",
+      "name": "fresh_identity",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "case": "T10",
+      "name": "inclusive_deadline",
+      "actual": "EXPLICIT_MODEL_GRANT",
+      "expected": "EXPLICIT_MODEL_GRANT",
+      "passed": true
+    },
+    {
+      "case": "T10",
+      "name": "interval_crosses_deadline",
+      "actual": "SNAPSHOT_DEADLINE_UNRESOLVED",
+      "expected": "SNAPSHOT_DEADLINE_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "case": "T10",
+      "name": "denied_grant_not_retained",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "T10",
+      "name": "entire_interval_expired",
+      "actual": "SNAPSHOT_EXPIRED",
+      "expected": "SNAPSHOT_EXPIRED",
+      "passed": true
+    },
+    {
+      "case": "T10",
+      "name": "bool_time_rejected",
+      "actual": "NONMONOTONIC_OR_INVALID_TIME",
+      "expected": "NONMONOTONIC_OR_INVALID_TIME",
+      "passed": true
+    }
+  ],
+  "checks_passed": 83,
+  "instances": 15,
+  "log_rows": 201,
+  "final_states": [
+    {
+      "case": "T01",
+      "session": "link2",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": 0,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 1,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 1,
+        "phase_name": "P"
+      }
+    },
+    {
+      "case": "T02",
+      "session": "link2",
+      "needs_snapshot": true,
+      "grant": false,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T03_reference_epoch",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 1,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T03_source_epoch",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 1,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T03_config",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 1,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T03_clock_epoch",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 1,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T04_snapshot",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 1,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T04_command",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 1,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T05",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": 3,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 1,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T06",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": 0,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 1,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 1,
+        "phase_name": "P"
+      }
+    },
+    {
+      "case": "T07_0",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": 0,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 1,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 1,
+        "phase_name": "P"
+      }
+    },
+    {
+      "case": "T07_1",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": true,
+      "last_seq": 0,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 1,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 1,
+        "phase_name": "P"
+      }
+    },
+    {
+      "case": "T08",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": false,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T09",
+      "session": "link1",
+      "needs_snapshot": true,
+      "grant": false,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    },
+    {
+      "case": "T10",
+      "session": "link1",
+      "needs_snapshot": false,
+      "grant": false,
+      "last_seq": -1,
+      "buffer_bytes": 0,
+      "pending": 0,
+      "model": {
+        "phase": 0,
+        "rudder_step": 0,
+        "steering_exposure": 0,
+        "events_applied": 0,
+        "phase_name": "N0"
+      }
+    }
+  ],
+  "limitations": [
+    "No sockets, authentication, physical observation, calibration, actuator or concurrency",
+    "Used session labels persist only within this process instance",
+    "External snapshot may be false despite schema and temporal qualification",
+    "Snapshot contract covers phase and command reference sequence, not full plant/rudder state",
+    "Snapshots are explicit method calls; only commands have wire framing in this adapter"
+  ]
+}

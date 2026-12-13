@@ -1,0 +1,241 @@
+{
+  "schema": "gpt2031.r023.observadores.sources.v1",
+  "created_utc": "2026-12-13",
+  "scope": "Pesquisa primária focal, sem escrita remota ou execução de materiais recebidos",
+  "complete_corpus_read": false,
+  "entries": [
+    {
+      "id": "godel1931",
+      "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+      "authors": [
+        "Kurt Gödel"
+      ],
+      "year": 1931,
+      "doi": "10.1007/BF01700692",
+      "journal": "Monatshefte für Mathematik und Physik 38:173–198",
+      "url": "https://gtts.ehu.es/German/Docencia/2021/MTBYC/pdf/Godel.pdf",
+      "edition": "Tradução publicada atribuída a B. Meltzer; preâmbulo de Braithwaite separado do artigo",
+      "type": "primary_translation",
+      "refs": [
+        "turn171740128view0",
+        "turn190526633view0",
+        "turn276388745view1",
+        "turn221737793view1",
+        "turn221737793view2",
+        "turn276388745view2",
+        "turn221737793view3"
+      ],
+      "read_sections": [
+        "§1 pp.37–39: objetivo e aritmetização, excerto de linhas838–919",
+        "§2 Proposição V e definição de ω-consistência/teoremaVI: linhas1461–1553",
+        "§2 prova de VI e distinção consistência/ω-consistência: linhas1567–1823 e1835–1916",
+        "§4 ProposiçãoXI e início da justificativa: linhas2087–2162"
+      ],
+      "gaps": [
+        "Artigo não lido integralmente",
+        "Sem cotejo integral com original alemão",
+        "Fórmulas extraídas perdem sinais de negação; interpretação apoiada na prosa e nas condições explicitadas, não em reconstrução literal do OCR"
+      ],
+      "verified": [
+        "Axiomas/regras recursivos e representação de relações recursivas explicitados",
+        "Aplicação a teorias de conjuntos mencionada no artigo",
+        "ω-consistência empregada no VI original; consistência suficiente para não provar a sentença de Gödel",
+        "TeoremaXI sobre consistência formalizada de P"
+      ],
+      "interpretation": "Não há documentação no recorte de motivação por incapacidade pessoal de transportar-se a outras realidades de observadores; essa atribuição deve permanecer interpretação, não fato histórico."
+    },
+    {
+      "id": "rosser1936",
+      "title": "Extensions of some theorems of Gödel and Church",
+      "authors": [
+        "Barkley Rosser"
+      ],
+      "year": 1936,
+      "doi": "10.2307/2269028",
+      "journal": "Journal of Symbolic Logic 1(3):87–91",
+      "url": "https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/abs/extensions-of-some-theorems-of-godel-and-church/0461E34DC1F219C459EE84CC2FA89068",
+      "type": "primary_author_extract",
+      "refs": [
+        "turn171740128search2"
+      ],
+      "read_sections": [
+        "Extrato original integral exibido na página editorial"
+      ],
+      "gaps": [
+        "Não lidas as cinco páginas da prova"
+      ],
+      "verified": [
+        "O próprio autor afirma fortalecer indecidibilidade usando consistência simples",
+        "Esclarece que rekursiv de Gödel corresponde ao termo primitive recursive"
+      ],
+      "correction": "DOI termina 2269028, não 2269029."
+    },
+    {
+      "id": "presburger1929",
+      "title": "Über die Vollständigkeit eines gewissen Systems der Arithmetik ganzer Zahlen, in welchem die Addition als einzige Operation hervortritt",
+      "authors": [
+        "Mojżesz Presburger"
+      ],
+      "year_presented": 1929,
+      "year_published": 1930,
+      "doi": null,
+      "doi_status": "não localizado nesta busca",
+      "url": "https://cs.fit.edu/~ryan/papers/presburger.pdf",
+      "edition": "Tradução de Ryan Stansifer, Cornell TR84-639,1984; tradução começa na p.8 do documento numerado",
+      "type": "primary_translation",
+      "refs": [
+        "turn122804554view0",
+        "turn360547418view1"
+      ],
+      "read_sections": [
+        "Linhas199–225: começo da tradução e linguagem",
+        "Linhas320–369: critério de completude e eliminação",
+        "Linhas386–410: redução ao lema",
+        "Linhas505–551: último caso, conclusão e suplemento"
+      ],
+      "gaps": [
+        "Demais casos do algoritmo não auditados",
+        "Introdução histórica do tradutor não usada como resultado de Presburger"
+      ],
+      "verified": [
+        "Fragmento com adição possui completude e procedimento decisório",
+        "Suplemento estende linguagem incluindo ordem"
+      ],
+      "interpretation": "A expressividade do sistema é uma condição decisiva; finitude do pesquisador não implica incompletude de qualquer formalismo."
+    },
+    {
+      "id": "lettvin1959",
+      "title": "What the Frog's Eye Tells the Frog's Brain",
+      "authors": [
+        "J. Y. Lettvin",
+        "H. R. Maturana",
+        "W. S. McCulloch",
+        "W. H. Pitts"
+      ],
+      "year": 1959,
+      "doi": "10.1109/JRPROC.1959.287207",
+      "journal": "Proceedings of the IRE 47(11):1940–1951",
+      "url": "https://web.stanford.edu/class/cs379c/archive/2012/suggested_reading_list/supplements/documents/Lettvinetal59.pdf",
+      "publisher_url": "https://ieeexplore.ieee.org/document/4065609",
+      "type": "primary_authorized_reprint",
+      "refs": [
+        "turn171740128view1",
+        "turn276388745view3",
+        "turn190526633view1",
+        "turn696436067search2"
+      ],
+      "read_sections": [
+        "Linhas0–40: identificação da reimpressão",
+        "Linhas200–323: método, quatro operações e começo dos canais1/2"
+      ],
+      "species": [
+        "Rana pipiens"
+      ],
+      "gaps": [
+        "Demais resultados, figuras e discussão não lidos integralmente"
+      ],
+      "verified": [
+        "Registros com microeletrodos no nervo óptico/tecto",
+        "Quatro classes operacionais enumeradas",
+        "Contraste sustentado persiste com borda estacionada após entrada"
+      ],
+      "correction": "DOI verificado termina287207; não287083."
+    },
+    {
+      "id": "yovel2010",
+      "title": "Optimal Localization by Pointing Off Axis",
+      "authors": [
+        "Yossi Yovel",
+        "Ben Falk",
+        "Cynthia F. Moss",
+        "Nachum Ulanovsky"
+      ],
+      "year": 2010,
+      "doi": "10.1126/science.1183310",
+      "journal": "Science327(5966):701–704",
+      "url": "https://www.weizmann.ac.il/brain-sciences/labs/ulanovsky/sites/brain-sciences.labs.ulanovsky/files/2024-11/Yovel2010.pdf",
+      "type": "primary_paper_and_supplement",
+      "refs": [
+        "turn190526633view2",
+        "turn190526633view3"
+      ],
+      "read_sections": [
+        "Linhas77–161: resumo, procedimento e primeiros resultados",
+        "Linhas614–675: identificação e suplemento animais/treino/acústica/vídeo"
+      ],
+      "species": [
+        "Rousettus aegyptiacus"
+      ],
+      "sample_size": 6,
+      "gaps": [
+        "Não auditado integralmente o modelo de informação",
+        "Figuras/suplemento restante não inspecionados"
+      ],
+      "verified": [
+        "Alvo deslocado aleatoriamente em sala escura",
+        "20microfones e2câmeras",
+        "Feixes posicionam maior inclinação no alvo; custo detecção/localização discutido"
+      ],
+      "ocr_caution": "Microsegundos foram transcritos como ms em um trecho; duração não usada."
+    },
+    {
+      "id": "gracheva2010",
+      "title": "Molecular basis of infrared detection by snakes",
+      "authors": [
+        "Elena O. Gracheva",
+        "N. T. Ingolia",
+        "Yvonne M. Kelly",
+        "Julio F. Cordero-Morales",
+        "Gunther Hollopeter",
+        "Alexander T. Chesler",
+        "Elda E. Sánchez",
+        "John C. Perez",
+        "Jonathan S. Weissman",
+        "David Julius"
+      ],
+      "year": 2010,
+      "doi": "10.1038/nature08943",
+      "journal": "Nature464:1006–1011",
+      "url": "https://escholarship.org/content/qt6f58h6zm/qt6f58h6zm.pdf",
+      "alternative_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2855400/",
+      "type": "primary_author_manuscript",
+      "refs": [
+        "turn122804554view1",
+        "turn696436067search1",
+        "turn696436067search3"
+      ],
+      "read_sections": [
+        "UCSF linhas0–131: identidade, resumo, introdução e início expressão",
+        "PMC excertos completos recebidos: Ancient snakes useTRPA1;EndogenousTRPA1subservesIRdetection;Discussion;Channelcloning/Calciumimaging eaccessions"
+      ],
+      "species": [
+        "Crotalus atrox",
+        "Python regius",
+        "Corallus hortulanus",
+        "Elaphe obsoleta lindheimeri (nome no artigo; comparação sem fosseta)"
+      ],
+      "gaps": [
+        "Figuras não inspecionadas visualmente",
+        "Suplemento e dadosGEO não reanalisados",
+        "Não atribuir a todas as serpentes"
+      ],
+      "verified": [
+        "Identificação funcional deTRPA1termossensível",
+        "Resposta de neurônios de píton examinada por cálcio/patch-clamp",
+        "Mecanismo de aquecimento radiante, não fototransdução tipoopsina"
+      ],
+      "access_note": "PMC apresentouCAPTCHA em uma tentativa; cópiaUCSF foi aberta."
+    }
+  ],
+  "own_reasoning": {
+    "claim": "Complementaridade condicionada a informação adicional e calibração; não decorre dos teoremas de Gödel.",
+    "formal_example": "I(X;Y1,Y2)=I(X;Y1)+I(X;Y2|Y1), para variáveis discretas com entropias finitas e modelo conjunto especificado.",
+    "checks": [
+      "Duplicação tem ganho condicional zero",
+      "Dois bits independentes complementares recuperam bit ausente",
+      "SinergiaXOR impede usar correlação isolada como medidor universal",
+      "Média de dois erros gaussianos com variânciaσ² ecorrelaçãoρ tem variânciaσ²(1+ρ)/2; viés comum persiste"
+    ],
+    "simulation_status": "Nenhum simulador executado nesta frente."
+  }
+}

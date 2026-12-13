@@ -1,0 +1,226 @@
+{
+  "review": "root independent fixed-contract probes",
+  "source_sha256": "e16c9b00ce5683ef060c07f0865d34139a811566149aef51ed50b8963e68b1c8",
+  "checks_total": 36,
+  "checks_passed": 36,
+  "checks": [
+    {
+      "name": "exact_snapshot_deadline_accepted",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "name": "replay_after_deadline_does_not_repeat_effect",
+      "actual": "ALREADY_APPLIED",
+      "expected": "ALREADY_APPLIED",
+      "passed": true
+    },
+    {
+      "name": "inclusive_one_effect",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "straddling_snapshot_age_is_unresolved",
+      "actual": "SNAPSHOT_DEADLINE_UNRESOLVED",
+      "expected": "SNAPSHOT_DEADLINE_UNRESOLVED",
+      "passed": true
+    },
+    {
+      "name": "unresolved_has_no_effect",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "duplicate_snapshot_keeps_acquisition",
+      "actual": "SNAPSHOT_EXPIRED",
+      "expected": "SNAPSHOT_EXPIRED",
+      "passed": true
+    },
+    {
+      "name": "conflict_requires_new_base",
+      "actual": "SNAPSHOT_CONFLICT_REQUIRES_NEW_BASE",
+      "expected": "SNAPSHOT_CONFLICT_REQUIRES_NEW_BASE",
+      "passed": true
+    },
+    {
+      "name": "conflict_revokes_grant",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "conflict_removes_pending",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "new_observation_after_conflict",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "name": "new_observation_does_not_grant",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "gap_latches",
+      "actual": "SEQUENCE_GAP_LATCHED",
+      "expected": "SEQUENCE_GAP_LATCHED",
+      "passed": true
+    },
+    {
+      "name": "old_acquisition_cannot_recover_gap",
+      "actual": "SNAPSHOT_NOT_AFTER_RECOVERY_BARRIER",
+      "expected": "SNAPSHOT_NOT_AFTER_RECOVERY_BARRIER",
+      "passed": true
+    },
+    {
+      "name": "same_time_as_barrier_does_not_prove_after",
+      "actual": "SNAPSHOT_NOT_AFTER_RECOVERY_BARRIER",
+      "expected": "SNAPSHOT_NOT_AFTER_RECOVERY_BARRIER",
+      "passed": true
+    },
+    {
+      "name": "new_base_explicitly_recovers_gap",
+      "actual": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "expected": "SNAPSHOT_ACCEPTED_EXTERNAL_BASE",
+      "passed": true
+    },
+    {
+      "name": "recovery_still_needs_separate_grant",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "name": "same_command_retains_age_and_can_follow_declared_base",
+      "actual": "APPLIED_IN_MODEL",
+      "expected": "APPLIED_IN_MODEL",
+      "passed": true
+    },
+    {
+      "name": "gap_recovery_one_effect",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "reference_is_rechecked_at_use",
+      "actual": "SNAPSHOT_REFERENCE_MISMATCH",
+      "expected": "SNAPSHOT_REFERENCE_MISMATCH",
+      "passed": true
+    },
+    {
+      "name": "reference_change_no_effect",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "old_suffix_no_effect_cut_0",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "old_session_not_reusable_cut_0",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "name": "old_suffix_no_effect_cut_1",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "old_session_not_reusable_cut_1",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "name": "old_suffix_no_effect_cut_4",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "old_session_not_reusable_cut_4",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "name": "old_suffix_no_effect_cut_19",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "old_session_not_reusable_cut_19",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "name": "old_suffix_no_effect_cut_210",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "old_session_not_reusable_cut_210",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "name": "old_suffix_no_effect_cut_211",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "old_session_not_reusable_cut_211",
+      "actual": "SESSION_REUSE_REJECTED",
+      "expected": "SESSION_REUSE_REJECTED",
+      "passed": true
+    },
+    {
+      "name": "valid_prefix_observable",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "parser_stays_failed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "prefix_is_not_auto_applied",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "explicit_prefix_application_once",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    }
+  ],
+  "physical_execution": false,
+  "instance_count": 13
+}
