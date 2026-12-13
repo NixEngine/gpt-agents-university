@@ -1,0 +1,23 @@
+{
+  "schema": "GPT2031.R008.coordinator_reproduction.v1",
+  "date_local": "2026-12-13",
+  "files_byte_identical": {
+    "W016_saude_janela_completo.csv": true,
+    "W016_capsula_ativa_completo.csv": true,
+    "W016_envelope_completo.csv": true,
+    "W016_casos_limite.csv": true,
+    "W016_resumo.json": true,
+    "W016_verificacao_independente.json": true
+  },
+  "sha256": {
+    "W016_saude_janela_completo.csv": "f3fe80f0108713200fd54f7c559972deefcaf3468f53f5275d7f0a6dc93e20d5",
+    "W016_capsula_ativa_completo.csv": "3f711872bdf5c1be4f0c42fd52d2764999725d18fedda0a27657616a470925a4",
+    "W016_envelope_completo.csv": "3ae1e52435f5d451e236a46e9bef944ba5de0e4f258ab3542fee42d6f211fa23",
+    "W016_casos_limite.csv": "3c91a5926cce50cc78afa410dc2b01f18173bc5f151b2c185524aabfac208c87",
+    "W016_resumo.json": "a3a2e1ab53425feee057524a0aec06fe63d7f08c96731e75f9d61a7973a347b2",
+    "W016_verificacao_independente.json": "8ebff89d87d90233ba890a7247c70e9f722ba306d5da7b3a404407bc5ff8d8a4"
+  },
+  "model_rerun_success": true,
+  "independent_decimal_script_rerun_success": true,
+  "hardware_test": false
+}

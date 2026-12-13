@@ -1,0 +1,21 @@
+{
+  "reviewers": [
+    "r008_controle_local",
+    "r008_baterias_protecao",
+    "r008_modelo_autonomia"
+  ],
+  "review_scope": [
+    "coerência do requisito de agente ativo",
+    "contabilidade de energia e realocação",
+    "proteções e manutenção",
+    "comparação com fichas primárias",
+    "números do relatório versus CSVs"
+  ],
+  "findings": [
+    {
+      "issue": "Equação de energia restante sem saturação inferior presente no código",
+      "resolution": "Adicionado max(0,...) e explicado o déficit separado antes da renderização"
+    }
+  ],
+  "not_hardware_validation": true
+}

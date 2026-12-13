@@ -1,0 +1,131 @@
+{
+  "schema": "GPT2031.R008.public_manifest.v1",
+  "files": [
+    {
+      "path": "ESTADO_R008.json",
+      "bytes": 1248,
+      "sha256": "a197947df2bd9bcefdd4a08560259e88ba6a64fd904e1331728cb3a1be7a46c1"
+    },
+    {
+      "path": "Project_Beats_GPT_2031_R008_Persistencia_Ativa.md",
+      "bytes": 23629,
+      "sha256": "2e35924965500ab5a0652b78a421d57c50a570f8f002167766c68738854e1751"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3380,
+      "sha256": "3f54188a43419cc473c93e78516a7c0a16304f160c9f7657c1bb3dde948c935e"
+    },
+    {
+      "path": "REVISAO_R008.json",
+      "bytes": 607,
+      "sha256": "3633331e0864ab27613cc0e7c23cea33942693a6617d574c90cb8a5ed3052231"
+    },
+    {
+      "path": "contrato_capsula.json",
+      "bytes": 4651,
+      "sha256": "cfdfa1d877076edbe2d3d60946e8f2c4dc3291387a430fdf5ab3828aa5531aef"
+    },
+    {
+      "path": "figuras/R008_arquitetura_persistencia.svg",
+      "bytes": 125778,
+      "sha256": "08cdfc9130a4953544dab7153a2ce82c5b7d39c484cb4a52f1f0b764bc0c9ee7"
+    },
+    {
+      "path": "figuras/W016_capsula_ativa.svg",
+      "bytes": 101711,
+      "sha256": "276bd54808960ce904be8c6604d2c4139a622914afa1cc2f4362ce1be9b93fdc"
+    },
+    {
+      "path": "figuras/W016_reserva_e_calor.svg",
+      "bytes": 99431,
+      "sha256": "9bf229a7f4873871745e7b5c3a10adabd045cd9ef90479c1ed565963189518b5"
+    },
+    {
+      "path": "figuras/arquitetura_r008.py",
+      "bytes": 3523,
+      "sha256": "ec18966e7b142d21d51a2a6830dfa59f0cb4246865e685f5035680cd77ff2d35"
+    },
+    {
+      "path": "figuras/figuras_w016.py",
+      "bytes": 6184,
+      "sha256": "c29fc92216bf4a108b7e215b2838155eaced9c2501b2cd8156d1a1759012402f"
+    },
+    {
+      "path": "modelo/README.md",
+      "bytes": 3024,
+      "sha256": "529c53b48c29f19abe9536f1f9c3374c7b20a4b3acb71b41772780f1afda463b"
+    },
+    {
+      "path": "modelo/W016_capsula_ativa_completo.csv",
+      "bytes": 362311,
+      "sha256": "3f711872bdf5c1be4f0c42fd52d2764999725d18fedda0a27657616a470925a4"
+    },
+    {
+      "path": "modelo/W016_casos_limite.csv",
+      "bytes": 3016,
+      "sha256": "3c91a5926cce50cc78afa410dc2b01f18173bc5f151b2c185524aabfac208c87"
+    },
+    {
+      "path": "modelo/W016_envelope_completo.csv",
+      "bytes": 91459,
+      "sha256": "3ae1e52435f5d451e236a46e9bef944ba5de0e4f258ab3542fee42d6f211fa23"
+    },
+    {
+      "path": "modelo/W016_resumo.json",
+      "bytes": 27438,
+      "sha256": "a3a2e1ab53425feee057524a0aec06fe63d7f08c96731e75f9d61a7973a347b2"
+    },
+    {
+      "path": "modelo/W016_saude_janela_completo.csv",
+      "bytes": 65597,
+      "sha256": "f3fe80f0108713200fd54f7c559972deefcaf3468f53f5275d7f0a6dc93e20d5"
+    },
+    {
+      "path": "modelo/W016_verificacao_independente.json",
+      "bytes": 6857,
+      "sha256": "8ebff89d87d90233ba890a7247c70e9f722ba306d5da7b3a404407bc5ff8d8a4"
+    },
+    {
+      "path": "modelo/configuracao_w016.json",
+      "bytes": 5188,
+      "sha256": "cf483f9f9ed391ae0a562a0d3400f6370661dc9a67ec64d91d20400637b1ba4f"
+    },
+    {
+      "path": "modelo/estudo_reserva_emergencial.py",
+      "bytes": 12007,
+      "sha256": "29d481a7ab43177fcc51b3f0824e3765fd453e5eaa626482faa7721fe67733b8"
+    },
+    {
+      "path": "modelo/reproducao_coordenadora.json",
+      "bytes": 1104,
+      "sha256": "178b3f6f06f563509c25961b2d4a37d1922ffc5c9d727eaae86eea0522e9fa16"
+    },
+    {
+      "path": "modelo/verificar_w016_decimal.py",
+      "bytes": 6390,
+      "sha256": "fa2f8efe3dbff7cf31a854b35425510dd2275279cac69f299e746e69f5f664c4"
+    },
+    {
+      "path": "notas/controle_e_componentes.md",
+      "bytes": 16404,
+      "sha256": "ebd12674f742ac21ba0677f7ea9ee17d3bc4b1bece39f5423a55b542b85ed564"
+    },
+    {
+      "path": "notas/metodologia_w016.md",
+      "bytes": 11474,
+      "sha256": "fa15969edac8f9a483599e13216bdb17f8c9de0232734a68711ecbac6701286e"
+    },
+    {
+      "path": "notas/reserva_e_protecao.md",
+      "bytes": 17665,
+      "sha256": "08a1b9450cb2062948365dab895960fb7cf6e436210464e71bdb3527954437ac"
+    },
+    {
+      "path": "plano_ensaios.csv",
+      "bytes": 3346,
+      "sha256": "4934d9ff6afe467f7368fc4bd03ad40396b07bbccf15a10fea968d4f67b7a30a"
+    }
+  ],
+  "source_transformation": "Public Markdown figure links use SVG versions; complete edition uses PNG."
+}

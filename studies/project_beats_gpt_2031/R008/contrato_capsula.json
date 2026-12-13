@@ -1,0 +1,106 @@
+{
+  "schema": "GPT2031.R008.active_capsule_requirements.v1",
+  "date_local": "2026-12-13",
+  "status": "proposed_not_hardware_validated",
+  "primary_objective": "Preservar execução do agente, contexto pertinente, percepção mínima e capacidade de resposta após perda das funções e fontes do corpo",
+  "consciousness_scope": "Critérios operacionais observáveis; este contrato não mede experiência subjetiva",
+  "nominal_energy_example_wh": {
+    "pelvic_service": 80,
+    "right_main": 350,
+    "left_main": 350,
+    "right_calf_reserve": 100,
+    "left_calf_reserve": 100,
+    "local_capsule_reserve": 20,
+    "total": 1000
+  },
+  "fractions": {
+    "calf_reserves_of_total": 0.2,
+    "calves_and_capsule_of_total": 0.22
+  },
+  "normal_operation": {
+    "essential_agent_already_executes_in_capsule": true,
+    "normal_source_may_power_capsule": true,
+    "reserve_export_to_body_for_routine_tasks": false,
+    "reserve_monitoring_conditioning_and_bounded_diagnostics": true,
+    "continuous_recharge_at_full_soc_required": false
+  },
+  "active_capsule_minimum": [
+    "executor do agente e memória de trabalho compatíveis com o serviço",
+    "estado recuperável e configurações identificadas",
+    "percepção mínima fisicamente presente na cápsula",
+    "relógio e supervisão de execução",
+    "comunicação e antena independentes das partes removidas",
+    "bateria, proteção, conversão e interface de suporte locais",
+    "gestão térmica com limites inferior e superior e caminho de rejeição próprio"
+  ],
+  "primary_objective_not_satisfied_by": [
+    "checkpoint sozinho com executor parado",
+    "LED ou heartbeat genérico de um MCU",
+    "beacon automático sem execução e percepção do agente",
+    "NPU ou núcleo em modo que interrompa o serviço exigido"
+  ],
+  "limits_to_define_before_bench_acceptance": {
+    "maximum_perception_to_response_ms": null,
+    "maximum_agent_processing_pause_ms": null,
+    "minimum_capsule_supply_voltage_v": null,
+    "maximum_fault_isolation_time_us": null,
+    "required_persistence_time_h_after_body_loss": null,
+    "actual_cell_charge_temperature_range_c": null,
+    "actual_cell_discharge_temperature_range_c": null,
+    "actual_platform_thermal_limits_c": null,
+    "radio_receive_and_retry_energy_budget_wh": null
+  },
+  "null_meaning": "Ainda não dimensionado; não equivale a zero, ausência de limite ou critério aprovado",
+  "requirements": [
+    {
+      "id": "CA-01",
+      "requirement": "O agente essencial já opera na cápsula antes da emergência",
+      "acceptance": "Retirar aceleradores e fontes do corpo sem migração tardia; observar continuidade do serviço definido"
+    },
+    {
+      "id": "CA-02",
+      "requirement": "A entrada da cápsula contém falhas das interfaces do corpo",
+      "acceptance": "Injetar falhas em fonte simulada limitada e sinais; medir energia local, tensão e continuidade do agente"
+    },
+    {
+      "id": "CA-03",
+      "requirement": "Somente fontes presentes, conectadas e admitidas contribuem ao orçamento",
+      "acceptance": "Remover cada caminho e conferir a atualização da energia/potência elegíveis"
+    },
+    {
+      "id": "CA-04",
+      "requirement": "Reservas não sustentam tarefas rotineiras do corpo",
+      "acceptance": "Solicitar locomoção ou tarefa normal usando reservas dedicadas; verificar bloqueio e registro"
+    },
+    {
+      "id": "CA-05",
+      "requirement": "Percepção e comunicação independem dos periféricos do corpo",
+      "acceptance": "Desconectar todos os sensores e rádios corporais; aplicar estímulos à cápsula e verificar respostas contextualizadas"
+    },
+    {
+      "id": "CA-06",
+      "requirement": "Gestão térmica mínima permanece local após separação",
+      "acceptance": "Medir temperaturas e consumo sem contribuição de bombas, fluidos ou radiadores corporais"
+    },
+    {
+      "id": "CA-07",
+      "requirement": "Inatividade do executor é declarada como perda do serviço ativo",
+      "acceptance": "Pausar o executor; supervisão deve registrar a perda, mesmo com memória e beacon funcionando"
+    },
+    {
+      "id": "CA-08",
+      "requirement": "A reserva local é dimensionada pelo serviço e prazo de suporte",
+      "acceptance": "Medir consumo do conjunto e demonstrar a duração mínima escolhida nas condições definidas"
+    }
+  ],
+  "references": [
+    "notas/controle_e_componentes.md",
+    "notas/reserva_e_protecao.md",
+    "modelo/configuracao_w016.json"
+  ],
+  "validation": {
+    "hardware_tests_executed": 0,
+    "llm_energy_benchmarks_executed": 0,
+    "subjective_awareness_measured": false
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "schema": "GPT2031.W016.independent_decimal.v1",
+  "arithmetic_checks": 28,
+  "semantic_checks": 6,
+  "all_passed": true,
+  "checks": [
+    {
+      "case_id": "W016M0269",
+      "field": "usable_energy_at_bus_wh",
+      "observed": "80.64",
+      "expected_decimal": "80.64",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0269",
+      "field": "energy_after_transition_wh",
+      "observed": "72.64",
+      "expected_decimal": "72.64",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0269",
+      "field": "heater_bus_power_w",
+      "observed": "12.7",
+      "expected_decimal": "12.7",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0269",
+      "field": "total_bus_power_w",
+      "observed": "13.7",
+      "expected_decimal": "13.7",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0269",
+      "field": "conditional_duration_h",
+      "observed": "5.302189781021898",
+      "expected_decimal": "5.302189781021897810218978102189781021898",
+      "abs_difference": "1.89781021897810218978102E-16",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0162",
+      "field": "usable_energy_at_bus_wh",
+      "observed": "40.32",
+      "expected_decimal": "40.32",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0162",
+      "field": "energy_after_transition_wh",
+      "observed": "32.32",
+      "expected_decimal": "32.32",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0162",
+      "field": "heater_bus_power_w",
+      "observed": "11.1",
+      "expected_decimal": "11.1",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0162",
+      "field": "total_bus_power_w",
+      "observed": "14.1",
+      "expected_decimal": "14.1",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0162",
+      "field": "conditional_duration_h",
+      "observed": "2.292198581560284",
+      "expected_decimal": "2.292198581560283687943262411347517730496",
+      "abs_difference": "3.12056737588652482269504E-16",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0267",
+      "field": "usable_energy_at_bus_wh",
+      "observed": "80.64",
+      "expected_decimal": "80.64",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0267",
+      "field": "energy_after_transition_wh",
+      "observed": "72.64",
+      "expected_decimal": "72.64",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0267",
+      "field": "heater_bus_power_w",
+      "observed": "0.0",
+      "expected_decimal": "0",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0267",
+      "field": "total_bus_power_w",
+      "observed": "8.0",
+      "expected_decimal": "8",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0267",
+      "field": "conditional_duration_h",
+      "observed": "9.08",
+      "expected_decimal": "9.08",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0288",
+      "field": "usable_energy_at_bus_wh",
+      "observed": "80.64",
+      "expected_decimal": "80.64",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0288",
+      "field": "energy_after_transition_wh",
+      "observed": "72.64",
+      "expected_decimal": "72.64",
+      "abs_difference": "0.00",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0288",
+      "field": "heater_bus_power_w",
+      "observed": "27.0",
+      "expected_decimal": "27",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0288",
+      "field": "total_bus_power_w",
+      "observed": "42.0",
+      "expected_decimal": "42",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016M0288",
+      "field": "conditional_duration_h",
+      "observed": "1.7295238095238095",
+      "expected_decimal": "1.729523809523809523809523809523809523810",
+      "abs_difference": "2.3809523809523809523810E-17",
+      "passed": true
+    },
+    {
+      "case_id": "W016C0105",
+      "field": "usable_energy_at_bus_wh",
+      "observed": "8.064",
+      "expected_decimal": "8.064",
+      "abs_difference": "0.000",
+      "passed": true
+    },
+    {
+      "case_id": "W016C0105",
+      "field": "energy_after_transition_wh",
+      "observed": "7.064",
+      "expected_decimal": "7.064",
+      "abs_difference": "0.000",
+      "passed": true
+    },
+    {
+      "case_id": "W016C0105",
+      "field": "heater_bus_power_w",
+      "observed": "0.0",
+      "expected_decimal": "0",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016C0105",
+      "field": "total_bus_power_w",
+      "observed": "3.0",
+      "expected_decimal": "3",
+      "abs_difference": "0.0",
+      "passed": true
+    },
+    {
+      "case_id": "W016C0105",
+      "field": "conditional_duration_h",
+      "observed": "2.3546666666666667",
+      "expected_decimal": "2.354666666666666666666666666666666666667",
+      "abs_difference": "3.3333333333333333333333E-17",
+      "passed": true
+    },
+    {
+      "case_id": "W016C0106",
+      "field": "stationary_equilibrium_c",
+      "observed": "173.33333333333334",
+      "expected_decimal": "173.3333333333333333333333333333333333333",
+      "abs_difference": "6.6666666666666666666667E-15",
+      "passed": true
+    },
+    {
+      "case_id": "W016C0106",
+      "field": "unmodeled_additional_heat_rejection_w",
+      "observed": "3.8500000000000005",
+      "expected_decimal": "3.85",
+      "abs_difference": "5E-16",
+      "passed": true
+    },
+    {
+      "case_id": "W016C0106",
+      "field": "required_additional_conductance_at_maximum_w_per_k",
+      "observed": "0.04529411764705883",
+      "expected_decimal": "0.04529411764705882352941176470588235294118",
+      "abs_difference": "6.47058823529411764705882E-18",
+      "passed": true
+    }
+  ],
+  "semantic_results": [
+    {
+      "name": "no_source_zero_duration",
+      "passed": true
+    },
+    {
+      "name": "zero_load_duration_unspecified",
+      "passed": true
+    },
+    {
+      "name": "transition_can_exhaust_budget",
+      "passed": true
+    },
+    {
+      "name": "transition_can_fail",
+      "passed": true
+    },
+    {
+      "name": "local_capsule_transition_can_fail",
+      "passed": true
+    },
+    {
+      "name": "unresolved_heat_rejection_blocks_thermal_duration",
+      "passed": true
+    }
+  ],
+  "scope": "Six independent fixed-value oracles and six boundary semantics, including thermal upper-limit rejection; does not validate physical assumptions or a full source-code audit."
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "GPT2031.R008.state.v1",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "status": "architecture_and_conditional_calculations_complete",
+  "latest_user_priority": "Agente ativo e vigilante após perda do corpo",
+  "model_cases": 1411,
+  "csv_files": 4,
+  "capsule_heat_rejection_flagged_cases": 144,
+  "arithmetic_checks_passed": 28,
+  "semantic_checks_passed": 6,
+  "coordinator_reproduction_files_byte_identical": 6,
+  "local_control_requirements": 13,
+  "battery_protection_requirements": 14,
+  "capsule_additional_requirements": 8,
+  "planned_hardware_scenarios": 14,
+  "hardware_scenarios_executed": 0,
+  "agent_inference_power_benchmarks": 0,
+  "illustrative_nominal_energy_wh": {
+    "total": 1000,
+    "calves": 200,
+    "capsule": 20,
+    "pelvic": 80,
+    "main_each": 350
+  },
+  "calves_fraction": 0.2,
+  "calves_plus_capsule_fraction": 0.22,
+  "new_private_originals": 2,
+  "new_private_original_bytes": 60294,
+  "large_sqlite_queried": false,
+  "primary_service_not_equivalent_to_checkpoint_only": true,
+  "next_demonstration": "Capsule with actual agent software, own perception and communication survives controlled disconnection of all body interfaces under a measured energy and thermal budget."
+}
