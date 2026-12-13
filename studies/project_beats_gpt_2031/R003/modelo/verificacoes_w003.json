@@ -1,0 +1,9 @@
+{
+  "thermal_max_abs_residual_Wh": 1.4155343563970746e-15,
+  "electrical_max_abs_residual_Wh": 5.329070518200751e-15,
+  "rows_checked": 99,
+  "no_heat_when_compute_off_or_path_missing": true,
+  "source_W001_sha256": "1a249d8c4d96718729d73e54dacbd4b800cc26ab1edcb0bf23360eba0178ee9c",
+  "main_rows": 96,
+  "phase_rows": 384
+}

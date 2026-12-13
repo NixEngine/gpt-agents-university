@@ -1,0 +1,209 @@
+{
+  "project": "Project Beats GPT 2031",
+  "round": "R003",
+  "edition": "public original work",
+  "date_reference": "2026-12-12",
+  "files_count_excluding_manifest": 40,
+  "files": [
+    {
+      "path": "Project_Beats_GPT_2031_R003_Geometria_e_Rede_Termica.md",
+      "bytes": 21802,
+      "sha256": "ca451e7d353d525d0bea9486027aba86e2a436291be9f55cda1b06cc47099ba1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1917,
+      "sha256": "8586401b49e98bbb0379a5fcc093c58440dc04f7db1250034c2773cefa4fe497"
+    },
+    {
+      "path": "RELATORIO_SELECAO.json",
+      "bytes": 499,
+      "sha256": "975dfd5480c8d243ba5ee1a3d5ee77148a7dfb914583718d7d8a949a21dd9d0b"
+    },
+    {
+      "path": "cadernos/01_aero_geometria_colmeia.md",
+      "bytes": 17274,
+      "sha256": "895eb17b19162425d29afca5afcddd0bf059a6f236a75572905de709b841dab6"
+    },
+    {
+      "path": "cadernos/02_degelagem_sensores.md",
+      "bytes": 21296,
+      "sha256": "d96330b0d5cdb99d5d6a404ac419665b061ce44f0aa003582a89a124991e0170"
+    },
+    {
+      "path": "cadernos/04_dutos_termorresponsivos.md",
+      "bytes": 9653,
+      "sha256": "4655da0788efdee0f7045f8be36789b21c08c5260711c70cf47614faf8091417"
+    },
+    {
+      "path": "cadernos/05_materiais_agua_cristal_grafeno.md",
+      "bytes": 10738,
+      "sha256": "26d711edc76058050f4d6d5c6e58a3461f5a19066e1c1b0603a911a33a49f19e"
+    },
+    {
+      "path": "desenhos/geometria_variavel_colmeia.svg",
+      "bytes": 63500,
+      "sha256": "9cfa9b6b7e90039e4c3c9fd416cdc6533750bf5c3fe0c742a94208c51eb8de77"
+    },
+    {
+      "path": "desenhos/gerar_prancha_aero.py",
+      "bytes": 11754,
+      "sha256": "207090133b9581948a02dbc86776fc999f4eb586ef0e0f18547bf0d984fee705"
+    },
+    {
+      "path": "figuras/gerar_rede_termica_r003.py",
+      "bytes": 4893,
+      "sha256": "2ccd449de43f26dcfd29da0ddffbb1572caf4bffae8fa0599f4b49e12795fb8c"
+    },
+    {
+      "path": "figuras/rede_termica_distribuida_r003.svg",
+      "bytes": 23990,
+      "sha256": "b23eb9caf0138371689e99be06a5d4d91769c97e993d6906461a4aad0d4543bf"
+    },
+    {
+      "path": "modelo/ADENDO_FONTES_TERMICAS.md",
+      "bytes": 5019,
+      "sha256": "d33ec7c89409016fff5dcb1e0b7b41918c0f4eb5cd33056303e4fa9f15a99769"
+    },
+    {
+      "path": "modelo/README.md",
+      "bytes": 14206,
+      "sha256": "2692e761376e76deef648b8c123a1e1aeee5a288732aa45b21e0cb867400a495"
+    },
+    {
+      "path": "modelo/RESUMO.md",
+      "bytes": 1938,
+      "sha256": "c01c5418f997438b96cc528fae594ba6797bd97da684fef6d73e1a098755529a"
+    },
+    {
+      "path": "modelo/alocacao_fontes_termicas.csv",
+      "bytes": 516,
+      "sha256": "f0c67373dae316f521189ae7a9e4b91225f918006ab29d565b3bb059d87eb618"
+    },
+    {
+      "path": "modelo/cenarios_w003.csv",
+      "bytes": 63140,
+      "sha256": "f07caff00d29c13ad62f501b81cd7e3c0f473bc2e925fe85d0e102203f83565b"
+    },
+    {
+      "path": "modelo/configuracao_fontes_termicas.json",
+      "bytes": 1012,
+      "sha256": "b85917bae42e6ffec7b143cc820208060b68979b3e97046673e8fdb1ed99f406"
+    },
+    {
+      "path": "modelo/configuracao_w003.json",
+      "bytes": 3836,
+      "sha256": "0414c2336ac46ab718ab27685f5f033770bd731b16d544304d5bc828541f70fc"
+    },
+    {
+      "path": "modelo/estudo_degelo_w003.py",
+      "bytes": 10660,
+      "sha256": "32e4313e32e8d69a86a8f2fcadbeb429312613dc9338b861ba8726aa1603cf0b"
+    },
+    {
+      "path": "modelo/fases_orcamento_w003.csv",
+      "bytes": 44091,
+      "sha256": "969472e8e596b7719b612c96450c3f17f8463523cc6bc814aeb8ef1e9cf0d14e"
+    },
+    {
+      "path": "modelo/fonte_W001_resumo_referencia.csv",
+      "bytes": 14288,
+      "sha256": "1a249d8c4d96718729d73e54dacbd4b800cc26ab1edcb0bf23360eba0178ee9c"
+    },
+    {
+      "path": "modelo/fontes_termicas_w003.py",
+      "bytes": 6443,
+      "sha256": "9357b4b5206c7a5d99ce85b79b37e3c10373423880f5c87ada5d1fcdfc1d8de0"
+    },
+    {
+      "path": "modelo/graficos_w003.py",
+      "bytes": 2784,
+      "sha256": "8f621769770b32c7a0fb9791ea0de67a4b7cb73135eec54703f0d1602d1f4882"
+    },
+    {
+      "path": "modelo/orcamento_degelo.svg",
+      "bytes": 141458,
+      "sha256": "ca3bbb3490dad0044d5bec26a5fcb56760ed59670d9bbce44270621fdcc6fc4c"
+    },
+    {
+      "path": "modelo/resumo_w003.csv",
+      "bytes": 6439,
+      "sha256": "8c0aebfdad9d7ea22d6de65d5e2669ac6ac574f8b598d9fd83583595e3d43fb1"
+    },
+    {
+      "path": "modelo/resumo_w003.json",
+      "bytes": 19700,
+      "sha256": "a47449f5b2d1cd0f83bdf6e2e66b0af8405880ca7f007d853e6cd0740633f354"
+    },
+    {
+      "path": "modelo/sensibilidade_controle.csv",
+      "bytes": 3218,
+      "sha256": "d0e9af472939c4a8b11f6c9e7441cf62c0026361bfa14c53281074be077807e1"
+    },
+    {
+      "path": "modelo/sensibilidade_fontes_termicas.csv",
+      "bytes": 1080,
+      "sha256": "a13765104dc807b63b64b17bc7c116a7c628a1ef7e50b391b284d4c34441811d"
+    },
+    {
+      "path": "modelo/supervisor_w003.py",
+      "bytes": 7099,
+      "sha256": "e1720999277c9d5425dd5e6611d9a3dacfad41dbc08846e42ee24bf6e2beaa6d"
+    },
+    {
+      "path": "modelo/transicoes_verificadas.csv",
+      "bytes": 15169,
+      "sha256": "d336e63f49cadf5b2ed1a8c194d301bfbb90d27094ff2f6966e98508578acae8"
+    },
+    {
+      "path": "modelo/verificacoes_supervisor.json",
+      "bytes": 171,
+      "sha256": "d910a5412288ef0e703f55b8e753bd3304f026bd536f1db97a0683a0121fbd4a"
+    },
+    {
+      "path": "modelo/verificacoes_w003.json",
+      "bytes": 325,
+      "sha256": "b7f902480cfda8cf131adead639ca3e2a44b022e7f20cd91966a1d43a5b1de71"
+    },
+    {
+      "path": "modelo_passivo/README.md",
+      "bytes": 6199,
+      "sha256": "a575a19ee72168dfd9510b9be0bdff7db4c037e2140171b532ad0ee26fc966de"
+    },
+    {
+      "path": "modelo_passivo/configuracao_w004.json",
+      "bytes": 836,
+      "sha256": "4113c43bd923d44a4b0cbddc83cf01ab9caa21f44f15822239f7b90a64df07c4"
+    },
+    {
+      "path": "modelo_passivo/dilatacao_linear.csv",
+      "bytes": 1112,
+      "sha256": "27f4ae1d876b2bd7295d0664d6f251f3bbbe3758b127093d0d553260f0f6ef5d"
+    },
+    {
+      "path": "modelo_passivo/graficar_w004.py",
+      "bytes": 1654,
+      "sha256": "bb01d31dfc57935241d254d917d0cedd4809fd8a8b07a6e2ec1159706e7d11ab"
+    },
+    {
+      "path": "modelo_passivo/mudanca_de_raio.csv",
+      "bytes": 457,
+      "sha256": "f7f2b377f6d68bdabfcb3142ace7b3d23e5885c9fbc2ba4e00ec2cfc1848a4c5"
+    },
+    {
+      "path": "modelo_passivo/sensibilidade_dutos_w004.py",
+      "bytes": 2506,
+      "sha256": "b7f6694fe8f2cc42669ca5d7fa37516c8507befec6762b608afe83195b91f3d6"
+    },
+    {
+      "path": "modelo_passivo/sensibilidade_raio.svg",
+      "bytes": 14785,
+      "sha256": "d7942c0d70756e3348565932b7cf2c37eee99869ccb296719e31d10b47e8f5a0"
+    },
+    {
+      "path": "tabelas/alternativas_aero.csv",
+      "bytes": 1927,
+      "sha256": "e09d8b24887afccd3d131b0c60d564b242244a86c1f3e5c424e1b6768bc12ddb"
+    }
+  ]
+}

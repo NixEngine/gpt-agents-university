@@ -1,0 +1,9 @@
+case,source,destination,source_temperature_C,target_temperature_C,temperature_gate_passed,allocated_thermal_W
+F1,electronics,deicing_zone,35.0,0.0,True,12.029902777777776
+F1,powertrain_losses,deicing_zone,20.0,0.0,True,0.0
+F1,electronics,battery,35.0,10.0,True,5.0
+F1,powertrain_losses,battery,20.0,10.0,True,0.0
+F2,electronics,deicing_zone,35.0,0.0,True,12.029902777777776
+F2,powertrain_losses,deicing_zone,8.0,0.0,True,0.0
+F2,electronics,battery,35.0,10.0,True,15.0
+F2,powertrain_losses,battery,8.0,10.0,False,0.0

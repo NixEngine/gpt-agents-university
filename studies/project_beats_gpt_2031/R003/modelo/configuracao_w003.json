@@ -1,0 +1,33 @@
+{
+  "project": "Project Beats GPT 2031",
+  "round": "R003",
+  "study": "W003",
+  "nature": "Conditional thermal/electrical budget and illustrative supervisor; no measured deicing performance or certified controller",
+  "ice_reference": {"density_kg_m3": 917.0, "specific_heat_J_kg_K": 2100.0, "latent_heat_J_kg": 333500.0, "melting_temperature_C": 0.0},
+  "thermal_design_assumptions": {"area_per_zone_m2": 0.01, "total_zones": 6, "heater_delivery_efficiency": 0.9, "heater_limit_per_zone_W": 20.0, "drain_verification_per_batch_s": 10.0, "repeat_period_s": 3600.0, "waste_heat_fraction_of_compute_power": 1.0, "waste_heat_recovery_fraction": 0.3},
+  "control_design_assumptions": {"additional_icing_supervisor_W": 0.5, "actuation_energy_per_event_J": 20.0, "actuation_duration_per_event_s": 2.0, "actuation_events_per_cycle": 2},
+  "thermal_cases": [
+    {"id": "T1_fino", "ice_thickness_mm": 0.2, "ambient_C": -10.0, "h_assumed_W_m2_K": 15.0, "pulse_s": 60.0},
+    {"id": "T2_base", "ice_thickness_mm": 0.5, "ambient_C": -10.0, "h_assumed_W_m2_K": 30.0, "pulse_s": 180.0},
+    {"id": "T3_rapido", "ice_thickness_mm": 0.5, "ambient_C": -10.0, "h_assumed_W_m2_K": 30.0, "pulse_s": 60.0},
+    {"id": "T4_frio_vento", "ice_thickness_mm": 0.5, "ambient_C": -20.0, "h_assumed_W_m2_K": 60.0, "pulse_s": 180.0},
+    {"id": "T5_espesso", "ice_thickness_mm": 1.0, "ambient_C": -20.0, "h_assumed_W_m2_K": 60.0, "pulse_s": 180.0},
+    {"id": "T6_protegido", "ice_thickness_mm": 0.5, "ambient_C": -20.0, "h_assumed_W_m2_K": 10.0, "pulse_s": 180.0}
+  ],
+  "schedules": [{"id": "sequencial_1", "simultaneous_zones": 1}, {"id": "simultaneo_6", "simultaneous_zones": 6}],
+  "power_cases": [
+    {"id": "P1_H6_V6", "layout": "H6", "wind_m_s": 6, "remaining_gross_fraction_during_cycle": 0.75, "battery_bus_power_limit_W": 20.0, "battery_available_at_bus_Wh": 10.0, "compute_W": 0.0, "warm_path_confirmed": false},
+    {"id": "P2_H6_V10", "layout": "H6", "wind_m_s": 10, "remaining_gross_fraction_during_cycle": 0.75, "battery_bus_power_limit_W": 20.0, "battery_available_at_bus_Wh": 10.0, "compute_W": 0.0, "warm_path_confirmed": false},
+    {"id": "P3_H6_V15", "layout": "H6", "wind_m_s": 15, "remaining_gross_fraction_during_cycle": 0.75, "battery_bus_power_limit_W": 20.0, "battery_available_at_bus_Wh": 10.0, "compute_W": 0.0, "warm_path_confirmed": false},
+    {"id": "P4_compute_recuperado", "layout": "H6", "wind_m_s": 10, "remaining_gross_fraction_during_cycle": 0.75, "battery_bus_power_limit_W": 60.0, "battery_available_at_bus_Wh": 10.0, "compute_W": 10.0, "warm_path_confirmed": true},
+    {"id": "P5_compute_sem_caminho", "layout": "H6", "wind_m_s": 10, "remaining_gross_fraction_during_cycle": 0.75, "battery_bus_power_limit_W": 60.0, "battery_available_at_bus_Wh": 10.0, "compute_W": 10.0, "warm_path_confirmed": false},
+    {"id": "P6_compute_desligado", "layout": "H6", "wind_m_s": 10, "remaining_gross_fraction_during_cycle": 0.75, "battery_bus_power_limit_W": 60.0, "battery_available_at_bus_Wh": 10.0, "compute_W": 0.0, "warm_path_confirmed": true},
+    {"id": "P7_tudo_isolado", "layout": "H6", "wind_m_s": 10, "remaining_gross_fraction_during_cycle": 0.0, "battery_bus_power_limit_W": 20.0, "battery_available_at_bus_Wh": 10.0, "compute_W": 0.0, "warm_path_confirmed": false},
+    {"id": "P8_H9_V15", "layout": "H9", "wind_m_s": 15, "remaining_gross_fraction_during_cycle": 0.75, "battery_bus_power_limit_W": 60.0, "battery_available_at_bus_Wh": 10.0, "compute_W": 10.0, "warm_path_confirmed": true}
+  ],
+  "control_sensitivity": [
+    {"id": "C_low", "additional_icing_supervisor_W": 0.2, "actuation_energy_per_event_J": 5.0},
+    {"id": "C_base", "additional_icing_supervisor_W": 0.5, "actuation_energy_per_event_J": 20.0},
+    {"id": "C_high", "additional_icing_supervisor_W": 1.0, "actuation_energy_per_event_J": 100.0}
+  ]
+}

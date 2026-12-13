@@ -1,0 +1,16 @@
+{
+  "source_files_considered": 87,
+  "source_files_selected": 38,
+  "source_files_not_selected": 49,
+  "private_sources_and_receipts_omitted": 20,
+  "private_notebooks_omitted": 1,
+  "known_private_identifiers_checked": 12,
+  "known_private_digests_checked": 17,
+  "private_original_names_checked": 9,
+  "source_files_adapted": 4,
+  "source_files_copied_as_original": 34,
+  "png_links_rewritten_to_existing_svg": 5,
+  "scan_findings": 0,
+  "missing_internal_links": 0,
+  "utf8_selected_files": 38
+}

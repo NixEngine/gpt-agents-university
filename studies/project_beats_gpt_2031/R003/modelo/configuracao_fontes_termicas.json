@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "electronics_heat_fraction": 1.0,
+    "electronics_path_fraction": 0.6,
+    "powertrain_path_fraction": 0.4,
+    "minimum_temperature_approach_K": 5.0,
+    "deicing_target_C": 0.0,
+    "battery_target_C": 10.0,
+    "heater_delivery_efficiency": 0.9,
+    "icing_supervisor_W": 0.5,
+    "remaining_wind_gross_fraction": 0.75,
+    "layout": "H9",
+    "wind_m_s": 15
+  },
+  "cases": [
+    {
+      "id": "F1",
+      "electronics_actual_W": 30.0,
+      "powertrain_actual_electrical_W": 80.0,
+      "powertrain_mechanical_efficiency": 0.85,
+      "electronics_source_C": 35.0,
+      "powertrain_source_C": 20.0,
+      "pump_valve_actual_W": 1.5,
+      "battery_heat_request_W": 5.0
+    },
+    {
+      "id": "F2",
+      "electronics_actual_W": 80.0,
+      "powertrain_actual_electrical_W": 250.0,
+      "powertrain_mechanical_efficiency": 0.9,
+      "electronics_source_C": 35.0,
+      "powertrain_source_C": 8.0,
+      "pump_valve_actual_W": 3.0,
+      "battery_heat_request_W": 15.0
+    }
+  ]
+}

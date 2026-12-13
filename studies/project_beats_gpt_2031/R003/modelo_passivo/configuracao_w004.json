@@ -1,0 +1,44 @@
+{
+  "study": "W004",
+  "nature": "Sensibilidade geométrica ideal de um ramo circular laminar; nenhum duto fabricado ou material selecionado",
+  "alpha_linear_per_K_hypotheses": [
+    2e-05,
+    0.0002
+  ],
+  "material_temperature_change_K": [
+    -40,
+    -20,
+    0,
+    20,
+    40
+  ],
+  "radius_change_fraction_hypotheses": [
+    -0.2,
+    -0.1,
+    -0.05,
+    0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "fixed": [
+    "viscosidade",
+    "diferença de pressão"
+  ],
+  "assumed": [
+    "fluido newtoniano incompressível",
+    "laminar desenvolvido",
+    "quase estacionário",
+    "seção circular uniforme",
+    "não deslizamento"
+  ],
+  "not_solved": [
+    "bomba e rede",
+    "viscosidade variável com T",
+    "atuação real",
+    "tensão e Poisson",
+    "retenção por abas",
+    "turbulência",
+    "tempo de resposta"
+  ]
+}

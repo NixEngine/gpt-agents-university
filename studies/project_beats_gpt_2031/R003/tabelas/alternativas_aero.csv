@@ -1,0 +1,11 @@
+id,alternativa,variaveis,comparacao,observaveis,estado
+A0,Referência rígida,Geometria fixa; carga elétrica,Sem inserto; espaçador de mesmo comprimento,Q; pressão total; torque; rotação; potência líquida,Referência experimental proposta
+A1,Passo integral,β; taxa; posição real; torque do atuador,A0/A1 com controles adequados e fronteira comum,Torque; potência; energia de atuação; atraso,Primeira variável recomendada para bancada
+A2,Flap articulado,δ; fração de corda; extensão radial; abertura,Comando constante; degrau; rajada; referência rígida,Carga; torque; consumo; atraso; histerese,Variante a projetar
+A3,Morphing,Curvatura; rigidez; pressão/tensão; temperatura,Forma sob vento; ensaio cíclico,Deformação; estabilidade; energia de atuação; potência,Variante a projetar
+A4,Lamelas sobrepostas,Número; recobrimento; abertura; alinhamento; atrito,Conformações fixas antes de movimento coordenado,Vazamento; carga; dinâmica; repetibilidade,Variante a projetar
+H0,Espaçador vazio,Mesmo comprimento e suporte,Referência para insertos,Q; Δp; direção; potência; esforço axial,Referência experimental proposta
+H1,Colmeia reta,φ; Dh; L/Dh; posição; distância ao rotor,H0/H1 na mesma montagem,Pressão total; campo de velocidades; direção; potência,Cartucho removível proposto
+H2,Aletas orientadas,Ângulo; curvatura; solidez; posição,H0/H1/H2 com fronteira comum,Vθ; torque dos rotores; reação no suporte; pressão total,Cartucho removível proposto
+H3,Microturbinas por célula,Quantidade; área útil; cubos; geradores; controles,Mesma abertura externa e políticas adequadas,Potência e consumo por célula; resposta a fluxo desigual,Arquitetura candidata sem ensaio
+H4,Núcleo estrutural,Faces; parede celular; orientação; material; interfaces,Corpos de prova e componente em carga,Massa; rigidez; deformação; fadiga,Função estrutural distinta de canais abertos

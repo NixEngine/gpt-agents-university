@@ -1,0 +1,5 @@
+{
+  "verified_transition_cases": 62,
+  "all_passed": true,
+  "scope": "Software invariants only. Sensor thresholds, actuator timing and failure hardware not validated."
+}
