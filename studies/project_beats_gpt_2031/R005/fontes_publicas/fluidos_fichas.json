@@ -1,0 +1,408 @@
+{
+  "project": "Project Beats GPT 2031",
+  "round": "R005",
+  "retrieval_date_local": "2026-12-12",
+  "status": "reference data for calculations, no polar robot qualification",
+  "sources": [
+    {
+      "id": "DOW_XLT_BROCHURE",
+      "url": "https://cms.chempoint.com/getmedia/27813f61-a6d3-4fa3-89d5-0999af23ce4a/SylthermXLTBrochure.pdf.aspx",
+      "issuer": "Dow; primary technical brochure hosted by distributor ChemPoint",
+      "web_ref": "turn799303323view0",
+      "scope_read": "PDF 27 pages: technical sections printed pp4–14 and table 5; charts/table headings inspected, not numerical digitization or full reading of every graph",
+      "local_original": null,
+      "download_status": "HTTP 403; web text accessible",
+      "table_locator": "Table 5, printed page 14, zero-based PDF page 12",
+      "limitations": [
+        "Typical properties, not guaranteed specifications",
+        "Saturated-liquid reference table; no pressure-dependent correction",
+        "Not demonstrated as electronics immersion fluid",
+        "Recommended bulk use −100 to 260°C; table has rows outside recommended bulk range",
+        "Legacy brochure table1 and prose differ in treatment of 54°C as open-cup flash/fire point, so not harmonized",
+        "Present Dow webpage has Fahrenheit range typo; Celsius agrees with brochure"
+      ]
+    },
+    {
+      "id": "DOW_XLT_CURRENT",
+      "url": "https://www.dow.com/en-us/pdp.syltherm-xlt-heat-transfer-fluid.23834z.html",
+      "issuer": "Dow",
+      "web_ref": "turn454840013view1",
+      "scope_read": "All product-specific text and properties, excluding navigation",
+      "limitations": [
+        "Use range row prints −150 to 600°F and −100 to 260°C; 600°F does not equal260°C. Use Celsius as corroborated in technical brochure."
+      ]
+    },
+    {
+      "id": "SHELL_S3X_TDS",
+      "url": "https://www.shell.in/business/lubricants-and-engine-oils/sector-expertise/process-oils/immersion-cooling-fluids/_jcr_content/root/main/section_1327176521/text_485820167.multi.stream/1661500072322/977defff023425a0a5a6d5995a7c9509ec42dc7f/tds-immersion-cooling-fluid-s3-x.pdf",
+      "issuer": "Shell",
+      "web_ref": "turn932034651view0",
+      "scope_read": "Full one-page TDS, v1.4, 10 June 2021",
+      "local_original": "fontes_publicas/originais/shell_s3x_tds_2021.pdf",
+      "limitations": [
+        "No cp or k table",
+        "rho at15°C and viscosity at0/40°C are not coincident property set",
+        "Pour point is not minimum pump-qualified operating temperature"
+      ]
+    },
+    {
+      "id": "SHELL_COMPAT",
+      "url": "https://www.shell.in/business/lubricants-and-engine-oils/sector-expertise/process-oils/immersion-cooling-fluids/_jcr_content/root/main/section_1327176521/text_485820167.multi.stream/1670322520424/0855319fd60995fa625688ac5db228850281025c/shell-immersion-cooling-fluid-material-compatibility-guide.pdf",
+      "issuer": "Shell",
+      "web_ref": "turn932034651view1",
+      "scope_read": "Full four-page guide including qualifications",
+      "local_original": "fontes_publicas/originais/shell_immersion_material_compatibility.pdf",
+      "limitations": [
+        "Generic guide for Shell GTL immersion fluids; formulation/vendor/application dependent",
+        "No transfer of classifications to liquid silicone XLT",
+        "Footer restricts copying despite public publisher link; keep original out of public repository"
+      ]
+    },
+    {
+      "id": "SHELL_TECHXPLORER_2024",
+      "url": "https://www.shell.com/what-we-do/technology-and-innovation/shell-techxplorer-digest/2024-2-shell-techxplorer-digest/_jcr_content/root/main/section_1944918422/text_52551135_copy.multi.stream/1733905937706/9fd4662bd944feff58b1b5f08ab89e570e99c4ac/STCHDigest2024_12_shivaprasad.pdf",
+      "issuer": "Shell, authors report own laboratory and field comparisons",
+      "web_ref": "turn454840013search8",
+      "scope_read": "Full extracted article text and numerical tables, printed pp70–77; graph curves not digitized",
+      "local_original": "fontes_publicas/originais/shell_s3x_techxplorer_2024.pdf",
+      "limitations": [
+        "Vendor field comparison; cannot transfer measured gains to robot",
+        "No precise numerical model inputs taken from graphs"
+      ]
+    },
+    {
+      "id": "CASTROL_DC15_2023",
+      "url": "https://www.castrol.com/content/dam/castrol/country-sites-new/en_gb/united-kingdom/home/documents/products/castrol-on-immersion-cooling-fluid-dc-15-product-data.pdf",
+      "issuer": "Castrol",
+      "web_ref": "turn794256066view0",
+      "scope_read": "Full two-page PDS dated22 Aug2023",
+      "local_original": "fontes_publicas/originais/castrol_dc15_pds_2023.pdf",
+      "limitations": [
+        "rho at15.6°C versus cp/k40°C; no coincident complete set",
+        "Fahrenheit labels for20°C and0°C incorrectly copied as104°F; Celsius recorded verbatim",
+        "Typical lab results, not application qualification"
+      ]
+    },
+    {
+      "id": "FUCHS_US_BROCHURE",
+      "url": "https://wwwfuchscom-94ba.kxcdn.com/fileadmin/us/product-data/Single-Phase-Immersion-Cooling-Fluids_Brochure_US.pdf",
+      "issuer": "FUCHS",
+      "web_ref": "turn978161691view0",
+      "scope_read": "Full eight-page web extraction including complete tables pp6–7; curves not digitized",
+      "local_original": null,
+      "download_status": "HTTP451; web text accessible",
+      "table_locator": "Printed page6, zero-based PDF page5",
+      "limitations": [
+        "Document footer93009392910/2021 but body references2022; document date not confidently assigned",
+        "Current US webpage has25°C table; UK page has inconsistent thermal properties relative to US brochure. Keep source versions separate",
+        "No cold mu table below0°C in this source; pour point−66°C is not cold-pumping proof"
+      ]
+    },
+    {
+      "id": "FUCHS_US_CURRENT",
+      "url": "https://www.fuchs.com/us/en/single-phase-immersion-cooling-fluids/",
+      "issuer": "FUCHS",
+      "web_ref": "turn674016799view0",
+      "scope_read": "Full product-specific text and tables",
+      "limitations": [
+        "Does not provide dynamic viscosity at same25°C"
+      ]
+    },
+    {
+      "id": "FUCHS_UK_ALTERNATE",
+      "url": "https://www.fuchs.com/uk/en/products/product-program/special-application-lubricants/single-phase-immersion-cooling-fluids/",
+      "issuer": "FUCHS",
+      "web_ref": "turn978161691view1",
+      "scope_read": "Product-specific tables and linked older brochure technical table",
+      "limitations": [
+        "FECC5SYNTH cp40°C2.22J/gK differs from2080J/kgK50°C in US brochure, unknown cause; not mixed into model"
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "SYLTHERM_XLT",
+      "family": "Dimethyl polysiloxane/silicone heat-transfer liquid",
+      "proposed_role": "external closed thermal loop; reference calculation only",
+      "source": "DOW_XLT_BROCHURE",
+      "recommended_bulk_range_C": [
+        -100,
+        260
+      ],
+      "coincident_property_points": [
+        {
+          "temperature_C": -100,
+          "cp_J_kgK": 1520,
+          "rho_kg_m3": 978.5,
+          "k_W_mK": 0.1341,
+          "mu_Pa_s": 0.0786
+        },
+        {
+          "temperature_C": -90,
+          "cp_J_kgK": 1541,
+          "rho_kg_m3": 968.3,
+          "k_W_mK": 0.1324,
+          "mu_Pa_s": 0.0337
+        },
+        {
+          "temperature_C": -80,
+          "cp_J_kgK": 1562,
+          "rho_kg_m3": 958,
+          "k_W_mK": 0.1306,
+          "mu_Pa_s": 0.02
+        },
+        {
+          "temperature_C": -70,
+          "cp_J_kgK": 1583,
+          "rho_kg_m3": 947.7,
+          "k_W_mK": 0.1288,
+          "mu_Pa_s": 0.0133
+        },
+        {
+          "temperature_C": -60,
+          "cp_J_kgK": 1604,
+          "rho_kg_m3": 937.4,
+          "k_W_mK": 0.1269,
+          "mu_Pa_s": 0.0094
+        },
+        {
+          "temperature_C": -50,
+          "cp_J_kgK": 1625,
+          "rho_kg_m3": 927.2,
+          "k_W_mK": 0.1251,
+          "mu_Pa_s": 0.0069
+        },
+        {
+          "temperature_C": -40,
+          "cp_J_kgK": 1646,
+          "rho_kg_m3": 916.9,
+          "k_W_mK": 0.1231,
+          "mu_Pa_s": 0.0052
+        },
+        {
+          "temperature_C": -20,
+          "cp_J_kgK": 1688,
+          "rho_kg_m3": 896.4,
+          "k_W_mK": 0.1192,
+          "mu_Pa_s": 0.0031
+        },
+        {
+          "temperature_C": -10,
+          "cp_J_kgK": 1709,
+          "rho_kg_m3": 886.1,
+          "k_W_mK": 0.1171,
+          "mu_Pa_s": 0.0025
+        },
+        {
+          "temperature_C": 0,
+          "cp_J_kgK": 1730,
+          "rho_kg_m3": 875.8,
+          "k_W_mK": 0.115,
+          "mu_Pa_s": 0.002
+        },
+        {
+          "temperature_C": 10,
+          "cp_J_kgK": 1751,
+          "rho_kg_m3": 865.5,
+          "k_W_mK": 0.1129,
+          "mu_Pa_s": 0.0017
+        },
+        {
+          "temperature_C": 20,
+          "cp_J_kgK": 1772,
+          "rho_kg_m3": 855.3,
+          "k_W_mK": 0.1108,
+          "mu_Pa_s": 0.0014
+        },
+        {
+          "temperature_C": 30,
+          "cp_J_kgK": 1793,
+          "rho_kg_m3": 845,
+          "k_W_mK": 0.1086,
+          "mu_Pa_s": 0.0012
+        },
+        {
+          "temperature_C": 40,
+          "cp_J_kgK": 1814,
+          "rho_kg_m3": 834.7,
+          "k_W_mK": 0.1064,
+          "mu_Pa_s": 0.001
+        },
+        {
+          "temperature_C": 50,
+          "cp_J_kgK": 1835,
+          "rho_kg_m3": 824.5,
+          "k_W_mK": 0.1042,
+          "mu_Pa_s": 0.00091
+        },
+        {
+          "temperature_C": 60,
+          "cp_J_kgK": 1856,
+          "rho_kg_m3": 814.2,
+          "k_W_mK": 0.1019,
+          "mu_Pa_s": 0.0008
+        }
+      ],
+      "omitted_ambiguous_row": "−30°C printed values1.66 and906.67 inconsistent precision; not used",
+      "flash_closed_cup_C": 47,
+      "immersion_electronic_qualification_found": false
+    },
+    {
+      "id": "RENOLIN_FECC_5_SYNTH_US_BROCHURE",
+      "family": "synthetic base oil immersion coolant",
+      "proposed_role": "warm single-phase dielectric bath reference point, not hardware selection",
+      "source": "FUCHS_US_BROCHURE",
+      "coincident_property_points": [
+        {
+          "temperature_C": 50,
+          "cp_J_kgK": 2080,
+          "rho_kg_m3": 775,
+          "k_W_mK": 0.133,
+          "mu_Pa_s": 0.0031
+        }
+      ],
+      "pour_point_C": -66,
+      "flash_closed_cup_C": 153,
+      "flash_open_cup_C": 152,
+      "breakdown_voltage_kV": ">40",
+      "breakdown_gap_mm": 2.5,
+      "minimum_pumpable_temperature_C": null,
+      "cold_qualified": false
+    },
+    {
+      "id": "RENOLIN_FECC_7_US_BROCHURE",
+      "family": "immersion coolant",
+      "proposed_role": "alternative warm bath reference point",
+      "source": "FUCHS_US_BROCHURE",
+      "coincident_property_points": [
+        {
+          "temperature_C": 50,
+          "cp_J_kgK": 1920,
+          "rho_kg_m3": 809,
+          "k_W_mK": 0.126,
+          "mu_Pa_s": 0.0047
+        }
+      ],
+      "pour_point_C": -45,
+      "minimum_pumpable_temperature_C": null
+    },
+    {
+      "id": "SHELL_S3_X",
+      "family": "stabilized GTL hydrocarbon dielectric",
+      "source": "SHELL_S3X_TDS",
+      "coincident_property_points": [],
+      "separate_properties": [
+        {
+          "property": "rho",
+          "value": 808,
+          "unit": "kg/m3",
+          "temperature_C": 15
+        },
+        {
+          "property": "nu",
+          "value": 9.9,
+          "unit": "mm2/s",
+          "temperature_C": 40
+        },
+        {
+          "property": "nu",
+          "value": 52.3,
+          "unit": "mm2/s",
+          "temperature_C": 0
+        }
+      ],
+      "pour_point_C": -42,
+      "flash_open_cup_C": 198,
+      "minimum_pumpable_temperature_C": null,
+      "cp_table_found": false,
+      "k_table_found": false
+    },
+    {
+      "id": "CASTROL_DC15_2023",
+      "family": "synthetic hydrocarbon dielectric",
+      "source": "CASTROL_DC15_2023",
+      "coincident_property_points": [],
+      "separate_properties": [
+        {
+          "property": "rho",
+          "value": 835,
+          "unit": "kg/m3",
+          "temperature_C": 15.6
+        },
+        {
+          "property": "nu",
+          "value": 2.2,
+          "unit": "mm2/s",
+          "temperature_C": 100
+        },
+        {
+          "property": "nu",
+          "value": 7.5,
+          "unit": "mm2/s",
+          "temperature_C": 40
+        },
+        {
+          "property": "nu",
+          "value": 14.7,
+          "unit": "mm2/s",
+          "temperature_C": 20
+        },
+        {
+          "property": "nu",
+          "value": 35.9,
+          "unit": "mm2/s",
+          "temperature_C": 0
+        },
+        {
+          "property": "cp",
+          "value": 2240,
+          "unit": "J/kgK",
+          "temperature_C": 40
+        },
+        {
+          "property": "k",
+          "value": 0.126,
+          "unit": "W/mK",
+          "temperature_C": 40
+        }
+      ],
+      "pour_point_C": -41,
+      "flash_closed_cup_C": 154,
+      "dielectric_strength_kV_mm": ">10",
+      "conductivity_pS_m_25C": "<50",
+      "minimum_pumpable_temperature_C": null
+    }
+  ],
+  "compatibility_screening": {
+    "source": "SHELL_COMPAT",
+    "scope": "ONLY Shell GTL immersion fluids; initial screening; not polar lifetime qualification",
+    "seals": [
+      {
+        "material": "nitrile rubber >35% nitrile",
+        "class": "acceptable"
+      },
+      {
+        "material": "FKM/Viton",
+        "class": "acceptable"
+      },
+      {
+        "material": "PTFE",
+        "class": "acceptable"
+      },
+      {
+        "material": "EPDM",
+        "class": "unacceptable"
+      },
+      {
+        "material": "silicone rubber",
+        "class": "unacceptable"
+      },
+      {
+        "material": "neoprene/chloroprene",
+        "class": "marginal"
+      }
+    ],
+    "interpretation": "Solid silicone rubber elastomer is not the same material/function as liquid silicone heat-transfer fluid; this matrix cannot be applied to SYLTHERM XLT."
+  },
+  "provenance_rule": "Never merge different measurement temperatures or regional versions into a fictitious complete dataset. No extrapolation beyond source-supported domain."
+}

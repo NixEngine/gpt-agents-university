@@ -1,0 +1,78 @@
+{
+  "escopo": "verificacao_numerica_da_formulacao; nao_validacao_fisica",
+  "analitico_dois_corpos": [
+    {
+      "dt_s": 20.0,
+      "erro_max_C": 6.611587721749856e-07,
+      "energia_residuo_J": 7.275957614183426e-12
+    },
+    {
+      "dt_s": 10.0,
+      "erro_max_C": 3.881175203446219e-08,
+      "energia_residuo_J": 7.275957614183426e-12
+    },
+    {
+      "dt_s": 5.0,
+      "erro_max_C": 2.3510118296599103e-09,
+      "energia_residuo_J": 3.637978807091713e-11
+    }
+  ],
+  "refinamento_rede": [
+    {
+      "cenario": "S1_carga",
+      "diferenca_max_temperatura_trajetoria_10s_5s_C": 9.92929617638083e-07,
+      "diferenca_final_max_C": 6.517589845600469e-08,
+      "diferenca_energia_entrada_J": 0.0
+    },
+    {
+      "cenario": "S2_carga_dreno",
+      "diferenca_max_temperatura_trajetoria_10s_5s_C": 0.00011933193938307163,
+      "diferenca_final_max_C": 1.5114564710927425e-08,
+      "diferenca_energia_entrada_J": 0.0
+    },
+    {
+      "cenario": "S3_conservacao",
+      "diferenca_max_temperatura_trajetoria_10s_5s_C": 4.999423630636102e-07,
+      "diferenca_final_max_C": 5.236635480798668e-08,
+      "diferenca_energia_entrada_J": 0.0
+    },
+    {
+      "cenario": "S4_partida_fria",
+      "diferenca_max_temperatura_trajetoria_10s_5s_C": 4.140495565252422e-05,
+      "diferenca_final_max_C": 3.471087772766168e-07,
+      "diferenca_energia_entrada_J": 0.11581624136306345
+    },
+    {
+      "cenario": "S5_radiador_falha_sem_resposta",
+      "diferenca_max_temperatura_trajetoria_10s_5s_C": 7.2939949902206536e-06,
+      "diferenca_final_max_C": 1.457713523222992e-07,
+      "diferenca_energia_entrada_J": 0.0
+    },
+    {
+      "cenario": "S6_radiador_falha_limitador",
+      "diferenca_max_temperatura_trajetoria_10s_5s_C": 7.2939949902206536e-06,
+      "diferenca_final_max_C": 1.3353435690532933e-08,
+      "diferenca_energia_entrada_J": 0.0017451983876526356
+    },
+    {
+      "cenario": "S7_partida_ramo_ampliado",
+      "diferenca_max_temperatura_trajetoria_10s_5s_C": 7.984433302965499e-06,
+      "diferenca_final_max_C": 6.260808813607355e-07,
+      "diferenca_energia_entrada_J": 0.0038374713622033596
+    },
+    {
+      "cenario": "S8_falha_limitador_antecipado",
+      "diferenca_max_temperatura_trajetoria_10s_5s_C": 7.2939949902206536e-06,
+      "diferenca_final_max_C": 1.686200334916066e-08,
+      "diferenca_energia_entrada_J": 0.0007713846862316132
+    }
+  ],
+  "maior_residuo_energia_J": 5.238689482212067e-09,
+  "equilibrio_sem_fonte_erro_C": 0.0,
+  "controle_gradiente": {
+    "fonte_C": 8,
+    "bateria_C": 10,
+    "casos_UA": 5,
+    "transferencia_passiva_aquecimento_max_W": 0.0
+  }
+}

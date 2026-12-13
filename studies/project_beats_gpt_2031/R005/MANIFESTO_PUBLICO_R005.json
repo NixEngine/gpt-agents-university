@@ -1,0 +1,272 @@
+{
+  "round": "R005",
+  "private_corpus_included": false,
+  "public_files": [
+    {
+      "path": "ESTADO_R005.json",
+      "bytes": 1255,
+      "sha256": "014a104e062cab8c8e3b3ad5585e3ff92db5ee49e75921568dee1b66ecbc9713"
+    },
+    {
+      "path": "PRESERVACAO_R003_R004.json",
+      "bytes": 145,
+      "sha256": "bb1710bc2d684dfb202b30ca3e68508df4997abd3169eeb2b260af668fc93cf7"
+    },
+    {
+      "path": "Project_Beats_GPT_2031_R005_Multifluidos_e_Imersao.md",
+      "bytes": 22716,
+      "sha256": "2d6672cee981f6d73f8b6c54e4cb9fe4171347c4b4b1ef421b723f2460a6fbbb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3187,
+      "sha256": "a0b3bca0cda8a3892b083d090780e36331cf1c3302157f5552a548b4979e850d"
+    },
+    {
+      "path": "REPRODUCAO_R005.json",
+      "bytes": 2650,
+      "sha256": "6e51cd5baab659718d77a6c9540bd579fc5cc95cb9392f35a6e2c8b57dd00f9d"
+    },
+    {
+      "path": "figuras/arquitetura_dois_fluidos.svg",
+      "bytes": 33303,
+      "sha256": "a9eb4218404dd447cfa093e30e8fabbe654aeb9a2f1166e7f7de4edd5630b0d4"
+    },
+    {
+      "path": "figuras/gerar_arquitetura_dois_fluidos.py",
+      "bytes": 6240,
+      "sha256": "c0ec228e28326bded0d04af18a6446478c9bed1a99a56c2435397a836eb254e8"
+    },
+    {
+      "path": "figuras/gerar_resultados.py",
+      "bytes": 4648,
+      "sha256": "c413b56547d002800abfa9d9a8dd9a82ff8a129ad88127b0200b7ab3866d6768"
+    },
+    {
+      "path": "figuras/hidraulica_w007.svg",
+      "bytes": 20966,
+      "sha256": "b5543b6aa1b73eb3ac1f6c747ebd3b911278d338490b43deec74ca1f08e52e63"
+    },
+    {
+      "path": "figuras/transientes_w009.svg",
+      "bytes": 34953,
+      "sha256": "f1201b6c2c9ffb251310a44f38e912e13efc32610494976d86f8dc999538ec10"
+    },
+    {
+      "path": "fontes_publicas/consulta_fluidos.json",
+      "bytes": 2445,
+      "sha256": "c42ad70699022c95546a71b35d527d514909baeee318b3a376b3d355847f239d"
+    },
+    {
+      "path": "fontes_publicas/dowfrost_origem.json",
+      "bytes": 649,
+      "sha256": "55ba2c0f32a0c3d978b04ab3bfab379c73a0e5514725605aaf059b0f1bd977e2"
+    },
+    {
+      "path": "fontes_publicas/fluidos_fichas.json",
+      "bytes": 14199,
+      "sha256": "8cb07073c9603ec3bd364555b846d1fec4531673d90258ccbaffd6a9d1a54b61"
+    },
+    {
+      "path": "modelo/README.md",
+      "bytes": 14185,
+      "sha256": "f6ab894538d74983fb5eefe842c012b8544333d410e7e091db6ece98ac880442"
+    },
+    {
+      "path": "modelo/W007_comparacao_fluido.svg",
+      "bytes": 96181,
+      "sha256": "cf5b67a94424ffb000eb5f72e2a5a130977d3b300a5129d9650960fd2b1a436c"
+    },
+    {
+      "path": "modelo/W007_hidraulica_completa.csv",
+      "bytes": 17276,
+      "sha256": "e5a38788a01b37d3e63ca1f79ffe11ac284aa6798ff822fcd7c703c52b6e7f46"
+    },
+    {
+      "path": "modelo/W008_trocador_completo.csv",
+      "bytes": 3226,
+      "sha256": "2ef1ada03d9828091426ff09a5a3c12cd324a5fe051a2ba818baf5885ae2ea14"
+    },
+    {
+      "path": "modelo/W009_resumo_todos.csv",
+      "bytes": 5531,
+      "sha256": "cda17f537e046b9c028f216d1685563a78ac5b753f354186127c4ab47ace9183"
+    },
+    {
+      "path": "modelo/W009_series_completas.zip",
+      "bytes": 4306539,
+      "sha256": "216b9676673b680aca9753a2daba1dd1eed56a2bcf58e1ec3cc9528ab969950b"
+    },
+    {
+      "path": "modelo/W009_series_manifesto.json",
+      "bytes": 3010,
+      "sha256": "06d736f2b145a4d05bfdd77e226f3cca53c082f38aea8edef9e6b7fb6380fe9f"
+    },
+    {
+      "path": "modelo/W009_transientes.svg",
+      "bytes": 156337,
+      "sha256": "c5e9b59f0e482a9a7fcd8da128af41284bc8b71c19a774287ea2eca4bcd1ff79"
+    },
+    {
+      "path": "modelo/configuracao.json",
+      "bytes": 12697,
+      "sha256": "176f61715c8f339530b2411b42518d1e8e1e913ee26ff9120c0e58b2788b18a4"
+    },
+    {
+      "path": "modelo/criar_configuracao.py",
+      "bytes": 7597,
+      "sha256": "905a82de709bad35a6af8a9d0fc1ac5ba7736bdd3696a00c88e037e20ca3604a"
+    },
+    {
+      "path": "modelo/estudo_multifluidos.py",
+      "bytes": 15598,
+      "sha256": "4870c2eb37f78b28a1f620ce0785db70d4dc7befbebbbcd5986fb0a5962c96de"
+    },
+    {
+      "path": "modelo/gerar_figuras.py",
+      "bytes": 4542,
+      "sha256": "c1975f102ca0ecd64bcd9a770b2c41f0e5b6f6c7dd1500346c7a009a62350cfb"
+    },
+    {
+      "path": "modelo/verificacao_numerica.json",
+      "bytes": 2633,
+      "sha256": "1d4b558e007fcf797e15bbaa68aa3e56bd3e7d10af493b798d17ab1c5a89b0df"
+    },
+    {
+      "path": "modelo_expansao/calcular_w010.py",
+      "bytes": 2503,
+      "sha256": "ad8423170b05a977d7f0c401f4fcc5ea5944e9551774f5808a110a5c86411cc8"
+    },
+    {
+      "path": "modelo_expansao/configuracao_e_resultado_w010.json",
+      "bytes": 672,
+      "sha256": "8f018117dae844f117c1e3a97a8e6106cc74e0eb89152d4e9edb01b610d0ac82"
+    },
+    {
+      "path": "modelo_expansao/resultados_completos_w010.csv",
+      "bytes": 1454,
+      "sha256": "032843faf77f87fe7304c98699103d53c508215c93cf912291e1f5e9be1c0f8a"
+    },
+    {
+      "path": "notas/arquitetura_multifluidos_base_publica.md",
+      "bytes": 5692,
+      "sha256": "10f04660a5fe34fb5f476c56192fb862d7a00746ef9f66ba2a24027192783374"
+    },
+    {
+      "path": "notas/decisoes_arquitetura.md",
+      "bytes": 5485,
+      "sha256": "63def32bcea96405ee379a61f30ab00f7811187fa4b2cfb8c1ba5094a6d8554f"
+    },
+    {
+      "path": "notas/fluidos_fontes.md",
+      "bytes": 8769,
+      "sha256": "69aa55bc7e3145fb8d1d34fade7e16055ba9ddc2b60e7df47e6271a45bf98db8"
+    },
+    {
+      "path": "notas/modelo_r005.md",
+      "bytes": 14185,
+      "sha256": "f6ab894538d74983fb5eefe842c012b8544333d410e7e091db6ece98ac880442"
+    },
+    {
+      "path": "notas/revisao_independente.md",
+      "bytes": 9476,
+      "sha256": "6ef8fe01e02346bf4857f4101beb850ad3bb8065bc81b4112c997918d3fd09e1"
+    },
+    {
+      "path": "notas/revisao_independente_calculos.json",
+      "bytes": 3020,
+      "sha256": "a732fb25ef88f7426275aaffdb09630e37bf0b1c78c9370b6cb7267244918f86"
+    }
+  ],
+  "full_time_series": {
+    "files": [
+      {
+        "path": "W009_S1_carga_dt10s.csv",
+        "bytes": 498043,
+        "sha256": "0bb22b48ff16e72582763793f485a27f1abbbf7b9ac69ae460aa07bf977a70a4"
+      },
+      {
+        "path": "W009_S1_carga_dt5s.csv",
+        "bytes": 994529,
+        "sha256": "b3ebfaae7ceb52736e3a2535e9979631f8e5e3aa5db36e900fcab9b5c709d411"
+      },
+      {
+        "path": "W009_S2_carga_dreno_dt10s.csv",
+        "bytes": 527651,
+        "sha256": "393f00d71907e25583e408ada79a6f04d2d57ee6eeb0727d97867466724d17e1"
+      },
+      {
+        "path": "W009_S2_carga_dreno_dt5s.csv",
+        "bytes": 1054369,
+        "sha256": "6ef913aee973b98a01266dc37a885a6745b414e90ab4433fe5fddb362fb1c755"
+      },
+      {
+        "path": "W009_S3_conservacao_dt10s.csv",
+        "bytes": 481902,
+        "sha256": "fbe6e23ffdd5003d0cf9f697e8ccc5842972fb55b4348008fb9cef94e637423c"
+      },
+      {
+        "path": "W009_S3_conservacao_dt5s.csv",
+        "bytes": 962069,
+        "sha256": "5e7c536184923a725c8d80cd5d2e215d3ad6a39816de355b49b574fd09760439"
+      },
+      {
+        "path": "W009_S4_partida_fria_dt10s.csv",
+        "bytes": 485393,
+        "sha256": "999fc36ede9aed012c188e76e97680a62e027a9deccd1d390ac3b7b1f8a9cf88"
+      },
+      {
+        "path": "W009_S4_partida_fria_dt5s.csv",
+        "bytes": 969921,
+        "sha256": "334c6e9dca5a79a16d223cc92b0e06126ca660062c77cbb998d794f3cf6617ba"
+      },
+      {
+        "path": "W009_S5_radiador_falha_sem_resposta_dt10s.csv",
+        "bytes": 488816,
+        "sha256": "5e1dd59821e1d092f3a7edc626014e121fabd6aec02f2255cfef70d6c0a7a6c0"
+      },
+      {
+        "path": "W009_S5_radiador_falha_sem_resposta_dt5s.csv",
+        "bytes": 976708,
+        "sha256": "3c87d9e3a296c0974b1bdb16f5f6844e8f64844a146bf01189f3699e278018f2"
+      },
+      {
+        "path": "W009_S6_radiador_falha_limitador_dt10s.csv",
+        "bytes": 543487,
+        "sha256": "7f7a5ffbceb9a635eb46682f5fcad6427bd5573370cf44dd29e81aa34a3836b0"
+      },
+      {
+        "path": "W009_S6_radiador_falha_limitador_dt5s.csv",
+        "bytes": 1085530,
+        "sha256": "27144738e13b588e03e2d0829212db28f487420d9bbe890da1598a42812a0df1"
+      },
+      {
+        "path": "W009_S7_partida_ramo_ampliado_dt10s.csv",
+        "bytes": 488489,
+        "sha256": "2496ca5b3b2143451b559e66bda606e91ef799b45d3c620ce57d19fcff5024bd"
+      },
+      {
+        "path": "W009_S7_partida_ramo_ampliado_dt5s.csv",
+        "bytes": 982337,
+        "sha256": "ccdb2949c2dadedf97696333ba4a9230c14988f63b909435c6e09085385235cb"
+      },
+      {
+        "path": "W009_S8_falha_limitador_antecipado_dt10s.csv",
+        "bytes": 557760,
+        "sha256": "6e4ebdc048fd04fa787057665001b3a0e8c080c3ac414d1e5f1a32db91907fac"
+      },
+      {
+        "path": "W009_S8_falha_limitador_antecipado_dt5s.csv",
+        "bytes": 1116726,
+        "sha256": "bff05364aa6b85fc888307b6bd8d207d7f07f7c1421e8e36a079f8faf6ca0ff7"
+      }
+    ],
+    "state_records": 34576,
+    "archive": {
+      "path": "modelo/W009_series_completas.zip",
+      "bytes": 4306539,
+      "sha256": "216b9676673b680aca9753a2daba1dd1eed56a2bcf58e1ec3cc9528ab969950b"
+    },
+    "all_scenarios_and_steps_included": true
+  }
+}

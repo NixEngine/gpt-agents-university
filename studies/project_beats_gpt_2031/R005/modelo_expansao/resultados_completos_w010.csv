@@ -1,0 +1,9 @@
+initial_temperature_C,final_temperature_C,initial_volume_L_assumed,initial_density_kg_m3,final_density_kg_m3,mass_kg,final_volume_L,volume_increase_mL,volume_increase_pct,mass_residual_kg,scope
+-60,40,1.0,937.4,834.7,0.9374,1.1230382173235893,123.03821732358932,12.303821732358934,0.0,expansao livre do fluido; nao dimensiona acumulador ou pressao
+-40,40,1.0,916.9,834.7,0.9169,1.0984784952677609,98.47849526776086,9.847849526776088,-1.1102230246251565e-16,expansao livre do fluido; nao dimensiona acumulador ou pressao
+20,40,1.0,855.3,834.7,0.8553,1.0246795255780519,24.679525578051866,2.4679525578051864,0.0,expansao livre do fluido; nao dimensiona acumulador ou pressao
+20,60,1.0,855.3,814.2,0.8553,1.0504789977892408,50.47899778924081,5.047899778924081,0.0,expansao livre do fluido; nao dimensiona acumulador ou pressao
+-60,40,2.0,937.4,834.7,1.8748,2.2460764346471787,246.07643464717864,12.303821732358934,0.0,expansao livre do fluido; nao dimensiona acumulador ou pressao
+-40,40,2.0,916.9,834.7,1.8338,2.1969569905355217,196.95699053552173,9.847849526776088,-2.220446049250313e-16,expansao livre do fluido; nao dimensiona acumulador ou pressao
+20,40,2.0,855.3,834.7,1.7106,2.0493590511561037,49.35905115610373,2.4679525578051864,0.0,expansao livre do fluido; nao dimensiona acumulador ou pressao
+20,60,2.0,855.3,814.2,1.7106,2.1009579955784816,100.95799557848161,5.047899778924081,0.0,expansao livre do fluido; nao dimensiona acumulador ou pressao

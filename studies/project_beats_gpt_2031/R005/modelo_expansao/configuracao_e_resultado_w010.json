@@ -1,0 +1,26 @@
+{
+  "source_url": "https://cms.chempoint.com/getmedia/27813f61-a6d3-4fa3-89d5-0999af23ce4a/SylthermXLTBrochure.pdf.aspx",
+  "source_table": "Tabela 5, SI, pagina impressa 14, indice PDF 12",
+  "density_kg_m3": {
+    "-60": 937.4,
+    "-40": 916.9,
+    "20": 855.3,
+    "40": 834.7,
+    "60": 814.2
+  },
+  "initial_volumes_L_assumed": [
+    1,
+    2
+  ],
+  "calculation": "V_final = V_initial * rho_initial / rho_final; mass constant",
+  "excluded": [
+    "compressibilidade",
+    "dilatacao do tanque",
+    "pressao do gas",
+    "vapor",
+    "compatibilidade",
+    "projeto mecanico do acumulador"
+  ],
+  "case_count": 8,
+  "max_mass_residual_kg": 2.220446049250313e-16
+}

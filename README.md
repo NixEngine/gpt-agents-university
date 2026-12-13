@@ -171,3 +171,8 @@ The R003 addendum adds an insulated enclosure, a structural honeycomb radiator w
 ## Project Beats GPT 2031 — R004: distributed regulation
 
 [Local responses, regional control and coordinated resources](studies/project_beats_gpt_2031/R004/README.md) specifies a functional autonomic-inspired architecture with mobilization and conservation/recovery modes. Eight proposed scenarios preserve local limits and one shared energy budget. A single reproducible arithmetic example links ice warming, melting and net absorbed heat. Drainage and post-treatment verification are part of the cycle. This is a design specification; no new simulator, integrated controller or hardware validation is claimed. Previous rounds remain preserved.
+
+
+## Project Beats GPT 2031 — R005: fluids by function and immersion
+
+[Separate fluid loops, thermal interfaces and reproducible calculations](studies/project_beats_gpt_2031/R005/README.md) develops a dielectric immersion loop coupled to thermal distribution without fluid mixing. W007 compares 36 hydraulic cases using temperature-specific primary data; W008 evaluates 15 exchanger cases; W009 provides eight four-hour scenarios at two time steps, with all 34,576 state records preserved in a downloadable archive; W010 quantifies eight expansion cases. Independent balances and numerical reproduction check the implementation. Cold-start and radiator-failure limitations remain visible; load reduction is not presented as unchanged-work efficiency. Commercial property calculations and the hypothetical transient network remain distinct. Private corpus sources are retained in the BVG bench.

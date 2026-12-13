@@ -1,0 +1,41 @@
+{
+  "date_local": "2026-12-12",
+  "raw_download_attempts": [
+    {
+      "name": "dow_syltherm_xlt_brochure.pdf",
+      "url": "https://cms.chempoint.com/getmedia/27813f61-a6d3-4fa3-89d5-0999af23ce4a/SylthermXLTBrochure.pdf.aspx",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "shell_s3x_tds_2021.pdf",
+      "url": "https://www.shell.in/business/lubricants-and-engine-oils/sector-expertise/process-oils/immersion-cooling-fluids/_jcr_content/root/main/section_1327176521/text_485820167.multi.stream/1661500072322/977defff023425a0a5a6d5995a7c9509ec42dc7f/tds-immersion-cooling-fluid-s3-x.pdf",
+      "bytes": 87759,
+      "sha256": "28bc60e41a4f5767f6c33ef4fa7ed7c2b17df475675cd7bd951a3a3fffb22a95"
+    },
+    {
+      "name": "shell_immersion_material_compatibility.pdf",
+      "url": "https://www.shell.in/business/lubricants-and-engine-oils/sector-expertise/process-oils/immersion-cooling-fluids/_jcr_content/root/main/section_1327176521/text_485820167.multi.stream/1670322520424/0855319fd60995fa625688ac5db228850281025c/shell-immersion-cooling-fluid-material-compatibility-guide.pdf",
+      "bytes": 205642,
+      "sha256": "7bdf4284a3ace21bb9ff7c0575d323e867629bffb1f9aca015414c03832af201"
+    },
+    {
+      "name": "shell_s3x_techxplorer_2024.pdf",
+      "url": "https://www.shell.com/what-we-do/technology-and-innovation/shell-techxplorer-digest/2024-2-shell-techxplorer-digest/_jcr_content/root/main/section_1944918422/text_52551135_copy.multi.stream/1733905937706/9fd4662bd944feff58b1b5f08ab89e570e99c4ac/STCHDigest2024_12_shivaprasad.pdf",
+      "bytes": 1854189,
+      "sha256": "e55d5ea5ff59f7eb16e2073ad3844409d7b648953bee64597fbe51c199b8c548"
+    },
+    {
+      "name": "fuchs_immersion_brochure_us.pdf",
+      "url": "https://wwwfuchscom-94ba.kxcdn.com/fileadmin/us/product-data/Single-Phase-Immersion-Cooling-Fluids_Brochure_US.pdf",
+      "error": "HTTP Error 451: Unknown"
+    },
+    {
+      "name": "castrol_dc15_pds_2023.pdf",
+      "url": "https://www.castrol.com/content/dam/castrol/country-sites-new/en_gb/united-kingdom/home/documents/products/castrol-on-immersion-cooling-fluid-dc-15-product-data.pdf",
+      "bytes": 43215,
+      "sha256": "03868b7b04d8c05ced1f33441c1f6df863e4690b8848973fc4400c9005b145f9"
+    }
+  ],
+  "cache_excluded_from_deliverable": true,
+  "note": "Originals and text extractions are consultation cache; references, numerical facts and metadata retained in deliverable."
+}

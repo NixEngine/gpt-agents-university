@@ -1,0 +1,91 @@
+{
+  "files": [
+    {
+      "path": "W009_S1_carga_dt10s.csv",
+      "bytes": 498043,
+      "sha256": "0bb22b48ff16e72582763793f485a27f1abbbf7b9ac69ae460aa07bf977a70a4"
+    },
+    {
+      "path": "W009_S1_carga_dt5s.csv",
+      "bytes": 994529,
+      "sha256": "b3ebfaae7ceb52736e3a2535e9979631f8e5e3aa5db36e900fcab9b5c709d411"
+    },
+    {
+      "path": "W009_S2_carga_dreno_dt10s.csv",
+      "bytes": 527651,
+      "sha256": "393f00d71907e25583e408ada79a6f04d2d57ee6eeb0727d97867466724d17e1"
+    },
+    {
+      "path": "W009_S2_carga_dreno_dt5s.csv",
+      "bytes": 1054369,
+      "sha256": "6ef913aee973b98a01266dc37a885a6745b414e90ab4433fe5fddb362fb1c755"
+    },
+    {
+      "path": "W009_S3_conservacao_dt10s.csv",
+      "bytes": 481902,
+      "sha256": "fbe6e23ffdd5003d0cf9f697e8ccc5842972fb55b4348008fb9cef94e637423c"
+    },
+    {
+      "path": "W009_S3_conservacao_dt5s.csv",
+      "bytes": 962069,
+      "sha256": "5e7c536184923a725c8d80cd5d2e215d3ad6a39816de355b49b574fd09760439"
+    },
+    {
+      "path": "W009_S4_partida_fria_dt10s.csv",
+      "bytes": 485393,
+      "sha256": "999fc36ede9aed012c188e76e97680a62e027a9deccd1d390ac3b7b1f8a9cf88"
+    },
+    {
+      "path": "W009_S4_partida_fria_dt5s.csv",
+      "bytes": 969921,
+      "sha256": "334c6e9dca5a79a16d223cc92b0e06126ca660062c77cbb998d794f3cf6617ba"
+    },
+    {
+      "path": "W009_S5_radiador_falha_sem_resposta_dt10s.csv",
+      "bytes": 488816,
+      "sha256": "5e1dd59821e1d092f3a7edc626014e121fabd6aec02f2255cfef70d6c0a7a6c0"
+    },
+    {
+      "path": "W009_S5_radiador_falha_sem_resposta_dt5s.csv",
+      "bytes": 976708,
+      "sha256": "3c87d9e3a296c0974b1bdb16f5f6844e8f64844a146bf01189f3699e278018f2"
+    },
+    {
+      "path": "W009_S6_radiador_falha_limitador_dt10s.csv",
+      "bytes": 543487,
+      "sha256": "7f7a5ffbceb9a635eb46682f5fcad6427bd5573370cf44dd29e81aa34a3836b0"
+    },
+    {
+      "path": "W009_S6_radiador_falha_limitador_dt5s.csv",
+      "bytes": 1085530,
+      "sha256": "27144738e13b588e03e2d0829212db28f487420d9bbe890da1598a42812a0df1"
+    },
+    {
+      "path": "W009_S7_partida_ramo_ampliado_dt10s.csv",
+      "bytes": 488489,
+      "sha256": "2496ca5b3b2143451b559e66bda606e91ef799b45d3c620ce57d19fcff5024bd"
+    },
+    {
+      "path": "W009_S7_partida_ramo_ampliado_dt5s.csv",
+      "bytes": 982337,
+      "sha256": "ccdb2949c2dadedf97696333ba4a9230c14988f63b909435c6e09085385235cb"
+    },
+    {
+      "path": "W009_S8_falha_limitador_antecipado_dt10s.csv",
+      "bytes": 557760,
+      "sha256": "6e4ebdc048fd04fa787057665001b3a0e8c080c3ac414d1e5f1a32db91907fac"
+    },
+    {
+      "path": "W009_S8_falha_limitador_antecipado_dt5s.csv",
+      "bytes": 1116726,
+      "sha256": "bff05364aa6b85fc888307b6bd8d207d7f07f7c1421e8e36a079f8faf6ca0ff7"
+    }
+  ],
+  "state_records": 34576,
+  "archive": {
+    "path": "modelo/W009_series_completas.zip",
+    "bytes": 4306539,
+    "sha256": "216b9676673b680aca9753a2daba1dd1eed56a2bcf58e1ec3cc9528ab969950b"
+  },
+  "all_scenarios_and_steps_included": true
+}

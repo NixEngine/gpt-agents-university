@@ -1,0 +1,16 @@
+T_fonte_entrada_C,T_destino_entrada_C,C_fonte_W_K,C_destino_W_K,UA_W_K,epsilon,condutancia_efetiva_W_K,Q_assinado_se_conectado_W,Q_aquecimento_permitido_W,T_fonte_saida_rota_aquecimento_C,T_destino_saida_rota_aquecimento_C,estado_rota_aquecimento,hipotese
+8,10,10,20,2,0.17378713175787652,1.7378713175787652,-3.4757426351575305,0.0,8.0,10.0,isolada_por_gradiente,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+8,10,10,20,5,0.3622655728275478,3.622655728275478,-7.245311456550956,0.0,8.0,10.0,isolada_por_gradiente,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+8,10,10,20,10,0.5647334016064162,5.647334016064161,-11.294668032128323,0.0,8.0,10.0,isolada_por_gradiente,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+8,10,10,20,20,0.7746003264394359,7.746003264394359,-15.492006528788718,0.0,8.0,10.0,isolada_por_gradiente,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+8,10,10,20,40,0.9274211165042462,9.274211165042463,-18.548422330084925,0.0,8.0,10.0,isolada_por_gradiente,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+20,10,10,20,2,0.17378713175787652,1.7378713175787652,17.378713175787652,17.378713175787652,18.262128682421235,10.868935658789383,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+20,10,10,20,5,0.3622655728275478,3.622655728275478,36.22655728275478,36.22655728275478,16.37734427172452,11.81132786413774,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+20,10,10,20,10,0.5647334016064162,5.647334016064161,56.47334016064161,56.47334016064161,14.35266598393584,12.82366700803208,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+20,10,10,20,20,0.7746003264394359,7.746003264394359,77.46003264394359,77.46003264394359,12.253996735605641,13.87300163219718,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+20,10,10,20,40,0.9274211165042462,9.274211165042463,92.74211165042462,92.74211165042462,10.725788834957537,14.637105582521231,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+35,10,10,20,2,0.17378713175787652,1.7378713175787652,43.44678293946913,43.44678293946913,30.655321706053087,12.172339146973457,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+35,10,10,20,5,0.3622655728275478,3.622655728275478,90.56639320688696,90.56639320688696,25.943360679311304,14.528319660344348,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+35,10,10,20,10,0.5647334016064162,5.647334016064161,141.18335040160403,141.18335040160403,20.881664959839597,17.0591675200802,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+35,10,10,20,20,0.7746003264394359,7.746003264394359,193.65008160985897,193.65008160985897,15.634991839014102,19.682504080492947,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas
+35,10,10,20,40,0.9274211165042462,9.274211165042463,231.85527912606156,231.85527912606156,11.814472087393845,21.592763956303077,aberta,contracorrente_estacionario; propriedades_constantes; sem_perdas_externas

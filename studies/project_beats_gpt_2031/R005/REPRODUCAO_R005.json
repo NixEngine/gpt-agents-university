@@ -1,0 +1,28 @@
+{
+  "command": "python modelo/estudo_multifluidos.py",
+  "exit_code": 0,
+  "byte_identical_output_count": 20,
+  "sha256_outputs": {
+    "modelo/W007_hidraulica_completa.csv": "3297a6883ca1ecd57d08f0a717f38eb35118ae9049b7a10fac9ebb3f39e96cd3",
+    "modelo/W008_trocador_completo.csv": "55bb161f75878488110c30f1bf1c2d55e515e966411d098002b8fbc39a493c4a",
+    "modelo/W009_S1_carga_dt10s.csv": "0bb22b48ff16e72582763793f485a27f1abbbf7b9ac69ae460aa07bf977a70a4",
+    "modelo/W009_S1_carga_dt5s.csv": "b3ebfaae7ceb52736e3a2535e9979631f8e5e3aa5db36e900fcab9b5c709d411",
+    "modelo/W009_S2_carga_dreno_dt10s.csv": "393f00d71907e25583e408ada79a6f04d2d57ee6eeb0727d97867466724d17e1",
+    "modelo/W009_S2_carga_dreno_dt5s.csv": "6ef913aee973b98a01266dc37a885a6745b414e90ab4433fe5fddb362fb1c755",
+    "modelo/W009_S3_conservacao_dt10s.csv": "fbe6e23ffdd5003d0cf9f697e8ccc5842972fb55b4348008fb9cef94e637423c",
+    "modelo/W009_S3_conservacao_dt5s.csv": "5e7c536184923a725c8d80cd5d2e215d3ad6a39816de355b49b574fd09760439",
+    "modelo/W009_S4_partida_fria_dt10s.csv": "999fc36ede9aed012c188e76e97680a62e027a9deccd1d390ac3b7b1f8a9cf88",
+    "modelo/W009_S4_partida_fria_dt5s.csv": "334c6e9dca5a79a16d223cc92b0e06126ca660062c77cbb998d794f3cf6617ba",
+    "modelo/W009_S5_radiador_falha_sem_resposta_dt10s.csv": "5e1dd59821e1d092f3a7edc626014e121fabd6aec02f2255cfef70d6c0a7a6c0",
+    "modelo/W009_S5_radiador_falha_sem_resposta_dt5s.csv": "3c87d9e3a296c0974b1bdb16f5f6844e8f64844a146bf01189f3699e278018f2",
+    "modelo/W009_S6_radiador_falha_limitador_dt10s.csv": "7f7a5ffbceb9a635eb46682f5fcad6427bd5573370cf44dd29e81aa34a3836b0",
+    "modelo/W009_S6_radiador_falha_limitador_dt5s.csv": "27144738e13b588e03e2d0829212db28f487420d9bbe890da1598a42812a0df1",
+    "modelo/W009_S7_partida_ramo_ampliado_dt10s.csv": "2496ca5b3b2143451b559e66bda606e91ef799b45d3c620ce57d19fcff5024bd",
+    "modelo/W009_S7_partida_ramo_ampliado_dt5s.csv": "ccdb2949c2dadedf97696333ba4a9230c14988f63b909435c6e09085385235cb",
+    "modelo/W009_S8_falha_limitador_antecipado_dt10s.csv": "6e4ebdc048fd04fa787057665001b3a0e8c080c3ac414d1e5f1a32db91907fac",
+    "modelo/W009_S8_falha_limitador_antecipado_dt5s.csv": "bff05364aa6b85fc888307b6bd8d207d7f07f7c1421e8e36a079f8faf6ca0ff7",
+    "modelo/W009_resumo_todos.csv": "a0f0adab6953af35529c3475b852f0a4c8b5b9b85887acc97e2fec84a47f80ee",
+    "modelo/verificacao_numerica.json": "1d4b558e007fcf797e15bbaa68aa3e56bd3e7d10af493b798d17ab1c5a89b0df"
+  },
+  "stdout": "{\"W007_casos\": 36, \"W008_casos\": 15, \"W009_cenarios\": 8, \"W009_passos_por_cenario\": [10, 5], \"W009_linhas_brutas\": 34576, \"residuo_energia_max_J\": 5.238689482212067e-09}\n"
+}

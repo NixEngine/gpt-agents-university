@@ -1,0 +1,92 @@
+{
+  "scope": "independent algebraic review plus Darcy calculation and trapezoidal battery loss integration; not full suite rerun",
+  "sha256": {
+    "estudo_multifluidos.py": "4870c2eb37f78b28a1f620ce0785db70d4dc7befbebbbcd5986fb0a5962c96de",
+    "configuracao.json": "176f61715c8f339530b2411b42518d1e8e1e913ee26ff9120c0e58b2788b18a4",
+    "W007_hidraulica_completa.csv": "3297a6883ca1ecd57d08f0a717f38eb35118ae9049b7a10fac9ebb3f39e96cd3",
+    "W008_trocador_completo.csv": "55bb161f75878488110c30f1bf1c2d55e515e966411d098002b8fbc39a493c4a",
+    "W009_resumo_todos.csv": "a0f0adab6953af35529c3475b852f0a4c8b5b9b85887acc97e2fec84a47f80ee",
+    "verificacao_numerica.json": "1d4b558e007fcf797e15bbaa68aa3e56bd3e7d10af493b798d17ab1c5a89b0df"
+  },
+  "W007_Darcy_alternative": [
+    {
+      "fluid": "SYLTHERM_XLT",
+      "T_C": -20,
+      "D_mm": 6,
+      "flow_L_min_independent": 0.7930616621303539,
+      "Re_independent": 811.0632578703324,
+      "dp_Darcy_Pa": 2576.335930763017,
+      "dp_CSV_Pa": 2576.335930763017,
+      "delta_dp_Pa": 0.0,
+      "pump_electric_W": 0.11351073641428171,
+      "pump_CSV_W": 0.11351073641428171
+    },
+    {
+      "fluid": "DOWFROST_50pct_PG_volume",
+      "T_C": -20,
+      "D_mm": 6,
+      "flow_L_min_independent": 0.33459210787891974,
+      "Re_independent": 17.206460958819278,
+      "dp_Darcy_Pa": 25602.784389954384,
+      "dp_CSV_Pa": 25602.784389954377,
+      "delta_dp_Pa": 7.275957614183426e-12,
+      "pump_electric_W": 0.4759160887002411,
+      "pump_CSV_W": 0.475916088700241
+    }
+  ],
+  "W007_outside_laminar": [
+    {
+      "fluid": "SYLTHERM_XLT",
+      "T_C": 20.0,
+      "D_mm": 4.0,
+      "Re": 2566.1874087696774,
+      "dp_empty": true,
+      "pump_empty": true
+    },
+    {
+      "fluid": "SYLTHERM_XLT",
+      "T_C": 40.0,
+      "D_mm": 4.0,
+      "Re": 3509.480553294275,
+      "dp_empty": true,
+      "pump_empty": true
+    },
+    {
+      "fluid": "SYLTHERM_XLT",
+      "T_C": 40.0,
+      "D_mm": 6.0,
+      "Re": 2339.653702196183,
+      "dp_empty": true,
+      "pump_empty": true
+    }
+  ],
+  "W007_max_entrance_ratio_valid": 0.3509480553294275,
+  "S7_global": {
+    "input_Wh": 341.1015861477891,
+    "ambient_output_Wh": 71.39160821157047,
+    "stored_change_Wh": 269.7099779362174,
+    "balance_residual_J": -4.423782229423523e-09,
+    "battery_internal_transfer_Wh": 143.39296497710347,
+    "heater_Wh": 333.1015861477889,
+    "pump_Wh": 8.0
+  },
+  "S7_battery_independent_trapezoid": {
+    "storage_change_Wh": 129.0649316768782,
+    "delivered_Wh": 143.39296497710347,
+    "ambient_loss_Wh": 14.328033377993393,
+    "balance_difference_J": -0.0002799652284011245
+  },
+  "W008_LMTD_alternative": {
+    "Th_in_C": 35,
+    "Tc_in_C": 10,
+    "UA_W_K": 10,
+    "Th_out_C": 20.881664959839597,
+    "Tc_out_C": 17.0591675200802,
+    "pinch1_K": 17.9408324799198,
+    "pinch2_K": 10.881664959839597,
+    "LMTD_K": 14.118335040160403,
+    "Q_by_UA_LMTD_W": 141.18335040160403,
+    "Q_by_epsilon_NTU_CSV_W": 141.18335040160403,
+    "difference_W": 0.0
+  }
+}
