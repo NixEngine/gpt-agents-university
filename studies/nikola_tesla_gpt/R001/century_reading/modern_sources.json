@@ -1,0 +1,49 @@
+{
+  "scope": "Targeted primary-source comparison only; no full reading of these two modern papers; not an exhaustive review.",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "Generating Light from Darkness",
+      "authors": [
+        "Aaswath P. Raman",
+        "Wei Li",
+        "Shanhui Fan"
+      ],
+      "year": 2019,
+      "doi": "10.1016/j.joule.2019.08.009",
+      "url": "https://www.sciencedirect.com/science/article/pii/S254243511930412X",
+      "inspected": "Primary abstract and highlights via search; bibliographic entry at Stanford author group.",
+      "full_text_read": false,
+      "web_refs": [
+        "turn185382150search0",
+        "turn728523371view1"
+      ],
+      "supported_use": "Thermoelectric generation using radiative cooling to sky, 25mW/m2 demonstration. Not confirmation of Tesla closed-cycle engine."
+    },
+    {
+      "id": "M2",
+      "title": "A novel energy efficient path for nitrogen fixation using a non-thermal arc",
+      "authors": [
+        "Iqbal Muzammil",
+        "Dae Hoon Lee",
+        "Duy Khoe Dinh",
+        "Hongjae Kang",
+        "Seon Ah Roh",
+        "You-Na Kim",
+        "Seongil Choi",
+        "Chanmi Jung",
+        "Young-Hoon Song"
+      ],
+      "year": 2021,
+      "doi": "10.1039/D1RA01357B",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2021/ra/d1ra01357b",
+      "inspected": "Primary abstract and conclusions via search. Direct full-page open unavailable.",
+      "full_text_read": false,
+      "web_refs": [
+        "turn185382150search4",
+        "turn185382150search5"
+      ],
+      "supported_use": "Energy-efficiency optimum and production optimum occur under different conditions; modern plasma-fixation research question, not proof of Tesla yield."
+    }
+  ]
+}

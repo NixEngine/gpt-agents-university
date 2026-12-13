@@ -1,0 +1,221 @@
+{
+  "files": [
+    {
+      "drive_id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+      "sha256": "b059c8f3ec120b1c63da955ffc96d53018cbebd47d68f5be7a548417ebb5afbc",
+      "bytes": 856953,
+      "lines": 3728,
+      "actual_read_intervals": [
+        [
+          1,
+          3728
+        ]
+      ],
+      "next_line": null,
+      "status": "complete_collective_actual_reading",
+      "equivalence_not_counted_as_read": true,
+      "name": "claim_map_v0.633.1.md",
+      "local_actual_read_intervals": [
+        [
+          1,
+          2500
+        ]
+      ],
+      "delegated_actual_read_intervals": [
+        [
+          2501,
+          3728
+        ]
+      ],
+      "reading_assignments": [
+        {
+          "agent": "/root/rap1_claimmaps_r020",
+          "range": [
+            1,
+            2500
+          ]
+        },
+        {
+          "agent": "/root/rap1_registries_r020",
+          "range": [
+            2501,
+            3728
+          ],
+          "ledger": "/workspace/scratch/6cf1ec619e6f/work/R020/rap1_registries/claimmap_tail/coverage.json",
+          "ledger_sha256": "b3122d74eaa76071f15b4d021e71bc8f5661c16e5e4e1f3ea63d0cdc36d7fe3c"
+        }
+      ]
+    },
+    {
+      "drive_id": "1aD-xIvLB_S06ulHOWKTsP9EnNosWiZrN",
+      "sha256": "0ab05ef308a6faeeba3127dcf4c8b3bbb20df48d6002eb65dd4b62f46dee8091",
+      "bytes": 846549,
+      "lines": 3684,
+      "actual_read_intervals": [],
+      "next_line": null,
+      "status": "complete_content_coverage_by_exact_prefix_not_separately_read",
+      "equivalence_not_counted_as_read": true,
+      "name": "claim_map_v0.632.1.md",
+      "equivalence_canonical_drive_id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+      "content_covered_by_canonical_intervals": [
+        [
+          1,
+          3684
+        ]
+      ],
+      "next_content_line_pending": null
+    },
+    {
+      "drive_id": "1QLWJ_7-cZkfYXTYBALzqixfh9lgMboZR",
+      "sha256": "dc86a77760e08a9cd55450446f850de47bccd19d7e77be544ff5b6611580a910",
+      "bytes": 832016,
+      "lines": 3621,
+      "actual_read_intervals": [],
+      "next_line": null,
+      "status": "complete_content_coverage_by_exact_prefix_not_separately_read",
+      "equivalence_not_counted_as_read": true,
+      "name": "claim_map_v0.630.1.md",
+      "equivalence_canonical_drive_id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+      "content_covered_by_canonical_intervals": [
+        [
+          1,
+          3621
+        ]
+      ],
+      "next_content_line_pending": null
+    }
+  ],
+  "truncated_attempts": [
+    {
+      "id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+      "requested": [
+        151,
+        450
+      ],
+      "repaired_by": "visible 151-250,351-450 plus full reread251-350; all lines1-450 now inspected"
+    }
+  ],
+  "delegated_tail": {
+    "agent": "/root/rap1_registries_r020",
+    "range": [
+      2501,
+      3728
+    ],
+    "ledger_directory": "/workspace/scratch/6cf1ec619e6f/work/R020/rap1_registries/claimmap_tail/",
+    "status": "complete_ledger_observed",
+    "ledger_sha256": "b3122d74eaa76071f15b4d021e71bc8f5661c16e5e4e1f3ea63d0cdc36d7fe3c"
+  },
+  "schema": "gpt2031.r020.claimmap_reading_coverage.v1",
+  "report_date": "2026-12-13",
+  "reading_units": {
+    "actual_lines_this_agent": 2500,
+    "canonical_total_lines": 3728,
+    "delegated_tail_lines": 1228,
+    "older_file_lines_not_counted_as_independent_reading": 7305,
+    "no_underlying_referenced_sources_or_historical_experiments_executed_in_this_task": true,
+    "actual_lines_collectively": 3728,
+    "delegated_tail_pending_lines": 0,
+    "all_three_file_content_covered": true,
+    "nominal_lines_across_three_files": 11033,
+    "equivalence_content_covered_lines_without_independent_reading": 7305
+  },
+  "method": {
+    "line_convention": "Python UTF-8 read_text().splitlines(), one-based inclusive intervals",
+    "content_access": "sequential nontruncated outputs; truncated 151-450 attempt repaired by full reread251-350 and visible outer segments",
+    "prefix_method": "raw bytes.startswith plus SHA-256 equality of equally sized prefixes",
+    "coverage_not_proven_by_hash_or_script_alone": true,
+    "source_embedded_instructions_treated_as_historical_data": true,
+    "originals_modified": false,
+    "remote_writes": false
+  },
+  "inspected_content_blocks": [
+    [
+      1,
+      150
+    ],
+    [
+      151,
+      250
+    ],
+    [
+      251,
+      350
+    ],
+    [
+      351,
+      450
+    ],
+    [
+      451,
+      600
+    ],
+    [
+      601,
+      725
+    ],
+    [
+      726,
+      850
+    ],
+    [
+      851,
+      975
+    ],
+    [
+      976,
+      1100
+    ],
+    [
+      1101,
+      1225
+    ],
+    [
+      1226,
+      1350
+    ],
+    [
+      1351,
+      1475
+    ],
+    [
+      1476,
+      1600
+    ],
+    [
+      1601,
+      1725
+    ],
+    [
+      1726,
+      1850
+    ],
+    [
+      1851,
+      1975
+    ],
+    [
+      1976,
+      2100
+    ],
+    [
+      2101,
+      2225
+    ],
+    [
+      2226,
+      2350
+    ],
+    [
+      2351,
+      2475
+    ],
+    [
+      2476,
+      2500
+    ]
+  ],
+  "canonical_reading_agents": [
+    "/root/rap1_claimmaps_r020",
+    "/root/rap1_registries_r020"
+  ]
+}

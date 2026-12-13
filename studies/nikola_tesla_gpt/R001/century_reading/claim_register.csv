@@ -1,0 +1,13 @@
+claim_id,printed_pages,topic,source_evidence_kind,qualification,proposed_investigation
+T1900-01,175–178,Human energy E=1/2MV2,Analogy and program,V explicitly hypothetical and not computable in the article,Define outcomes and units rather than equating social value to kinetic energy
+T1900-02,180–181,Electrical nitrogen fixation,Author-described experiments plus industrial forecast,No product yield or full energy balance provided in article,Compare chemically measured useful product per total input energy
+T1900-03,184–187,Remote automaton,Apparatus described and photographed,Operator judgment explicitly called borrowed mind,Keep decision origin and command authorization observable
+T1900-04,187,Independent adaptive automaton,Proposed plan,Own mind defined operationally; conceived plan not completed demonstration,Test autonomy and memory effects separately
+T1900-05,195,Hydroelectric electrolysis metallurgy,Industrial proposal and calculation,Burning hydrogen for heat; not explicitly modern direct hydrogen ore reduction,Close process balance including coproducts and all fuels
+T1900-06,196–199,Materials and conversion,"Mixed demonstrations, failures and forecasts",Ironless motor results inferior; cold-coal battery failure admitted,Track metric-specific tradeoffs and failed pathways
+T1900-07,201,Thermopile with space cold sink,Thought experiment,External thermal gradient part of system,Model and measure coupling to external entropy sink
+T1900-08,201–204,Self-acting cold-hole engine,Hypothesis and incomplete apparatus programme,Machine not yet produced; liquid-air consumer gain offset at producer,Include refrigerator restoration work and stored resources
+T1900-09,"186–189,204–206",Resonant energy and signaling,Photographs and author-described demonstrations,Images do not determine complete coupling paths or end-to-end efficiency,Model entire source-environment-receiver-load circuit
+T1900-10,208,Condenser and extreme discharge,Described mechanism and author estimates,Stored-energy release rate differs from energy creation and average output,"Track pulse energy, peak and mean power separately"
+T1900-11,209–210,Global wireless industrial power,Extrapolation from observations and model plants,"No industrially significant power sent large distance yet, explicitly admittedp210","Separate detectable signal, useful load power and scaling evidence"
+T1900-12,211,Scientific receptivity and reserve,Author conclusion,Tesla ends before separate Roosevelt article,Read final qualifications and preserve authorship boundary

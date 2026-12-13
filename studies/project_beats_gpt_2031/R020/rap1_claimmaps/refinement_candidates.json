@@ -1,0 +1,250 @@
+{
+  "schema": "gpt2031.r020.claimmap_refinement_candidates.v1",
+  "date": "2026-12-13",
+  "status": "proposal_not_implemented_or_tested",
+  "evidence_level": "secondary_documentary_claim_map",
+  "historical_experiments_rerun": false,
+  "source_drive_id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+  "source_sha256": "b059c8f3ec120b1c63da955ffc96d53018cbebd47d68f5be7a548417ebb5afbc",
+  "candidates": [
+    {
+      "id": "CALIBRATION_FALLBACK_STATUS",
+      "proposed_rule": "O número de reserva mantém a classificação de reserva após calibração sem solução.",
+      "source_line_anchors": [
+        154
+      ],
+      "claim_ids": [
+        "CM-23020"
+      ],
+      "candidate_fields": [
+        "calibration_status",
+        "fallback_origin",
+        "failure_reason",
+        "calibration_domain",
+        "unit"
+      ],
+      "suggested_acceptance_checks_not_executed": [
+        "Aceitar reserva apenas com rótulo próprio e escopo delimitado.",
+        "Rejeitar narrativa calibrado quando calibration_status é failed."
+      ],
+      "transfer_status": "hypothesis_requires_destination_validation"
+    },
+    {
+      "id": "COMPONENT_IDENTITY_LINEAGE",
+      "proposed_rule": "Identidade liga componente, bytes, linhagem, configuração, unidades e domínio.",
+      "source_line_anchors": [
+        412,
+        429,
+        887,
+        900
+      ],
+      "claim_ids": [
+        "CM-22813–CM-22830",
+        "CM-22707–CM-22720"
+      ],
+      "candidate_fields": [
+        "component_id",
+        "content_sha256",
+        "lineage_id",
+        "configuration_digest",
+        "domain",
+        "unit"
+      ],
+      "suggested_acceptance_checks_not_executed": [
+        "Não fundir mesmo ordinal com configurações distintas.",
+        "Preservar a correção como novo registro de identidade."
+      ],
+      "transfer_status": "hypothesis_requires_destination_validation"
+    },
+    {
+      "id": "COVERAGE_DENOMINATORS",
+      "proposed_rule": "Cobertura distingue população, tentativa, avaliabilidade, conclusão e aprovação.",
+      "source_line_anchors": [
+        674,
+        689,
+        709,
+        721,
+        755,
+        793,
+        796
+      ],
+      "claim_ids": [
+        "CM-22524",
+        "CM-22538",
+        "CM-22557–CM-22569",
+        "CM-22601",
+        "CM-22633–CM-22636"
+      ],
+      "candidate_fields": [
+        "population_id",
+        "requested",
+        "enumerated",
+        "attempted",
+        "evaluable",
+        "completed",
+        "passed",
+        "sensitivity_limit"
+      ],
+      "suggested_acceptance_checks_not_executed": [
+        "Nenhum elegível difere de ausência observada.",
+        "Domínio não testado não herda aprovação dos casos executados."
+      ],
+      "transfer_status": "hypothesis_requires_destination_validation"
+    },
+    {
+      "id": "OBSERVATION_PREDICTION_NEUTRAL",
+      "proposed_rule": "Estabilidade, acompanhamento e disponibilidade permanecem métricas distintas.",
+      "source_line_anchors": [
+        2197,
+        2199,
+        2221,
+        2223,
+        2274,
+        2277,
+        2302,
+        2305,
+        2327,
+        2342
+      ],
+      "claim_ids": [
+        "CM-24121–CM-24123",
+        "CM-24138–CM-24140",
+        "CM-24177–CM-24180",
+        "CM-24198–CM-24201",
+        "CM-24216–CM-24231"
+      ],
+      "candidate_fields": [
+        "output_kind",
+        "source_age",
+        "prediction_horizon",
+        "slew_bound",
+        "tracking_error",
+        "revocation_reason",
+        "availability_by_kind"
+      ],
+      "suggested_acceptance_checks_not_executed": [
+        "Previsão não se declara medição fresca.",
+        "Saída dentro de limites não aprova automaticamente acompanhamento."
+      ],
+      "transfer_status": "hypothesis_requires_destination_validation"
+    },
+    {
+      "id": "BITEMPORAL_CORRECTIONS",
+      "proposed_rule": "Correção atual conserva a evidência disponível na decisão passada.",
+      "source_line_anchors": [
+        2353,
+        2355,
+        2375,
+        2377,
+        2400,
+        2405
+      ],
+      "claim_ids": [
+        "CM-24235–CM-24237",
+        "CM-24250–CM-24252",
+        "CM-24268–CM-24273"
+      ],
+      "candidate_fields": [
+        "decision_id",
+        "decision_time",
+        "evidence_cutoff",
+        "projection_kind",
+        "correction_of",
+        "applies_retroactively"
+      ],
+      "suggested_acceptance_checks_not_executed": [
+        "Correção muda BEST_KNOWN_NOW sem reescrever AS_KNOWN_AT_DECISION.",
+        "Exportação sem perspectiva temporal é insuficiente."
+      ],
+      "transfer_status": "hypothesis_requires_destination_validation"
+    },
+    {
+      "id": "UNCERTAIN_EFFECT_RECONCILIATION",
+      "proposed_rule": "Resposta interrompida mantém efeito incerto até reconciliação.",
+      "source_line_anchors": [
+        1953,
+        2258,
+        2259,
+        2475,
+        2479
+      ],
+      "claim_ids": [
+        "CM-23912",
+        "CM-24168–CM-24169",
+        "CM-24322–CM-24326"
+      ],
+      "candidate_fields": [
+        "operation_id",
+        "emission_state",
+        "effect_state",
+        "receipt_id",
+        "reconciled_at",
+        "deduplication_key"
+      ],
+      "suggested_acceptance_checks_not_executed": [
+        "Ausência de ACK não muda efeito para cancelled.",
+        "Retomada consulta recibo e estado antes de reemitir."
+      ],
+      "transfer_status": "hypothesis_requires_destination_validation"
+    },
+    {
+      "id": "INTEGRITY_IDENTITY_FRESHNESS",
+      "proposed_rule": "Digest, emissor, atualidade e preservação semântica são verificações separadas.",
+      "source_line_anchors": [
+        2423,
+        2426,
+        2447,
+        2467,
+        2469,
+        2489,
+        2491
+      ],
+      "claim_ids": [
+        "CM-24284–CM-24287",
+        "CM-24301",
+        "CM-24314–CM-24316",
+        "CM-24329–CM-24331"
+      ],
+      "candidate_fields": [
+        "bytes_verified",
+        "issuer_authenticated",
+        "freshness_valid",
+        "semantic_fields_preserved",
+        "search_scope"
+      ],
+      "suggested_acceptance_checks_not_executed": [
+        "Raiz correta com campos semânticos perdidos não recebe verificabilidade integral.",
+        "Busca sem resultados não prova inexistência de alvo."
+      ],
+      "transfer_status": "hypothesis_requires_destination_validation"
+    },
+    {
+      "id": "EVIDENCE_INDEPENDENCE",
+      "proposed_rule": "Transformações da mesma origem não contam como novas aquisições independentes.",
+      "source_line_anchors": [
+        1383,
+        1393,
+        1709,
+        1715,
+        2363
+      ],
+      "claim_ids": [
+        "CM-23472–CM-23482",
+        "CM-23721–CM-23727",
+        "CM-24245"
+      ],
+      "candidate_fields": [
+        "acquisition_id",
+        "campaign_id",
+        "derived_from",
+        "representation_kind",
+        "independence_status"
+      ],
+      "suggested_acceptance_checks_not_executed": [
+        "Exportações diferentes da mesma série preservam uma origem.",
+        "Horário no nome não prova nova aquisição."
+      ],
+      "transfer_status": "hypothesis_requires_destination_validation"
+    }
+  ]
+}

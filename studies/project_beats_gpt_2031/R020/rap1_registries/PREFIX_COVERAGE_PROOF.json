@@ -1,0 +1,267 @@
+{
+  "scope": "Coverage correction only; no reading/execution of sources indexed by these registries.",
+  "versions": [
+    {
+      "version": "0.630.1",
+      "file_id": "1lVQk8-mYLXDgOHMMBzC3HdgveaR0LVcP",
+      "bytes": 1418314,
+      "lines": 7414,
+      "sha256": "aee28a234bd83f528932b19fc2d6e6dc15352cb8bd5f0beaf4fa270daf825a64",
+      "current_drive_sha256_matches": true,
+      "current_drive_size_matches": true
+    },
+    {
+      "version": "0.632.1",
+      "file_id": "1BCgu_kArHARmHFYY1SPn6ZITWgn8mMHk",
+      "bytes": 1444004,
+      "lines": 7560,
+      "sha256": "d7dab38350ec08ab375f110c648f05eef0484cd2c71fd223365b33dd3c18c99b",
+      "current_drive_sha256_matches": true,
+      "current_drive_size_matches": true
+    },
+    {
+      "version": "0.633.1",
+      "file_id": "1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S",
+      "bytes": 1462812,
+      "lines": 7662,
+      "sha256": "a2abe84777b243f9db5d75d525f0abb08474ec044e2b5a789afec28ee8961b1b",
+      "current_drive_sha256_matches": true,
+      "current_drive_size_matches": true
+    }
+  ],
+  "prior_ledger": {
+    "path": "R019/rap1/registry_reading/coverage.json",
+    "sha256": "62859a41b11b42e42127874e193e1f2337ec80edee8c421ac8602525c00842df",
+    "contiguous_intervals": [
+      [
+        1,
+        152
+      ],
+      [
+        153,
+        307
+      ],
+      [
+        308,
+        525
+      ],
+      [
+        526,
+        776
+      ],
+      [
+        777,
+        1033
+      ],
+      [
+        1034,
+        1286
+      ],
+      [
+        1287,
+        1556
+      ],
+      [
+        1557,
+        1816
+      ],
+      [
+        1817,
+        2040
+      ],
+      [
+        2041,
+        2274
+      ],
+      [
+        2275,
+        2440
+      ],
+      [
+        2441,
+        2609
+      ],
+      [
+        2610,
+        2842
+      ],
+      [
+        2843,
+        3077
+      ],
+      [
+        3078,
+        3343
+      ],
+      [
+        3344,
+        3615
+      ],
+      [
+        3616,
+        3835
+      ],
+      [
+        3836,
+        4034
+      ],
+      [
+        4035,
+        4266
+      ],
+      [
+        4267,
+        4459
+      ],
+      [
+        4460,
+        4632
+      ],
+      [
+        4633,
+        4819
+      ],
+      [
+        4820,
+        5007
+      ],
+      [
+        5008,
+        5208
+      ],
+      [
+        5209,
+        5411
+      ],
+      [
+        5412,
+        5607
+      ],
+      [
+        5608,
+        5800
+      ],
+      [
+        5801,
+        5981
+      ],
+      [
+        5982,
+        6170
+      ],
+      [
+        6171,
+        6366
+      ],
+      [
+        6367,
+        6529
+      ],
+      [
+        6530,
+        6724
+      ],
+      [
+        6725,
+        6901
+      ],
+      [
+        6902,
+        7097
+      ],
+      [
+        7098,
+        7255
+      ],
+      [
+        7256,
+        7446
+      ],
+      [
+        7447,
+        7662
+      ]
+    ],
+    "line_count": 7662,
+    "read_blocks": 37,
+    "status": "completed_integral_sequential_reading"
+  },
+  "mapping": [
+    {
+      "version": "0.630.1",
+      "target_file_id": "1lVQk8-mYLXDgOHMMBzC3HdgveaR0LVcP",
+      "target_lines": [
+        1,
+        7414
+      ],
+      "source_file_id": "1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S",
+      "source_lines": [
+        1,
+        7414
+      ],
+      "byte_interval_zero_based_half_open": [
+        0,
+        1418314
+      ],
+      "exact_full_byte_prefix": true,
+      "all_mapped_lines_identical": true,
+      "coverage_basis": "R019 sequential read ledger + R020 exact binary/line equivalence",
+      "new_semantic_lines_read_in_R020_by_this_transfer": 0
+    },
+    {
+      "version": "0.632.1",
+      "target_file_id": "1BCgu_kArHARmHFYY1SPn6ZITWgn8mMHk",
+      "target_lines": [
+        1,
+        7560
+      ],
+      "source_file_id": "1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S",
+      "source_lines": [
+        1,
+        7560
+      ],
+      "byte_interval_zero_based_half_open": [
+        0,
+        1444004
+      ],
+      "exact_full_byte_prefix": true,
+      "all_mapped_lines_identical": true,
+      "coverage_basis": "R019 sequential read ledger + R020 exact binary/line equivalence",
+      "new_semantic_lines_read_in_R020_by_this_transfer": 0
+    }
+  ],
+  "deltas": [
+    {
+      "from": "0.630.1",
+      "to": "0.632.1",
+      "changed_old_bytes": 0,
+      "deleted_old_lines": 0,
+      "added_bytes": 25690,
+      "added_lines": 146,
+      "new_line_interval": [
+        7415,
+        7560
+      ],
+      "suffix_sha256": "e0691c3591ba41a820a2601820bb4ee0f90c450ed8fd2bee7c24d5e816c45a5c",
+      "already_covered_by_R019_latest_registry_reading": true
+    },
+    {
+      "from": "0.632.1",
+      "to": "0.633.1",
+      "changed_old_bytes": 0,
+      "deleted_old_lines": 0,
+      "added_bytes": 18808,
+      "added_lines": 102,
+      "new_line_interval": [
+        7561,
+        7662
+      ],
+      "suffix_sha256": "5baf47ab814bfaa51c2193044aeef41802df8d5b5b74c90b4c46474f433bd79b",
+      "already_covered_by_R019_latest_registry_reading": true
+    }
+  ],
+  "older_document_occurrence_lines_covered": 14974,
+  "new_unique_content_lines_added_by_coverage_transfer": 0,
+  "new_full_re_reading_of_older_documents_claimed": false,
+  "indexed_sources_read_or_executed_in_R020": false
+}

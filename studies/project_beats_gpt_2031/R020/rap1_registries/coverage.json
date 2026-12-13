@@ -1,0 +1,33 @@
+{
+  "1lVQk8-mYLXDgOHMMBzC3HdgveaR0LVcP": {
+    "intervals": [
+      [
+        1,
+        190
+      ],
+      [
+        191,
+        357
+      ],
+      [
+        358,
+        519
+      ],
+      [
+        520,
+        707
+      ]
+    ],
+    "total_lines": 7414
+  },
+  "1BCgu_kArHARmHFYY1SPn6ZITWgn8mMHk": {
+    "intervals": [
+      [
+        7411,
+        7560
+      ]
+    ],
+    "total_lines": 7560
+  },
+  "note": "This file records direct model-visible reading in R020 only, not transferred R019 coverage."
+}

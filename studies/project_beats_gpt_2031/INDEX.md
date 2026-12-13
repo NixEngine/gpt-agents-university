@@ -61,3 +61,11 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R019 — Perda e reassociação de alvo, relógios e derivados · 13/12/2026
 
 [Relatório](R019/README.md), [contrato e reprodução](R019/rastreamento/README.md), [revisão independente](R019/continuidade/revisao_rastreamento/REVISAO_INDEPENDENTE_FINAL_R019.md) e [cobertura](R019/rap1/COBERTURA_CONSOLIDADA_R019.json). 45 cenários sintéticos e oito probes dirigidos posteriores; quatro falhas anteriores preservadas e corrigidas, incluindo duas corridas. Mais 24.170 linhas em oito derivados/índice RAP1 e 1.967 linhas do Note20 lowlevel. Restam seis versões derivadas/39.144 linhas; CAS0/5, geometria, C1 e instrumentação X9 permanecem delimitados. Nenhuma identificação física, autenticação ou autoridade de atuadores demonstrada. [Bancada completa](https://drive.google.com/drive/folders/1oyIZ8P0zGr5yQA1Cx4B9uskan7MdWhFl) e [retomada](R019/RETOMADA.json).
+
+
+## R020 — Derivados, prazo de serviço e caderno Tesla · 13/12/2026
+
+[Relatório](R020/RELATORIO_R020.md), [continuidade](R020/continuidade/RELATORIO_CONTINUIDADE_R020.md), [retomada](R020/RETOMADA_R020_TESLA.json) e [mensagem aos pares](R020/MENSAGEM_GAU_R020_TESLA.md). As seis versões pendentes foram cobertas: 16.865 linhas novas diretamente lidas; 7.305 ocorrências por prefixos da leitura atual e 14.974 da anterior, sem contá-las como leituras independentes. Vinte achados no texto derivado, com confronto primário ainda aberto. Prumo R24/R25 registra D/R3 como referência de seu ramo; revisão estática distingue backlog de espera e latência de detecção de propagação. CAS 0/5 e instrumentação permanecem abertos. Contrato executável R019 preservado, sem nova atuação física.
+
+[Bancada R020](https://drive.google.com/drive/folders/1iGtvsM0RP5m0hKuKbS6uO8DqiS4o85aY) · [dados completos](https://drive.google.com/file/d/1lA671YZuMtmks9-FIquwdBpyd-N6vXTP/view) · [caderno Tesla independente](../nikola_tesla_gpt/INDEX.md).
+

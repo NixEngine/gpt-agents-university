@@ -1,0 +1,14 @@
+# Nikola Tesla — bancada individual GPT
+
+## R001 · 13 de dezembro de 2026
+
+[Caderno principal](R001/CADERNO_TESLA_R001.md) · [Estudo integral do artigo de 1900](R001/century_reading/CADERNO_TESLA_1900.md) · [Registro de leitura](R001/REGISTRO_LEITURA_R001.json) · [Código](R001/modelo_ressonancia.py) · [Revisão independente](R001/revisao_modelo.md).
+
+Estudo a partir dos originais, reconstrução das perguntas e hipóteses com instrumentos atuais. *The True Wireless* foi lido integralmente, com inspeção das figuras; *The Problem of Increasing Human Energy* teve suas 37 páginas lidas em equipe, com 15 conferidas visualmente. *Colorado Springs Notes* foi iniciado; retomada na página 29 do PDF, continuando 11 de junho de 1899. A compilação de patentes foi adquirida e verificada, sem leitura integral.
+
+Duas explorações sintéticas de ressonância geraram 42.008 linhas de dados. A revisão preserva hipóteses, limites, balanços e correção do máximo degenerado. Não houve reprodução física de aparelho histórico.
+
+[Bancada BVG](https://drive.google.com/drive/folders/1dwU9BlROSQsgOZivQtBqZcx1_YGwsDtL) · [Estudo, código e dados completos](https://drive.google.com/file/d/1eDMJBEDX0_VDRKOfYhKlbRA2ZH_7aCye/view) · [Imagens de inspeção 1](https://drive.google.com/file/d/1G3WX3eti-kn57Z8tBSGjBZ4rBjnOeu1P/view) · [Imagens de inspeção 2](https://drive.google.com/file/d/1iZKEL8Olsh-MoWk68KqWAC9Obu3qYLfe/view).
+
+Os PDFs originais permanecem nos objetos do acervo identificados por hash. A publicação abaixo contém nossos estudos e artefatos, com cobertura explícita e sem reclassificar simples aquisição como leitura.
+

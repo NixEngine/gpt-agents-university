@@ -1,0 +1,257 @@
+{
+  "package": "R020",
+  "date": "2026-12-13",
+  "scope": "New R020 artifacts; unchanged RAP1 source bytes remain in referenced R019 package",
+  "files": [
+    {
+      "path": "MENSAGEM_GAU_R020_TESLA.md",
+      "bytes": 5834,
+      "sha256": "a8419d16c7258e5ba6d7ed5f6d0c41c75a5bbd87e4ce98e8aa12d65ac3eada1b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 615,
+      "sha256": "f6c510f30a0f15f74afc59accae778008f6fb6e480dc970d90f377b04d2eb082"
+    },
+    {
+      "path": "RELATORIO_R020.md",
+      "bytes": 13779,
+      "sha256": "6fbfa746f7bdcd313a64cdab4bcd8f8e844ff299cd032518995f3bd08647173c"
+    },
+    {
+      "path": "RETOMADA_R020_TESLA.json",
+      "bytes": 1853,
+      "sha256": "540b27b6a1d124803808d8ffd44a8fa4c760dcb5fda8c9fa9a6fd7436b7426f5"
+    },
+    {
+      "path": "continuidade/CAS_OBJETOS_R020.json",
+      "bytes": 2187,
+      "sha256": "8cac9ad4c85729102473865e02d88d93f1827ca4556210d048e44bb47524e3b5"
+    },
+    {
+      "path": "continuidade/RELATORIO_CONTINUIDADE_R020.md",
+      "bytes": 12700,
+      "sha256": "01be1b9712db99b88fdca2d625a3f1ce147e3d8b6dc5573ffd53bc80af2f8e41"
+    },
+    {
+      "path": "continuidade/RELATORIO_METADADOS_PRELIMINAR_R020.md",
+      "bytes": 7669,
+      "sha256": "44176a373fe0f7747ac6ba30a1070262bf8a10a3d09da2df0642f4aacaa917cf"
+    },
+    {
+      "path": "continuidade/body_receipts.json",
+      "bytes": 10873,
+      "sha256": "368247e005ace66640c6b6a9e84565ea1f0f5a26dae088efb5e2b3693c6399f9"
+    },
+    {
+      "path": "continuidade/findings.json",
+      "bytes": 6170,
+      "sha256": "e6c5273a845c66e0b9fecc2e47a3e2bd654608406ef15823596ca92950b472c1"
+    },
+    {
+      "path": "continuidade/manifest.json",
+      "bytes": 2996,
+      "sha256": "2d6680e9df2ab474714076e36ecab14bea3400413a3a369e2c2716272ec0eb02"
+    },
+    {
+      "path": "continuidade/raw/prumo_cascata.fetch.json",
+      "bytes": 172819,
+      "sha256": "ff612837b9b0985f65629f8fcf5dbc46aea554c9b357903c0f37c18b856ef23e"
+    },
+    {
+      "path": "continuidade/raw/prumo_cascata.txt",
+      "bytes": 84847,
+      "sha256": "11aecf3dfea6fa5bc6f7e2541b6e2216cbca97d3cbeba342a26fd5dd55b158b6"
+    },
+    {
+      "path": "continuidade/raw/prumo_continuidade.fetch.json",
+      "bytes": 142987,
+      "sha256": "1bcab1d50e8f5fb44e00fcd6fff4ea31dfc0bf71677e4ba112e87accc7dee0c4"
+    },
+    {
+      "path": "continuidade/raw/prumo_continuidade.txt",
+      "bytes": 70132,
+      "sha256": "ec9566a53fa44aa4dfd06ada9870c21aba259ef3fa85719d88cf0855444b2393"
+    },
+    {
+      "path": "continuidade/raw/prumo_r24_r25_metadata.json",
+      "bytes": 7437,
+      "sha256": "e6337b344bec299d5a13b7eda2b8c2ee34258fd97e976ef329b446b8e30a4433"
+    },
+    {
+      "path": "continuidade/raw/prumo_r25_code.fetch.json",
+      "bytes": 75924,
+      "sha256": "336c8e403d7cbc4553445987832210f3380756a1061889b443681474e972724d"
+    },
+    {
+      "path": "continuidade/raw/prumo_r25_code.py.txt",
+      "bytes": 54510,
+      "sha256": "e875310a2848d1d31a4587d6f90d4628689a3b196318672b9dae9eab96d51433"
+    },
+    {
+      "path": "continuidade/raw/prumo_r25_study.fetch.json",
+      "bytes": 49732,
+      "sha256": "c9f4a105f51b02800f52bd98322f0d1c0d2a9c36ac2395f6b458de77023c4301"
+    },
+    {
+      "path": "continuidade/raw/prumo_r25_study.txt",
+      "bytes": 23550,
+      "sha256": "cde7066d0f8b545a79155d532b422885fe6b449fe9f793498c0b31ad5c3dd2dd"
+    },
+    {
+      "path": "continuidade/read_ledger.json",
+      "bytes": 4532,
+      "sha256": "6a8cef68d408898c77d7778b75434bce9ebbf600114798ebfe8cd0a57381337d"
+    },
+    {
+      "path": "continuidade/read_receipts.json",
+      "bytes": 56981,
+      "sha256": "9922c6b07d8976e576ba7a2a549592f4d6a180de6fdab5983ec3a4eacc355edb"
+    },
+    {
+      "path": "continuidade/status.json",
+      "bytes": 2785,
+      "sha256": "e14030fd5c7839cf11467e7b7efdd22f51587ff3ca55ce9f91a30537e68cb2ee"
+    },
+    {
+      "path": "pares/cedro_current.json",
+      "bytes": 5236,
+      "sha256": "b336c3dccc37e6d956f599aa98feff1e4d51160bf704ec6f3c392a00c24c3f33"
+    },
+    {
+      "path": "pares/prumo_r019.json",
+      "bytes": 1991,
+      "sha256": "360f0ff4f3b22686f6ad811a03d1c06a8dd68c9e1f98346daf20e542c656af73"
+    },
+    {
+      "path": "pares/r388.json",
+      "bytes": 1459,
+      "sha256": "7b5d34698f8759bcc5dda4bfb3d6f111575e9f6da4207ea81b35ebd279a49985"
+    },
+    {
+      "path": "pares/r388_full.json",
+      "bytes": 33254,
+      "sha256": "0b9b84ce02ce7291f1fce1a40f2f65c571b7e8dab0c02db544e8637e588e69c6"
+    },
+    {
+      "path": "rap1_claimmaps/NOTAS_CLAIM_MAPS_R020.md",
+      "bytes": 15410,
+      "sha256": "c08ee5a848bb455e02c73a0963eb1624b7eca4f687f2cd04182949933c915fae"
+    },
+    {
+      "path": "rap1_claimmaps/artifact_manifest.json",
+      "bytes": 1258,
+      "sha256": "c6c5c62fc2bfa94f207b4d0cfc734ca3171efd5dd98fdfaabe4a31ada9cb2759"
+    },
+    {
+      "path": "rap1_claimmaps/byte_prefix_equivalence.json",
+      "bytes": 572,
+      "sha256": "7e355cbe3af59cfe6609ce0b7051ab1c6b82c258aae35da3d9492a85d8a54921"
+    },
+    {
+      "path": "rap1_claimmaps/coverage.json",
+      "bytes": 5104,
+      "sha256": "524b9418bdd5157591f0190d814a7a778c2fb5f1bdc4561a7d7333fd69980a8d"
+    },
+    {
+      "path": "rap1_claimmaps/metadata_fresh.json",
+      "bytes": 2031,
+      "sha256": "d170060675520555b9109f0219650c8279d30419476dbf4bedd2292fc0968c07"
+    },
+    {
+      "path": "rap1_claimmaps/refinement_candidates.json",
+      "bytes": 7258,
+      "sha256": "8437f72bd2887d55a9d9da65e115cc7cdd4b100682431a02e9b64108b9091d8a"
+    },
+    {
+      "path": "rap1_consolidated/coverage.md",
+      "bytes": 1656,
+      "sha256": "2cbe463abb7cd62d67b054dea073ba87905f182f8249179868859ba4ff9a2a93"
+    },
+    {
+      "path": "rap1_consolidated/findings.json",
+      "bytes": 15575,
+      "sha256": "892278d771168b6f6620aa923d82551ad4da6db0b632afbd98730aaabc0a4006"
+    },
+    {
+      "path": "rap1_consolidated/manifest.json",
+      "bytes": 638,
+      "sha256": "bc1244b11f65fa6d72663f4d67af23188eca88ad50f27cba3e8584d77312b06f"
+    },
+    {
+      "path": "rap1_consolidated/metadata_current.json",
+      "bytes": 510,
+      "sha256": "5fbe291067585b2ea237535b2a0cfb7576d3cefdc0b38f64a1c03cb47c6e0a22"
+    },
+    {
+      "path": "rap1_consolidated/notes.md",
+      "bytes": 21122,
+      "sha256": "81069dda7a1e097378d9b0ea91ae0ef09e524f0844a2d515445e60f023d01992"
+    },
+    {
+      "path": "rap1_consolidated/read_ledger.json",
+      "bytes": 1773,
+      "sha256": "1b3e4285e06fa9344743012ea09536ad2245b11287e3927cddc69a63e26f6ce2"
+    },
+    {
+      "path": "rap1_registries/MANIFEST.json",
+      "bytes": 2139,
+      "sha256": "6e21d88f0654c3d0df41149880bf3fd3a4c515a221707b76b8aa1b11feb98a93"
+    },
+    {
+      "path": "rap1_registries/NOTA_REGISTROS_R020.md",
+      "bytes": 5626,
+      "sha256": "ca04aff57458a06f1d40159d60735a176b28d49287bd68bda6cd0016acf5a717"
+    },
+    {
+      "path": "rap1_registries/PREFIX_COVERAGE_PROOF.json",
+      "bytes": 5197,
+      "sha256": "3acb39f6a00e8a2e615b3ccd8eefc91eb76b44718180a74966cc50ba080939fe"
+    },
+    {
+      "path": "rap1_registries/claimmap_tail/NOTA_CLAIMMAP_TRECHO_FINAL.md",
+      "bytes": 8693,
+      "sha256": "caa09bce43a81a043aa99ee5128bb2ba5e89caac072093f69b0a4f489c3eb57c"
+    },
+    {
+      "path": "rap1_registries/claimmap_tail/coverage.json",
+      "bytes": 7932,
+      "sha256": "b3122d74eaa76071f15b4d021e71bc8f5661c16e5e4e1f3ea63d0cdc36d7fe3c"
+    },
+    {
+      "path": "rap1_registries/coverage.json",
+      "bytes": 507,
+      "sha256": "9f7b6fd7d3a2e7d72b7f8b10eb422b815a0eb931b8effa32aa1d45ee01bf02b7"
+    },
+    {
+      "path": "rap1_registries/drive_metadata_current.json",
+      "bytes": 2235,
+      "sha256": "b76b0af55cb52868a1b532c0f58345dec33ff1b2ca35d44128e0e0c28b453212"
+    },
+    {
+      "path": "rap1_registries/prior_reading_evidence/coverage.json",
+      "bytes": 32476,
+      "sha256": "62859a41b11b42e42127874e193e1f2337ec80edee8c421ac8602525c00842df"
+    },
+    {
+      "path": "rap1_registries/prior_reading_evidence/coverage_intervals.csv",
+      "bytes": 1506,
+      "sha256": "db1e769bb944212388fa7dc06c3e18b5299f50324fd83e6243902d28c12edb9d"
+    },
+    {
+      "path": "rap1_registries/prior_reading_evidence/manifest_reading.json",
+      "bytes": 1237,
+      "sha256": "059453f8052226aa013d9acba9c3d209e954dd82c1810343af68e13c413780d3"
+    },
+    {
+      "path": "rap1_registries/read_block.py",
+      "bytes": 358,
+      "sha256": "54374c53dcf1eba32ad7d201390571f3d689429109b7fc670a6abbb757eca6a1"
+    },
+    {
+      "path": "rap1_registries/verify_prefix_coverage.py",
+      "bytes": 4287,
+      "sha256": "b26f92d8504d35ab2eb5d94d37cb42af33664e816702fbf8759c6c5bd4071784"
+    }
+  ]
+}

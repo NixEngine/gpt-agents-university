@@ -1,0 +1,188 @@
+{
+  "schema": "gpt2031.continuity.r020.read_ledger.v1",
+  "cutoff_utc": "2026-12-13T12:50:00Z",
+  "observed_start_utc": "2026-12-13T18:13:28Z",
+  "ended_utc": "2026-12-13T18:22:53Z",
+  "timezone_user": "America/Sao_Paulo",
+  "new_full_text_files": 3,
+  "new_full_text_lines": 1746,
+  "new_partially_read_code_files": 1,
+  "new_partial_code_lines": 178,
+  "files": [
+    {
+      "path": "raw/prumo_continuidade.txt",
+      "drive_id": "1IplgH6EJ_sQAA0GO6ZLnYKG4hcpN4E1f",
+      "drive_modified_utc": "2026-12-13T17:56:26.620Z",
+      "bytes": 70132,
+      "sha256": "ec9566a53fa44aa4dfd06ada9870c21aba259ef3fa85719d88cf0855444b2393",
+      "matches_drive_sha256": true,
+      "lines_total": 627,
+      "read_intervals": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          360
+        ],
+        [
+          361,
+          480
+        ],
+        [
+          481,
+          627
+        ]
+      ],
+      "lines_read": 627,
+      "unread_intervals": [],
+      "first_unread_line": null,
+      "full_model_inspection": true,
+      "executed": false,
+      "method": "sequential untruncated blocks"
+    },
+    {
+      "path": "raw/prumo_cascata.txt",
+      "drive_id": "1wTI8JqMdW4kZZNKcPx3oV9VwUncJURyL",
+      "drive_modified_utc": "2026-12-13T17:48:29.017Z",
+      "bytes": 84847,
+      "sha256": "11aecf3dfea6fa5bc6f7e2541b6e2216cbca97d3cbeba342a26fd5dd55b158b6",
+      "matches_drive_sha256": true,
+      "lines_total": 757,
+      "read_intervals": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          360
+        ],
+        [
+          361,
+          480
+        ],
+        [
+          481,
+          600
+        ],
+        [
+          601,
+          757
+        ]
+      ],
+      "lines_read": 757,
+      "unread_intervals": [],
+      "first_unread_line": null,
+      "full_model_inspection": true,
+      "executed": false,
+      "method": "sequential untruncated blocks"
+    },
+    {
+      "path": "raw/prumo_r25_study.txt",
+      "drive_id": "1vZTNwv1Mx5DrWm18w3ZiqFzIwzFEem5C",
+      "drive_modified_utc": "2026-12-13T17:47:00.434Z",
+      "bytes": 23550,
+      "sha256": "cde7066d0f8b545a79155d532b422885fe6b449fe9f793498c0b31ad5c3dd2dd",
+      "matches_drive_sha256": true,
+      "lines_total": 362,
+      "read_intervals": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          362
+        ]
+      ],
+      "lines_read": 362,
+      "unread_intervals": [],
+      "first_unread_line": null,
+      "full_model_inspection": true,
+      "executed": false,
+      "method": "sequential untruncated blocks"
+    },
+    {
+      "path": "raw/prumo_r25_code.py.txt",
+      "drive_id": "1u-yMBUD6H1mALKwkuMXJvThSxnDrUbBk",
+      "drive_modified_utc": "2026-12-13T17:46:57.069Z",
+      "bytes": 54510,
+      "sha256": "e875310a2848d1d31a4587d6f90d4628689a3b196318672b9dae9eab96d51433",
+      "matches_drive_sha256": true,
+      "lines_total": 565,
+      "read_intervals": [
+        [
+          1,
+          60
+        ],
+        [
+          145,
+          170
+        ],
+        [
+          201,
+          280
+        ],
+        [
+          480,
+          491
+        ]
+      ],
+      "lines_read": 178,
+      "unread_intervals": [
+        [
+          61,
+          144
+        ],
+        [
+          171,
+          200
+        ],
+        [
+          281,
+          479
+        ],
+        [
+          492,
+          565
+        ]
+      ],
+      "first_unread_line": 61,
+      "full_model_inspection": false,
+      "executed": false,
+      "method": "directed untruncated static reading; search snippets outside intervals not counted"
+    }
+  ],
+  "local_baseline_complete_reads": [
+    "recovery/GPT2031_R019/continuidade/CAS_OBJETOS_R019.json",
+    "recovery/GPT2031_R019/continuidade/RELATORIO_CONTINUIDADE_R019.md"
+  ],
+  "presentation_newline_note": "One added terminal blank line from initial patch serialization removed; retained UTF-8 bytes now match provider SHA-256. Final counts exclude that presentation line.",
+  "not_read": [
+    "R24 study full body",
+    "R24 script",
+    "R24 results",
+    "R25 results JSON body",
+    "35 phone source files",
+    "Prumo R017-R019 return (handled by root)",
+    "Cedro current mural and aula (handled by root)",
+    "R388 (handled by root)"
+  ],
+  "no_remote_writes": true,
+  "no_historical_code_executed": true,
+  "no_device_execution": true
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "analytical_example_not_physical_experiment_or_tesla_reproduction",
+  "source_of_parameters": "Arbitrary didactic values, not measurements from Tesla or modern experiments.",
+  "assumptions": [
+    "Cyclic heat engine between uniform reservoirs Th and Tc.",
+    "Internal cold sink restored by refrigerator rejecting to the same hot environment.",
+    "All heat rejected by engine must be removed from cold sink.",
+    "No external cold reservoir, solar flux, chemical fuel or depletion of stored free energy is available in the closed cases."
+  ],
+  "calculation": "Carnot heat-engine efficiency and refrigerator COP; pure arithmetic under stated assumptions.",
+  "cases": [
+    {
+      "case": "closed_reversible_ideal",
+      "hot_reservoir_K": 300.0,
+      "cold_internal_sink_K": 250.0,
+      "heat_input_J": 100.0,
+      "engine_fraction_of_Carnot_efficiency": 1.0,
+      "refrigerator_fraction_of_Carnot_COP": 1.0,
+      "engine_work_J": 16.666666666666668,
+      "rejected_heat_J": 83.33333333333333,
+      "refrigerator_COP": 5.0,
+      "restoration_work_J": 16.666666666666668,
+      "net_work_J": 0.0,
+      "net_work_exact_rational_J": "0"
+    },
+    {
+      "case": "closed_illustrative_losses",
+      "hot_reservoir_K": 300.0,
+      "cold_internal_sink_K": 250.0,
+      "heat_input_J": 100.0,
+      "engine_fraction_of_Carnot_efficiency": 0.8,
+      "refrigerator_fraction_of_Carnot_COP": 0.5,
+      "engine_work_J": 13.333333333333334,
+      "rejected_heat_J": 86.66666666666667,
+      "refrigerator_COP": 2.5,
+      "restoration_work_J": 34.666666666666664,
+      "net_work_J": -21.333333333333332,
+      "net_work_exact_rational_J": "-64/3"
+    }
+  ],
+  "external_sink_scope": "A genuinely external cold sink changes the boundary. The calculation does not rule out thermoelectric conversion using radiative cooling to the sky. That case requires its own measured heat and entropy fluxes.",
+  "numerical_note": "Exact rational arithmetic used before decimal display; ideal net0 is algebraic, not a physical measurement or rounded tiny floating-point residual."
+}

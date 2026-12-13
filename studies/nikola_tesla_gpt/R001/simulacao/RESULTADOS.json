@@ -1,0 +1,86 @@
+{
+  "kind": "synthetic_analytical_models",
+  "hardware_run": false,
+  "steady_state": {
+    "f0_Hz": 100000.0,
+    "L_H": 0.0001,
+    "C_F": 2.5330295910584447e-08,
+    "R1_ohm": 0.5,
+    "R2_ohm": 0.5,
+    "RL_ohm": 5.0,
+    "source_Vrms": 1.0,
+    "rows": 12005,
+    "results": [
+      {
+        "k": 0.0,
+        "p_load_at_f0_W": 0.0,
+        "eta_at_f0": 0.0,
+        "max_load_W": 0.0,
+        "frequency_max_load_Hz": null,
+        "maximum_status": "degenerate_flat_curve",
+        "eta_at_max_load": 0.0
+      },
+      {
+        "k": 0.01,
+        "p_load_at_f0_W": 0.19959426112603856,
+        "eta_at_f0": 0.11412379527605004,
+        "max_load_W": 0.19959426112603856,
+        "frequency_max_load_Hz": 100000.0,
+        "maximum_status": "grid_maximum",
+        "eta_at_max_load": 0.11412379527605004
+      },
+      {
+        "k": 0.03,
+        "p_load_at_f0_W": 0.4471669534564604,
+        "eta_at_f0": 0.5124580104496878,
+        "max_load_W": 0.4471669534564604,
+        "frequency_max_load_Hz": 100000.0,
+        "maximum_status": "grid_maximum",
+        "eta_at_max_load": 0.5124580104496878
+      },
+      {
+        "k": 0.1,
+        "p_load_at_f0_W": 0.11069299178389704,
+        "eta_at_f0": 0.8498890696229291,
+        "max_load_W": 0.16742412489112748,
+        "frequency_max_load_Hz": 96375.0,
+        "maximum_status": "grid_maximum",
+        "eta_at_max_load": 0.8056483450121961
+      },
+      {
+        "k": 0.3,
+        "p_load_at_f0_W": 0.013857054503127922,
+        "eta_at_f0": 0.9021087563365515,
+        "max_load_W": 0.14211426617173684,
+        "frequency_max_load_Hz": 88000.0,
+        "maximum_status": "grid_maximum",
+        "eta_at_max_load": 0.8296740578193448
+      }
+    ],
+    "max_balance_residual_W": 6.106226635438361e-16
+  },
+  "transient": {
+    "gamma_s_inv": 1000.0,
+    "drive_sqrtJ_per_s": 1.0,
+    "resonant_energy_limit_J": 1e-06,
+    "amplitude_time_constant_s": 0.001,
+    "free_energy_decay_time_constant_s": 0.0005,
+    "time_to_95_percent_resonant_energy_s": 0.0036761383470778693,
+    "rows": 30003
+  },
+  "limits": [
+    "No geometry-to-coupling identification",
+    "No Earth propagation or historical apparatus reconstruction",
+    "Ideal sinusoidal source, no inverter efficiency",
+    "Constant linear losses, no spark gaps or corona",
+    "No experiment with physical hardware",
+    "The two examples are not calibrated to each other",
+    "Envelope energy is cycle-averaged; not instantaneous carrier energy"
+  ],
+  "checks": [
+    "Passive steady-state balance at every frequency",
+    "Zero transfer when coupling is zero",
+    "Efficiency in [0,1]",
+    "Differential energy balance of the transient envelope"
+  ]
+}

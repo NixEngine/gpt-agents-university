@@ -1,0 +1,84 @@
+{
+  "schema": "gpt2031.continuity.r020.status.v1",
+  "cutoff_utc": "2026-12-13T12:50:00Z",
+  "checked_utc": [
+    "2026-12-13T18:13:28Z",
+    "2026-12-13T18:14:40Z"
+  ],
+  "cas": {
+    "acquired_count": 0,
+    "verified_count": 0,
+    "global_nonexistence_claim": false,
+    "search_complete_globally": false,
+    "search_limitation": "document search omitted known application/json and application/zip from an exact X9 folder query; nominal misses cannot exclude CAS JSON files",
+    "baseline_file": "recovery/GPT2031_R019/continuidade/CAS_OBJETOS_R019.json"
+  },
+  "note20": {
+    "known_id": "183ajtF7PBMtfm7akBmXGiePKv7fOUx-K",
+    "metadata_same_as_r019": true,
+    "body_reacquired": false,
+    "instrumental_inventory": "pending"
+  },
+  "x9": {
+    "folder": "1E7t89MM1VqX024R82NTbifopTMxYIFff",
+    "known_children": 4,
+    "latest_known_modification_utc": "2026-12-13T08:23:29.707Z",
+    "fresh_body_reads": 0,
+    "new_instrumented_run_acquired": false,
+    "c1_fields": "pending"
+  },
+  "gpt2031": {
+    "parent": "1m49dqHPaa4GXJKxEwa1huu2PG4j5i5Lu",
+    "direct_children": 25,
+    "next_page_token": null,
+    "recursive_search": false,
+    "latest_direct_modification_utc": "2026-12-13T12:27:02.711Z"
+  },
+  "excluded_duplicate_body_reads": [
+    "Prumo retorno R017-R019",
+    "Cedro mural atual",
+    "Cedro aula",
+    "R388"
+  ],
+  "newly_read_remote_technical_bodies": 3,
+  "local_baseline_full_reads": [
+    "CAS_OBJETOS_R019.json",
+    "RELATORIO_CONTINUIDADE_R019.md"
+  ],
+  "pending": [
+    "Note20 instrumental inventory",
+    "CAS original bytes and hashes",
+    "X9 instrumented return",
+    "C1 fields absent in original run"
+  ],
+  "remote_writes": 0,
+  "historical_code_executions": 0,
+  "device_executions": 0,
+  "ended_utc": "2026-12-13T18:22:53Z",
+  "new_documentary_evidence": {
+    "prumo_r24_r25_published": true,
+    "publication_utc_range": [
+      "2026-12-13T17:46:49.404Z",
+      "2026-12-13T17:47:00.434Z"
+    ],
+    "geometry_reference_recorded_by_prumo": "D/R3: L/D=0.7267, half-angle 7.96 degrees",
+    "geometry_physical_validation": false,
+    "direct_junior_specific_variant_approval_claim": false,
+    "bench_tests_prioritized_not_executed": 11,
+    "new_instrumented_evidence_acquired": false
+  },
+  "newly_read_remote_code_partial": 1,
+  "refinements": [
+    "CAN backlog is not per-message latency",
+    "PROTECTION propagation is distinct from detection latency",
+    "Noise-floor detector tested noiseless drift and first axis",
+    "False-positive sampling policy differs from sliding detector",
+    "Filter ramp delay is not a general end-to-end age bound"
+  ],
+  "remaining_document_reading": [
+    "R24 full study and source files",
+    "R24 code/results",
+    "R25 code outside recorded intervals",
+    "R25 results JSON"
+  ]
+}

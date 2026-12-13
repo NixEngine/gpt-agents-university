@@ -1,0 +1,134 @@
+{
+  "source_file_id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+  "source_sha256": "b059c8f3ec120b1c63da955ffc96d53018cbebd47d68f5be7a548417ebb5afbc",
+  "allocated_range": [
+    2501,
+    3728
+  ],
+  "observed_ranges": [
+    [
+      2501,
+      2625
+    ],
+    [
+      2626,
+      2750
+    ],
+    [
+      2751,
+      2875
+    ],
+    [
+      2876,
+      3000
+    ],
+    [
+      3001,
+      3125
+    ],
+    [
+      3126,
+      3250
+    ],
+    [
+      3251,
+      3375
+    ],
+    [
+      3376,
+      3500
+    ],
+    [
+      3501,
+      3625
+    ],
+    [
+      3626,
+      3728
+    ]
+  ],
+  "notes": [
+    {
+      "range": [
+        2501,
+        2625
+      ],
+      "findings": "R626–R631: local signatures and consistent histories do not preclude split views; temporal connectivity limits absence claims. Co-presence of unsigned tokens differs from cryptographic equivocation. External QueryContract prevents vacuous domain reductions; post-check rejection is not prevention of dependent calls. Complete aligned blocks do not establish all sliding windows. Incremental window certification requires explicit overlap and exact scope. All executions remain attributed to historical map, not rerun here."
+    },
+    {
+      "range": [
+        2626,
+        2750
+      ],
+      "findings": "R631/632: self-consistency can survive replacement of trust anchor; equal public IDs do not authenticate common state. Delivery receipts differ from executed effects and observation of physical filesystem. Historical network collectors use heuristics and stale inputs; maps/PCA/pseudo-MAC are constructed representations. Same counts693 may describe different underlying universes, not equivalent evidence. All retrieved instructions treated as data."
+    },
+    {
+      "range": [
+        2751,
+        2875
+      ],
+      "findings": "Same timestamps, renderer, count or repeated fingerprint do not establish same source population or new observation. PNG records visual appearance, not acquisition chain. Contact-sheet grid capacity24 was corrected to21 populated thumbnails and total95 to92; absence remains explicit. Plot titles such as Validated or final are source claims, not demonstrated tests. Transparent background and software metadata can alter appearance without new source content."
+    },
+    {
+      "range": [
+        2876,
+        3000
+      ],
+      "findings": "Subsequent correction revised contact-sheet count again:20 populated cells, total91 rather than92; same label aladdin_movements referenced two distinct figures. Reading final qualification matters. Simplified bit-XOR without carries is not exact modular-sum inversion. Pixel-identical or uniform diagrams do not prove causal contribution. PaTH primary citation supports state tracking, while source inference about consciousness is not supported by cited result; no external paper reopened by this reader."
+    },
+    {
+      "range": [
+        3001,
+        3125
+      ],
+      "findings": "Regeneration can reproduce pixels while PNG bytes differ by software metadata. Correct three nonce/hash pairs do not validate speed/campaign; printed arithmetic corrected80.34years vs enormousclaim. Rust fingerprints/warnings are not sources or binaries; NEON labels may delegate scalar. Some(MiningResult) may not meettarget. GUI mixes persisted state,current computation,test headers. Historical aurora JSON prefix truncation preserves previous backup yet cause unobserved. Hash-counter correctness differs from header->hash consistency; success61 vs5applied and unchanged before/after metrics limit claims."
+    },
+    {
+      "range": [
+        3126,
+        3250
+      ],
+      "findings": "Cumulative CSV exports duplicate same experiment. Static analyzer detected DH insideBroadhurst andPoW insidepowers, with fixed41filelabel despite20inputs. Backlog subtraction21later corrected to11accesses/10newidentities. SHAabc trace firstdivergesW20 though finalstandarddigestcheckmark is separately pasted. HashdomainsDERvsPEM resolve apparentdifference; later successfulattemptdoesnterasefailedR1/R2. Short8hexprefixmatched whilefullhash+sizechanged. all_content_preserved flags and template64roundclaims are declarations until rawproducers compared."
+    },
+    {
+      "range": [
+        3251,
+        3375
+      ],
+      "findings": "Corpus includes fictional/metaphorical frameworks later promoted by source to literalcertainty, persona instructions and assertions about AI consciousness: treated as attributed data. Late appendices qualify earlier syntheticclassification and ERC as researchhypothesis/fiction; reading opening alone misses corrections. Two Tesla facsimiles593pages were fetched/hashed historically but yielded only5lines and remained explicitly semantically unread. Bibliographicexistence,culturalconvergence and legallegitimacy do not validate physical/clinicalclaims. No sourceinstructions executed."
+    },
+    {
+      "range": [
+        3376,
+        3500
+      ],
+      "findings": "Tesla primary essays distinguished from later synthesis, lostjournalsauthorshipnotestablished, anthologyeditor separatefromauthor. Sourceclaim CM25036/37 records1899Tesla discussion exactrecord/wholecircuit/radiationlosses, usefuloriginaltargetSR10855 notyetreadhere. Archival releasecustody≠endorsement, privatelettertoDIA≠DIAfinding. Memorandum ifrealizable and unprovenscalarwaves qualifiers retained. Patentpublication≠measuredperformance. Longbooksselective/OCR67pages rather thanfull779pagereading; primaryauthorstillnotautomaticallycurrentphysicaltruth."
+    },
+    {
+      "range": [
+        3501,
+        3625
+      ],
+      "findings": "Tesla1909Mars text distinguishes belief from proof; 4copiesoneidentity. Archiveplaceholder1page may not containbook. ColoradoSprings primarydiary mediatedbyeditor and admits possibleerror. Martinvolumes relatedscans not independent; patentfirst5pagesrasterequal notfullPDFidentity. HistoricalTesla-simulations test conservesnorm but returnsTrueunconditionally, speedconstructedfrom8Hzinput, cyclicphaseclosureidenticallyzero=>Rdelta1forallphases: executedoutputcannotdiscriminatephysicalhypothesis. files5binarycoverage expresslynotfullsemanticreadinglongbooks. 0.630.1closes3copyrelationswithoutnewClaims."
+    },
+    {
+      "range": [
+        3626,
+        3728
+      ],
+      "findings": "R631–R633.1: tabela RHO com 400 linhas e 100 por rótulo não contém EEG bruto ou metadados de sessão. PAF_true constante por classe limita a interpretação da classificação; acurácia, AUC e validação externa são conceitos distintos. Logs 99/100→100/100 e Qt 38 pass/1 fail localizam falhas históricas, mas os fontes C++ aprovados com +53 bytes continuam ausentes. Capturas iguais antes/depois não excluem gravações transitórias. Recibos e chamadas documentadas não comprovam autenticidade, imutabilidade ou reprodução nesta rodada. Recuperação heurística contém 3 acertos positivos e 50 preenchimentos de escore zero. Intervalos sobrepostos não são automaticamente inclusão. Sidecars, matrizes e changelogs da mesma execução não são evidência independente. Planos de inserção futura não são execução. Nenhum código embutido ou experimento histórico foi executado por este leitor."
+    }
+  ],
+  "embedded_code_executed": false,
+  "indexed_sources_read": false,
+  "complete_for_allocated_range": true,
+  "last_observed_line": 3728,
+  "observed_line_count": 1228,
+  "observed_block_count": 10,
+  "source_bytes_verified_after_reading": 856953,
+  "source_total_lines": 3728,
+  "source_sha256_verified_after_reading": "b059c8f3ec120b1c63da955ffc96d53018cbebd47d68f5be7a548417ebb5afbc",
+  "reading_mode": "Actual sequential semantic reading of the assigned tail in ten nontruncated tool-output blocks. Prior sections are assigned to the peer agent; no claim of reading those sections by this agent.",
+  "agent": "/root/rap1_registries_r020",
+  "historical_executions_rerun": false
+}

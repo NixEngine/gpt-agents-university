@@ -1,0 +1,131 @@
+{
+  "source_id": "1j-26AvqtjAwOM3lT3J7L9mxY2ZOBtC2S",
+  "sha256": "38a4003c7576a9e909bbed47eff44eb0a8389a75dd2e6f2917195bc38906e5e0",
+  "total_lines": 13137,
+  "read_intervals": [
+    [
+      1,
+      480
+    ],
+    [
+      481,
+      960
+    ],
+    [
+      961,
+      1440
+    ],
+    [
+      1441,
+      1920
+    ],
+    [
+      1921,
+      2400
+    ],
+    [
+      2401,
+      2880
+    ],
+    [
+      2881,
+      3360
+    ],
+    [
+      3361,
+      3840
+    ],
+    [
+      3841,
+      4320
+    ],
+    [
+      4321,
+      4800
+    ],
+    [
+      4801,
+      5280
+    ],
+    [
+      5281,
+      5760
+    ],
+    [
+      5761,
+      6240
+    ],
+    [
+      6241,
+      6720
+    ],
+    [
+      6721,
+      7200
+    ],
+    [
+      7201,
+      7680
+    ],
+    [
+      7681,
+      8160
+    ],
+    [
+      8161,
+      8640
+    ],
+    [
+      8641,
+      9120
+    ],
+    [
+      9121,
+      9600
+    ],
+    [
+      9601,
+      10080
+    ],
+    [
+      10081,
+      10560
+    ],
+    [
+      10561,
+      11040
+    ],
+    [
+      11041,
+      11520
+    ],
+    [
+      11521,
+      12000
+    ],
+    [
+      12001,
+      12480
+    ],
+    [
+      12481,
+      12960
+    ],
+    [
+      12961,
+      13137
+    ]
+  ],
+  "next_line": null,
+  "status": "complete_reading",
+  "covered_lines": 13137,
+  "unread_intervals": [],
+  "method": "Sequential model inspection of all lines in 28 untruncated blocks; hashes used only for byte identity, not as proof of reading or validity.",
+  "source_content_gaps": [
+    "KF/EKF/UKF formula fragments already incomplete in source at P168-P173",
+    "Placeholders remain at P228.L012 and P235.L017-L018",
+    "Many references lose URLs or share the label [11]"
+  ],
+  "source_claims_validated_as_physical_measurements": false,
+  "remote_writes": false
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "gpt2031.continuity.r020.findings.v1",
+  "scope": "Document reading and static analysis; no historical code execution; no physical experiments",
+  "findings": [
+    {
+      "id": "CONT-R020-01",
+      "kind": "new_documentary_evidence",
+      "source": "prumo_continuidade.txt",
+      "lines": [
+        598,
+        613
+      ],
+      "finding": "R24 and R25 published after cutoff; six exact IDs verified by fresh Drive metadata.",
+      "limit": "No execution or physical measurements reproduced; R24 35 originals not acquired."
+    },
+    {
+      "id": "CONT-R020-02",
+      "kind": "documentary_decision_to_reconcile",
+      "source": "prumo_cascata.txt",
+      "lines": [
+        726,
+        755
+      ],
+      "finding": "Prumo records D/R3 L/D 0.7267 and half-angle 7.96 degrees as geometric reference; Ohya is comparative and C3a excluded as reference.",
+      "limit": "Specific choice is Prumo engineering conclusion under attributed functional direction from Júnior, not directly observed Júnior approval of D/R3, CFD validation, or a measured aerodynamic advantage."
+    },
+    {
+      "id": "CONT-R020-03",
+      "kind": "static_model_defect",
+      "source": "prumo_r25_code.py.txt",
+      "lines": [
+        257,
+        271
+      ],
+      "finding": "qmax from fluid workload queue is assigned to atraso and compared to a_max. A 2 ms service blackout gives workload 1.4234 ms at U=0.7117, while arrivals near blackout start must wait approximately 2 ms before any service.",
+      "consequence": "Published PASS for CAN alone under 2 ms burst does not establish message deadline or age at consumption.",
+      "refinement": "Track per-message acquisition, arrival, deadline, expiry and consumption; include service blackout separately from accumulated workload.",
+      "correction": "The published 2.06 ms column is accumulated time q>Tcan, not age of one setpoint."
+    },
+    {
+      "id": "CONT-R020-04",
+      "kind": "missing_end_to_end_budget",
+      "source": "prumo_r25_code.py.txt",
+      "lines": [
+        272,
+        278
+      ],
+      "finding": "PROTECTION 0.37 ms is t_dsp + 0.020 ms, independent of the 8.4–9.6 ms noise-floor detection window.",
+      "consequence": "Cannot transfer that 0.37 ms to fault-onset-to-protection for every fault class.",
+      "refinement": "Declare detection class, detection bound, residual error growth and propagation/actuation bounds independently."
+    },
+    {
+      "id": "CONT-R020-05",
+      "kind": "fault_model_scope",
+      "source": "prumo_r25_code.py.txt",
+      "lines": [
+        218,
+        244
+      ],
+      "finding": "Fault stream removes Gaussian noise and adds deterministic drift after freezing; variance detector inspects first axis only.",
+      "consequence": "Supports detection of absent noise floor in these streams; does not establish detection of ordinary bias drift with intact noise or failures in unobserved axes.",
+      "refinement": "Add explicit noise-preserved drift, thermal drift and other-axis cases; keep different-principle observations for common failures."
+    },
+    {
+      "id": "CONT-R020-06",
+      "kind": "evaluation_policy_mismatch",
+      "source": "prumo_r25_code.py.txt",
+      "lines": [
+        235,
+        255
+      ],
+      "finding": "Failure detector uses sliding windows, while false-positive count advances by 16 samples over nonoverlapping windows.",
+      "consequence": "Zero false positives across 200000 samples does not measure identical operating decision policy or establish zero rate.",
+      "refinement": "Evaluate the same step/window/axes and report opportunities, dependence and uncertainty."
+    },
+    {
+      "id": "CONT-R020-07",
+      "kind": "latency_definition_limit",
+      "source": "prumo_r25_code.py.txt",
+      "lines": [
+        145,
+        167
+      ],
+      "finding": "Filter delay is inferred from the final output on a velocity ramp, then age = Ts + lag. The PASS omits queue/execution/actuation terms for an end-to-end interpretation.",
+      "refinement": "Bind a_max to task error and timestamp meaning; supply justified worst-case or band-limited filter error/time bound before summing complete path."
+    },
+    {
+      "id": "CONT-R020-08",
+      "kind": "evidence_type_limit",
+      "source": "prumo_r25_study.txt",
+      "lines": [
+        315,
+        362
+      ],
+      "finding": "Eleven physical bench tests are prioritized plans; 100/100 landings and thermal/energy outputs are synthetic. 'DADO' includes inherited frozen baselines; 0 W/0 g are modeled incremental assumptions.",
+      "refinement": "Maintain separate states for model result, replay, measurement and operational eligibility; require measured transition energy and hardware identity."
+    },
+    {
+      "id": "CONT-R020-09",
+      "kind": "stale_cumulative_claim",
+      "source": "prumo_continuidade.txt",
+      "lines": [
+        583,
+        590
+      ],
+      "finding": "Current continuity corrects old R22 rejection of Rivian 205 GB/s; old wording remains in cumulative CASCATA.",
+      "limit": "Primary Rivian source was not independently reopened by this child; root already covers the return and verification.",
+      "refinement": "Link superseded assertions to explicit correction rather than promoting repeated older text."
+    },
+    {
+      "id": "CONT-R020-10",
+      "kind": "instrumental_pending",
+      "source": "read_receipts.json",
+      "finding": "Known Note20 lowlevel metadata unchanged; X9 four known child IDs and times unchanged; no newly acquired hardware inventory or C1 export.",
+      "refinement": "Keep instrumental pending state; model/simulation publication is not instrumented return."
+    },
+    {
+      "id": "CONT-R020-11",
+      "kind": "search_surface_limit",
+      "source": "read_receipts.json",
+      "finding": "Drive search omitted JSON and ZIP known to be present in exact X9 folder; folder fetch showed all four children.",
+      "consequence": "Empty exact-name document search cannot establish global CAS absence.",
+      "refinement": "CAS stays 0/5 acquired, 0/5 verified. Use exact IDs/folders when supplied; do not infer inexistence."
+    }
+  ]
+}

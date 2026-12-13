@@ -1,0 +1,57 @@
+{
+  "schema": "gpt2031.cas.recovery.r020.v1",
+  "acquired_count": 0,
+  "verified_count": 0,
+  "objects": [
+    {
+      "name": "rootless_fixed_sha256d_capability_manifest.json",
+      "expected_sha256": "44666d5f1a999c15c43cba56475ad2fa4970e71e901a0f63757ef2c601443e17",
+      "expected_bytes": 15185,
+      "status": "referenced_in_historical_report",
+      "bytes_acquired": false,
+      "body_hash_verified": false,
+      "execution_authority": false
+    },
+    {
+      "name": "rootless_fleet_dispatcher_v1.json",
+      "expected_sha256": "bc61279f110be1951959efb91a367f4c8e6602bb44c25423d2b1ff37d6996d34",
+      "expected_bytes": 4781,
+      "status": "not_recovered",
+      "bytes_acquired": false,
+      "body_hash_verified": false,
+      "execution_authority": false
+    },
+    {
+      "name": "latest_run_5.json",
+      "expected_sha256": "9aae025be9205514ad1753523c2872f04f504bda122eee5b55854e10bf864852",
+      "expected_bytes": 1600,
+      "status": "referenced_in_historical_report",
+      "bytes_acquired": false,
+      "body_hash_verified": false,
+      "execution_authority": false
+    },
+    {
+      "name": "rootless_fixed_sha256d_capability_manifest.schema.json",
+      "expected_sha256": "25c8477098729cbb83ea4bd58b698f4ff4e013c9529464d67be002a689160554",
+      "expected_bytes": 7260,
+      "status": "not_recovered",
+      "bytes_acquired": false,
+      "body_hash_verified": false,
+      "execution_authority": false
+    },
+    {
+      "name": "rootless_fleet_capability_snapshot.schema.json",
+      "expected_sha256": "b7141cfd4efd285014d0bcc2ab7d62f774082940543c2d1b4c917cd46cb2e5ee",
+      "expected_bytes": 6708,
+      "status": "not_recovered",
+      "bytes_acquired": false,
+      "body_hash_verified": false,
+      "execution_authority": false
+    }
+  ],
+  "search_complete_for_this_round": false,
+  "global_nonexistence_claim": false,
+  "r020_checked_utc": "2026-12-13T18:22:53Z",
+  "r020_status": "0/5 original bodies acquired; 0/5 original bodies hash-verified",
+  "r020_search_limitation": "Exact nominal document search yielded zero results, but search omitted known JSON/ZIP in X9. No broad folder census was attempted; no global absence asserted."
+}

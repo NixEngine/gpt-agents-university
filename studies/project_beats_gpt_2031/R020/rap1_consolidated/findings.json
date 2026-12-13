@@ -1,0 +1,442 @@
+{
+  "schema_version": "1.0",
+  "round": "R020",
+  "source_id": "1j-26AvqtjAwOM3lT3J7L9mxY2ZOBtC2S",
+  "source_sha256": "38a4003c7576a9e909bbed47eff44eb0a8389a75dd2e6f2917195bc38906e5e0",
+  "complete_reading": true,
+  "new_rap1_physical_measurements": 0,
+  "findings": [
+    {
+      "finding_id": "R020-RAP1-C-01",
+      "key": "continuity_signs",
+      "source_line_intervals": [
+        [
+          1364,
+          1371
+        ],
+        [
+          10761,
+          10770
+        ]
+      ],
+      "source_page_labels": "P027/P195",
+      "invariant_or_contract": "generation_pair_conserves_charge",
+      "finding": "Two internally conflicting continuity forms; the first yields opposite electron/hole generation signs.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-02",
+      "key": "depletion_boundary",
+      "source_line_intervals": [
+        [
+          1850,
+          1884
+        ]
+      ],
+      "source_page_labels": "P035",
+      "invariant_or_contract": "poisson_derivative_and_boundary",
+      "finding": "Field derivative and declared charge disagree; stated boundary is not satisfied.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-03",
+      "key": "sid_endpoints",
+      "source_line_intervals": [
+        [
+          2368,
+          2368
+        ]
+      ],
+      "source_page_labels": "P044",
+      "invariant_or_contract": "endpoint_preservation",
+      "finding": "Printed logarithmic bins fail lower and upper endpoint conditions.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-04",
+      "key": "yaw_torque_units",
+      "source_line_intervals": [
+        [
+          3157,
+          3168
+        ]
+      ],
+      "source_page_labels": "P059",
+      "invariant_or_contract": "dimensional_consistency",
+      "finding": "Wheel torque multiplied by track width has N m squared, not N m.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-05",
+      "key": "kl_identity",
+      "source_line_intervals": [
+        [
+          3583,
+          3589
+        ]
+      ],
+      "source_page_labels": "P067",
+      "invariant_or_contract": "identity_zero",
+      "finding": "Printed KL expression gives minus one for identical distributions.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-06",
+      "key": "epsilon_roles",
+      "source_line_intervals": [
+        [
+          4295,
+          4328
+        ],
+        [
+          4413,
+          4416
+        ]
+      ],
+      "source_page_labels": "P080/P081",
+      "invariant_or_contract": "parameter_semantics",
+      "finding": "Numeric variance stabilizer and PPO clip width share one epsilon.",
+      "evidence_type": "internal_definition_conflict",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-07",
+      "key": "pmhf_sum",
+      "source_line_intervals": [
+        [
+          6550,
+          6589
+        ]
+      ],
+      "source_page_labels": "P117/P118",
+      "invariant_or_contract": "algebraic_substitution",
+      "finding": "Equation 7 neither preserves the time variable nor coefficient sum of equations 2 through 5.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-08",
+      "key": "tsv_inductance_domain",
+      "source_line_intervals": [
+        [
+          5082,
+          5084
+        ],
+        [
+          5249,
+          5251
+        ]
+      ],
+      "source_page_labels": "P093/P096",
+      "invariant_or_contract": "passivity",
+      "finding": "Independent bounds admit geometry giving negative self-inductance in the printed approximation.",
+      "evidence_type": "domain_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-09",
+      "key": "energy_roofline_units",
+      "source_line_intervals": [
+        [
+          7436,
+          7466
+        ]
+      ],
+      "source_page_labels": "P134",
+      "invariant_or_contract": "dimensional_consistency",
+      "finding": "AI times the declared transfer efficiency cannot produce operations per joule.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-10",
+      "key": "dennard_power_energy",
+      "source_line_intervals": [
+        [
+          8264,
+          8294
+        ]
+      ],
+      "source_page_labels": "P150",
+      "invariant_or_contract": "algebraic_scaling",
+      "finding": "C V squared f scales as 1/S squared with the printed factors, not 1/S cubed.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-11",
+      "key": "radar_quadrant",
+      "source_line_intervals": [
+        [
+          9500,
+          9505
+        ]
+      ],
+      "source_page_labels": "P172",
+      "invariant_or_contract": "quadrant_preservation",
+      "finding": "arctan(y/x) maps opposite points to the same angle and fails at x zero.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-12",
+      "key": "process_noise_shape",
+      "source_line_intervals": [
+        [
+          9477,
+          9489
+        ]
+      ],
+      "source_page_labels": "P172",
+      "invariant_or_contract": "tensor_shape",
+      "finding": "G is defined as a realized five-entry vector but used as a 5 by 2 noise-distribution matrix.",
+      "evidence_type": "internal_definition_conflict",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-13",
+      "key": "gaafet_length_units",
+      "source_line_intervals": [
+        [
+          10814,
+          10818
+        ],
+        [
+          10988,
+          10997
+        ]
+      ],
+      "source_page_labels": "P196/P199",
+      "invariant_or_contract": "dimensional_consistency",
+      "finding": "Printed characteristic length has unit m to the power 3/2, not m.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-14",
+      "key": "gaafet_potential_identity",
+      "source_line_intervals": [
+        [
+          10824,
+          10829
+        ]
+      ],
+      "source_page_labels": "P196",
+      "invariant_or_contract": "nontrivial_correction",
+      "finding": "Identical cosh numerator and denominator cancel the entire correction.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-15",
+      "key": "quantum_density_units",
+      "source_line_intervals": [
+        [
+          10865,
+          10869
+        ],
+        [
+          11019,
+          11022
+        ]
+      ],
+      "source_page_labels": "P197/P199",
+      "invariant_or_contract": "normalization_dimensions",
+      "finding": "Declared two-coordinate wavefunction and DOS prefactor yield m to the power minus four, while concentration is m to the power minus three.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-16",
+      "key": "propagation_constant_units",
+      "source_line_intervals": [
+        [
+          11842,
+          11878
+        ]
+      ],
+      "source_page_labels": "P215",
+      "invariant_or_contract": "dimensional_consistency",
+      "finding": "Gamma is labelled dimensionless despite per-length RLCG and per-length alpha beta.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-17",
+      "key": "skin_resistance_identity",
+      "source_line_intervals": [
+        [
+          12123,
+          12123
+        ],
+        [
+          12165,
+          12165
+        ],
+        [
+          12674,
+          12674
+        ]
+      ],
+      "source_page_labels": "P220/P221/P231",
+      "invariant_or_contract": "algebraic_substitution",
+      "finding": "The final AC resistance drops resistivity and factor two; it has inverse-length units.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-18",
+      "key": "insertion_loss_direction",
+      "source_line_intervals": [
+        [
+          12235,
+          12264
+        ],
+        [
+          12450,
+          12455
+        ]
+      ],
+      "source_page_labels": "P223/P226",
+      "invariant_or_contract": "objective_monotonicity",
+      "finding": "Minimizing 20 log10 magnitude S21 rewards attenuation; reciprocal fitness is singular at zero.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-19",
+      "key": "hbm_arithmetic",
+      "source_line_intervals": [
+        [
+          12502,
+          12511
+        ],
+        [
+          12979,
+          12988
+        ]
+      ],
+      "source_page_labels": "P227/P236",
+      "invariant_or_contract": "arithmetic_and_unit_conversion",
+      "finding": "8 times 128 times 6.4 divided by 8 is 819.2, not 1024; BW changes bytes per second to bits per second.",
+      "evidence_type": "internal_counterexample",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    },
+    {
+      "finding_id": "R020-RAP1-C-20",
+      "key": "extraction_missing_equations",
+      "source_line_intervals": [
+        [
+          9289,
+          9299
+        ],
+        [
+          9348,
+          9358
+        ],
+        [
+          9404,
+          9434
+        ],
+        [
+          12553,
+          12553
+        ],
+        [
+          12940,
+          12941
+        ]
+      ],
+      "source_page_labels": "P169/P170/P171/P228/P235",
+      "invariant_or_contract": "source_completeness",
+      "finding": "Core filtering equations are truncated inside the source and placeholders remain despite a complete reading.",
+      "evidence_type": "direct_document_observation",
+      "independent_physical_measurement": false,
+      "primary_source_verified_in_this_subtask": false,
+      "original_pdf_verified_in_this_subtask": false,
+      "scope": "derived_consolidated_text_only",
+      "recommended_disposition": "hold_transfer_pending_primary_source_and_domain_review"
+    }
+  ]
+}

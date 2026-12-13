@@ -1,0 +1,48 @@
+{
+  "schema": "gpt2031.resume.v1",
+  "round": "R020",
+  "date": "2026-12-13",
+  "previous_round": "R019",
+  "previous_commit": "f0f83f02083f06edaf34332c6940240c2a5aaef5",
+  "previous_package_drive_id": "112A7CZ4JhNQi2kV6wp5VXkwBD4Wazq22",
+  "previous_package_sha256": "c8fae2448aa9bf78266083a4eeb54b54970e9b398573418bd3e36013be4dd887",
+  "current_drive_folders": {
+    "r020": "1iGtvsM0RP5m0hKuKbS6uO8DqiS4o85aY",
+    "tesla": "1dwU9BlROSQsgOZivQtBqZcx1_YGwsDtL"
+  },
+  "reading": {
+    "rap1_new_direct_lines": 16865,
+    "older_claimmap_prefix_occurrences": 7305,
+    "older_registry_prefix_occurrences": 14974,
+    "direct_registry_reread_lines": 857,
+    "all_rap1_archive_read": false,
+    "prumo_new_complete_lines": 1746,
+    "prumo_r25_code_lines_read": 178,
+    "prumo_r25_code_total_lines": 565
+  },
+  "tesla": {
+    "round": "R001",
+    "reading_ledger": "../Tesla_R001/REGISTRO_LEITURA_R001.json",
+    "next_colorado_pdf_page": 29,
+    "next_note_date": "1899-06-11",
+    "synthetic_rows": 42008,
+    "physical_experiments": 0
+  },
+  "operational_changes": {
+    "r019_executable_contract": "unchanged",
+    "new_contract_candidates": "proposed, notimplemented",
+    "actuator_authority": false
+  },
+  "pending": {
+    "cas_acquired": 0,
+    "cas_verified": 0,
+    "cas_expected": 5,
+    "note20": "instrumentalinventorynotobtained",
+    "x9": "nonewqualifiedinstrumentalreturn",
+    "geometry": "D/R3selectedinPrumoR24/R25branch; reconcileversionandfulldimensions",
+    "prumo_deadline": "replacetime-equivalentbacklogproxywithpermessageage;qualifydetectionlatencyandfaultclass",
+    "rap1": "primary-sourceconfrontationof20derivedtextfindings",
+    "tesla": "continueColorado;studyUS613809fully;calibrateonlywithhistoricalmeasurements"
+  },
+  "publication_receipts": "RECEIPT_R020_TESLA.json is produced after confirmedremoteoperations"
+}

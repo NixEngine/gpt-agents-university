@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-13",
+  "reader": "GPT principal; separate agent ledger for Century1900",
+  "source_integrity": [
+    {
+      "drive_id": "1DahwE3BDQ289YNvV55MWroKL-e-Mfp-I",
+      "title": "Nikola_Tesla-The_True_Wireless_text.pdf",
+      "bytes": 11453380,
+      "sha256": "85649aae3ad0cd06e9b634e99f9e7a193d14f4e513014f12327c464ce5130368",
+      "drive_sha256": "85649aae3ad0cd06e9b634e99f9e7a193d14f4e513014f12327c464ce5130368",
+      "hash_matches": true,
+      "pages": 7
+    },
+    {
+      "drive_id": "13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer",
+      "title": "Tesla - Colorado Springs Notes 1899-1900 (1978).pdf",
+      "bytes": 17558964,
+      "sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+      "drive_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+      "hash_matches": true,
+      "pages": 431
+    },
+    {
+      "drive_id": "1BmqE5p2gxppCrz4rh-2sfw8z99XHkyon",
+      "title": "THE-PROBLEM-OF-INCREASING-HUMAN-ENERGY_Century_Magazine.pdf",
+      "bytes": 14959289,
+      "sha256": "3a61393f75d52911d4b528c095641be64f92ed68ba1be81b51b38a30f4dcab1b",
+      "drive_sha256": "3a61393f75d52911d4b528c095641be64f92ed68ba1be81b51b38a30f4dcab1b",
+      "hash_matches": true,
+      "pages": 37
+    },
+    {
+      "drive_id": "19Hlhpk3foljuNsv4VS3FwD7XLeLSCBsu",
+      "title": "Tesla Nikola - The U.S. Patents.pdf",
+      "bytes": 42196483,
+      "sha256": "5156f8888f24ae0ef4a2d113cac1d524b59ceaa6aa4c57a1c45565350c6975b5",
+      "drive_sha256": "5156f8888f24ae0ef4a2d113cac1d524b59ceaa6aa4c57a1c45565350c6975b5",
+      "hash_matches": true,
+      "pages": 499
+    }
+  ],
+  "wireless_1919": {
+    "pages": [
+      {
+        "page_pdf": 1,
+        "ocr_path": "ocr/wireless_01.txt",
+        "ocr_chars": 7271,
+        "ocr_sha256": "ea17d1d67f1ee16a9d075443f909c3a42b307767649fadf1957cad3963fe1743",
+        "text_read": true,
+        "visual_checked": true,
+        "scope": "Tesla article"
+      },
+      {
+        "page_pdf": 2,
+        "ocr_path": "ocr/wireless_02.txt",
+        "ocr_chars": 5904,
+        "ocr_sha256": "f7cf0519651f9c94c362833745da5197f577d1941cf975021ddc89e29ad6610c",
+        "text_read": true,
+        "visual_checked": true,
+        "scope": "Tesla article"
+      },
+      {
+        "page_pdf": 3,
+        "ocr_path": "ocr/wireless_03.txt",
+        "ocr_chars": 7276,
+        "ocr_sha256": "936be6ee63cbb1f064ed4aa5c9dbbc6800473e1e545f2228053a197a0d0276e2",
+        "text_read": true,
+        "visual_checked": true,
+        "scope": "Tesla article"
+      },
+      {
+        "page_pdf": 4,
+        "ocr_path": "ocr/wireless_04.txt",
+        "ocr_chars": 8127,
+        "ocr_sha256": "6b78716b96fd8b66f9f5c68ac570547961160fd997000a13f03d624ee47ea6ba",
+        "text_read": true,
+        "visual_checked": true,
+        "scope": "Tesla article"
+      },
+      {
+        "page_pdf": 5,
+        "ocr_path": "ocr/wireless_05.txt",
+        "ocr_chars": 7567,
+        "ocr_sha256": "1d673e2083fbf6dbfd3ab581ed873af6c8b408b4e98fe826c69858f2face7515",
+        "text_read": true,
+        "visual_checked": true,
+        "scope": "Tesla article"
+      },
+      {
+        "page_pdf": 6,
+        "ocr_path": "ocr/wireless_06.txt",
+        "ocr_chars": 7082,
+        "ocr_sha256": "c2414b6a2adc9d276204d4f3eb915b83fda01f564d87df1ddbe8696e9bfbde59",
+        "text_read": true,
+        "visual_checked": true,
+        "scope": "Tesla article"
+      },
+      {
+        "page_pdf": 7,
+        "ocr_path": "ocr/wireless_07.txt",
+        "ocr_chars": 472,
+        "ocr_sha256": "2dc32bd0499db4142409a244b03fb5f5a23ea882fe9d427b3ee7cb48d237bd38",
+        "text_read": true,
+        "visual_checked": true,
+        "scope": "Supplemental photograph and caption, separate from main article"
+      }
+    ],
+    "printed_article_pages": [
+      28,
+      29,
+      30,
+      61,
+      63,
+      87
+    ],
+    "editorial_and_advertising_excluded_from_tesla_attribution": true,
+    "ocr_is_not_certified_transcription": true
+  },
+  "colorado_springs": {
+    "pdf_pages_text_read": [
+      1,
+      2,
+      3,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "pages_visual_checked": [
+      22,
+      24
+    ],
+    "notes_complete": "1899-06-01 through 1899-06-10",
+    "note_1899_06_11": "partial, continues at PDF page29",
+    "next_pdf_page": 29,
+    "edition": "Nolit1978; scientific commentary Aleksandar Marincic kept distinct",
+    "math_ocr_not_all_verified": true
+  },
+  "century_1900": {
+    "coverage": "century_reading/coverage.json",
+    "text_pages_read": 37,
+    "visual_pages_checked": 15,
+    "root_selected_pages_reread": [
+      13,
+      27,
+      28,
+      30,
+      36
+    ],
+    "all_article_text_read_by_agent": true
+  },
+  "patent_compilation": {
+    "pages_acquired": 499,
+    "integral_read": false,
+    "separate_public_patent": "US613809A; selected passages only"
+  },
+  "coverage_semantics": "Acquisition, extraction, textual reading and visual inspection are distinct. No claim that974acquiredpages were allread."
+}
