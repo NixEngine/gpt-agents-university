@@ -1,0 +1,10 @@
+swap_power_W_assumed,swap_duration_min_assumed,bus_energy_required_Wh,dc_efficiency_assumed,usable_nominal_energy_fraction_assumed,minimum_pelvic_nominal_energy_Wh,pelvic_reference_nominal_Wh,reference_bus_energy_available_Wh,reference_energy_margin_Wh,reference_energy_sufficient,reference_energy_limited_duration_min,instantaneous_power_qualification,seamless_transfer_demonstrated
+100,1,1.6666666666666667,0.95,0.8,2.192982456140351,100,76.0,74.33333333333333,True,45.6,not_established,False
+100,5,8.333333333333334,0.95,0.8,10.964912280701755,100,76.0,67.66666666666667,True,45.6,not_established,False
+100,10,16.666666666666668,0.95,0.8,21.92982456140351,100,76.0,59.33333333333333,True,45.6,not_established,False
+300,1,5.0,0.95,0.8,6.578947368421052,100,76.0,71.0,True,15.2,not_established,False
+300,5,25.0,0.95,0.8,32.89473684210526,100,76.0,51.0,True,15.2,not_established,False
+300,10,50.0,0.95,0.8,65.78947368421052,100,76.0,26.0,True,15.2,not_established,False
+600,1,10.0,0.95,0.8,13.157894736842104,100,76.0,66.0,True,7.6,not_established,False
+600,5,50.0,0.95,0.8,65.78947368421052,100,76.0,26.0,True,7.6,not_established,False
+600,10,100.0,0.95,0.8,131.57894736842104,100,76.0,-24.0,False,7.6,not_established,False

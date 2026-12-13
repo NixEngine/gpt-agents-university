@@ -1,0 +1,477 @@
+{
+  "round": "R006",
+  "reviewer": "independent_child_agent_corpus_bateria",
+  "scope": "Finite review of the current 70 scenarios, formulae, units, source and CSVs. No physical qualification.",
+  "method": "Read complete source/configuration/CSVs. Independent arithmetic in Python Decimal with 50 digits. W011 recomputed per identical module using direct quadratic root, rather than importing author functions or using pack equivalent resistance.",
+  "author_code_imported_or_executed": false,
+  "author_code_modified": false,
+  "author_outputs_modified": false,
+  "files_sha256_reviewed": {
+    "estudo_membros_bateria.py": "d60d4aa1440deed58533d986c6ed735867260bce085d63aa3174d4f95bf7b9ad",
+    "configuracao.json": "391c56911df916051427e60eebf502e6e4da9a0792abce4ec989c0a5b2baca2f",
+    "verificacao_algebrica.json": "b2c1d2304c121446dcbe5d0ff087bafb3f0e11db67ab729f46812b1302cea374",
+    "W011_topologias_completo.csv": "24601d2ed8f5b053fc68733c9c2ed96071b5df4dc3ee6382d542fe7398e162e0",
+    "W012_volume_completo.csv": "3bb6dbcbab9549d0874c58b636acd35a78483167cfcdefd93945f8b2f454e6d6",
+    "W013_caminho_ionico_completo.csv": "1694abebc2f85cb1d72b5727029c1d8578386e5541549ab1f08f94b2922663b5",
+    "W014_inercia_geometrica.csv": "ee7a3f42b6a3c9cf13a05f27bb283e0869340217fbd98c4b02774688136272f6",
+    "W015_ponte_capacitiva_completa.csv": "46a8520c7da33fcf4c5ad98f55dbb907f8c6c113200e334f5c2a776a61293aa5",
+    "W015_reserva_pelve_completa.csv": "72162b95213183311a9a1a441a4b02bf3a0f7b3d300b3fc1027db229ffa81271"
+  },
+  "files_unchanged_during_review": true,
+  "counts": {
+    "W011_topologias_completo.csv": 20,
+    "W012_volume_completo.csv": 27,
+    "W013_caminho_ionico_completo.csv": 3,
+    "W014_inercia_geometrica.csv": 2,
+    "W015_ponte_capacitiva_completa.csv": 9,
+    "W015_reserva_pelve_completa.csv": 9
+  },
+  "scenario_count": 70,
+  "compared_fields": 740,
+  "absolute_tolerance": "1E-9",
+  "max_numeric_absolute_difference": "7E-13",
+  "mismatches": [],
+  "passed": true,
+  "units": {
+    "W011": "V*A=W; ohm*A^2=W; V*Ah=Wh; Wh/W=h",
+    "W012": "L*(Wh/L)=Wh; gain percent is dimensionless",
+    "W013": "m/[(S/m)*m^2]=ohm; A*ohm=V; A^2*ohm=W",
+    "W014": "kg*m^2; radius ratio squared is dimensionless",
+    "W015_energy": "W*min/60=Wh; eta and usable fraction dimensionless",
+    "W015_capacitor": "W*ms/1000=J; J/V^2=F"
+  },
+  "priority_calculations": {
+    "pelvis_100Wh_bus_energy_Wh": "76.0000",
+    "capacitor_300W_10ms_gap_J": "3",
+    "capacitor_300W_10ms_48_to_44V_F": "0.016304347826086956521739130434782608695652173913043",
+    "capacitor_300W_10ms_48_to_44V_mF": "16.304347826086956521739130434782608695652173913043",
+    "load_600W_10min_bus_energy_Wh": "100",
+    "load_600W_10min_nominal_Wh": "131.57894736842105263157894736842105263157894736842",
+    "load_600W_reference_duration_min": "7.6000",
+    "load_600W_10min_reference_margin_Wh": "-24.0000"
+  },
+  "preserved_negative_cases": {
+    "W011_disconnected_rows": 9,
+    "W011_single_module_series_open_rows": 4,
+    "W012_volume_gain_equal_loss_counts": {
+      "loss": 16,
+      "equal": 3,
+      "gain": 8
+    },
+    "W015_reserve_energy_sufficient_counts": {
+      "True": 8,
+      "False": 1
+    }
+  },
+  "interpretation_notes": [
+    "W011 explicitly bypassed series case remains available with one module; ordinary series cases stay open.",
+    "W011 is a two-module comparator. W015 pelvic reserve is separate and is not a dynamic three-battery model.",
+    "Direct series source supplies about 47.664 V at 400 W and does not regulate 48 V.",
+    "Parallel total current is twice per-module current with both present, but internal I^2 R heating is summed per module; matched regulated series and parallel have equal source power under these assumptions.",
+    "Independent converters have one extra 1 W standby input with two modules; this induces additional internal heating too.",
+    "Volume gains are not assumed: 16 negative and 3 neutral results remain.",
+    "Ionic 50 V drop / 500 W loss is a consequence of imposed 10 A in a hypothetical 5 ohm path; not a feasible claim about a selected battery.",
+    "The 9-fold point-mass inertia ratio is not a 9-fold gait-energy claim.",
+    "W015 energy sufficiency never establishes discharge power, C-rate, cold performance or seamless switching.",
+    "Capacitor values omit ESR, ESL, aging, inrush and converter limits; they are ideal energy minima."
+  ],
+  "independent_case_calculations": [
+    {
+      "case": "W011/series_direct/both",
+      "connected": true,
+      "independent_module_current_A": "8.392021690038395743267170843838295158449876920575",
+      "independent_source_power_W": "402.81704112184299567682420050423816760559409218760",
+      "independent_internal_heating_W": "2.8170411218429956768242005042381676055940921871725"
+    },
+    {
+      "case": "W011/series_direct/left_only",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W011/series_direct/right_only",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W011/series_direct/none",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W011/series_regulated/both",
+      "connected": true,
+      "independent_module_current_A": "8.858152208349983246268187824349325007068619701525",
+      "independent_source_power_W": "425.19130600079919582087301556876760033929374567320",
+      "independent_internal_heating_W": "3.1386744218518273998203839898202319182411140940019"
+    },
+    {
+      "case": "W011/series_regulated/left_only",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W011/series_regulated/right_only",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W011/series_regulated/none",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W011/series_bypass_regulated/both",
+      "connected": true,
+      "independent_module_current_A": "8.858152208349983246268187824349325007068619701525",
+      "independent_source_power_W": "425.19130600079919582087301556876760033929374567320",
+      "independent_internal_heating_W": "3.1386744218518273998203839898202319182411140940019"
+    },
+    {
+      "case": "W011/series_bypass_regulated/left_only",
+      "connected": true,
+      "independent_module_current_A": "17.851077110802659196304878214057826592565725250025",
+      "independent_source_power_W": "428.42585065926382071131707713738783822157740600060",
+      "independent_internal_heating_W": "6.3732190803164522902644455584404698005247744213708"
+    },
+    {
+      "case": "W011/series_bypass_regulated/right_only",
+      "connected": true,
+      "independent_module_current_A": "17.851077110802659196304878214057826592565725250025",
+      "independent_source_power_W": "428.42585065926382071131707713738783822157740600060",
+      "independent_internal_heating_W": "6.3732190803164522902644455584404698005247744213708"
+    },
+    {
+      "case": "W011/series_bypass_regulated/none",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W011/parallel_shared_boost/both",
+      "connected": true,
+      "independent_module_current_A": "8.858152208349983246268187824349325007068619701525",
+      "independent_source_power_W": "425.19130600079919582087301556876760033929374567320",
+      "independent_internal_heating_W": "3.1386744218518273998203839898202319182411140940019"
+    },
+    {
+      "case": "W011/parallel_shared_boost/left_only",
+      "connected": true,
+      "independent_module_current_A": "17.851077110802659196304878214057826592565725250025",
+      "independent_source_power_W": "428.42585065926382071131707713738783822157740600060",
+      "independent_internal_heating_W": "6.3732190803164522902644455584404698005247744213708"
+    },
+    {
+      "case": "W011/parallel_shared_boost/right_only",
+      "connected": true,
+      "independent_module_current_A": "17.851077110802659196304878214057826592565725250025",
+      "independent_source_power_W": "428.42585065926382071131707713738783822157740600060",
+      "independent_internal_heating_W": "6.3732190803164522902644455584404698005247744213708"
+    },
+    {
+      "case": "W011/parallel_shared_boost/none",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W011/independent_converters/both",
+      "connected": true,
+      "independent_module_current_A": "8.879298103571476863327116742668562857730041706975",
+      "independent_source_power_W": "426.20630897143088943970160364809101717104200193480",
+      "independent_internal_heating_W": "3.1536773924835210186489720691436487499893703557740"
+    },
+    {
+      "case": "W011/independent_converters/left_only",
+      "connected": true,
+      "independent_module_current_A": "17.851077110802659196304878214057826592565725250025",
+      "independent_source_power_W": "428.42585065926382071131707713738783822157740600060",
+      "independent_internal_heating_W": "6.3732190803164522902644455584404698005247744213708"
+    },
+    {
+      "case": "W011/independent_converters/right_only",
+      "connected": true,
+      "independent_module_current_A": "17.851077110802659196304878214057826592565725250025",
+      "independent_source_power_W": "428.42585065926382071131707713738783822157740600060",
+      "independent_internal_heating_W": "6.3732190803164522902644455584404698005247744213708"
+    },
+    {
+      "case": "W011/independent_converters/none",
+      "connected": false,
+      "independent_module_current_A": "0",
+      "independent_source_power_W": "0",
+      "independent_internal_heating_W": "0"
+    },
+    {
+      "case": "W012/3/0.4/0",
+      "independent_energy_Wh": "600.0",
+      "independent_gain_Wh": "-225.00"
+    },
+    {
+      "case": "W012/3/0.4/0.25",
+      "independent_energy_Wh": "475.00",
+      "independent_gain_Wh": "-350.00"
+    },
+    {
+      "case": "W012/3/0.4/0.5",
+      "independent_energy_Wh": "350.0",
+      "independent_gain_Wh": "-475.00"
+    },
+    {
+      "case": "W012/3/0.55/0",
+      "independent_energy_Wh": "825.00",
+      "independent_gain_Wh": "0.00"
+    },
+    {
+      "case": "W012/3/0.55/0.25",
+      "independent_energy_Wh": "700.00",
+      "independent_gain_Wh": "-125.00"
+    },
+    {
+      "case": "W012/3/0.55/0.5",
+      "independent_energy_Wh": "575.00",
+      "independent_gain_Wh": "-250.00"
+    },
+    {
+      "case": "W012/3/0.7/0",
+      "independent_energy_Wh": "1050.0",
+      "independent_gain_Wh": "225.00"
+    },
+    {
+      "case": "W012/3/0.7/0.25",
+      "independent_energy_Wh": "925.00",
+      "independent_gain_Wh": "100.00"
+    },
+    {
+      "case": "W012/3/0.7/0.5",
+      "independent_energy_Wh": "800.0",
+      "independent_gain_Wh": "-25.00"
+    },
+    {
+      "case": "W012/5/0.4/0",
+      "independent_energy_Wh": "1000.0",
+      "independent_gain_Wh": "-375.00"
+    },
+    {
+      "case": "W012/5/0.4/0.25",
+      "independent_energy_Wh": "875.00",
+      "independent_gain_Wh": "-500.00"
+    },
+    {
+      "case": "W012/5/0.4/0.5",
+      "independent_energy_Wh": "750.0",
+      "independent_gain_Wh": "-625.00"
+    },
+    {
+      "case": "W012/5/0.55/0",
+      "independent_energy_Wh": "1375.00",
+      "independent_gain_Wh": "0.00"
+    },
+    {
+      "case": "W012/5/0.55/0.25",
+      "independent_energy_Wh": "1250.00",
+      "independent_gain_Wh": "-125.00"
+    },
+    {
+      "case": "W012/5/0.55/0.5",
+      "independent_energy_Wh": "1125.00",
+      "independent_gain_Wh": "-250.00"
+    },
+    {
+      "case": "W012/5/0.7/0",
+      "independent_energy_Wh": "1750.0",
+      "independent_gain_Wh": "375.00"
+    },
+    {
+      "case": "W012/5/0.7/0.25",
+      "independent_energy_Wh": "1625.00",
+      "independent_gain_Wh": "250.00"
+    },
+    {
+      "case": "W012/5/0.7/0.5",
+      "independent_energy_Wh": "1500.0",
+      "independent_gain_Wh": "125.00"
+    },
+    {
+      "case": "W012/7/0.4/0",
+      "independent_energy_Wh": "1400.0",
+      "independent_gain_Wh": "-525.00"
+    },
+    {
+      "case": "W012/7/0.4/0.25",
+      "independent_energy_Wh": "1275.00",
+      "independent_gain_Wh": "-650.00"
+    },
+    {
+      "case": "W012/7/0.4/0.5",
+      "independent_energy_Wh": "1150.0",
+      "independent_gain_Wh": "-775.00"
+    },
+    {
+      "case": "W012/7/0.55/0",
+      "independent_energy_Wh": "1925.00",
+      "independent_gain_Wh": "0.00"
+    },
+    {
+      "case": "W012/7/0.55/0.25",
+      "independent_energy_Wh": "1800.00",
+      "independent_gain_Wh": "-125.00"
+    },
+    {
+      "case": "W012/7/0.55/0.5",
+      "independent_energy_Wh": "1675.00",
+      "independent_gain_Wh": "-250.00"
+    },
+    {
+      "case": "W012/7/0.7/0",
+      "independent_energy_Wh": "2450.0",
+      "independent_gain_Wh": "525.00"
+    },
+    {
+      "case": "W012/7/0.7/0.25",
+      "independent_energy_Wh": "2325.00",
+      "independent_gain_Wh": "400.00"
+    },
+    {
+      "case": "W012/7/0.7/0.5",
+      "independent_energy_Wh": "2200.0",
+      "independent_gain_Wh": "275.00"
+    },
+    {
+      "case": "W013/0.000025",
+      "independent_resistance_ohm": "0.00025",
+      "independent_loss_W": "0.02500"
+    },
+    {
+      "case": "W013/0.001",
+      "independent_resistance_ohm": "0.01",
+      "independent_loss_W": "1.00"
+    },
+    {
+      "case": "W013/0.5",
+      "independent_resistance_ohm": "5",
+      "independent_loss_W": "500"
+    },
+    {
+      "case": "W014/0.2",
+      "independent_inertia_kg_m2": "0.08"
+    },
+    {
+      "case": "W014/0.6",
+      "independent_inertia_kg_m2": "0.72"
+    },
+    {
+      "case": "W015/reserva/100/1",
+      "independent_bus_requirement_Wh": "1.6666666666666666666666666666666666666666666666667",
+      "independent_nominal_requirement_Wh": "2.1929824561403508771929824561403508771929824561404",
+      "reference_energy_sufficient": true
+    },
+    {
+      "case": "W015/reserva/100/5",
+      "independent_bus_requirement_Wh": "8.3333333333333333333333333333333333333333333333333",
+      "independent_nominal_requirement_Wh": "10.964912280701754385964912280701754385964912280702",
+      "reference_energy_sufficient": true
+    },
+    {
+      "case": "W015/reserva/100/10",
+      "independent_bus_requirement_Wh": "16.666666666666666666666666666666666666666666666667",
+      "independent_nominal_requirement_Wh": "21.929824561403508771929824561403508771929824561404",
+      "reference_energy_sufficient": true
+    },
+    {
+      "case": "W015/reserva/300/1",
+      "independent_bus_requirement_Wh": "5",
+      "independent_nominal_requirement_Wh": "6.5789473684210526315789473684210526315789473684211",
+      "reference_energy_sufficient": true
+    },
+    {
+      "case": "W015/reserva/300/5",
+      "independent_bus_requirement_Wh": "25",
+      "independent_nominal_requirement_Wh": "32.894736842105263157894736842105263157894736842105",
+      "reference_energy_sufficient": true
+    },
+    {
+      "case": "W015/reserva/300/10",
+      "independent_bus_requirement_Wh": "50",
+      "independent_nominal_requirement_Wh": "65.789473684210526315789473684210526315789473684211",
+      "reference_energy_sufficient": true
+    },
+    {
+      "case": "W015/reserva/600/1",
+      "independent_bus_requirement_Wh": "10",
+      "independent_nominal_requirement_Wh": "13.157894736842105263157894736842105263157894736842",
+      "reference_energy_sufficient": true
+    },
+    {
+      "case": "W015/reserva/600/5",
+      "independent_bus_requirement_Wh": "50",
+      "independent_nominal_requirement_Wh": "65.789473684210526315789473684210526315789473684211",
+      "reference_energy_sufficient": true
+    },
+    {
+      "case": "W015/reserva/600/10",
+      "independent_bus_requirement_Wh": "100",
+      "independent_nominal_requirement_Wh": "131.57894736842105263157894736842105263157894736842",
+      "reference_energy_sufficient": false
+    },
+    {
+      "case": "W015/ponte/100/1",
+      "independent_gap_energy_J": "0.1",
+      "independent_capacitance_mF": "0.54347826086956521739130434782608695652173913043478"
+    },
+    {
+      "case": "W015/ponte/100/10",
+      "independent_gap_energy_J": "1",
+      "independent_capacitance_mF": "5.4347826086956521739130434782608695652173913043478"
+    },
+    {
+      "case": "W015/ponte/100/100",
+      "independent_gap_energy_J": "10",
+      "independent_capacitance_mF": "54.347826086956521739130434782608695652173913043478"
+    },
+    {
+      "case": "W015/ponte/300/1",
+      "independent_gap_energy_J": "0.3",
+      "independent_capacitance_mF": "1.6304347826086956521739130434782608695652173913043"
+    },
+    {
+      "case": "W015/ponte/300/10",
+      "independent_gap_energy_J": "3",
+      "independent_capacitance_mF": "16.304347826086956521739130434782608695652173913043"
+    },
+    {
+      "case": "W015/ponte/300/100",
+      "independent_gap_energy_J": "30",
+      "independent_capacitance_mF": "163.04347826086956521739130434782608695652173913043"
+    },
+    {
+      "case": "W015/ponte/600/1",
+      "independent_gap_energy_J": "0.6",
+      "independent_capacitance_mF": "3.2608695652173913043478260869565217391304347826087"
+    },
+    {
+      "case": "W015/ponte/600/10",
+      "independent_gap_energy_J": "6",
+      "independent_capacitance_mF": "32.608695652173913043478260869565217391304347826087"
+    },
+    {
+      "case": "W015/ponte/600/100",
+      "independent_gap_energy_J": "60",
+      "independent_capacitance_mF": "326.08695652173913043478260869565217391304347826087"
+    }
+  ]
+}

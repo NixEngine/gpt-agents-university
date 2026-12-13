@@ -1,0 +1,86 @@
+{
+  "project": "Project Beats GPT 2031",
+  "round": "R006",
+  "parameter_status": "All quantities are explicit design hypotheses, not specifications of a cell, pack or robot",
+  "W011": {
+    "module_open_circuit_voltage_V": 24,
+    "module_capacity_Ah": 20,
+    "module_resistance_ohm": 0.020,
+    "module_current_limit_A_assumed": 20,
+    "load_requested_W": 400,
+    "bus_nominal_V": 48,
+    "unregulated_bus_acceptance_V_assumed": [44, 52],
+    "converter_efficiency_assumed": 0.95,
+    "converter_quiescent_input_W_assumed": 1,
+    "converter_input_range_V_assumed": [20, 60],
+    "topologies": ["series_direct", "series_regulated", "series_bypass_regulated", "parallel_shared_boost", "independent_converters"],
+    "available_modules": ["both", "left_only", "right_only", "none"],
+    "assumptions": [
+      "Each module is an electrochemically complete battery with both terminals",
+      "Nominal voltage is held constant during each algebraic calculation; no SOC-dependent voltage curve",
+      "Matched modules and balanced currents; no transient equalization current is simulated",
+      "Removal means the removed branch is already electrically isolated; no live connector disconnection is simulated",
+      "The series_bypass_regulated comparator explicitly assumes a bypass path and a converter that can accept one module; other series comparators do not",
+      "Converter efficiency and standby input are hypotheses, not measured performance",
+      "The direct-series comparator supplies an unregulated voltage after resistive sag; it does not guarantee a fixed48V",
+      "The load excludes pumps, actuators, other electronics and mission demand unless included in the assumed400W",
+      "Runtime proxy uses nominal energy divided by constant open-circuit-source power; it is not robot autonomy"
+    ]
+  },
+  "W012": {
+    "envelope_volume_L_per_side": [3, 5, 7],
+    "storage_fraction_before_extra_services": [0.40, 0.55, 0.70],
+    "extra_service_volume_L_per_side": [0, 0.25, 0.50],
+    "reference_storage_fraction": 0.55,
+    "storage_portion_energy_density_Wh_L_assumed": 250,
+    "assumptions": [
+      "The same250Wh/L is assigned to the storage portion in every comparator; it is not a structural-battery technology specification",
+      "Envelope is a geometric budget, not measured leg anatomy or a completed robot design",
+      "Extra service volume represents incremental pump, heat-exchange, connector and access space beyond the selected occupancy fraction",
+      "Reference has fraction0.55 and no incremental service deduction",
+      "No structural-load, chemistry, cell shape, cooling, mass or impact validation is implied"
+    ]
+  },
+  "W013": {
+    "ionic_path_lengths_m": [0.000025, 0.001, 0.5],
+    "conductivity_S_m_assumed": 1,
+    "cross_section_m2_assumed": 0.1,
+    "imposed_current_A_assumed": 10,
+    "assumptions": [
+      "Uniform ohmic volume with constant conductivity and fixed cross-section",
+      "R=L/(kappa*A), voltage and loss refer to an externally imposed current",
+      "No charge-transfer kinetics, concentration polarization, porosity, tortuosity or phase effects",
+      "The long-path example is not a model of all flow batteries or all distributed battery architectures",
+      "A calculated50V drop means the imposed operating point requires that drop; it does not mean an ordinary battery can sustain it"
+    ]
+  },
+  "W014": {
+    "point_mass_kg_assumed": 2,
+    "radii_m_from_same_axis": [0.2, 0.6],
+    "assumptions": [
+      "Point-mass geometry about a fixed axis; I=m*r^2",
+      "No joint torque, gait energy, center-of-mass trajectory or locomotion simulation"
+    ]
+  },
+  "W015": {
+    "swap_power_W_assumed": [100, 300, 600],
+    "swap_duration_min_assumed": [1, 5, 10],
+    "dc_efficiency_assumed": 0.95,
+    "usable_nominal_energy_fraction_assumed": 0.80,
+    "pelvic_reference_nominal_Wh_assumed": 100,
+    "unpowered_bridge_duration_ms_assumed": [1, 10, 100],
+    "bus_initial_V_assumed": 48,
+    "bus_minimum_V_assumed": 44,
+    "assumptions": [
+      "Pelvis and both legs are three complete batteries connected by independently controlled power paths",
+      "The pelvic energy calculation is separate from the resistance modelW011",
+      "E_nominal >= P*t/(eta*f), with constant power and effective usable energy fraction",
+      "The100Wh pelvic reference supplies76Wh to the bus before losses omitted here",
+      "Instantaneous discharge power and C-rate capability are not inferred from nominal Wh",
+      "Capacitive bridge assumes no source during the gap, ideal capacitor and fixed power until44V",
+      "C=2*P*dt/(V_initial^2-V_minimum^2); no ESR, ESL, leakage, aging, switching loss, current limit or inrush",
+      "The capacitor calculation is a sensitivity study, not a component prescription or proof of seamless transfer",
+      "Pump heating/refrigeration power during a swap must be included in the assumed swap demand when active"
+    ]
+  }
+}

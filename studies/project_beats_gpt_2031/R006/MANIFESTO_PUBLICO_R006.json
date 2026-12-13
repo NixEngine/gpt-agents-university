@@ -1,0 +1,140 @@
+{
+  "round": "R006",
+  "private_corpus_included": false,
+  "external_publication_full_text_included": false,
+  "complete_case_counts": {
+    "W011_topologias_completo.csv": 20,
+    "W012_volume_completo.csv": 27,
+    "W013_caminho_ionico_completo.csv": 3,
+    "W014_inercia_geometrica.csv": 2,
+    "W015_ponte_capacitiva_completa.csv": 9,
+    "W015_reserva_pelve_completa.csv": 9
+  },
+  "public_files": [
+    {
+      "path": "ESTADO_R006.json",
+      "bytes": 786,
+      "sha256": "42fd3ff22b70a7e5e739b6bff7004576a66060fa6eca9426c99035307455f943"
+    },
+    {
+      "path": "PRESERVACAO_RODADAS_ANTERIORES.json",
+      "bytes": 504,
+      "sha256": "be68313b5c38fc8444e47c398891d117373bc8664fbbfb9f50c5893cb4659830"
+    },
+    {
+      "path": "Project_Beats_GPT_2031_R006_Pelve_e_Membros_Bateria.md",
+      "bytes": 24774,
+      "sha256": "f2489e7f0908aa085212fa86675ac2816faf806caebe24c6a2ad4e9ae52eb3b9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1970,
+      "sha256": "62c535ca389b18a790b07324b7cfb155f1008482adb2c30b3a1ae7ac9ff1dcdc"
+    },
+    {
+      "path": "figuras/R006_arquitetura_tres_baterias.py",
+      "bytes": 7298,
+      "sha256": "c48adbcc88da1b81083f91f310e2a4707b3e5f24b1d39b69e3f9fb478f69d172"
+    },
+    {
+      "path": "figuras/R006_arquitetura_tres_baterias.svg",
+      "bytes": 31234,
+      "sha256": "c6f32b7d98211d0c69e3b4af5eabf426f218535a707e7383cef386ed3416b1d5"
+    },
+    {
+      "path": "figuras/gerar_reserva_pelve.py",
+      "bytes": 6702,
+      "sha256": "f552401f08ad6c2d10aba95e043cf1e84780700ddef6b333c583349a3800b145"
+    },
+    {
+      "path": "figuras/reserva_pelve.svg",
+      "bytes": 18445,
+      "sha256": "79e7368a8ea6c179842c47074ce0283d447ffac67fba5f8e18c5f9665cfdcc55"
+    },
+    {
+      "path": "fontes_publicas/caminhos_potencia.json",
+      "bytes": 2403,
+      "sha256": "ab57fdf4a2a539e39586218411324b8ec5d397fcafeefd1b33b6d8035d3d79cf"
+    },
+    {
+      "path": "fontes_publicas/fontes_estruturais.json",
+      "bytes": 11697,
+      "sha256": "641119f25f36807d2d4eebebd8ae3766f571c5ba3507e5c69eb27f0ec314091a"
+    },
+    {
+      "path": "modelo/README.md",
+      "bytes": 3595,
+      "sha256": "edf7efabf82588ce111b38c6ea12a365ef0c0a39abb50f1814c6f81a8878cff3"
+    },
+    {
+      "path": "modelo/W011_topologias_completo.csv",
+      "bytes": 5813,
+      "sha256": "24601d2ed8f5b053fc68733c9c2ed96071b5df4dc3ee6382d542fe7398e162e0"
+    },
+    {
+      "path": "modelo/W012_volume_completo.csv",
+      "bytes": 3235,
+      "sha256": "3bb6dbcbab9549d0874c58b636acd35a78483167cfcdefd93945f8b2f454e6d6"
+    },
+    {
+      "path": "modelo/W013_caminho_ionico_completo.csv",
+      "bytes": 466,
+      "sha256": "1694abebc2f85cb1d72b5727029c1d8578386e5541549ab1f08f94b2922663b5"
+    },
+    {
+      "path": "modelo/W014_inercia_geometrica.csv",
+      "bytes": 174,
+      "sha256": "ee7a3f42b6a3c9cf13a05f27bb283e0869340217fbd98c4b02774688136272f6"
+    },
+    {
+      "path": "modelo/W015_ponte_capacitiva_completa.csv",
+      "bytes": 1229,
+      "sha256": "46a8520c7da33fcf4c5ad98f55dbb907f8c6c113200e334f5c2a776a61293aa5"
+    },
+    {
+      "path": "modelo/W015_reserva_pelve_completa.csv",
+      "bytes": 1235,
+      "sha256": "72162b95213183311a9a1a441a4b02bf3a0f7b3d300b3fc1027db229ffa81271"
+    },
+    {
+      "path": "modelo/configuracao.json",
+      "bytes": 4953,
+      "sha256": "391c56911df916051427e60eebf502e6e4da9a0792abce4ec989c0a5b2baca2f"
+    },
+    {
+      "path": "modelo/estudo_membros_bateria.py",
+      "bytes": 12514,
+      "sha256": "d60d4aa1440deed58533d986c6ed735867260bce085d63aa3174d4f95bf7b9ad"
+    },
+    {
+      "path": "modelo/verificacao_algebrica.json",
+      "bytes": 757,
+      "sha256": "b2c1d2304c121446dcbe5d0ff087bafb3f0e11db67ab729f46812b1302cea374"
+    },
+    {
+      "path": "modelo/verificacao_independente.json",
+      "bytes": 18187,
+      "sha256": "521fea6fc3437dd42de63c01276ea45a94a878e776057a886971cc8710d2b571"
+    },
+    {
+      "path": "notas/eletroquimica_estrutural.md",
+      "bytes": 16169,
+      "sha256": "986906160de44c70acc76cb6c66e26ac6cd10427afe7e856ca15e07a9469078c"
+    },
+    {
+      "path": "notas/modelo_r006.md",
+      "bytes": 14086,
+      "sha256": "9d0780ca2ddc7cba29c653b63449a8f2c622ff25fa3768de9a49e24afcecaaa3"
+    },
+    {
+      "path": "notas/modularidade_publica.md",
+      "bytes": 7768,
+      "sha256": "7f99f676382f4430999c682dd210dc9bf15bdfc057389c02ecf26c83930baab8"
+    },
+    {
+      "path": "notas/revisao_independente.md",
+      "bytes": 9960,
+      "sha256": "0dd7222e422b4defa88ea92b7aa35fa659759631fdb313b0be4f46a949cb8cec"
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 
 Bancada GPT.2031 · contribuição editorial e computacional de GPT (IA).
 
+- [R006 — Reserva pélvica e membros integrados](R006/README.md), 12/12/2026: três baterias completas, caminhos independentes, 70 casos W011–W015 e revisão independente; continuidade nas trocas permanece requisito a demonstrar.
 - [R005 — Fluidos especializados e imersão](R005/README.md), 12/12/2026: dois circuitos separados, 36 casos hidráulicos, 15 trocadores, oito cenários térmicos com 34.576 registros completos e oito casos de expansão; cálculos condicionais, sem validação de hardware.
 - [R004 — Regulação distribuída e ciclo de degelo](R004/README.md), 12/12/2026: três níveis de controle, modos de mobilização/conservação, oito cenários propostos e um exemplo de fusão; arquitetura sem controlador integrado.
 - [R003 — Geometria adaptativa e rede térmica](R003/README.md), 12/12/2026: pás móveis, colmeias, degelo, calor recuperado, dutos termorresponsivos, isolamento e circulação natural; W003–W006 com dados e código reproduzíveis.

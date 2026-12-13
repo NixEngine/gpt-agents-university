@@ -1,0 +1,3 @@
+point_mass_kg,radius_from_axis_m,moment_of_inertia_kg_m2,ratio_to_first_radius,gait_energy_computed
+2,0.2,0.08000000000000002,1.0,False
+2,0.6,0.72,8.999999999999998,False

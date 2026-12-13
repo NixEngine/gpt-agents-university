@@ -1,0 +1,22 @@
+{
+  "scope": "algebraic_consistency_only;no_physical_validation",
+  "counts": {
+    "W011_topologias_completo.csv": 20,
+    "W012_volume_completo.csv": 27,
+    "W013_caminho_ionico_completo.csv": 3,
+    "W014_inercia_geometrica.csv": 2,
+    "W015_reserva_pelve_completa.csv": 9,
+    "W015_ponte_capacitiva_completa.csv": 9
+  },
+  "max_W011_power_balance_abs_W": 5.684341886080802e-14,
+  "same_module_energy_all_two_module_topologies_Wh": [
+    960
+  ],
+  "same_eta_shared_converter_series_parallel_source_power_difference_W": 0.0,
+  "max_ideal_capacitor_energy_identity_abs_J": 0.0,
+  "reference_volume_zero_extra_zero_gain_cases": 3,
+  "volume_gain_cases": 8,
+  "volume_equal_cases": 3,
+  "volume_loss_cases": 16,
+  "pelvic_energy_insufficient_cases": 1
+}

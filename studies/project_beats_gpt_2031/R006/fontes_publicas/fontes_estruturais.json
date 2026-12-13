@@ -1,0 +1,300 @@
+{
+  "project": "Project Beats GPT 2031",
+  "revision": "R006",
+  "study": "eletroquimica_estrutural",
+  "access_date_user_timezone": "2026-12-12",
+  "status": "Fontes públicas para estudo de arquitetura; não qualificação de produto.",
+  "architectural_update": "Referência atual: bateria fixa na pelve e duas baterias completas independentes nos membros. A separação literal de eletrodos e o armazenamento de fluxo permanecem alternativas de investigação.",
+  "sources": [
+    {
+      "id": "S-EST-01",
+      "type": "original_research",
+      "title": "Unveiling the Multifunctional Carbon Fiber Structural Battery",
+      "authors": [
+        "Richa Chaudhary",
+        "Johanna Xu",
+        "Zhenyuan Xia",
+        "Leif E. Asp"
+      ],
+      "year": 2024,
+      "journal": "Advanced Materials",
+      "volume": 36,
+      "issue": 48,
+      "article_number": "2409725",
+      "doi": "10.1002/adma.202409725",
+      "urls": {
+        "doi": "https://doi.org/10.1002/adma.202409725",
+        "full_text": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adma.202409725",
+        "institutional_record": "https://research.chalmers.se/en/publication/542818",
+        "institutional_pdf": "https://research.chalmers.se/publication/542818/file/542818_Fulltext.pdf"
+      },
+      "tool_references": [
+        "turn359156738search0",
+        "turn392195885view0",
+        "turn392195885view1",
+        "turn229671587view0"
+      ],
+      "reading_scope": "PDF integral obtido. Lidos resumo, introdução/contexto, resultados pertinentes em 2.1, 2.2, 2.4–2.7, conclusão e métodos; conferidos dados de base de massa, ciclagem, geometria e orientação do ensaio. Suplemento não obtido.",
+      "cached_original": {
+        "publish": false,
+        "relative_to_scratch": "_r006_external_cache/Chaudhary2024_Fulltext.pdf",
+        "bytes": 3298066,
+        "sha256": "9bde593c27c77fdd2484e35910afd0682e815726f57d80722a4874063d1e7dd2",
+        "comment": "Fora do pacote R006 e do Git; capa do repositório contém horário de download e pode alterar o hash em novas recuperações."
+      },
+      "measurements": [
+        {
+          "quantity": "specific_energy",
+          "value": 30,
+          "unit": "Wh/kg",
+          "basis": "Cellulose full-cell laminate: positive electrode, separator, negative electrode, structural battery electrolyte; article Section2.6/Figure6B. Not assembled limb or pack."
+        },
+        {
+          "quantity": "specific_power",
+          "value": 46,
+          "unit": "W/kg",
+          "basis": "Cell-mass point reported with 30Wh/kg in Section2.6/Figure6B; not a guaranteed continuous power specification."
+        },
+        {
+          "quantity": "separator_thickness_nominal",
+          "value": 30,
+          "unit": "um",
+          "material": "NKK NF40-30 cellulose",
+          "section": "4 Materials"
+        },
+        {
+          "quantity": "full_cell_laminate_thickness",
+          "value": 102,
+          "unit": "um",
+          "method": "SEM; cellulose separator cell",
+          "section": "2.4/Figure5B"
+        },
+        {
+          "quantity": "longitudinal_modulus_before_cycling",
+          "value": 76,
+          "unit": "GPa",
+          "orientation": "Parallel to carbon fibers",
+          "section": "2.4/Figure5A",
+          "precision": "Approximate reported value; abstract says exceeds76GPa."
+        },
+        {
+          "quantity": "longitudinal_modulus_after_1000_cycles",
+          "value": 65,
+          "unit": "GPa",
+          "orientation": "Parallel to carbon fibers; cellulose sample",
+          "section": "2.4"
+        },
+        {
+          "quantity": "cycles",
+          "value": 1000,
+          "unit": "cycles",
+          "rate_C": 0.1,
+          "C_rate_definition": "Theoretical capacity of LFP",
+          "voltage_min_V": 2,
+          "voltage_max_V": 3.6
+        },
+        {
+          "quantity": "coulombic_efficiency",
+          "value": 100,
+          "unit": "%",
+          "precision": "Approximately",
+          "qualifier": "Cellulose and Whatman at reported long-term test; charge efficiency, not energy efficiency."
+        },
+        {
+          "quantity": "mechanical_specimen_length",
+          "value": 30,
+          "unit": "mm",
+          "precision": "Approximately",
+          "section": "4 Tensile Modulus"
+        },
+        {
+          "quantity": "mechanical_specimen_width",
+          "value": 3,
+          "unit": "mm",
+          "precision": "Approximately",
+          "section": "4 Tensile Modulus"
+        }
+      ],
+      "internal_issues": [
+        "Section2.6 assigns cellulose72Wh/kg on active-material basis; conclusion assigns75Wh/kg. R006 uses consistent30Wh/kg cell-mass value.",
+        "Explanatory prose conflates coulombic and energy efficiency. R006 preserves separate charge and energy definitions.",
+        "Reported cell-mass definition is not a final packaged member/pack mass accounting.",
+        "No performance at Antarctic temperatures, gait fatigue or full-size limb established by measurements used here."
+      ],
+      "permitted_inferences": [
+        "Locally laminated complete cells can combine stiffness and electrochemical storage.",
+        "Whole-limb design requires additional integration and validation.",
+        "Research metrics cannot be multiplied directly by finished limb mass to predict usable energy."
+      ]
+    },
+    {
+      "id": "S-EST-02",
+      "type": "original_research",
+      "title": "Structural Positive Electrodes Engineered for Multifunctionality",
+      "authors": [
+        "Richa Chaudhary",
+        "Amit Chetry",
+        "Johanna Xu",
+        "Zhenyuan Xia",
+        "Leif E. Asp"
+      ],
+      "year": 2024,
+      "journal": "Advanced Science",
+      "volume": 11,
+      "issue": 33,
+      "article_number": "2404012",
+      "doi": "10.1002/advs.202404012",
+      "urls": {
+        "doi": "https://doi.org/10.1002/advs.202404012",
+        "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434205/"
+      },
+      "tool_references": [
+        "turn821005539search0",
+        "turn175924918view0",
+        "turn175924918view1",
+        "turn175924918view2"
+      ],
+      "reading_scope": "Seções2.4–2.7, matriz/materiais pertinentes e método Ionic Conductivity and Li-Ion Transference no artigo integral.",
+      "measurements": [
+        {
+          "quantity": "ionic_conductivity",
+          "value": 0.00074,
+          "unit": "S/cm",
+          "SI_value": 0.074,
+          "SI_unit": "S/m",
+          "material": "SBE-infused structural positive electrode",
+          "temperature": "room temperature; no precise Celsius value assigned",
+          "method": "High-frequency impedance intercept; Figure4A/Section2.6",
+          "not_equivalent_to": [
+            "bulk liquid electrolyte conductivity",
+            "pure separator conductivity",
+            "low-temperature conductivity"
+          ]
+        },
+        {
+          "quantity": "specimen_thickness_for_conductivity",
+          "value": 80,
+          "unit": "um"
+        },
+        {
+          "quantity": "specimen_area_for_conductivity",
+          "value": 3,
+          "unit": "cm^2"
+        },
+        {
+          "quantity": "conductivity_relation",
+          "expression": "sigma = L / (A * Rs)",
+          "meaning": "Geometry and measured bulk resistance; not full battery impedance."
+        }
+      ],
+      "limitations": [
+        "Positive-electrode/half-cell research, not full battery-pack performance.",
+        "No long ionic connection between limbs measured.",
+        "No extrapolation to−40°C made."
+      ]
+    },
+    {
+      "id": "S-EST-03",
+      "type": "manufacturer_primary_datasheet",
+      "title": "Celgard 2325 Commercial Product Data Sheet",
+      "publisher": "Celgard",
+      "version": "2026-01",
+      "urls": {
+        "pdf": "https://www.celgard.com/storage/components/2325_com_data_2026-01.pdf",
+        "catalog": "https://www.celgard.com/product-data"
+      },
+      "tool_references": [
+        "turn473629509search35",
+        "turn229671587view1"
+      ],
+      "reading_scope": "Ficha pública de2páginas; propriedades típicas e notas do fabricante.",
+      "measurements": [
+        {
+          "quantity": "thickness",
+          "value": 25,
+          "unit": "um",
+          "condition": "Typical"
+        },
+        {
+          "quantity": "porosity",
+          "value": 39,
+          "unit": "%",
+          "condition": "Calculated, typical"
+        },
+        {
+          "quantity": "material",
+          "value": "PP/PE/PP trilayer microporous membrane"
+        }
+      ],
+      "limitations": [
+        "Not separator of S-EST-01.",
+        "Thickness alone does not supply effective ionic conductivity.",
+        "No selection of this separator for the project is implied."
+      ]
+    },
+    {
+      "id": "S-EST-04",
+      "type": "developer_institutional_technology_description",
+      "publisher": "Pacific Northwest National Laboratory",
+      "titles": [
+        "Vanadium Redox Flow Battery",
+        "All-Vanadium Pure Sulfate Redox Flow Battery Electrolytes and Cell Stack Designs"
+      ],
+      "urls": [
+        "https://www.pnnl.gov/projects/esgc-cost-performance/vanadium-redox-flow-battery",
+        "https://www.pnnl.gov/available-technologies/all-vanadium-pure-sulfate-redox-flow-battery-electrolytes-and-cell-stack"
+      ],
+      "tool_references": [
+        "turn359156738search4",
+        "turn392195885view2",
+        "turn637447993view3"
+      ],
+      "reading_scope": "Descrições públicas da arquitetura e tecnologia produzidas pelo laboratório desenvolvedor; não artigo experimental integral de um stack.",
+      "supported_claims": [
+        "Separate electrolyte inventories are circulated through electrochemical cells.",
+        "Each stack cell has anode and cathode separated by ion-exchange membrane.",
+        "Storage quantity and power can be sized more independently than adding identical conventional cells."
+      ],
+      "not_used": [
+        "Advertised percentage capacity gains",
+        "Operating temperature as robot qualification",
+        "Energy density of a proposed robotic-limb system"
+      ],
+      "limitations": [
+        "Stationary/grid framing of sources.",
+        "Mobility, sloshing, pumping overhead, cold start and module replacement not qualified."
+      ]
+    },
+    {
+      "id": "S-EST-05",
+      "type": "national_laboratory_official_explanation",
+      "title": "Science 101: Batteries",
+      "publisher": "Argonne National Laboratory",
+      "urls": {
+        "web": "https://www.anl.gov/science-101/batteries"
+      },
+      "tool_references": [
+        "turn127350928search0",
+        "turn743037836view0"
+      ],
+      "reading_scope": "Seções What is a battery e How does a lithium-ion battery work.",
+      "supported_claims": [
+        "Cell includes two electrodes, separator and electrolyte.",
+        "Ionic flow in electrolyte and electronic external circuit must be distinguished."
+      ],
+      "limitations": [
+        "General explanation, not a design specification or evidence for structural-limb performance."
+      ]
+    }
+  ],
+  "excluded_or_unadopted": [
+    {
+      "url": "https://www.chalmers.se/en/current/news/ims-world-s-strongest-battery-paves-way-for-light-energy-efficient-vehicles/",
+      "reason": "Institutional news searched but article original used for quantitative parameters. Rounded70GPa is not a replacement for orientation/conditions."
+    },
+    {
+      "url": "https://www.energy.gov/eere/articles/how-does-lithium-ion-battery-work",
+      "reason": "Opening failed; no claim attributed to this page."
+    }
+  ]
+}

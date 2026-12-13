@@ -1,0 +1,40 @@
+{
+  "round": "R006",
+  "date_local": "2026-12-12",
+  "role": "primary_reference_principles_only_no_part_selection",
+  "sources": [
+    {
+      "id": "PWR-01",
+      "author": "Thong Huynh",
+      "publisher": "Analog Devices",
+      "title": "Integrated Ideal Diode, Source Selector, and eFuse Improve System Robustness",
+      "url": "https://www.analog.com/en/resources/analog-dialogue/articles/2023/10/25/17/31/integrated-ideal-diode-source-selector.html",
+      "read_scope": "Ideal diode, source ORing versus priority selection, hot swap, reverse current response and holdup capacitance sections",
+      "supports": ["Reverse-current blocking and source selection", "Close source voltages can lead to alternation without appropriate control", "Inrush limiting and recovery time affect bus continuity"],
+      "limits": "Manufacturer application example; no chip or current rating selected for the humanoid"
+    },
+    {
+      "id": "PWR-02",
+      "author": "Lye Huat Chew",
+      "publisher": "Analog Devices",
+      "date": "2013-01-01",
+      "title": "Ideal Diode and Hot Swap Controller Enables Supply Redundancy and Isolates Faults",
+      "url": "https://www.analog.com/en/resources/technical-articles/ideal-diode-and-hot-swap-controller-enables-supply-redundancy-and-isolates-faults.html",
+      "read_scope": "Overview, ideal diode control and hot swap control sections",
+      "supports": ["Independent supply feeds, reverse current isolation", "Controlled insertion current and disconnect"],
+      "limits": "The documented devices are references for functions, not a selected bill of materials or proof of seamless transfer in this project"
+    },
+    {
+      "id": "PWR-03",
+      "authors": ["Dilip Jain", "Naveen Bevara"],
+      "publisher": "Texas Instruments",
+      "document": "SLUAAN7A",
+      "revision": "November 2024",
+      "title": "Achieving Reverse Battery Protection Using TI High Side Switch Controllers",
+      "url": "https://www.ti.com/lit/an/sluaan7a/sluaan7a.pdf",
+      "read_scope": "Introduction, overview, body motor loads and precharge path descriptions; not all plots or component cases",
+      "supports": ["Precharging capacitive loads before closing main power path", "Motor loads may return energy and require a defined reverse-current path"],
+      "limits": "12V automotive application examples; not qualification of a48V humanoid system"
+    }
+  ]
+}
