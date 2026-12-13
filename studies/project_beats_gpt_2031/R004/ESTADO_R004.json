@@ -1,0 +1,38 @@
+{
+  "round": "R004",
+  "date_reference_local": "2026-12-12",
+  "timezone": "America/Sao_Paulo",
+  "status": "architecture specification complete; one arithmetic example executed",
+  "base_commit": "fe840de43cd1473a8be021b26cc5a8e8f4821282",
+  "base_round": "R003",
+  "R003_manifest_files_unchanged": 101,
+  "control_levels": [
+    "physical local response",
+    "regional feedback control",
+    "bounded objectives and resource coordination"
+  ],
+  "functional_modes": [
+    "mobilization",
+    "conservation/recovery"
+  ],
+  "proposed_scenarios": 8,
+  "scenarios_executed": 0,
+  "integrated_controller_implemented": false,
+  "new_simulator": false,
+  "hardware_test": false,
+  "arithmetic_example": {
+    "mass_kg": 0.1,
+    "initial_temperature_C": -20.0,
+    "final_water_temperature_C": 0.0,
+    "specific_heat_assumed_J_kg_K": 2100.0,
+    "fusion_heat_rounded_J_kg": 333500.0,
+    "net_absorbed_power_W": 50.0,
+    "sensible_energy_J": 4200.0,
+    "fusion_energy_J": 33350.0,
+    "total_energy_J": 37550.0,
+    "total_thermal_energy_Wh": 10.430555555555555,
+    "time_s": 751.0
+  },
+  "next_step": "Specify and measure one surface/drain module with local observations, limits, non-overlapping resource reservations and actuation confirmation.",
+  "persistence": "Destinations and publication recorded in separate delivery receipt."
+}

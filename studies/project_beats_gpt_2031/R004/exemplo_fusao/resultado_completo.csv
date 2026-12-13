@@ -1,0 +1,2 @@
+mass_kg,initial_temperature_C,final_water_temperature_C,specific_heat_assumed_J_kg_K,fusion_heat_rounded_J_kg,net_absorbed_power_W,sensible_energy_J,fusion_energy_J,total_energy_J,total_thermal_energy_Wh,time_s
+0.1,-20.0,0.0,2100.0,333500.0,50.0,4200.0,33350.0,37550.0,10.430555555555555,751.0

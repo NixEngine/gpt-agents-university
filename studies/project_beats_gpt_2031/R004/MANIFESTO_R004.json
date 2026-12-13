@@ -1,0 +1,50 @@
+{
+  "round": "R004",
+  "files": [
+    {
+      "path": "ESTADO_R004.json",
+      "bytes": 1339,
+      "sha256": "ae2b7abcc4fca4df78844a3b114615c681eb78a651df90758ee71d3de626eaea"
+    },
+    {
+      "path": "Project_Beats_GPT_2031_R004_Regulacao_Distribuida.md",
+      "bytes": 9624,
+      "sha256": "25f07249ad258101416b4bbed644bfa9537d684d8a9fe1fb31dbad1e65f6fa79"
+    },
+    {
+      "path": "README.md",
+      "bytes": 951,
+      "sha256": "83c0e276bdf24c39f278178bc7734a88dc90a6b6d4f837fd78cbcadb8d9c74dd"
+    },
+    {
+      "path": "exemplo_fusao/calcular.py",
+      "bytes": 1559,
+      "sha256": "389c81b38630d7523f80e9b844a18dca5917e52616d4a7a455bb690b6c399220"
+    },
+    {
+      "path": "exemplo_fusao/entradas.json",
+      "bytes": 477,
+      "sha256": "4ae5d8232ed0a97ca0d8952823093dc6a8200a1b87821a64bb8ac1832b6c7fb4"
+    },
+    {
+      "path": "exemplo_fusao/resultado_completo.csv",
+      "bytes": 294,
+      "sha256": "a04080c9e2c4246f3c1db4cb40de2e9deecb7089761aa7bca6fbb0fbdf993a01"
+    },
+    {
+      "path": "notas/arquitetura_distribuida.md",
+      "bytes": 8707,
+      "sha256": "85243eb110f0cd8b216491d6313b253388e7455ecea2e55d752cfb79ea466430"
+    },
+    {
+      "path": "notas/degelo_e_drenagem.md",
+      "bytes": 6942,
+      "sha256": "26cbd32b17a86e2389a41a70d9c0bbcaaca27b341d448ddde3ff3de1b86335bc"
+    }
+  ],
+  "reading_scope": "Sources and earlier code cited by explicit links; no new private originals redistributed.",
+  "checks": {
+    "missing_local_links": 0,
+    "public_private_markers_found": 0
+  }
+}

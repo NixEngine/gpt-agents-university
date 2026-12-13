@@ -1,0 +1,11 @@
+{
+  "nature": "illustrative arithmetic only; not hardware telemetry",
+  "mass_kg": 0.1,
+  "initial_ice_temperature_C": -20.0,
+  "final_water_temperature_C": 0.0,
+  "ice_specific_heat_assumed_J_kg_K": 2100.0,
+  "fusion_heat_rounded_J_kg": 333500.0,
+  "constant_net_absorbed_power_W": 50.0,
+  "additional_losses": "Already excluded from the net absorbed power; not added again",
+  "excluded_demands": ["structure heating", "new deposition", "drain heating", "water above 0 C"]
+}
