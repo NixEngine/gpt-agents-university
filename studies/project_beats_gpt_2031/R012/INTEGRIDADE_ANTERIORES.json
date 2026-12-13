@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "round": "R008",
+      "archive": "Project_Beats_GPT_2031_R008_Completo.zip",
+      "sha256": "da46902d42ea650ce3a661e1efa2d73b1cd68954a19762dcb6c4c9f2e267b8c7",
+      "unchanged": true,
+      "observed_sha256": "da46902d42ea650ce3a661e1efa2d73b1cd68954a19762dcb6c4c9f2e267b8c7"
+    },
+    {
+      "round": "R008A",
+      "archive": "Project_Beats_GPT_2031_R008A_Completo.zip",
+      "sha256": "5ef2b790d297267e8d2c76963195b1ea61f5a51b56a9a9a00f0961258b83a6c1",
+      "unchanged": true,
+      "observed_sha256": "5ef2b790d297267e8d2c76963195b1ea61f5a51b56a9a9a00f0961258b83a6c1"
+    },
+    {
+      "round": "R008B",
+      "archive": "Project_Beats_GPT_2031_R008B_Completo.zip",
+      "sha256": "484fc96692184cc11298b06491f73f3b5142df853ed862ff7be1977f95a22330",
+      "unchanged": true,
+      "observed_sha256": "484fc96692184cc11298b06491f73f3b5142df853ed862ff7be1977f95a22330"
+    },
+    {
+      "round": "R009",
+      "archive": "Project_Beats_GPT_2031_R009_Completo.zip",
+      "sha256": "fe988d685c24381636144271863ee83600c61e8a1fc3e7e32c717ab70b0f32c8",
+      "unchanged": true,
+      "observed_sha256": "fe988d685c24381636144271863ee83600c61e8a1fc3e7e32c717ab70b0f32c8"
+    },
+    {
+      "round": "R010",
+      "archive": "Project_Beats_GPT_2031_R010_Completo.zip",
+      "sha256": "9637303f7bf1afc26a2c02351704e8c87ca0ada8275fb3b8a7408360b8ac0a2b",
+      "unchanged": true,
+      "observed_sha256": "9637303f7bf1afc26a2c02351704e8c87ca0ada8275fb3b8a7408360b8ac0a2b"
+    },
+    {
+      "round": "R011",
+      "archive": "Project_Beats_GPT_2031_R011_Completo.zip",
+      "sha256": "71fdb6152aaf3aa96a5e8be755915eb0d128f590bb20b5c93036e5c3ccc6aa26",
+      "observed_sha256": "71fdb6152aaf3aa96a5e8be755915eb0d128f590bb20b5c93036e5c3ccc6aa26",
+      "unchanged": true
+    }
+  ],
+  "all_unchanged": true
+}

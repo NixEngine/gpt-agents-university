@@ -1,0 +1,177 @@
+{
+  "status": "CONSISTENT_WITH_DECLARED_SYNTHETIC_SERVICE_SCOPE",
+  "scope": "Read-only review of received logs and static source. No received script imported or executed; no repeat of the experiment.",
+  "checks": {
+    "50_unique_contiguous_query_sequences": true,
+    "50_recorded_verified_flags": true,
+    "modes_15_25_10": true,
+    "sequence_mode_and_pause_flags_consistent": true,
+    "query_times_increase": true,
+    "rtt_values_finite_positive": true,
+    "summary_counts_reconciled": true,
+    "service_count_matches_queries": true,
+    "reported_worker_counters_match_summary": true,
+    "reported_pause_counters_zero": true,
+    "workers_have_nominal_and_recovery_work": true,
+    "summary_rtt_matches_recorded_rtt": true,
+    "hook_stdout_matches_saved_summary": true,
+    "three_child_exits_zero_aggregate_reported": true,
+    "hook_and_collector_exit_zero": true,
+    "hook_finished_before_cleanup_without_signals": true,
+    "hook_stderr_empty": true,
+    "static_pause_guard_present_in_both_workers": true,
+    "inputs_unchanged": true
+  },
+  "mode_stats": {
+    "NOMINAL": {
+      "queries": 15,
+      "verified_flags_true": 15,
+      "first_query_s": 0.002390342,
+      "last_query_s": 2.800118622,
+      "rtt_recorded_ms": {
+        "min": 0.292605,
+        "median": 0.443231,
+        "max": 2.265187
+      }
+    },
+    "REDUCED_CONTAINMENT": {
+      "queries": 25,
+      "verified_flags_true": 25,
+      "first_query_s": 3.000239584,
+      "last_query_s": 7.800134292,
+      "rtt_recorded_ms": {
+        "min": 0.300583,
+        "median": 0.393396,
+        "max": 0.490452
+      }
+    },
+    "RECOVERED": {
+      "queries": 10,
+      "verified_flags_true": 10,
+      "first_query_s": 8.000129607,
+      "last_query_s": 9.800120205,
+      "rtt_recorded_ms": {
+        "min": 0.333846,
+        "median": 0.410567,
+        "max": 0.494211
+      }
+    }
+  },
+  "all_queries_recorded_rtt_ms": {
+    "min": 0.292605,
+    "median": 0.4207025,
+    "max": 2.265187
+  },
+  "worker_exploration": {
+    "role": "exploration_worker",
+    "ticks_nominal": 542,
+    "ticks_while_paused": 0,
+    "ticks_recovered": 341,
+    "cpu_time_s": 0.412233746
+  },
+  "worker_nonessential": {
+    "role": "nonessential_worker",
+    "ops_nominal": 580,
+    "ops_while_paused": 0,
+    "ops_recovered": 365,
+    "cpu_time_s": 0.09624872200000001
+  },
+  "service_stats": {
+    "role": "perception_state_service",
+    "requests_handled": 50,
+    "cpu_time_s": 0.063443557
+  },
+  "static_analysis": {
+    "workers": [
+      {
+        "function": "exploration_worker",
+        "phase_values_assigned": [
+          "nominal",
+          "paused",
+          "recovered"
+        ],
+        "paused_branch_continues_before_work_and_counters": true,
+        "interpretation": "Zero paused-work counter follows the branch structure; it is not a timestamped measurement of quiescence immediately after the coordinator signal."
+      },
+      {
+        "function": "nonessential_worker",
+        "phase_values_assigned": [
+          "nominal",
+          "paused",
+          "recovered"
+        ],
+        "paused_branch_continues_before_work_and_counters": true,
+        "interpretation": "Zero paused-work counter follows the branch structure; it is not a timestamped measurement of quiescence immediately after the coordinator signal."
+      }
+    ],
+    "reply_fields_checked_by_received_verifier": [
+      "exploration_paused",
+      "nonessential_paused",
+      "seq"
+    ],
+    "query_log_fields": [
+      "exploration_paused",
+      "mode",
+      "nonessential_paused",
+      "rtt_ms",
+      "seq",
+      "t_s",
+      "verified"
+    ],
+    "raw_full_reply_not_preserved_in_query_log": true,
+    "service_pause_flags_source": "Coordinator pause/resume Events, not worker acknowledgement.",
+    "perception_values_source": "Constant synthetic joint angle (0.0 or 0.15) and heartbeat_ok=True; no physical sensor input."
+  },
+  "process_evidence": {
+    "child_process_count_from_source": 3,
+    "aggregate_all_exit_zero": true,
+    "per_child_pid_exit_records_available": false,
+    "hook_exit_code": 0,
+    "collector_exit_code": 0,
+    "collector_samples": 13,
+    "collector_elapsed_s": 13.000580508029088,
+    "caution": "Collector observation lasts 13 s; query records cover approximately 0–9.8 s. Collector elapsed is not proof of 13 s continuous service."
+  },
+  "physical_scope_from_inventory": {
+    "ttyACM0_present": true,
+    "ttyACM0_probed": false,
+    "motors_connected": false,
+    "encoders_connected": false,
+    "imu_connected": false,
+    "torque_sensors_connected": false,
+    "battery_packs_connected": false,
+    "controlled_psu_connected": false,
+    "electronic_load_connected": false,
+    "external_wall_meter_active_in_session": false
+  },
+  "local_llm_runner_reported_executed": false,
+  "what_persisted": "Synthetic UDP state/perception reply service on localhost while two synthetic workers were logically paused and later resumed.",
+  "not_demonstrated": [
+    "LLM inference or conversational agent persistence",
+    "RAM/weight/state migration or model failover",
+    "Zero work after the exact pause signal or a bound on worker quiescence latency",
+    "Continuous availability beyond the sampled 50 requests",
+    "Physical perception, gait, torque, battery survival or actuator isolation",
+    "Energy savings of reduced mode attributable to this service"
+  ],
+  "evidence_gaps": [
+    "No timestamped worker pause acknowledgements or execution segments; paused-work counters are structurally zero once the paused branch is entered.",
+    "A pause signal arriving during one math iteration may be noticed only on the next loop; that iteration remains labeled nominal.",
+    "Per-query log preserves verification result and selected fields, not full reply/heartbeat/service_seq or raw send/receive timestamps.",
+    "Child success is aggregated in a boolean; separate per-child exit records are not supplied."
+  ],
+  "input_sha256": {
+    "scripts/ensaio_modo_reduzido.py": "7d4bd47238aa5ff16e3e92e0da18e506d658d3986ef04431c4ebc011e0b52f30",
+    "scripts/hook_modo_reduzido.json": "0bbc21b629540cabd43a887a51e82d20e560c7da0c659d390e3e3c5bdf750f5f",
+    "05_modo_reduzido/queries.jsonl": "2d85238bd43db8d1f31d14d940eb32e91aee7bff75c9c384a44831f3cc1c431c",
+    "05_modo_reduzido/resumo_modo_reduzido.json": "d124d0f1e8595656319683c2b5e58b6cb6d7457e5ac101e2195521a604b4c911",
+    "05_modo_reduzido/service_stats.json": "7e6c2c28529ff36f030ba749feda491f05f226e8fc586b851ccb52545cdd1058",
+    "05_modo_reduzido/worker_exploration.json": "1ef294b19537a1ef3d0dba89679a36916324ea39b7cf3226e8d49960e1413db6",
+    "05_modo_reduzido/worker_nonessential.json": "3087a18379237e1511ac80ca033df32a29f6fd6b69729e19e27474fc1789c775",
+    "05_telemetria_modo_reduzido/resumo.json": "b79dd6d34c5eb1c0c57786b7370d1463e8310684ac5583f077e04f593f118ca7",
+    "05_telemetria_modo_reduzido/eventos.jsonl": "53be7b8fcd436680af187787d6c72514423bf0dd94e14abe2f70e03f34180951",
+    "05_telemetria_modo_reduzido/hook.stdout": "d124d0f1e8595656319683c2b5e58b6cb6d7457e5ac101e2195521a604b4c911",
+    "05_telemetria_modo_reduzido/hook.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "06_inventario_fisico_e_limites.json": "d124067d607605def03b9034796d2a246bae98d82470b155f595ccd8231afeaa"
+  }
+}

@@ -1,0 +1,106 @@
+case,component,metric,unit,source_path,n,valid,null,zero,min,median,max,aggregation
+01_telemetria_inicial_20s,CPU aggregate exposed by /proc,cpu_utilization,%,,20,19,1,0,4.382183908045977,7.653611210923464,19.411553641908863,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,nvme:Composite,temperature,degC,/sys/class/hwmon/hwmon0/temp1_input,20,20,0,0,28.85,29.85,30.85,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,nvme:Sensor 1,temperature,degC,/sys/class/hwmon/hwmon0/temp2_input,20,20,0,0,38.85,39.85,40.85,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,nvme:Sensor 2,temperature,degC,/sys/class/hwmon/hwmon0/temp3_input,20,20,0,0,28.85,29.85,30.85,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 8,temperature,degC,/sys/class/hwmon/hwmon2/temp10_input,20,20,0,0,18.0,19.0,20.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 9,temperature,degC,/sys/class/hwmon/hwmon2/temp11_input,20,20,0,0,19.0,19.0,21.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 10,temperature,degC,/sys/class/hwmon/hwmon2/temp12_input,20,20,0,0,18.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 11,temperature,degC,/sys/class/hwmon/hwmon2/temp13_input,20,20,0,0,17.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 12,temperature,degC,/sys/class/hwmon/hwmon2/temp14_input,20,20,0,0,17.0,17.5,18.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 13,temperature,degC,/sys/class/hwmon/hwmon2/temp15_input,20,20,0,0,17.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 14,temperature,degC,/sys/class/hwmon/hwmon2/temp16_input,20,20,0,0,17.0,18.0,18.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Package id 0,temperature,degC,/sys/class/hwmon/hwmon2/temp1_input,20,20,0,0,23.0,24.0,27.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 0,temperature,degC,/sys/class/hwmon/hwmon2/temp2_input,20,20,0,0,18.0,18.5,20.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 1,temperature,degC,/sys/class/hwmon/hwmon2/temp3_input,20,20,0,0,18.0,19.0,23.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 2,temperature,degC,/sys/class/hwmon/hwmon2/temp4_input,20,20,0,0,18.0,19.0,26.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 3,temperature,degC,/sys/class/hwmon/hwmon2/temp5_input,20,20,0,0,18.0,19.0,20.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 4,temperature,degC,/sys/class/hwmon/hwmon2/temp6_input,20,20,0,0,18.0,19.0,21.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 5,temperature,degC,/sys/class/hwmon/hwmon2/temp7_input,20,20,0,0,18.0,18.5,21.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,coretemp:Core 6,temperature,degC,/sys/class/hwmon/hwmon2/temp8_input,20,20,0,0,18.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,thermal_zone:x86_pkg_temp,temperature,degC,/sys/class/thermal/thermal_zone0/temp,20,20,0,0,23.0,24.0,27.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,powercap:package-0,energy_counter,J,/sys/devices/virtual/powercap/intel-rapl/intel-rapl:0/energy_uj,20,0,20,0,,,,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 0,temperature.gpu,degC,,20,20,0,0,44.0,44.0,44.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 0,power.draw,W,,20,20,0,0,22.18,22.945,24.07,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 0,power.limit,W,,20,20,0,0,170.0,170.0,170.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 0,utilization.gpu,%,,20,20,0,0,1.0,7.5,59.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 0,memory.used,MiB,,20,20,0,0,1013.0,1022.5,1032.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 0,memory.total,MiB,,20,20,0,0,12288.0,12288.0,12288.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 0,clocks.current.sm,MHz,,20,20,0,0,210.0,326.0,720.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 1,temperature.gpu,degC,,20,20,0,0,46.0,46.0,46.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 1,power.draw,W,,20,20,0,0,22.33,22.345,22.43,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 1,power.limit,W,,20,20,0,0,170.0,170.0,170.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 1,utilization.gpu,%,,20,20,0,20,0.0,0.0,0.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 1,memory.used,MiB,,20,20,0,0,13.0,13.0,13.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 1,memory.total,MiB,,20,20,0,0,12288.0,12288.0,12288.0,unweighted descriptive statistics of recorded samples
+01_telemetria_inicial_20s,GPU 1,clocks.current.sm,MHz,,20,20,0,0,210.0,210.0,210.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,CPU aggregate exposed by /proc,cpu_utilization,%,,22,21,1,0,3.6703850305865418,5.44929628293035,12.598992080633549,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,nvme:Composite,temperature,degC,/sys/class/hwmon/hwmon0/temp1_input,22,22,0,0,28.85,28.85,29.85,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,nvme:Sensor 1,temperature,degC,/sys/class/hwmon/hwmon0/temp2_input,22,22,0,0,38.85,39.85,40.85,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,nvme:Sensor 2,temperature,degC,/sys/class/hwmon/hwmon0/temp3_input,22,22,0,0,28.85,28.85,29.85,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 8,temperature,degC,/sys/class/hwmon/hwmon2/temp10_input,22,22,0,0,18.0,19.5,23.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 9,temperature,degC,/sys/class/hwmon/hwmon2/temp11_input,22,22,0,0,18.0,19.0,23.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 10,temperature,degC,/sys/class/hwmon/hwmon2/temp12_input,22,22,0,0,18.0,18.0,21.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 11,temperature,degC,/sys/class/hwmon/hwmon2/temp13_input,22,22,0,0,17.0,18.0,24.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 12,temperature,degC,/sys/class/hwmon/hwmon2/temp14_input,22,22,0,0,16.0,17.0,21.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 13,temperature,degC,/sys/class/hwmon/hwmon2/temp15_input,22,22,0,0,18.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 14,temperature,degC,/sys/class/hwmon/hwmon2/temp16_input,22,22,0,0,17.0,18.0,18.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Package id 0,temperature,degC,/sys/class/hwmon/hwmon2/temp1_input,22,22,0,0,23.0,24.0,27.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 0,temperature,degC,/sys/class/hwmon/hwmon2/temp2_input,22,22,0,0,18.0,18.0,21.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 1,temperature,degC,/sys/class/hwmon/hwmon2/temp3_input,22,22,0,0,18.0,18.0,20.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 2,temperature,degC,/sys/class/hwmon/hwmon2/temp4_input,22,22,0,0,17.0,18.0,22.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 3,temperature,degC,/sys/class/hwmon/hwmon2/temp5_input,22,22,0,0,17.0,18.0,25.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 4,temperature,degC,/sys/class/hwmon/hwmon2/temp6_input,22,22,0,0,18.0,19.0,20.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 5,temperature,degC,/sys/class/hwmon/hwmon2/temp7_input,22,22,0,0,18.0,18.0,20.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,coretemp:Core 6,temperature,degC,/sys/class/hwmon/hwmon2/temp8_input,22,22,0,0,17.0,18.0,20.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,thermal_zone:x86_pkg_temp,temperature,degC,/sys/class/thermal/thermal_zone0/temp,22,22,0,0,23.0,24.0,26.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,powercap:package-0,energy_counter,J,/sys/devices/virtual/powercap/intel-rapl/intel-rapl:0/energy_uj,22,0,22,0,,,,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 0,temperature.gpu,degC,,22,22,0,0,44.0,44.0,44.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 0,power.draw,W,,22,22,0,0,21.83,22.255,23.41,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 0,power.limit,W,,22,22,0,0,170.0,170.0,170.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 0,utilization.gpu,%,,22,22,0,4,0.0,6.0,40.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 0,memory.used,MiB,,22,22,0,0,1011.0,1020.0,1022.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 0,memory.total,MiB,,22,22,0,0,12288.0,12288.0,12288.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 0,clocks.current.sm,MHz,,22,22,0,0,210.0,210.0,292.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 1,temperature.gpu,degC,,22,22,0,0,46.0,46.0,46.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 1,power.draw,W,,22,22,0,0,22.32,22.37,22.4,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 1,power.limit,W,,22,22,0,0,170.0,170.0,170.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 1,utilization.gpu,%,,22,22,0,22,0.0,0.0,0.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 1,memory.used,MiB,,22,22,0,0,13.0,13.0,13.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 1,memory.total,MiB,,22,22,0,0,12288.0,12288.0,12288.0,unweighted descriptive statistics of recorded samples
+02_telemetria_udp,GPU 1,clocks.current.sm,MHz,,22,22,0,0,210.0,210.0,210.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,CPU aggregate exposed by /proc,cpu_utilization,%,,13,12,1,0,3.2269630692004303,4.527803457162483,8.45627923713566,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,nvme:Composite,temperature,degC,/sys/class/hwmon/hwmon0/temp1_input,13,13,0,0,28.85,28.85,29.85,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,nvme:Sensor 1,temperature,degC,/sys/class/hwmon/hwmon0/temp2_input,13,13,0,0,37.85,38.85,39.85,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,nvme:Sensor 2,temperature,degC,/sys/class/hwmon/hwmon0/temp3_input,13,13,0,0,28.85,28.85,29.85,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 8,temperature,degC,/sys/class/hwmon/hwmon2/temp10_input,13,13,0,0,18.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 9,temperature,degC,/sys/class/hwmon/hwmon2/temp11_input,13,13,0,0,18.0,19.0,19.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 10,temperature,degC,/sys/class/hwmon/hwmon2/temp12_input,13,13,0,0,18.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 11,temperature,degC,/sys/class/hwmon/hwmon2/temp13_input,13,13,0,0,17.0,18.0,18.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 12,temperature,degC,/sys/class/hwmon/hwmon2/temp14_input,13,13,0,0,16.0,17.0,18.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 13,temperature,degC,/sys/class/hwmon/hwmon2/temp15_input,13,13,0,0,17.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 14,temperature,degC,/sys/class/hwmon/hwmon2/temp16_input,13,13,0,0,17.0,17.0,18.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Package id 0,temperature,degC,/sys/class/hwmon/hwmon2/temp1_input,13,13,0,0,23.0,24.0,24.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 0,temperature,degC,/sys/class/hwmon/hwmon2/temp2_input,13,13,0,0,18.0,19.0,19.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 1,temperature,degC,/sys/class/hwmon/hwmon2/temp3_input,13,13,0,0,18.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 2,temperature,degC,/sys/class/hwmon/hwmon2/temp4_input,13,13,0,0,17.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 3,temperature,degC,/sys/class/hwmon/hwmon2/temp5_input,13,13,0,0,17.0,18.0,18.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 4,temperature,degC,/sys/class/hwmon/hwmon2/temp6_input,13,13,0,0,18.0,18.0,19.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 5,temperature,degC,/sys/class/hwmon/hwmon2/temp7_input,13,13,0,0,17.0,18.0,22.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,coretemp:Core 6,temperature,degC,/sys/class/hwmon/hwmon2/temp8_input,13,13,0,0,17.0,18.0,20.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,thermal_zone:x86_pkg_temp,temperature,degC,/sys/class/thermal/thermal_zone0/temp,13,13,0,0,23.0,24.0,24.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,powercap:package-0,energy_counter,J,/sys/devices/virtual/powercap/intel-rapl/intel-rapl:0/energy_uj,13,0,13,0,,,,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 0,temperature.gpu,degC,,13,13,0,0,44.0,44.0,44.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 0,power.draw,W,,13,13,0,0,21.74,21.97,23.26,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 0,power.limit,W,,13,13,0,0,170.0,170.0,170.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 0,utilization.gpu,%,,13,13,0,4,0.0,6.0,42.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 0,memory.used,MiB,,13,13,0,0,1011.0,1020.0,1020.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 0,memory.total,MiB,,13,13,0,0,12288.0,12288.0,12288.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 0,clocks.current.sm,MHz,,13,13,0,0,210.0,210.0,255.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 1,temperature.gpu,degC,,13,13,0,0,46.0,46.0,46.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 1,power.draw,W,,13,13,0,0,22.38,22.41,22.43,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 1,power.limit,W,,13,13,0,0,170.0,170.0,170.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 1,utilization.gpu,%,,13,13,0,13,0.0,0.0,0.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 1,memory.used,MiB,,13,13,0,0,13.0,13.0,13.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 1,memory.total,MiB,,13,13,0,0,12288.0,12288.0,12288.0,unweighted descriptive statistics of recorded samples
+05_telemetria_modo_reduzido,GPU 1,clocks.current.sm,MHz,,13,13,0,0,210.0,210.0,210.0,unweighted descriptive statistics of recorded samples

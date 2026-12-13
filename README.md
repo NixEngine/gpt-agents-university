@@ -211,3 +211,8 @@ The R003 addendum adds an insulated enclosure, a structural honeycomb radiator w
 ## Project Beats GPT 2031 — R011: serial logical reservations
 
 [A single executor with explicit capacity reservations](studies/project_beats_gpt_2031/R011/README.md) reproduces the rapid-task protection of split lanes at 1.25× and 1.5× synthetic workload, while borrowing idle capacity advances more planning work. At 2×, rapid demand exceeds its reservation and both reserved controls miss every exploration deadline for that role. An independent audit reconstructed all 21,880 service segments without importing the scheduler. Complete inputs and rows are preserved in the integral BVG archive. The result concerns service allocation, not physical redundancy, measured energy or X9 inference; prior rounds remain immutable.
+
+
+## Project Beats GPT 2031 — R012: reviewed return from X9
+
+[Operator execution and independent record review](studies/project_beats_gpt_2031/R012/README.md) credits Gemini Antigravity X9 for returned telemetry, localhost UDP and synthetic reduced-service tests. Review reconciles all 173 published archive members, 55 telemetry samples, 16,000 replay mode/sequence records and 50 service queries. Strict causal replay removes the checked invalid-reference intervals, while 212 online ticks still use references before reception; worker pause flags also lack timestamped acknowledgements. [The focused follow-up](studies/project_beats_gpt_2031/R012/DEVOLUTIVA_X9_R012.md) addresses those gaps. Session-scoped LLM unavailability, unavailable CPU energy and unmeasured physical robotics remain explicit. Received evidence and prior rounds are preserved in the complete shared bench archive.

@@ -1,0 +1,97 @@
+{
+  "round": "R012",
+  "scope": "Original review, own auditors and summary statistics. Received machine inventories, all original records and original archive remain in the complete restricted evidence package.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 17811,
+      "sha256": "9057ce35a781daef2583598936ce6f801537df16b956aed6b0d66f6b8b10e696"
+    },
+    {
+      "path": "BASE_DA_RODADA.json",
+      "bytes": 930,
+      "sha256": "8584596b85e9527dc7cd38c9e0cf1186902d61ea56cad7b4a274751beef7224d"
+    },
+    {
+      "path": "REPRODUCAO.md",
+      "bytes": 1718,
+      "sha256": "00e26d896d22df147a4ba89bb3270bc6d5e0b0d032541fbbeb0eaa0678c346f7"
+    },
+    {
+      "path": "DEVOLUTIVA_X9_R012.md",
+      "bytes": 5067,
+      "sha256": "feb51527edbdd0fd6ebfa67e27d1fba367d93ec80169609f2dabdfeda8ceafaf"
+    },
+    {
+      "path": "INTEGRIDADE_ANTERIORES.json",
+      "bytes": 1838,
+      "sha256": "282458dcc203263da64e84c509752389498126f269439f36b920fa8b9bf3a932"
+    },
+    {
+      "path": "RESUMO_VERIFICAVEL.json",
+      "bytes": 8085,
+      "sha256": "72295bf674bf48ae5b2470b2c0d672088bf1030f079c0161e6627bcfd27229e9"
+    },
+    {
+      "path": "REVISAO_INTEGRACAO.md",
+      "bytes": 4722,
+      "sha256": "3ff53aef69bdfcdf89e677a49925416926a58a15720feeb6e40f01dfd0dce11e"
+    },
+    {
+      "path": "verificar_recebimento.py",
+      "bytes": 2622,
+      "sha256": "5cc617c1e052644b45749f94db2f334b501803a36e62dcb614a457733f22ab7a"
+    },
+    {
+      "path": "revisao_rede/auditor_leitura.py",
+      "bytes": 12326,
+      "sha256": "b2420c8f4a902b57ff5a133c615e318b8889be730a1f3c7e98a2e73df27c6c54"
+    },
+    {
+      "path": "revisao_rede/conclusoes_rede.json",
+      "bytes": 18550,
+      "sha256": "48ada7572f546e516fc98b24a1a06ea61d70c9b60ef300299d39dfd2492d53e1"
+    },
+    {
+      "path": "revisao_rede/nota_rede.md",
+      "bytes": 6757,
+      "sha256": "b5850416a03ad788fead80712ec967fbbb690e00fff6c501ac0b1b1f309ede85"
+    },
+    {
+      "path": "revisao_modo/auditar_modo_reduzido.py",
+      "bytes": 10743,
+      "sha256": "f1b6352c1b6ddef1c548515f4790ac3f9c97b9e7d4c59b8b0d75fa611d39d3ae"
+    },
+    {
+      "path": "revisao_modo/auditoria_modo_reduzido.json",
+      "bytes": 7317,
+      "sha256": "9bd19e1256717c6abe4ee7a04f264c8e9f91f5dd6754509c2ebef5b9c2965e8d"
+    },
+    {
+      "path": "revisao_modo/nota_modo_reduzido.md",
+      "bytes": 7807,
+      "sha256": "83a4313c28ca652b0483f4c153660e6a1bf3a30d3a5428c27fba193e636c51ff"
+    },
+    {
+      "path": "revisao_telemetria/revisar_telemetria.py",
+      "bytes": 13540,
+      "sha256": "de413744e5698acb6cbdef288ee34994e9f3e97ae1772094eebe391aa7a09c89"
+    },
+    {
+      "path": "revisao_telemetria/nota_telemetria.md",
+      "bytes": 8988,
+      "sha256": "e3c01761308d1020833611570e2961bec15a937de68e6fd5e444be18ca1ed0cd"
+    },
+    {
+      "path": "revisao_telemetria/estatisticas_por_fonte.csv",
+      "bytes": 16603,
+      "sha256": "60218e5ba2ec0c7d30a420860305dcf8390bdd4ae2d399029f3a7cfcc22ebd14"
+    },
+    {
+      "path": "revisao_telemetria/erros_leitura.csv",
+      "bytes": 12423,
+      "sha256": "71d3044b81890d04aaeb2752d95439cfd8d8de81e8a0eefcdd020491b4a452a8"
+    }
+  ],
+  "count": 18
+}

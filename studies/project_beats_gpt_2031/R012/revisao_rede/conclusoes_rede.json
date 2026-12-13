@@ -1,0 +1,419 @@
+{
+  "scope": "Independent read-only audit; no received script import/execution, no network/hardware, no new plant integration",
+  "input_sha256": {
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/auditoria_validade_ativa.json": "fd6ed3d14c04a0dfe712be04e2417009271b01c4e6c5f5aa23ef4d4a2be90363",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/plant_simulated.jsonl": "6e7e9edd954ed4cddeafbf85b8ce99a3971e25977c0cac80195fb853624c0b7c",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/emitter.jsonl": "7042a242ca303d0be7469c9bc300e04088273dc8c5223bf6e740be3ccd26ac75",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/processos.json": "7b441d787c00f1e0f04df49cbcd4e768d837efeaaad764e89cb23366b77fccd2",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/resumo_replay_causal.json": "c18a88006e7d566e0f4f9f55b82279c8f885b8691292f28b112a65c04d4e5d65",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/receiver.jsonl": "31e3c541b34653f6e64464cbcb5246bd36bcfca8993bf8efc29e33a67e5dfb28",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/plant_causal_replay.jsonl": "4296940262bd3c93da952558351a8f2c3f6c6179e3154e064a158593e4c47b23",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/verificacao.json": "a3fd9f2aae925c04c4e8245d2288779f0d8d3fee1f6616b58d608276202d550d",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/configuracao.json": "8f64ee7d4100766416807fb8af60abba841e2a7c431a8752ba7343696305c08c",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/resumo_rede.json": "5f32f756ff6bf0f7ab51150e90da08c5803ec9bddf111ec6366bcef9f4312ce0",
+    "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original/proxy.jsonl": "afab5ea6c5a64c5ffe6d312cb01bdb69c50a639d098946e715f9346479b8bc64",
+    "recebido/extraido/GPT2031-X9-R009-20261213/03_validade_ativa_corrigida/auditoria_valid_on_use_v2.json": "447e05cd1640d010630bc68b001709b45afe1f5542e22847e127c5d39c415907",
+    "recebido/extraido/GPT2031-X9-R009-20261213/03_validade_ativa_corrigida/plant_simulated.jsonl": "92239059b0b371ea9236463e3cc55c617e2742da75d14e1bd8cf3838921e0407",
+    "recebido/extraido/GPT2031-X9-R009-20261213/03_validade_ativa_corrigida/emitter.jsonl": "d9d11b62c43afbefaf4a2ba337d699dd94009d3d2b485e577be3261054d41088",
+    "recebido/extraido/GPT2031-X9-R009-20261213/03_validade_ativa_corrigida/receiver.jsonl": "00b9e18b38de50cf80908186ff4ffc4e68f9f4e53a396961b028835ccef999f9",
+    "recebido/extraido/GPT2031-X9-R009-20261213/03_validade_ativa_corrigida/plant_causal_replay.jsonl": "601555c9b87e1d1100475ace11748238d978c47465abffde97d860bc6f69253a",
+    "recebido/extraido/GPT2031-X9-R009-20261213/03_validade_ativa_corrigida/configuracao.json": "dd8c83dbb5dd25713f1976809ab12def1bafe66089e9993b891c06bbad8e1971",
+    "recebido/extraido/GPT2031-X9-R009-20261213/03_validade_ativa_corrigida/proxy.jsonl": "806f02e16eb0031fa03520f542182b761b929ddbcfec875abf5f46c9037a185d",
+    "recebido/extraido/GPT2031-X9-R009-20261213/scripts/ensaio_validade_ativa_v2.py": "4f84769526d5d3fd047c8d02d98d1030f52def18010ada89cd97e37f3477bcde",
+    "recebido/extraido/GPT2031-X9-R009-20261213/scripts/replay_and_audit_dir.py": "bc2174a956831286f262f468637002bac222287a65d34136902700ca8d954d91",
+    "recebido/extraido/GPT2031-X9-R009-20261213/README_OPERADOR_X9_GEMINI_R009.md": "de96a2ce013bc796e5b3e981509709b8d5e71bace3ac5e66b3d9897a03e368d0"
+  },
+  "inputs_unchanged": true,
+  "cases": {
+    "02_udp_x9_original": {
+      "source_directory": "recebido/extraido/GPT2031-X9-R009-20261213/02_udp_x9_original",
+      "sent": 800,
+      "received": 720,
+      "drops": 100,
+      "duplicate_forwards": 20,
+      "forwarded_receipts_reconcile": true,
+      "receipts_acks_reconcile": true,
+      "received_messages_equal_sent": true,
+      "receipt_at_exact_expiry_count": 0,
+      "policies": {
+        "sequence_only_hold": {
+          "accepted": 658,
+          "invalid_admissions": 305,
+          "admission_decision_mismatches": [],
+          "continuous_invalid_ms_by_reason": {
+            "expired_ttl": 3840.914886,
+            "body_generation_mismatch": 760.530962,
+            "authority_invalid": 1500.545282,
+            "exploration_in_emergency": 1999.454718,
+            "clock_or_session_mismatch": 19.98264
+          },
+          "continuous_invalid_union_ms": 8120.829606,
+          "ttl_generation_overlap_ms": 0.598882,
+          "reconstructed_invalid_interval_count": 908,
+          "online_remote_before_receipt_ticks": 587,
+          "online_remote_before_emission_ticks": 500,
+          "max_online_receipt_anticipation_ms": 0.796582,
+          "online_remote_expired_full_tick_count": 768,
+          "online_wrong_generation_ticks": 152,
+          "online_unknown_sequence_count": 0,
+          "online_causality_examples": [
+            {
+              "case": "02_udp_x9_original",
+              "policy": "sequence_only_hold",
+              "tick": 812,
+              "tick_ns": 782345841264239,
+              "elapsed_tick_s": 4.0600000000000005,
+              "sequence": 203,
+              "issued_ns": 782345841383413,
+              "receipt_ns": 782345842060821,
+              "before_receipt_ns": 796582,
+              "before_issued_ns": 119174
+            },
+            {
+              "case": "02_udp_x9_original",
+              "policy": "sequence_only_hold",
+              "tick": 832,
+              "tick_ns": 782345941264239,
+              "elapsed_tick_s": 4.16,
+              "sequence": 208,
+              "issued_ns": 782345941384199,
+              "receipt_ns": 782345942047846,
+              "before_receipt_ns": 783607,
+              "before_issued_ns": 119960
+            },
+            {
+              "case": "02_udp_x9_original",
+              "policy": "sequence_only_hold",
+              "tick": 4,
+              "tick_ns": 782341801264239,
+              "elapsed_tick_s": 0.02,
+              "sequence": 1,
+              "issued_ns": 782341801395577,
+              "receipt_ns": 782341801910553,
+              "before_receipt_ns": 646314,
+              "before_issued_ns": 131338
+            }
+          ],
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": [],
+          "replay_future_active_reference_samples": []
+        },
+        "gated_local_fallback": {
+          "accepted": 353,
+          "invalid_admissions": 0,
+          "admission_decision_mismatches": [],
+          "continuous_invalid_ms_by_reason": {
+            "expired_ttl": 100.885075
+          },
+          "continuous_invalid_union_ms": 100.885075,
+          "ttl_generation_overlap_ms": 0.0,
+          "reconstructed_invalid_interval_count": 5,
+          "online_remote_before_receipt_ticks": 305,
+          "online_remote_before_emission_ticks": 305,
+          "max_online_receipt_anticipation_ms": 0.796582,
+          "online_remote_expired_full_tick_count": 22,
+          "online_wrong_generation_ticks": 0,
+          "online_unknown_sequence_count": 0,
+          "online_causality_examples": [
+            {
+              "case": "02_udp_x9_original",
+              "policy": "gated_local_fallback",
+              "tick": 812,
+              "tick_ns": 782345841264239,
+              "elapsed_tick_s": 4.0600000000000005,
+              "sequence": 203,
+              "issued_ns": 782345841383413,
+              "receipt_ns": 782345842060821,
+              "before_receipt_ns": 796582,
+              "before_issued_ns": 119174
+            },
+            {
+              "case": "02_udp_x9_original",
+              "policy": "gated_local_fallback",
+              "tick": 832,
+              "tick_ns": 782345941264239,
+              "elapsed_tick_s": 4.16,
+              "sequence": 208,
+              "issued_ns": 782345941384199,
+              "receipt_ns": 782345942047846,
+              "before_receipt_ns": 783607,
+              "before_issued_ns": 119960
+            },
+            {
+              "case": "02_udp_x9_original",
+              "policy": "gated_local_fallback",
+              "tick": 4,
+              "tick_ns": 782341801264239,
+              "elapsed_tick_s": 0.02,
+              "sequence": 1,
+              "issued_ns": 782341801395577,
+              "receipt_ns": 782341801910553,
+              "before_receipt_ns": 646314,
+              "before_issued_ns": 131338
+            }
+          ],
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": [],
+          "replay_future_active_reference_samples": []
+        }
+      }
+    },
+    "03_validade_ativa_corrigida": {
+      "source_directory": "recebido/extraido/GPT2031-X9-R009-20261213/03_validade_ativa_corrigida",
+      "sent": 800,
+      "received": 727,
+      "drops": 93,
+      "duplicate_forwards": 20,
+      "forwarded_receipts_reconcile": true,
+      "receipts_acks_reconcile": true,
+      "received_messages_equal_sent": true,
+      "receipt_at_exact_expiry_count": 0,
+      "policies": {
+        "sequence_only_hold": {
+          "accepted": 665,
+          "invalid_admissions": 305,
+          "admission_decision_mismatches": [],
+          "continuous_invalid_ms_by_reason": {
+            "expired_ttl": 3700.841267,
+            "body_generation_mismatch": 760.56126,
+            "authority_invalid": 1500.504109,
+            "exploration_in_emergency": 1999.495891,
+            "clock_or_session_mismatch": 19.923815
+          },
+          "continuous_invalid_union_ms": 7981.326342,
+          "ttl_generation_overlap_ms": 0.0,
+          "reconstructed_invalid_interval_count": 921,
+          "online_remote_before_receipt_ticks": 422,
+          "online_remote_before_emission_ticks": 366,
+          "max_online_receipt_anticipation_ms": 0.786252,
+          "online_remote_expired_full_tick_count": 741,
+          "online_wrong_generation_ticks": 152,
+          "online_unknown_sequence_count": 0,
+          "online_causality_examples": [
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "sequence_only_hold",
+              "tick": 1848,
+              "tick_ns": 782431684884745,
+              "elapsed_tick_s": 9.24,
+              "sequence": 462,
+              "issued_ns": 782431684963076,
+              "receipt_ns": 782431685670997,
+              "before_receipt_ns": 786252,
+              "before_issued_ns": 78331
+            },
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "sequence_only_hold",
+              "tick": 4,
+              "tick_ns": 782422464884745,
+              "elapsed_tick_s": 0.02,
+              "sequence": 1,
+              "issued_ns": 782422465015845,
+              "receipt_ns": 782422465556821,
+              "before_receipt_ns": 672076,
+              "before_issued_ns": 131100
+            },
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "sequence_only_hold",
+              "tick": 568,
+              "tick_ns": 782425284884745,
+              "elapsed_tick_s": 2.84,
+              "sequence": 133,
+              "issued_ns": 782425105004830,
+              "receipt_ns": 782425285534608,
+              "before_receipt_ns": 649863,
+              "before_issued_ns": 0
+            }
+          ],
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": [],
+          "replay_future_active_reference_samples": []
+        },
+        "gated_local_fallback_v1_orig": {
+          "accepted": 360,
+          "invalid_admissions": 0,
+          "admission_decision_mismatches": [],
+          "continuous_invalid_ms_by_reason": {
+            "expired_ttl": 151.282289,
+            "body_generation_mismatch": 130.560301
+          },
+          "continuous_invalid_union_ms": 231.406282,
+          "ttl_generation_overlap_ms": 50.436308,
+          "reconstructed_invalid_interval_count": 17,
+          "online_remote_before_receipt_ticks": 212,
+          "online_remote_before_emission_ticks": 212,
+          "max_online_receipt_anticipation_ms": 0.786252,
+          "online_remote_expired_full_tick_count": 33,
+          "online_wrong_generation_ticks": 27,
+          "online_unknown_sequence_count": 0,
+          "online_causality_examples": [
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "gated_local_fallback_v1_orig",
+              "tick": 1848,
+              "tick_ns": 782431684884745,
+              "elapsed_tick_s": 9.24,
+              "sequence": 462,
+              "issued_ns": 782431684963076,
+              "receipt_ns": 782431685670997,
+              "before_receipt_ns": 786252,
+              "before_issued_ns": 78331
+            },
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "gated_local_fallback_v1_orig",
+              "tick": 4,
+              "tick_ns": 782422464884745,
+              "elapsed_tick_s": 0.02,
+              "sequence": 1,
+              "issued_ns": 782422465015845,
+              "receipt_ns": 782422465556821,
+              "before_receipt_ns": 672076,
+              "before_issued_ns": 131100
+            },
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "gated_local_fallback_v1_orig",
+              "tick": 2720,
+              "tick_ns": 782436044884745,
+              "elapsed_tick_s": 13.6,
+              "sequence": 680,
+              "issued_ns": 782436045012720,
+              "receipt_ns": 782436045532907,
+              "before_receipt_ns": 648162,
+              "before_issued_ns": 127975
+            }
+          ],
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": [],
+          "replay_future_active_reference_samples": []
+        },
+        "strict_valid_on_use": {
+          "accepted": 360,
+          "invalid_admissions": 0,
+          "admission_decision_mismatches": [],
+          "continuous_invalid_ms_by_reason": {},
+          "continuous_invalid_union_ms": 0.0,
+          "ttl_generation_overlap_ms": 0.0,
+          "reconstructed_invalid_interval_count": 0,
+          "online_remote_before_receipt_ticks": 212,
+          "online_remote_before_emission_ticks": 212,
+          "max_online_receipt_anticipation_ms": 0.786252,
+          "online_remote_expired_full_tick_count": 0,
+          "online_wrong_generation_ticks": 0,
+          "online_unknown_sequence_count": 0,
+          "online_causality_examples": [
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "strict_valid_on_use",
+              "tick": 1848,
+              "tick_ns": 782431684884745,
+              "elapsed_tick_s": 9.24,
+              "sequence": 462,
+              "issued_ns": 782431684963076,
+              "receipt_ns": 782431685670997,
+              "before_receipt_ns": 786252,
+              "before_issued_ns": 78331
+            },
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "strict_valid_on_use",
+              "tick": 4,
+              "tick_ns": 782422464884745,
+              "elapsed_tick_s": 0.02,
+              "sequence": 1,
+              "issued_ns": 782422465015845,
+              "receipt_ns": 782422465556821,
+              "before_receipt_ns": 672076,
+              "before_issued_ns": 131100
+            },
+            {
+              "case": "03_validade_ativa_corrigida",
+              "policy": "strict_valid_on_use",
+              "tick": 2720,
+              "tick_ns": 782436044884745,
+              "elapsed_tick_s": 13.6,
+              "sequence": 680,
+              "issued_ns": 782436045012720,
+              "receipt_ns": 782436045532907,
+              "before_receipt_ns": 648162,
+              "before_issued_ns": 127975
+            }
+          ],
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": [],
+          "replay_future_active_reference_samples": []
+        }
+      },
+      "fresh_before_generation": {
+        "count": 7,
+        "last_receipt_record": 330,
+        "sequence": 399,
+        "arrival_s": 7.980560301,
+        "issued_s": 7.980123993,
+        "expiry_s": 8.080123993,
+        "TTL_remaining_at_8s_ms": 80.123993
+      },
+      "recorded_online_withdrawals": [
+        {
+          "event": "strict_reference_withdrawn",
+          "record": 102,
+          "t_s": 2.08,
+          "tick": 416,
+          "reason": "expired_ttl_anticipated",
+          "withdrawn_seq": 99,
+          "relative_expiry_s": 2.080121892,
+          "early_TTL_withdrawal_ms": 0.121892
+        },
+        {
+          "event": "strict_reference_withdrawn",
+          "record": 323,
+          "t_s": 6.08,
+          "tick": 1216,
+          "reason": "expired_ttl_anticipated",
+          "withdrawn_seq": 299,
+          "relative_expiry_s": 6.080123906,
+          "early_TTL_withdrawal_ms": 0.123906
+        },
+        {
+          "event": "strict_reference_withdrawn",
+          "record": 333,
+          "t_s": 8.0,
+          "tick": 1600,
+          "reason": "body_generation_mismatch",
+          "withdrawn_seq": 399,
+          "relative_expiry_s": 8.080123993,
+          "early_TTL_withdrawal_ms": null
+        },
+        {
+          "event": "strict_reference_withdrawn",
+          "record": 410,
+          "t_s": 9.5,
+          "tick": 1900,
+          "reason": "authority_revoked",
+          "withdrawn_seq": 474,
+          "relative_expiry_s": 9.580128485,
+          "early_TTL_withdrawal_ms": null
+        }
+      ],
+      "v2_limits": [
+        "Online receiver drains arrivals then catches up past ticks; it does not check arrival/issued time against each simulated tick.",
+        "Online TTL withdrawal uses a 5 ms lookahead; continuous replay uses exact expiry. They are distinct numerical controllers.",
+        "Generation boundary 8.0 s coincides with tick grid; generalized mid-tick generation handling not exercised.",
+        "Contract cache omits issued_mono_ns/schema/endpoints; those values remain in packet logs. Full-contract wording exceeds checks present.",
+        "Published active-interval audit does not count before-receipt/before-issue use in online trajectory."
+      ]
+    }
+  },
+  "comparison_R010": {
+    "source": "GPT2031_R010/rede/nota_R010.md",
+    "R010_generation_switch_s": 7.007,
+    "peer_generation_switch_s": 8.0,
+    "R010_legacy_revalidates_generation": true,
+    "peer_v2_legacy_replays_original_online_policy_without_generation_guard": true,
+    "R010_has_no_online_plant": true,
+    "not_identical_scenarios_or_comparators": true
+  }
+}

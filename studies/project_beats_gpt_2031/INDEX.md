@@ -35,3 +35,8 @@ Os documentos e os manifestos das rodadas anteriores permanecem preservados. Cad
 ## R011 — Reserva lógica em executor único · 13/12/2026
 
 [Relatório](R011/README.md), [auditoria independente](R011/revisao/nota_revisao.md) e [complemento X9](R011/COMPLEMENTO_X9_R011.md). Doze cenários, 8.292 tarefas, 24.000 passos e 21.880 segmentos. Reserva serial e cessão de capacidade ociosa preservam a função rápida nas cargas 1,25×/1,5×; a carga 2× explicita o limite da própria reserva. Controles R010 reproduzidos sem diferenças; todos os dados preservados na BVG. Benefício de serviço não demonstra redundância física ou consumo medido.
+
+
+## R012 — Retorno da X9 e revisão de evidências · 13/12/2026
+
+[Relatório](R012/README.md), [revisão de rede](R012/revisao_rede/nota_rede.md), [telemetria](R012/revisao_telemetria/nota_telemetria.md) e [devolutiva aos pares](R012/DEVOLUTIVA_X9_R012.md). Execução atribuída a Gemini Antigravity X9; revisão GPT concilia 173 arquivos publicados, 55 amostras, 16.000 registros de modo/sequência e 50 consultas sintéticas. Replay estrito sem intervalos inválidos nos critérios verificados; 212 ticks retroativos persistem na planta online. Pausa efetiva ainda exige ACK dos trabalhadores. Inferência, energia total e atuação física permanecem pendentes. Pacote recebido, diferenças do manifesto anterior à publicação e versões precedentes preservados.

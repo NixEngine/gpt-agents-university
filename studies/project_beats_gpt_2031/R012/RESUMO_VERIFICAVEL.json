@@ -1,0 +1,203 @@
+{
+  "round": "R012",
+  "date": "2026-12-13",
+  "operator": "Gemini Antigravity X9",
+  "reviewer": "GPT",
+  "scope": "Review of received execution records. No received code executed; no new hardware or network experiment.",
+  "archive": {
+    "status": "PASS",
+    "published_members": 173,
+    "raw_local_manifest_count": 169,
+    "byte_identity_to_raw_count": 155,
+    "changed_since_raw_manifest_count": 14,
+    "received_archive_sha256": "657c17c7886a8bc68f0d4dc57888f8a04f89efc95cc4d7c56539f6a89e0756bd"
+  },
+  "telemetry": {
+    "samples": 55,
+    "metric_rows": 1925,
+    "numeric_values": 1867,
+    "null_values": 58,
+    "zero_values": 63,
+    "source_statistics": 105,
+    "read_errors": 61,
+    "checks": {
+      "all_sample_counts_match": true,
+      "all_sample_indices_contiguous": true,
+      "all_sample_timestamps_increasing": true,
+      "twenty_sensors_and_two_gpus_each_sample": true,
+      "cpu_sensor_and_gpu_raw_parsing_match": true,
+      "all_gpu_queries_exit_zero": true,
+      "all_collectors_completed_without_error": true,
+      "all_metric_numbers_finite": true,
+      "received_files_read_unchanged": true
+    },
+    "mismatches": [],
+    "llm_report_scope": "Reported unavailable in this operator session; not a global inventory or contradiction of earlier X9 runs.",
+    "total_machine_energy_measured": false,
+    "inference_benchmark_completed": false
+  },
+  "network": {
+    "02_udp_x9_original": {
+      "received": 720,
+      "policies": {
+        "sequence_only_hold": {
+          "accepted": 658,
+          "invalid_admissions": 305,
+          "continuous_invalid_ms_by_reason": {
+            "expired_ttl": 3840.914886,
+            "body_generation_mismatch": 760.530962,
+            "authority_invalid": 1500.545282,
+            "exploration_in_emergency": 1999.454718,
+            "clock_or_session_mismatch": 19.98264
+          },
+          "continuous_invalid_union_ms": 8120.829606,
+          "ttl_generation_overlap_ms": 0.598882,
+          "online_remote_before_receipt_ticks": 587,
+          "online_remote_before_emission_ticks": 500,
+          "max_online_receipt_anticipation_ms": 0.796582,
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": []
+        },
+        "gated_local_fallback": {
+          "accepted": 353,
+          "invalid_admissions": 0,
+          "continuous_invalid_ms_by_reason": {
+            "expired_ttl": 100.885075
+          },
+          "continuous_invalid_union_ms": 100.885075,
+          "ttl_generation_overlap_ms": 0.0,
+          "online_remote_before_receipt_ticks": 305,
+          "online_remote_before_emission_ticks": 305,
+          "max_online_receipt_anticipation_ms": 0.796582,
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": []
+        }
+      }
+    },
+    "03_validade_ativa_corrigida": {
+      "received": 727,
+      "policies": {
+        "sequence_only_hold": {
+          "accepted": 665,
+          "invalid_admissions": 305,
+          "continuous_invalid_ms_by_reason": {
+            "expired_ttl": 3700.841267,
+            "body_generation_mismatch": 760.56126,
+            "authority_invalid": 1500.504109,
+            "exploration_in_emergency": 1999.495891,
+            "clock_or_session_mismatch": 19.923815
+          },
+          "continuous_invalid_union_ms": 7981.326342,
+          "ttl_generation_overlap_ms": 0.0,
+          "online_remote_before_receipt_ticks": 422,
+          "online_remote_before_emission_ticks": 366,
+          "max_online_receipt_anticipation_ms": 0.786252,
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": []
+        },
+        "gated_local_fallback_v1_orig": {
+          "accepted": 360,
+          "invalid_admissions": 0,
+          "continuous_invalid_ms_by_reason": {
+            "expired_ttl": 151.282289,
+            "body_generation_mismatch": 130.560301
+          },
+          "continuous_invalid_union_ms": 231.406282,
+          "ttl_generation_overlap_ms": 50.436308,
+          "online_remote_before_receipt_ticks": 212,
+          "online_remote_before_emission_ticks": 212,
+          "max_online_receipt_anticipation_ms": 0.786252,
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": []
+        },
+        "strict_valid_on_use": {
+          "accepted": 360,
+          "invalid_admissions": 0,
+          "continuous_invalid_ms_by_reason": {},
+          "continuous_invalid_union_ms": 0.0,
+          "ttl_generation_overlap_ms": 0.0,
+          "online_remote_before_receipt_ticks": 212,
+          "online_remote_before_emission_ticks": 212,
+          "max_online_receipt_anticipation_ms": 0.786252,
+          "replay_samples_checked": 3200,
+          "replay_mode_sequence_mismatches": []
+        }
+      }
+    }
+  },
+  "service": {
+    "status": "CONSISTENT_WITH_DECLARED_SYNTHETIC_SERVICE_SCOPE",
+    "checks": {
+      "50_unique_contiguous_query_sequences": true,
+      "50_recorded_verified_flags": true,
+      "modes_15_25_10": true,
+      "sequence_mode_and_pause_flags_consistent": true,
+      "query_times_increase": true,
+      "rtt_values_finite_positive": true,
+      "summary_counts_reconciled": true,
+      "service_count_matches_queries": true,
+      "reported_worker_counters_match_summary": true,
+      "reported_pause_counters_zero": true,
+      "workers_have_nominal_and_recovery_work": true,
+      "summary_rtt_matches_recorded_rtt": true,
+      "hook_stdout_matches_saved_summary": true,
+      "three_child_exits_zero_aggregate_reported": true,
+      "hook_and_collector_exit_zero": true,
+      "hook_finished_before_cleanup_without_signals": true,
+      "hook_stderr_empty": true,
+      "static_pause_guard_present_in_both_workers": true,
+      "inputs_unchanged": true
+    },
+    "mode_stats": {
+      "NOMINAL": {
+        "queries": 15,
+        "verified_flags_true": 15,
+        "first_query_s": 0.002390342,
+        "last_query_s": 2.800118622,
+        "rtt_recorded_ms": {
+          "min": 0.292605,
+          "median": 0.443231,
+          "max": 2.265187
+        }
+      },
+      "REDUCED_CONTAINMENT": {
+        "queries": 25,
+        "verified_flags_true": 25,
+        "first_query_s": 3.000239584,
+        "last_query_s": 7.800134292,
+        "rtt_recorded_ms": {
+          "min": 0.300583,
+          "median": 0.393396,
+          "max": 0.490452
+        }
+      },
+      "RECOVERED": {
+        "queries": 10,
+        "verified_flags_true": 10,
+        "first_query_s": 8.000129607,
+        "last_query_s": 9.800120205,
+        "rtt_recorded_ms": {
+          "min": 0.333846,
+          "median": 0.410567,
+          "max": 0.494211
+        }
+      }
+    },
+    "what_persisted": "Synthetic UDP state/perception reply service on localhost while two synthetic workers were logically paused and later resumed.",
+    "not_demonstrated": [
+      "LLM inference or conversational agent persistence",
+      "RAM/weight/state migration or model failover",
+      "Zero work after the exact pause signal or a bound on worker quiescence latency",
+      "Continuous availability beyond the sampled 50 requests",
+      "Physical perception, gait, torque, battery survival or actuator isolation",
+      "Energy savings of reduced mode attributable to this service"
+    ],
+    "evidence_gaps": [
+      "No timestamped worker pause acknowledgements or execution segments; paused-work counters are structurally zero once the paused branch is entered.",
+      "A pause signal arriving during one math iteration may be noticed only on the next loop; that iteration remains labeled nominal.",
+      "Per-query log preserves verification result and selected fields, not full reply/heartbeat/service_seq or raw send/receive timestamps.",
+      "Child success is aggregated in a boolean; separate per-child exit records are not supplied."
+    ]
+  },
+  "interpretation": "The causal replay supports the checked validity properties. Online trajectory has retroactive reference use. Synthetic service continues at sampled requests; precise worker quiescence and LLM persistence are not demonstrated."
+}
