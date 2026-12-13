@@ -1,0 +1,7 @@
+{
+  "source": "GPT2031_R010/dual/configuracao.json",
+  "source_sha256": "ecd53f867d8292bb35cc86c7af57156166f6d0ae16afe1e89673efe9ee926d3b",
+  "method": "rate = work / period * load; necessary continuous-capacity bounds only; no new scheduler experiment",
+  "rows": 16,
+  "physical_power": false
+}

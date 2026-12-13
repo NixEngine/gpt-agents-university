@@ -1,0 +1,13 @@
+policy,load_multiplier,cpu_time_ns_measured,wall_time_ns_measured,scope
+SINGLE_EDF,1.0,147976105,150426915,Python scheduling and segment logging loop; not inference latency or energy measurement
+SPLIT_FIXED,1.0,168669982,168841472,Python scheduling and segment logging loop; not inference latency or energy measurement
+SINGLE_RESERVED_BORROW,1.0,211157861,211159658,Python scheduling and segment logging loop; not inference latency or energy measurement
+SINGLE_EDF,1.25,150776146,150776106,Python scheduling and segment logging loop; not inference latency or energy measurement
+SPLIT_FIXED,1.25,169251281,169268449,Python scheduling and segment logging loop; not inference latency or energy measurement
+SINGLE_RESERVED_BORROW,1.25,215822586,215878684,Python scheduling and segment logging loop; not inference latency or energy measurement
+SINGLE_EDF,1.5,156361746,156363595,Python scheduling and segment logging loop; not inference latency or energy measurement
+SPLIT_FIXED,1.5,174289171,174442842,Python scheduling and segment logging loop; not inference latency or energy measurement
+SINGLE_RESERVED_BORROW,1.5,222460996,222462968,Python scheduling and segment logging loop; not inference latency or energy measurement
+SINGLE_EDF,2.0,160481112,160495086,Python scheduling and segment logging loop; not inference latency or energy measurement
+SPLIT_FIXED,2.0,187098116,187121990,Python scheduling and segment logging loop; not inference latency or energy measurement
+SINGLE_RESERVED_BORROW,2.0,233689359,233692227,Python scheduling and segment logging loop; not inference latency or energy measurement

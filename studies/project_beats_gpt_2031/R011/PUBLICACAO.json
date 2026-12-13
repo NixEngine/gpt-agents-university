@@ -1,0 +1,142 @@
+{
+  "round": "R011",
+  "scope": "Public source, summaries, notes and figure. Complete scheduling/segment rows and frozen R010 inputs remain in the integral BVG archive; no experimental rows filtered there.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11687,
+      "sha256": "fb80052b5511c699697dd868a687da9cf289a62fb9468237015bdb7cf9b2e36c"
+    },
+    {
+      "path": "BASE_DA_RODADA.json",
+      "bytes": 826,
+      "sha256": "ef350f7b6fc45a52ef80c9c4159ed99513ca8fa6a7cb8a9927e7130100576f45"
+    },
+    {
+      "path": "REPRODUCAO.md",
+      "bytes": 1405,
+      "sha256": "02a4b03093165bb968235fc93785a30cc8ca1451b8df72531ef2c69e617de407"
+    },
+    {
+      "path": "COMPLEMENTO_X9_R011.md",
+      "bytes": 2226,
+      "sha256": "56bd92ed016385eea57aab733a64adc66a515c53e24d1ddbf4be23161e37bb01"
+    },
+    {
+      "path": "INTEGRIDADE_ANTERIORES.json",
+      "bytes": 1147,
+      "sha256": "8bf795ecfd3fd1c3712c0357a0fef21f953b08d31a72fab5324a6df8d799e8ad"
+    },
+    {
+      "path": "notas/limites_reservas.md",
+      "bytes": 4346,
+      "sha256": "24ed53906f42524d008c28646718299bcd876b51caf689ece77c29e1f72d9a56"
+    },
+    {
+      "path": "notas/capacidade_analitica.csv",
+      "bytes": 2097,
+      "sha256": "eb78fd2600fa609f24609baf33734789a11a6d92b156207289b123b6c2d4703d"
+    },
+    {
+      "path": "notas/origem_capacidade.json",
+      "bytes": 297,
+      "sha256": "7541f7224dea992297c3e733bf5c22ee00ca80162e3979ec7ec559c54f4973c2"
+    },
+    {
+      "path": "reserva/README.md",
+      "bytes": 2038,
+      "sha256": "989012a7d2528b4bd3943fb1a7b3898eb96622572b3e387082cb5aaba60f3dc0"
+    },
+    {
+      "path": "reserva/nota_reserva.md",
+      "bytes": 7756,
+      "sha256": "18378826d3421c7b66e91919fdfdb674bcf9e10836a44229bf3230aec8ee43c1"
+    },
+    {
+      "path": "reserva/ESQUEMA_DADOS.md",
+      "bytes": 3702,
+      "sha256": "2ec1bf4c57a149b7b5d0ff375c53174f537f183412a06eb6f3fa0a56db684ee5"
+    },
+    {
+      "path": "reserva/ensaio_reserva.py",
+      "bytes": 19930,
+      "sha256": "ab2fdfffa97b3653a3f33c5bf4a6c84fb2279324f5b3d98d5e8b24a0c8097189"
+    },
+    {
+      "path": "reserva/figuras.py",
+      "bytes": 2517,
+      "sha256": "55151868ef88cd4856dacc0e871aca26845da8165412e27effa5ec769cd8d34a"
+    },
+    {
+      "path": "reserva/figura_origem.json",
+      "bytes": 222,
+      "sha256": "3fd4879d32cd371b87e0d588cd42c21e9e3fad0fb1f434344665078d32af1584"
+    },
+    {
+      "path": "reserva/configuracao.json",
+      "bytes": 1924,
+      "sha256": "ce0e562476e8e9b4661dede75964661a3408cc554c73adad325ed71550e145c9"
+    },
+    {
+      "path": "reserva/resultado.json",
+      "bytes": 9901,
+      "sha256": "763d176af016ab7174c00fc99dee44966c8b59e0b777cb213a7580543a0d9d89"
+    },
+    {
+      "path": "reserva/execucao_resumo.json",
+      "bytes": 8652,
+      "sha256": "886b897e557098cd42bcd29f22f11d8f040dc2615a0c722ba3af5ffd23b55640"
+    },
+    {
+      "path": "reserva/resumo_cenarios.csv",
+      "bytes": 1832,
+      "sha256": "4de9a8640b21bfc24d6896b468992947bcd57bfc6971263fb8b4cf4b3ccd2ad8"
+    },
+    {
+      "path": "reserva/resumo_modos.csv",
+      "bytes": 6139,
+      "sha256": "522417b44b72d7b6ea9b3fe580acd83ae9b173bd89455980345d13a839864204"
+    },
+    {
+      "path": "reserva/resumo_papeis.csv",
+      "bytes": 12549,
+      "sha256": "2c9bd8e7f93ed0088376c42217249e1be35abb24f38572c4ceb9b6eab5c7c3d1"
+    },
+    {
+      "path": "reserva/tempos_executor.csv",
+      "bytes": 1603,
+      "sha256": "9f08cd9db2e880895ce72682c4b642dcb912c08424cdc674ea975324c6f438cd"
+    },
+    {
+      "path": "reserva/comparacao_reserva.svg",
+      "bytes": 86057,
+      "sha256": "de458fddd5532a454f6890d9af6f35091cacf53ff802c046f9aac3914bef1f70"
+    },
+    {
+      "path": "reserva/entrada_r010/configuracao.json",
+      "bytes": 2241,
+      "sha256": "ecd53f867d8292bb35cc86c7af57156166f6d0ae16afe1e89673efe9ee926d3b"
+    },
+    {
+      "path": "reserva/entrada_r010/manifesto_origem.json",
+      "bytes": 2015,
+      "sha256": "73aa2747897190649dc12ef65c94b91ea0aedcc31640bb0b57f125919cb318e7"
+    },
+    {
+      "path": "revisao/auditoria_segmentos.py",
+      "bytes": 21128,
+      "sha256": "0161cdc5d997803bbcd84c4d6a1473cc372ffe5c0aacb551f19bb24a167a0218"
+    },
+    {
+      "path": "revisao/auditoria_segmentos.json",
+      "bytes": 38174,
+      "sha256": "1fe375af993b7b7d4b6173d60e6d934d33827d8431d5a2e84546bd19e8ad009c"
+    },
+    {
+      "path": "revisao/nota_revisao.md",
+      "bytes": 6725,
+      "sha256": "b2bfbf0682cb7369655851376dc731ec0e54689188eaa8e82552cee44a18cc5a"
+    }
+  ],
+  "count": 27
+}

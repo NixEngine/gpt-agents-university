@@ -1,0 +1,87 @@
+{
+  "schema": "GPT2031.R011.reserva.v1",
+  "source_release_commit": "8bf133d6cd838c4588a757b9249553a480789c6d",
+  "policies": [
+    "SINGLE_EDF",
+    "SPLIT_FIXED",
+    "SINGLE_RESERVED_BORROW"
+  ],
+  "loads": [
+    1.0,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "seconds_per_scenario": 10,
+  "dt_s": 0.005,
+  "modes": {
+    "walk": {
+      "period_b": 0.2,
+      "work_b": 14.0,
+      "period_c": 0.01,
+      "work_c": 0.5,
+      "aux": 0.6,
+      "sensors_radio_network": 3.0,
+      "body_w": 100.0
+    },
+    "explore": {
+      "period_b": 0.1,
+      "work_b": 32.0,
+      "period_c": 0.01,
+      "work_c": 0.9,
+      "aux": 0.6,
+      "sensors_radio_network": 4.0,
+      "body_w": 150.0
+    },
+    "idle_alert": {
+      "period_b": 1.0,
+      "work_b": 6.0,
+      "period_c": 0.1,
+      "work_c": 0.03,
+      "aux": 0.6,
+      "sensors_radio_network": 1.0,
+      "body_w": 0.0
+    },
+    "emergency": {
+      "period_b": 0.5,
+      "work_b": 2.0,
+      "period_c": 0.1,
+      "work_c": 0.03,
+      "aux": 0.6,
+      "sensors_radio_network": 0.5,
+      "body_w": 0.0
+    }
+  },
+  "phases": [
+    [
+      0.0,
+      3.0,
+      "walk"
+    ],
+    [
+      3.0,
+      6.0,
+      "explore"
+    ],
+    [
+      6.0,
+      8.0,
+      "idle_alert"
+    ],
+    [
+      8.0,
+      10.0,
+      "emergency"
+    ]
+  ],
+  "total_assumed_power_w": 25,
+  "single_capacity_units_s": 500.0,
+  "quota_per_tick_units": {
+    "brain": 1.8,
+    "cerebellum": 0.7
+  },
+  "allocation": "serial fast quota then brain quota then eligible idle-quota borrowing; no intertick credit",
+  "deadline_policy": "EDF within queues; retain overdue tasks; cancel unfinished tasks only on mode transition; no admission control",
+  "physical_limits": "No real-time guarantee, CBS/SCHED_DEADLINE claim, measured energy, hardware isolation, inference or network experiment.",
+  "sources": "Frozen R010 code, note, configuration and full raw/summary CSV in entrada_r010."
+}

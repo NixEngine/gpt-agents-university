@@ -1,0 +1,13 @@
+policy,load_multiplier,mode,role,jobs_released,jobs_completed,on_time,late_completed,cancelled,pending_end,cancelled_deadline_due,cancelled_already_late,pending_deadline_due,pending_already_late,missed_deadlines_including_unfinished,total_requested_work_units,total_served_work_units,compute_assumed_wh,energy_role_note
+SINGLE_EDF,1.0,ALL,ALL,691,691,691,0,0,0,0,0,0,0,0,1611.2,1611.2,0.06944444444444445,full assumed compute budget
+SPLIT_FIXED,1.0,ALL,ALL,691,691,691,0,0,0,0,0,0,0,0,1611.2,1611.2,0.06944444444444445,full assumed compute budget
+SINGLE_RESERVED_BORROW,1.0,ALL,ALL,691,691,691,0,0,0,0,0,0,0,0,1611.2,1611.2,0.06944444444444445,full assumed compute budget
+SINGLE_EDF,1.25,ALL,ALL,691,689,513,176,2,0,2,0,0,0,178,2014.0,1976.5,0.06944444444444445,full assumed compute budget
+SPLIT_FIXED,1.25,ALL,ALL,691,688,661,27,3,0,3,2,0,0,30,2014.0,1894.0,0.06944444444444445,full assumed compute budget
+SINGLE_RESERVED_BORROW,1.25,ALL,ALL,691,690,661,29,1,0,1,0,0,0,30,2014.0,1976.4999999999998,0.06944444444444445,full assumed compute budget
+SINGLE_EDF,1.5,ALL,ALL,691,634,383,251,57,0,57,55,0,0,308,2416.8,2071.8,0.06944444444444445,full assumed compute budget
+SPLIT_FIXED,1.5,ALL,ALL,691,683,661,22,8,0,8,7,0,0,30,2416.8,2056.7999999999997,0.06944444444444445,full assumed compute budget
+SINGLE_RESERVED_BORROW,1.5,ALL,ALL,691,683,661,22,8,0,8,7,0,0,30,2416.8,2071.7999999999997,0.06944444444444445,full assumed compute budget
+SINGLE_EDF,2.0,ALL,ALL,691,568,372,196,123,0,123,121,0,0,319,3222.4,2262.4,0.06944444444444445,full assumed compute budget
+SPLIT_FIXED,2.0,ALL,ALL,691,610,361,249,81,0,81,79,0,0,330,3222.4,2262.399999999999,0.06944444444444445,full assumed compute budget
+SINGLE_RESERVED_BORROW,2.0,ALL,ALL,691,610,361,249,81,0,81,79,0,0,330,3222.4,2262.399999999999,0.06944444444444445,full assumed compute budget

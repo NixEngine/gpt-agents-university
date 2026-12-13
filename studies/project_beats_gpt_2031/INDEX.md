@@ -30,3 +30,8 @@ Os documentos e os manifestos das rodadas anteriores permanecem preservados. Cad
 ## R010 — Validade durante o uso e comparação sob o mesmo orçamento · 13/12/2026
 
 [Relatório](R010/README.md), [revisão independente](R010/notas/revisao_rede.md) e [adendo X9](R010/SOLICITACAO_X9_ADENDO.md). Uma nova realização UDP local; 11.856 intervalos numéricos; correção de retenção após TTL. Quinze cenários com 10.365 tarefas incluem executor compartilhado EDF com o mesmo orçamento dinâmico. Na carga nominal, serviço e energia hipotética coincidem com o split; sob sobrecarga, a reserva de capacidade modifica qual função perde prazos. Dados completos preservados na BVG. R009 imutável; ausência de resultados físicos/X9 explicitada.
+
+
+## R011 — Reserva lógica em executor único · 13/12/2026
+
+[Relatório](R011/README.md), [auditoria independente](R011/revisao/nota_revisao.md) e [complemento X9](R011/COMPLEMENTO_X9_R011.md). Doze cenários, 8.292 tarefas, 24.000 passos e 21.880 segmentos. Reserva serial e cessão de capacidade ociosa preservam a função rápida nas cargas 1,25×/1,5×; a carga 2× explicita o limite da própria reserva. Controles R010 reproduzidos sem diferenças; todos os dados preservados na BVG. Benefício de serviço não demonstra redundância física ou consumo medido.

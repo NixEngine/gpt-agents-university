@@ -206,3 +206,8 @@ The R003 addendum adds an insulated enclosure, a structural honeycomb radiator w
 ## Project Beats GPT 2031 — R010: active validity and equal-budget control
 
 [Active-command validity and equal-budget scheduling](studies/project_beats_gpt_2031/R010/README.md) preserves a new 16-second real localhost UDP run, 11,856 numerical control intervals and an independent audit. The revised policy retires expired references: 0 invalid modeled time versus 100.573974 ms under the R009 replay control, with identical valid admissions. A shared EDF executor at the same dynamic budget matches the split at nominal load; overload exposes service-isolation tradeoffs rather than a universal architecture winner. All 10,365 synthetic tasks and raw network records are preserved in the integral BVG archive. [The X9 addendum](studies/project_beats_gpt_2031/R010/SOLICITACAO_X9_ADENDO.md) continues the existing named request. No physical stop latency, X9 inference power or robot gait was measured in this executor.
+
+
+## Project Beats GPT 2031 — R011: serial logical reservations
+
+[A single executor with explicit capacity reservations](studies/project_beats_gpt_2031/R011/README.md) reproduces the rapid-task protection of split lanes at 1.25× and 1.5× synthetic workload, while borrowing idle capacity advances more planning work. At 2×, rapid demand exceeds its reservation and both reserved controls miss every exploration deadline for that role. An independent audit reconstructed all 21,880 service segments without importing the scheduler. Complete inputs and rows are preserved in the integral BVG archive. The result concerns service allocation, not physical redundancy, measured energy or X9 inference; prior rounds remain immutable.

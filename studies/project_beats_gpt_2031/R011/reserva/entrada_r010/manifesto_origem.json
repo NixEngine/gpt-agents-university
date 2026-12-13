@@ -1,0 +1,53 @@
+{
+  "release_commit": "8bf133d6cd838c4588a757b9249553a480789c6d",
+  "files": [
+    {
+      "name": "configuracao.json",
+      "source": "/workspace/scratch/1b2ba400d818/GPT2031_R010/dual/configuracao.json",
+      "bytes": 2241,
+      "sha256": "ecd53f867d8292bb35cc86c7af57156166f6d0ae16afe1e89673efe9ee926d3b"
+    },
+    {
+      "name": "tarefas_completas.csv",
+      "source": "/workspace/scratch/1b2ba400d818/GPT2031_R010/dual/tarefas_completas.csv",
+      "bytes": 1508229,
+      "sha256": "75510743d9205d85bdde32967a37b4a9529f8ab5ad665544f5c6956f11149b11"
+    },
+    {
+      "name": "passos_completos.csv",
+      "source": "/workspace/scratch/1b2ba400d818/GPT2031_R010/dual/passos_completos.csv",
+      "bytes": 3555888,
+      "sha256": "75cb8a689ea885467afb26913a01191481580a1e2e3fa8f2c71c9d99ca7b2cb0"
+    },
+    {
+      "name": "resumo_cenarios.csv",
+      "source": "/workspace/scratch/1b2ba400d818/GPT2031_R010/dual/resumo_cenarios.csv",
+      "bytes": 2630,
+      "sha256": "0c58d45518eed78d5a1eaf4b0f67053305fbd776580436684c94944bbf5ca8ef"
+    },
+    {
+      "name": "resumo_modos.csv",
+      "source": "/workspace/scratch/1b2ba400d818/GPT2031_R010/dual/resumo_modos.csv",
+      "bytes": 8744,
+      "sha256": "4a4e3ff987cf3b9f6024890afff8b023dced5e3c8ef0fc739680a48cd624f0a3"
+    },
+    {
+      "name": "resumo_papeis.csv",
+      "source": "/workspace/scratch/1b2ba400d818/GPT2031_R010/dual/resumo_papeis.csv",
+      "bytes": 19106,
+      "sha256": "f90b999c74d05f028dccb7632abd1a4e2d08497a216e5f15daea84ab5f40d351"
+    },
+    {
+      "name": "margem_orcamento.py",
+      "source": "/workspace/scratch/1b2ba400d818/GPT2031_R010/dual/margem_orcamento.py",
+      "bytes": 17830,
+      "sha256": "461e8a0e95c3fcead6ee09bc160692f7651af88757294709f8cfeb8de41a7cc1"
+    },
+    {
+      "name": "nota_dual.md",
+      "source": "/workspace/scratch/1b2ba400d818/GPT2031_R010/dual/nota_dual.md",
+      "bytes": 10043,
+      "sha256": "6aec0552b731e47cab84fa906cb0ba6eaa447f69d6909896ef4777ab7fad7400"
+    }
+  ]
+}
