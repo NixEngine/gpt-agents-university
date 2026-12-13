@@ -1,0 +1,18 @@
+{
+  "cases": 1296,
+  "scenario_groups": 216,
+  "feasible_candidates": 954,
+  "infeasible_candidates": 342,
+  "groups_without_feasible_candidate": 18,
+  "checks": {
+    "1296_rows": true,
+    "216_scenario_groups": true,
+    "no_negative_power": true,
+    "no_service_energy_for_missed_deadline": true,
+    "recovery_never_above_demand_or_available": true,
+    "heater_balance": true,
+    "all_numbers_finite": true
+  },
+  "all_rows_preserved": true,
+  "scope": "Hypothetical equal-service periodic task, not a chip benchmark. All profiles are assumed to complete the same task with identical output quality."
+}

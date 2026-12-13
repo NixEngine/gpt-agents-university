@@ -1,0 +1,4 @@
+profile,minimum_idle_gap_for_energy_tie_s,minimum_period_for_energy_tie_s,minimum_period_for_cycle_s,minimum_response_deadline_sleep_s,interpretation
+ECO,0.007999999999999998,0.032,0.028,0.027,"Energy tie only; positive gain requires longer gap, cycle fit and service deadline. No hardware target residency measured."
+BALANCED,0.0114,0.021400000000000002,0.013000000000000001,0.012,"Energy tie only; positive gain requires longer gap, cycle fit and service deadline. No hardware target residency measured."
+FAST,0.011523809523809525,0.015523809523809525,0.006,0.0055,"Energy tie only; positive gain requires longer gap, cycle fit and service deadline. No hardware target residency measured."

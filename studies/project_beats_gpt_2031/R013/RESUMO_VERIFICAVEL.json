@@ -1,0 +1,61 @@
+{
+  "round": "R013",
+  "date": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "scope": "Selected complete source readings, original hypothetical energy calculations and original isolated software prototype. No new X9 run or received-source execution.",
+  "readings": {
+    "complete_selected_sources": 17,
+    "bytes": 231040,
+    "whole_corpus_read": false
+  },
+  "energy": {
+    "cases": 1296,
+    "scenario_groups": 216,
+    "feasible_candidates": 954,
+    "infeasible_candidates": 342,
+    "groups_without_feasible_candidate": 18,
+    "checks": {
+      "1296_rows": true,
+      "216_scenario_groups": true,
+      "no_negative_power": true,
+      "no_service_energy_for_missed_deadline": true,
+      "recovery_never_above_demand_or_available": true,
+      "heater_balance": true,
+      "all_numbers_finite": true
+    },
+    "all_rows_preserved": true,
+    "scope": "Hypothetical equal-service periodic task, not a chip benchmark. All profiles are assumed to complete the same task with identical output quality."
+  },
+  "independent_decimal_review": {
+    "cases": 1296,
+    "groups": 216,
+    "field_checks": 29177,
+    "mismatches": 0,
+    "energy_tie_groups": 27,
+    "scope": "Temporal feasibility and algebraic consistency only"
+  },
+  "prototype": {
+    "checks": 30,
+    "temperature": 15,
+    "ack": 15,
+    "failed": 0,
+    "scope": "Serial logical validation, no physical isolation, no authority grant; static independent review"
+  },
+  "source_findings": {
+    "negative_temperature": "Unsigned float-to-integer conversion path in inspected snapshot; static observation",
+    "late_ack": "Candidate order-of-operations case in received v0.4, not executed"
+  },
+  "prumo": {
+    "credited": true,
+    "variant": "B+DA+F remains separately identified",
+    "source_results_reproduced": "Seven discrete binomial error values only; not physical thermal/battery results"
+  },
+  "x9": {
+    "current_heavy_runs": "Reported by user, current execution not independently verified",
+    "new_load_started": false
+  },
+  "future_rounds": [
+    "R014 normalized architecture comparison and directed component reading",
+    "R015 conditional on instrumented X9 returns"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "reviewer": "/root/r013_prumo",
+  "method": "Full-text independent static review, data-only reconciliation and SHA-256; no compilation or prototype execution",
+  "date_local": "2026-12-13",
+  "inputs": {
+    "observacao_quiescencia.cpp": {
+      "bytes": 10677,
+      "sha256": "3b68a5a6234974bedd32c9bef96504c56d4ec7a973a5f1d593c8ff322c617679",
+      "read_scope": "FULL_TEXT"
+    },
+    "README.md": {
+      "bytes": 3794,
+      "sha256": "e67dd81561b9f66f4c15f704f736ba762f99b46601aa02f4febb21df794c7d36",
+      "read_scope": "FULL_TEXT"
+    },
+    "resultados.jsonl": {
+      "bytes": 4583,
+      "sha256": "f5f3b15c6bc5b165e7f6cdc8969d030fd0d228db0558e9429cc503a9a528f2f8",
+      "read_scope": "FULL_TEXT"
+    },
+    "execucao.json": {
+      "bytes": 7357,
+      "sha256": "158976efb64da2b306dfae5d16bb4a4bc8fdd5a16d6783b066f97ddc166331b1",
+      "read_scope": "FULL_TEXT"
+    }
+  },
+  "checks": {
+    "temperature_cases": 15,
+    "ack_cases": 15,
+    "summary_records": 1,
+    "all_results_pass": true,
+    "declared_summary_matches_count": true,
+    "execucao_results_equal_jsonl": true,
+    "source_hash_matches_execution_record": true,
+    "source_ids_equal_result_ids_in_order": true,
+    "all_observation_authority_false": true,
+    "source_temperature_id_count": 15,
+    "source_ack_id_count": 15
+  },
+  "verdict": "Central claims consistent with source and recorded outputs; finite logical scope",
+  "findings": [
+    {
+      "id": "R1",
+      "classification": "integration_limit",
+      "finding": "Expiration is lazy: only poll/accept updates awaiting after deadline; state() alone does not."
+    },
+    {
+      "id": "R2",
+      "classification": "semantic_limit",
+      "finding": "confirmed is a historical accepted report, not continuously observed physical quiescence."
+    },
+    {
+      "id": "R3",
+      "classification": "wording_qualification",
+      "finding": "No explicit latch-reset method, but implicit copy/move assignment and reconstruction can replace tracker; invariant concerns same instance and protocol operations."
+    },
+    {
+      "id": "R4",
+      "classification": "evidence_limit",
+      "finding": "Caller-supplied report consistency does not authenticate worker or prove physical isolation; Reading authorization field is publicly mutable."
+    },
+    {
+      "id": "R5",
+      "classification": "coverage_limit",
+      "finding": "No invalid-policy/request, near uint64 boundary or concurrency vectors; retained-confirmation case does not actually invoke second accept."
+    }
+  ],
+  "input_files_modified": true,
+  "prototype_executed_by_reviewer": false,
+  "hardware_accessed": false,
+  "external_publication": false,
+  "execution_record_provenance": "Existing producer record reviewed; not independently rerun",
+  "report_sha256": "2df234e6fd50128b9c0d3d70440626b41a0916307b795618a9dc89d0b268f78e",
+  "inputs_phase": "Initial full-text independent review, before authorized editorial revision",
+  "final_inputs": {
+    "observacao_quiescencia.cpp": {
+      "bytes": 10677,
+      "sha256": "3b68a5a6234974bedd32c9bef96504c56d4ec7a973a5f1d593c8ff322c617679"
+    },
+    "README.md": {
+      "bytes": 4341,
+      "sha256": "566db122457031985bd6f667353736cf7aef3e1117b8b9996a82e0ac4b2ad933"
+    },
+    "resultados.jsonl": {
+      "bytes": 4583,
+      "sha256": "f5f3b15c6bc5b165e7f6cdc8969d030fd0d228db0558e9429cc503a9a528f2f8"
+    },
+    "execucao.json": {
+      "bytes": 7357,
+      "sha256": "158976efb64da2b306dfae5d16bb4a4bc8fdd5a16d6783b066f97ddc166331b1"
+    }
+  },
+  "initial_review_input_files_modified": false,
+  "modified_inputs": [
+    "README.md"
+  ],
+  "editorial_revision": {
+    "date_local": "2026-12-13",
+    "file": "README.md",
+    "before": {
+      "bytes": 3794,
+      "sha256": "e67dd81561b9f66f4c15f704f736ba762f99b46601aa02f4febb21df794c7d36",
+      "read_scope": "FULL_TEXT"
+    },
+    "after": {
+      "bytes": 4341,
+      "sha256": "566db122457031985bd6f667353736cf7aef3e1117b8b9996a82e0ac4b2ad933"
+    },
+    "scope": [
+      "Limit latch guarantee to explicit methods on same instance; acknowledge object replacement",
+      "Clarify confirmed is historical and poll/accept required to observe expiration"
+    ],
+    "finding_wording_addressed": "R3",
+    "integration_limits_clarified": [
+      "R1",
+      "R2"
+    ],
+    "source_tests_execution_records_unchanged": true,
+    "prototype_reexecuted": false,
+    "tests_expanded": false
+  }
+}

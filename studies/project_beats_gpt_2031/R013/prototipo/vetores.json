@@ -1,0 +1,744 @@
+{
+  "scope": "Documented copies of fixtures embedded in original C++20 source; not runtime-loaded. Nonfinite tokens are textual JSON representations. Times are arbitrary test-scale nanoseconds, not proposed hardware limits.",
+  "vector_count": 30,
+  "vectors": [
+    {
+      "kind": "temperature",
+      "id": "minus_40_preserved",
+      "input": {
+        "present": true,
+        "value": -40,
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": true,
+        "reason": "valid_measurement",
+        "celsius": -40,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "zero_is_present",
+      "input": {
+        "present": true,
+        "value": 0,
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": true,
+        "reason": "valid_measurement",
+        "celsius": 0,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "missing_is_not_zero",
+      "input": {
+        "present": false,
+        "value": 0,
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "missing",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "nan_rejected",
+      "input": {
+        "present": true,
+        "value": "NaN",
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "nonfinite",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "positive_inf_rejected",
+      "input": {
+        "present": true,
+        "value": "+Infinity",
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "nonfinite",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "negative_inf_rejected",
+      "input": {
+        "present": true,
+        "value": "-Infinity",
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "nonfinite",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "stale_rejected",
+      "input": {
+        "present": true,
+        "value": -40,
+        "unit": "celsius",
+        "observed_ns": 949,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "stale_observation",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "age_boundary_valid",
+      "input": {
+        "present": true,
+        "value": -40,
+        "unit": "celsius",
+        "observed_ns": 950,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": true,
+        "reason": "valid_measurement",
+        "celsius": -40,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "future_rejected",
+      "input": {
+        "present": true,
+        "value": -40,
+        "unit": "celsius",
+        "observed_ns": 1051,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "future_observation",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "generation_rejected",
+      "input": {
+        "present": true,
+        "value": -40,
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 2
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "wrong_generation",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "kelvin_not_silently_celsius",
+      "input": {
+        "present": true,
+        "value": 233.15,
+        "unit": "kelvin",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "wrong_unit",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "too_cold_for_fixture",
+      "input": {
+        "present": true,
+        "value": -101,
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "outside_measurement_range",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "too_hot_for_fixture",
+      "input": {
+        "present": true,
+        "value": 151,
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": false,
+        "reason": "outside_measurement_range",
+        "celsius": null,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "range_lower_boundary",
+      "input": {
+        "present": true,
+        "value": -100,
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": true,
+        "reason": "valid_measurement",
+        "celsius": -100,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "temperature",
+      "id": "range_upper_boundary",
+      "input": {
+        "present": true,
+        "value": 150,
+        "unit": "celsius",
+        "observed_ns": 1000,
+        "generation": 3
+      },
+      "receiver": {
+        "now_ns": 1050,
+        "expected_generation": 3
+      },
+      "expected": {
+        "valid": true,
+        "reason": "valid_measurement",
+        "celsius": 150,
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "timely",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": true,
+        "state": "confirmed",
+        "reason": "worker_report_confirmed",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "late_without_boundary_poll",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1101,
+      "expected": {
+        "accepted": false,
+        "state": "timeout_latched",
+        "reason": "deadline_expired",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "exact_deadline_rejected",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1100,
+      "expected": {
+        "accepted": false,
+        "state": "timeout_latched",
+        "reason": "deadline_expired",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "wrong_generation",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 2,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": false,
+        "state": "awaiting",
+        "reason": "wrong_generation",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "wrong_worker",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_B",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": false,
+        "state": "awaiting",
+        "reason": "wrong_worker",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "wrong_transition",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 8,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": false,
+        "state": "awaiting",
+        "reason": "wrong_transition",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "missing_ack",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": null,
+      "preceding_events": [
+        {
+          "poll_ns": 1100
+        }
+      ],
+      "received_ns": null,
+      "expected": {
+        "accepted": false,
+        "state": "timeout_latched",
+        "reason": "deadline_expired",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "late_ack_does_not_clear_latch",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [
+        {
+          "poll_ns": 1100
+        }
+      ],
+      "received_ns": 1101,
+      "expected": {
+        "accepted": false,
+        "state": "timeout_latched",
+        "reason": "deadline_expired",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "future_ack",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1052,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": false,
+        "state": "awaiting",
+        "reason": "invalid_ack_time",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "pre_request_ack",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 999,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": false,
+        "state": "awaiting",
+        "reason": "invalid_ack_time",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "operation_crosses_pause",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 1,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": false,
+        "state": "awaiting",
+        "reason": "not_quiescent",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "admission_still_open",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": false
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": false,
+        "state": "awaiting",
+        "reason": "not_quiescent",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "clock_regression_latches",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1049,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [
+        {
+          "poll_ns": 1050
+        }
+      ],
+      "received_ns": 1049,
+      "expected": {
+        "accepted": false,
+        "state": "timeout_latched",
+        "reason": "clock_regression",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "completed_confirmation_retained",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": null,
+      "preceding_events": [
+        {
+          "accept_base_ack_ns": 1051
+        },
+        {
+          "poll_ns": 1200
+        }
+      ],
+      "received_ns": null,
+      "expected": {
+        "accepted": false,
+        "state": "confirmed",
+        "reason": "worker_report_confirmed",
+        "authorizes_operation": false
+      }
+    },
+    {
+      "kind": "ack",
+      "id": "work_ends_after_ack",
+      "request": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "requested_ns": 1000,
+        "timeout_ns": 100
+      },
+      "ack": {
+        "worker": "worker_A",
+        "generation": 3,
+        "transition": 9,
+        "completed_ns": 1050,
+        "last_operation_end_ns": 1051,
+        "in_flight": 0,
+        "admission_closed": true
+      },
+      "preceding_events": [],
+      "received_ns": 1051,
+      "expected": {
+        "accepted": false,
+        "state": "awaiting",
+        "reason": "operation_not_completed_at_ack",
+        "authorizes_operation": false
+      }
+    }
+  ]
+}

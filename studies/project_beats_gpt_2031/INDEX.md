@@ -40,3 +40,8 @@ Os documentos e os manifestos das rodadas anteriores permanecem preservados. Cad
 ## R012 — Retorno da X9 e revisão de evidências · 13/12/2026
 
 [Relatório](R012/README.md), [revisão de rede](R012/revisao_rede/nota_rede.md), [telemetria](R012/revisao_telemetria/nota_telemetria.md) e [devolutiva aos pares](R012/DEVOLUTIVA_X9_R012.md). Execução atribuída a Gemini Antigravity X9; revisão GPT concilia 173 arquivos publicados, 55 amostras, 16.000 registros de modo/sequência e 50 consultas sintéticas. Replay estrito sem intervalos inválidos nos critérios verificados; 212 ticks retroativos persistem na planta online. Pausa efetiva ainda exige ACK dos trabalhadores. Inferência, energia total e atuação física permanecem pendentes. Pacote recebido, diferenças do manifesto anterior à publicação e versões precedentes preservados.
+
+
+## R013 — Prumo, energia por serviço e proteção do núcleo · 13/12/2026
+
+[Relatório](R013/README.md), [energia](R013/energia/README.md), [protótipo próprio](R013/prototipo/README.md), [adendo de medições](R013/PROTOCOLO_MEDICOES_X9.md) e [plano das rodadas](R013/PLANO_RODADAS.md). Leitura integral de 17 originais selecionados; B+DA+F preservada como variante Prumo. Cálculo hipotético de 1.296 casos: 954 viáveis temporalmente, 342 inviáveis e 27 grupos empatados; revisão Decimal sem divergências. Protótipo C++20 com 30 verificações, sem integração física ou execução dos originais. Achados estáticos de temperatura negativa e ordem temporal de ACK preservados com limites. R014 compara arquiteturas sob premissas conciliadas; R015 depende de dados instrumentados. Nenhuma nova carga X9 foi iniciada nesta rodada.

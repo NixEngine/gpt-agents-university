@@ -1,0 +1,74 @@
+{
+  "scope": "Detailed static reading and design criteria; no new experiment, no biological/robotic equivalence claim",
+  "date": "2026-12-13",
+  "corpus_sources": [
+    {
+      "id": "A01",
+      "original_path": "GPT2031_R008A/fontes_privadas/neuro/ARQUITETURA_BIOMIMETICA_FROG_HUMAN_RAP1_PX.md",
+      "preserved_path": "GPT2031_R013/fontes_aprendizagem/originais_corpus/ARQUITETURA_BIOMIMETICA_FROG_HUMAN_RAP1_PX.md",
+      "bytes": 9719,
+      "sha256": "ee1f6933a15ef44dd79138baf24c7433ae3de2a84a44dde03fe942a1cc953cb0",
+      "lines": 73,
+      "reading_R013": "Full semantic read of all lines; received scripts not executed",
+      "historical_claims_reproduced": false
+    },
+    {
+      "id": "A02",
+      "original_path": "GPT2031_R008A/fontes_privadas/neuro/bundle_mechanosensation_nociception.md",
+      "preserved_path": "GPT2031_R013/fontes_aprendizagem/originais_corpus/bundle_mechanosensation_nociception.md",
+      "bytes": 32085,
+      "sha256": "7dfde24892b8efc32f6e4684d44110382b0de82047ff461eaa553cdeb2df5934",
+      "lines": 269,
+      "reading_R013": "Full semantic read of all lines; received scripts not executed",
+      "historical_claims_reproduced": false
+    },
+    {
+      "id": "A03",
+      "original_path": "GPT2031_R013/fontes_prumo/P02_NOTA_IDENTIFICABILIDADE_TAREFA_CANAL_ALEATORIO_20261213.md",
+      "shared_preserved_path": "GPT2031_R013/fontes_prumo/P02_NOTA_IDENTIFICABILIDADE_TAREFA_CANAL_ALEATORIO_20261213.md",
+      "bytes": 3022,
+      "sha256": "334348b7396c27ce5132b893b29445017b76ff4fece760f1fd92fc482dc68663",
+      "lines": 34,
+      "reading_R013": "Full semantic read; arithmetic validation delegated to r013_prumo; not copied again"
+    }
+  ],
+  "public_primary_sources": [
+    {
+      "id": "A04",
+      "title": "RMA: Rapid Motor Adaptation for Legged Robots",
+      "authors": [
+        "Ashish Kumar",
+        "Zipeng Fu",
+        "Deepak Pathak",
+        "Jitendra Malik"
+      ],
+      "year": 2021,
+      "doi": "10.15607/RSS.2021.XVII.011",
+      "url": "https://arxiv.org/html/2107.04034v1",
+      "author_pdf": "https://ashish-kmr.github.io/rma-legged-robots/rma-locomotion-final.pdf",
+      "primary_source": true,
+      "reading": "Abstract, introduction, section III-A/B/C method and selected results/conclusion; figure2 caption. No complete supplement or source-code audit.",
+      "web_refs": [
+        "turn273689564view0",
+        "turn618094148view0",
+        "turn618094148view4"
+      ],
+      "license": "arXiv perpetual non-exclusive license; full paper not copied to deliverable; only metadata and original notes retained."
+    },
+    {
+      "id": "A05",
+      "title": "Evolutionary Self Modeling — author laboratory project page",
+      "authors_or_group": "Creative Machines Lab; project Bongard, Zykov, Lipson",
+      "paper_year": 2006,
+      "paper_doi": "10.1126/science.1133687",
+      "url": "https://www.creativemachineslab.com/evolutionary-self-modeling.html",
+      "primary_source": true,
+      "reading": "Entire scientific project description and publication list on author-lab page; linked original PDF inaccessible in this round. No new claim of full article read.",
+      "web_refs": [
+        "turn488272321view1"
+      ],
+      "full_source_copied": false
+    }
+  ],
+  "reading_limit": "Two corpus documents and one Prumo note read in full. Primary RMA methods read; author-lab self-modeling summary read; no claim of full bibliography or entire Drive corpus coverage."
+}

@@ -1,0 +1,65 @@
+{
+  "status": "STATIC_READING_CANDIDATE_NOT_EXECUTED",
+  "source_id": "C4",
+  "source_sha256": "6e5c8e98897e18bbd9d878dba77e06d4abc28d0de40e603df54a0aaeaeadaa4f",
+  "received_code_executed": false,
+  "config": "default normal profile; max_gap=2, actuator_latency=1, boot_samples=2",
+  "common_sample": {
+    "resource": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "present_mask": 127,
+    "uncertainty": 0,
+    "growth_per_tick": 0,
+    "core": "good",
+    "custody": "good",
+    "supervisor": "good",
+    "isolator_health": "good",
+    "isolation_feedback": "good"
+  },
+  "events": [
+    {
+      "tick": 1,
+      "sequence": 1,
+      "observed_tick": 1,
+      "isolation_generation": 1,
+      "expected_by_static_reading": "BOOT_LOCKED, generation1, quiet count1"
+    },
+    {
+      "tick": 2,
+      "sequence": 2,
+      "observed_tick": 2,
+      "isolation_generation": 1,
+      "expected_by_static_reading": "FULL, generation2"
+    },
+    {
+      "tick": 3,
+      "sequence": 3,
+      "observed_tick": 3,
+      "isolation_generation": 2,
+      "cryptography_suspect": true,
+      "expected_by_static_reading": "ISOLATED, generation3, sealed_at3, isolation_ok false"
+    },
+    {
+      "tick": 4,
+      "method_call": null,
+      "note": "No poll or observe; declared actuator latency boundary passes without a call"
+    },
+    {
+      "tick": 5,
+      "sequence": 4,
+      "observed_tick": 5,
+      "isolation_generation": 3,
+      "cryptography_suspect": false,
+      "expected_by_static_reading": "ISOLATED, generation3, isolation_ok true before deadline() check"
+    }
+  ],
+  "inference_limit": "Physical isolation time not supplied; this is a candidate lateness-of-confirmation case, not an observed physical failure or executed code test. An external adapter with tighter polling may exclude the trace; its enforcement was not evaluated.",
+  "proposed_requirement": "Check expiration before accepting late feedback, or separately prove physical completion time and acceptable observation latency; a latched cutoff cannot be cleared by a late ACK."
+}

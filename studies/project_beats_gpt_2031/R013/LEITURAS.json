@@ -1,0 +1,169 @@
+{
+  "round": "R013",
+  "date": "2026-12-13",
+  "reading_count": 17,
+  "source_bytes": 231040,
+  "sources": [
+    {
+      "group": "Px_Zero_Core",
+      "name": "CONTROLLED_EXECUTION_LIMITS_CONTRACT_R1.md",
+      "bytes": 7879,
+      "sha256": "1d8ea3f2b9a0e883b8f6f2228356baff3810f0ca2a4f8b0b7f54ae07705fb7f1",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Px_Zero_Core",
+      "name": "PX_CONTROLLED_EXECUTION_REENTRY_20260913.md",
+      "bytes": 8312,
+      "sha256": "7be0e231ff425b78eae3881cc5af7814a4b09da60f2677bf61fb1b948859a0de",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Px_Zero_Core",
+      "name": "control.cpp",
+      "bytes": 20891,
+      "sha256": "20093050b718089845fe8afdc2cddef9cfd8ad486e4bbb7f9621b4a915ebb20b",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Px_Zero_Core",
+      "name": "execution.cpp",
+      "bytes": 29862,
+      "sha256": "ce3086de8caaaf91e6e3f0f5acf04926499e7fb8154136fe05ec1271658f99c9",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Px_Zero_Core",
+      "name": "ADAPTIVE_CONTRACT_R3.md",
+      "bytes": 12882,
+      "sha256": "e7897daef1b1cbaeb1ca07b5d5c39c27ac1c9932a85778a6602bf9cb1d56e508",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Px_Zero_Core",
+      "name": "GUARDED_RUNTIME_R3.md",
+      "bytes": 6005,
+      "sha256": "aa29e207e9cd7e7cfbe21fb08125b896ba1168f3a4413e82187ff4f17c5d39ad",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Px_Zero_Core",
+      "name": "PROTECTION_CONTRACT_R3.md",
+      "bytes": 13810,
+      "sha256": "8b419ab8bbbf2f14f228b9e0f91005dbcd5646f5b423f20d73b59b2e1448a45f",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Px_Zero_Core",
+      "name": "survival_v04.hpp",
+      "bytes": 10993,
+      "sha256": "6e5c8e98897e18bbd9d878dba77e06d4abc28d0de40e603df54a0aaeaeadaa4f",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Prumo",
+      "name": "P01_NOTA_BANCOS_P2_RAG_EMBARCADO_VERIFICADOS_20261212.md",
+      "bytes": 2647,
+      "sha256": "5d040d8e5a20b23e21ba7e7d42dd20c806a28cf6780de579b323640f525db7de",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Prumo",
+      "name": "P02_NOTA_IDENTIFICABILIDADE_TAREFA_CANAL_ALEATORIO_20261213.md",
+      "bytes": 3022,
+      "sha256": "334348b7396c27ce5132b893b29445017b76ff4fece760f1fd92fc482dc68663",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Prumo",
+      "name": "P03_NOTA_PUBLICA_GROK_PRUMO_SISTEMA_EOLICO_DATABANK_CASCATA_20261212.md",
+      "bytes": 50738,
+      "sha256": "05a0daaa6f8faa6fa390d89f4e62bdab68c064420541c5ac0866cad146d9979b",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "Prumo",
+      "name": "P04_anexo_r16_bda_f.md",
+      "bytes": 9598,
+      "sha256": "7594790f8b21eec6030af21201709c5b9a5dd5f6b3bfb7ee473ea13c5e35b5c7",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "aprendizagem",
+      "name": "ARQUITETURA_BIOMIMETICA_FROG_HUMAN_RAP1_PX.md",
+      "bytes": 9719,
+      "sha256": "ee1f6933a15ef44dd79138baf24c7433ae3de2a84a44dde03fe942a1cc953cb0",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "aprendizagem",
+      "name": "bundle_mechanosensation_nociception.md",
+      "bytes": 32085,
+      "sha256": "7dfde24892b8efc32f6e4684d44110382b0de82047ff461eaa553cdeb2df5934",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "computacao",
+      "name": "Apanhado_Rodada_HW01_Hardware_Portabilidade_Ouroboros.md",
+      "bytes": 4322,
+      "sha256": "6184a237371fd3ebb819c779a0da3486e80becafb19919d20a00d3fddd591731",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "computacao",
+      "name": "Apanhado_Rodada_SW01_Chronos_Android_Exodus_SOAutonomo.md",
+      "bytes": 5013,
+      "sha256": "ece7a2a46faec19e19bb40ec49182bcd78d3c0287b4694632f5188c576d547df",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    },
+    {
+      "group": "computacao",
+      "name": "Px_Refino_Prism_Mouse_FrogEye_Rodada_Px01.md",
+      "bytes": 3262,
+      "sha256": "9484537d1f63329b674f4809e4fdfac8a449d4221ab577ce2109bede31e8c1ce",
+      "reading": "complete_selected_source_by_root_or_assigned_reviewer",
+      "source_executed": false
+    }
+  ],
+  "not_claimed": [
+    "Full reading of all corpus/databank/PowerBI folders",
+    "New queries to Prumo multi-gigabyte databases",
+    "Current X9 heavy-process status verification"
+  ],
+  "database": {
+    "name": "corpus.sqlite",
+    "bytes": 5718016,
+    "sha256": "93197be0a605ae46a6e5bdb9a20b32de7d880fe6f55ff1f978b89cd60f7f5405",
+    "mode": "readonly query, exact reconstruction of 3 out of 48 documents"
+  },
+  "primary_web_sources": [
+    {
+      "url": "https://docs.kernel.org/admin-guide/pm/cpuidle.html",
+      "scope": "CPUIdle concepts and governor discussion; targeted reading"
+    },
+    {
+      "url": "https://eel.is/c++draft/conv.fpint",
+      "scope": "Complete short conversion clause"
+    },
+    {
+      "url": "https://arxiv.org/html/2107.04034v1",
+      "scope": "RMA methods III-A/III-B/III-C; targeted reading"
+    }
+  ]
+}

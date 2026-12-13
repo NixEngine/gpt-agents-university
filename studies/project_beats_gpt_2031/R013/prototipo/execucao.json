@@ -1,0 +1,304 @@
+{
+  "compile_command": [
+    "g++",
+    "-std=c++20",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "GPT2031_R013/prototipo/observacao_quiescencia.cpp",
+    "-o",
+    "GPT2031_R013/prototipo/observacao_quiescencia"
+  ],
+  "compile_returncode": 0,
+  "compiler_version": "g++ (Debian 14.2.0-19) 14.2.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "received_code_executed": false,
+  "source_sha256": "3b68a5a6234974bedd32c9bef96504c56d4ec7a973a5f1d593c8ff322c617679",
+  "run_returncode": 0,
+  "elapsed_s": 0.0019575039987103082,
+  "run_command": [
+    "GPT2031_R013/prototipo/observacao_quiescencia"
+  ],
+  "results": [
+    {
+      "kind": "temperature",
+      "id": "minus_40_preserved",
+      "valid": true,
+      "reason": "valid_measurement",
+      "celsius": -40,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "zero_is_present",
+      "valid": true,
+      "reason": "valid_measurement",
+      "celsius": 0,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "missing_is_not_zero",
+      "valid": false,
+      "reason": "missing",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "nan_rejected",
+      "valid": false,
+      "reason": "nonfinite",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "positive_inf_rejected",
+      "valid": false,
+      "reason": "nonfinite",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "negative_inf_rejected",
+      "valid": false,
+      "reason": "nonfinite",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "stale_rejected",
+      "valid": false,
+      "reason": "stale_observation",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "age_boundary_valid",
+      "valid": true,
+      "reason": "valid_measurement",
+      "celsius": -40,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "future_rejected",
+      "valid": false,
+      "reason": "future_observation",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "generation_rejected",
+      "valid": false,
+      "reason": "wrong_generation",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "kelvin_not_silently_celsius",
+      "valid": false,
+      "reason": "wrong_unit",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "too_cold_for_fixture",
+      "valid": false,
+      "reason": "outside_measurement_range",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "too_hot_for_fixture",
+      "valid": false,
+      "reason": "outside_measurement_range",
+      "celsius": null,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "range_lower_boundary",
+      "valid": true,
+      "reason": "valid_measurement",
+      "celsius": -100,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "temperature",
+      "id": "range_upper_boundary",
+      "valid": true,
+      "reason": "valid_measurement",
+      "celsius": 150,
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "timely",
+      "accepted": true,
+      "state": "confirmed",
+      "reason": "worker_report_confirmed",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "late_without_boundary_poll",
+      "accepted": false,
+      "state": "timeout_latched",
+      "reason": "deadline_expired",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "exact_deadline_rejected",
+      "accepted": false,
+      "state": "timeout_latched",
+      "reason": "deadline_expired",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "wrong_generation",
+      "accepted": false,
+      "state": "awaiting",
+      "reason": "wrong_generation",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "wrong_worker",
+      "accepted": false,
+      "state": "awaiting",
+      "reason": "wrong_worker",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "wrong_transition",
+      "accepted": false,
+      "state": "awaiting",
+      "reason": "wrong_transition",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "missing_ack",
+      "accepted": false,
+      "state": "timeout_latched",
+      "reason": "deadline_expired",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "late_ack_does_not_clear_latch",
+      "accepted": false,
+      "state": "timeout_latched",
+      "reason": "deadline_expired",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "future_ack",
+      "accepted": false,
+      "state": "awaiting",
+      "reason": "invalid_ack_time",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "pre_request_ack",
+      "accepted": false,
+      "state": "awaiting",
+      "reason": "invalid_ack_time",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "operation_crosses_pause",
+      "accepted": false,
+      "state": "awaiting",
+      "reason": "not_quiescent",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "admission_still_open",
+      "accepted": false,
+      "state": "awaiting",
+      "reason": "not_quiescent",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "clock_regression_latches",
+      "accepted": false,
+      "state": "timeout_latched",
+      "reason": "clock_regression",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "completed_confirmation_retained",
+      "accepted": false,
+      "state": "confirmed",
+      "reason": "worker_report_confirmed",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "ack",
+      "id": "work_ends_after_ack",
+      "accepted": false,
+      "state": "awaiting",
+      "reason": "operation_not_completed_at_ack",
+      "authorizes_operation": false,
+      "pass": true
+    },
+    {
+      "kind": "summary",
+      "checks": 30,
+      "failed": 0,
+      "received_code_executed": false,
+      "hardware_accessed": false,
+      "integrated_into_Px_Zero_Core": false
+    }
+  ],
+  "binary_sha256": "4e43c36175ad29986e52e76abc273159a81c12ac6a663b5c4d00719a93727c51"
+}

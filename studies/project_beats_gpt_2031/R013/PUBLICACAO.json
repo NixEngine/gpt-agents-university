@@ -1,0 +1,197 @@
+{
+  "round": "R013",
+  "scope": "Original reviews, own code, selected summaries, figure and source hashes. All received originals, database and complete numerical rows are in the integral shared-bench archive; public scripts reproduce the numerical rows.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 17860,
+      "sha256": "219f43241a6b3be62b94ea50ac46caae1883687404d21ae0ff1cdbab5c05c880"
+    },
+    {
+      "path": "PLANO_RODADAS.md",
+      "bytes": 5256,
+      "sha256": "3edbfb2a72b9a778fccd5b0d5a3f02e916174e3f6ed9560d24ea41270341e83b"
+    },
+    {
+      "path": "PROTOCOLO_MEDICOES_X9.md",
+      "bytes": 5444,
+      "sha256": "72c000ff9d15829e1ff4433a6f237c20adb7253ec37cff9e39f08407a1aebcb3"
+    },
+    {
+      "path": "REPRODUCAO.md",
+      "bytes": 3106,
+      "sha256": "46ce19eed6fd0f4ca6820373b6e000f97436b2466939fc13eb788608650fc190"
+    },
+    {
+      "path": "LEITURAS.json",
+      "bytes": 6205,
+      "sha256": "45809a5bc38a94ba1c0ebbaf55dd56495b57ec8e8deecff9f1e42fc9678ce060"
+    },
+    {
+      "path": "INTEGRIDADE_ANTERIOR.json",
+      "bytes": 251,
+      "sha256": "a1d3aa647bb0334a4d0adebc3faf5b04398c1d8dbaf57e11447d1e8c51cc34fd"
+    },
+    {
+      "path": "RESUMO_VERIFICAVEL.json",
+      "bytes": 2181,
+      "sha256": "b961761c763e2fd1ebadfa6b39f7560892bbe1f507d7c21542f6abb90c9ae15c"
+    },
+    {
+      "path": "estudos/prumo.md",
+      "bytes": 11996,
+      "sha256": "68be5f0e251ef5c0296364aa7a55844b0bca1d7ab71c3c6de8f444681c91ded3"
+    },
+    {
+      "path": "estudos/core.md",
+      "bytes": 17172,
+      "sha256": "46fd3277a0cd3f7b535a1d53c7c317b2195f8d5d3b1dd76eb41eeade02032c1e"
+    },
+    {
+      "path": "estudos/aprendizagem.md",
+      "bytes": 13704,
+      "sha256": "c07f85aaf18a61e5b2b4af29a1e3f36ec674af4d452552bccc92414a6923f89f"
+    },
+    {
+      "path": "estudos/fontes_core.json",
+      "bytes": 4577,
+      "sha256": "18ac7a209f6e91495d1673a98ffea6d773f25668af5252d9a3e3be569518d443"
+    },
+    {
+      "path": "estudos/ack_trace_estatico.json",
+      "bytes": 2089,
+      "sha256": "0ec6d99810367a12a0de7eb4a741eb7e2e865bfc4c63fbd60f412c39e303bee8"
+    },
+    {
+      "path": "estudos/aprendizagem_fontes.json",
+      "bytes": 3472,
+      "sha256": "17aef4b3454243c4b86929ce1955ce15166c327623bbbd180c2c1264c2a8b7b8"
+    },
+    {
+      "path": "estudos/conferir_identificabilidade_prumo.py",
+      "bytes": 2182,
+      "sha256": "9a59931a2e0c81625fe83a0015d9ef7ef649d9931c5eb14d72a3055319d77089"
+    },
+    {
+      "path": "estudos/identificabilidade_prumo_conferencia.json",
+      "bytes": 3345,
+      "sha256": "193ebbc4ba80d7d1fdabf899334d6c168d1f05c6821f5a3cbe97a6fcee3415b0"
+    },
+    {
+      "path": "estudos/identificabilidade_prumo_conferencia.csv",
+      "bytes": 866,
+      "sha256": "bf3eeb8ad8d37e04988a37b7db58c0fb8f3f705199a11de56b92ffb8268fcdc1"
+    },
+    {
+      "path": "energia/README.md",
+      "bytes": 4696,
+      "sha256": "95dcf412f69d31b9e112cdd57c609a62af882d6742c266343159d9c62dfab979"
+    },
+    {
+      "path": "energia/estudo_energia.py",
+      "bytes": 6395,
+      "sha256": "84966fa8bb9ca7f23255c09bf9fe0a206d142f80b3ae2a478cbf04b0e5ca7422"
+    },
+    {
+      "path": "energia/configuracao.json",
+      "bytes": 1946,
+      "sha256": "c0940286e4efa31943b971c04ad696e126dce8e2734d68573f88d01cb69c0f7c"
+    },
+    {
+      "path": "energia/resultado.json",
+      "bytes": 611,
+      "sha256": "f6838e5586d7dd3f2ff3936121d95359330b0068cc26ed851759e40f8be4cb6f"
+    },
+    {
+      "path": "energia/limiares_repouso.csv",
+      "bytes": 692,
+      "sha256": "7549adde803039a419c595cdbf3e6ed86550e4fc1b126dbb23550d9f42f42624"
+    },
+    {
+      "path": "energia/revisao_independente.py",
+      "bytes": 12896,
+      "sha256": "35819e7e934d655b62fc6bbb44fe439897742c3bfa4116b427ca2f6311f3b60d"
+    },
+    {
+      "path": "energia/revisao_independente.json",
+      "bytes": 6563,
+      "sha256": "dc34c6bea8caa1512f2bce228d2eb3f16b031887e051234d22c3d644b668f929"
+    },
+    {
+      "path": "energia/revisao_independente.md",
+      "bytes": 6881,
+      "sha256": "26aac8e56ee5232460e66cf8877c68a3e23387091bcfe05d63d8525652281396"
+    },
+    {
+      "path": "energia/gerar_figura.py",
+      "bytes": 3245,
+      "sha256": "21f19fa89b7ac55ed00bbe8007a248470b91e3119e3f88e3686820c5b4ec3a2d"
+    },
+    {
+      "path": "energia/energia_servico.svg",
+      "bytes": 109421,
+      "sha256": "35069e7e8f47713437c2df158a482c985b7dfa10b8dac83b6bda5acc7f9f544f"
+    },
+    {
+      "path": "energia/linhas_da_figura.json",
+      "bytes": 10025,
+      "sha256": "6b4c84233145293c6b3cabd46065cb85e2297abf81453146320c978729e9aee5"
+    },
+    {
+      "path": "prototipo/README.md",
+      "bytes": 4341,
+      "sha256": "566db122457031985bd6f667353736cf7aef3e1117b8b9996a82e0ac4b2ad933"
+    },
+    {
+      "path": "prototipo/observacao_quiescencia.cpp",
+      "bytes": 10677,
+      "sha256": "3b68a5a6234974bedd32c9bef96504c56d4ec7a973a5f1d593c8ff322c617679"
+    },
+    {
+      "path": "prototipo/resultados.jsonl",
+      "bytes": 4583,
+      "sha256": "f5f3b15c6bc5b165e7f6cdc8969d030fd0d228db0558e9429cc503a9a528f2f8"
+    },
+    {
+      "path": "prototipo/vetores.json",
+      "bytes": 17390,
+      "sha256": "587af9565ca81fc8adc334c8bb06288e382ebe227c0234454789391756265e0f"
+    },
+    {
+      "path": "prototipo/execucao.json",
+      "bytes": 7357,
+      "sha256": "158976efb64da2b306dfae5d16bb4a4bc8fdd5a16d6783b066f97ddc166331b1"
+    },
+    {
+      "path": "prototipo/revisao_independente.md",
+      "bytes": 8003,
+      "sha256": "2df234e6fd50128b9c0d3d70440626b41a0916307b795618a9dc89d0b268f78e"
+    },
+    {
+      "path": "prototipo/revisao_independente.json",
+      "bytes": 4423,
+      "sha256": "c1a42aa4be98f5ce1c47a94d88e4d67d3683a65851861b1047395ca6bd38f567"
+    },
+    {
+      "path": "prototipo/compiler.txt",
+      "bytes": 232,
+      "sha256": "5f6798e87440f1e8b88bf6822c33bebe434f83374640a7f8ba967902ee1ea098"
+    },
+    {
+      "path": "prototipo/build.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "prototipo/build.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "prototipo/run.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "count": 38
+}

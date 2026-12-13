@@ -1,0 +1,73 @@
+{
+  "scope": "Hypothetical equal-service periodic task, not a chip benchmark. All profiles are assumed to complete the same task with identical output quality.",
+  "profiles": [
+    {
+      "id": "ECO",
+      "active_W": 8.0,
+      "task_s": 0.024,
+      "idle_W": 0.8,
+      "sleep_W": 0.1,
+      "transition_s": 0.004,
+      "wake_s": 0.003,
+      "transition_J": 0.006
+    },
+    {
+      "id": "BALANCED",
+      "active_W": 18.0,
+      "task_s": 0.01,
+      "idle_W": 1.2,
+      "sleep_W": 0.2,
+      "transition_s": 0.003,
+      "wake_s": 0.002,
+      "transition_J": 0.012
+    },
+    {
+      "id": "FAST",
+      "active_W": 45.0,
+      "task_s": 0.004,
+      "idle_W": 2.5,
+      "sleep_W": 0.4,
+      "transition_s": 0.002,
+      "wake_s": 0.0015,
+      "transition_J": 0.025
+    }
+  ],
+  "period_s": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.5,
+    2.0
+  ],
+  "deadline_fraction": [
+    0.25,
+    1.0
+  ],
+  "ambient_C": [
+    -50.0,
+    -20.0,
+    20.0
+  ],
+  "UA_W_per_K": [
+    0.05,
+    0.2
+  ],
+  "heat_recovery_fraction": [
+    0.0,
+    0.7,
+    1.0
+  ],
+  "target_C": 5.0,
+  "essential_continuous_W": 1.5,
+  "usable_reserve_Wh": 87.704,
+  "heater_efficiency": 1.0,
+  "transition_energy_semantics": "Total entry plus exit energy; transition time is excluded from the sleep plateau. Wake latency contributes to event response; early speculative waking is not credited.",
+  "authority": "Energy mode selection is subordinate to existing execution authority. No transition out of SHUTDOWN/ISOLATED is modeled.",
+  "limitations": [
+    "Stationary average heating only; no thermal capacitance, cold start, batteries discharge curve or cooldown limit.",
+    "Task quality equality, powers and timings are assumptions awaiting X9 calibration.",
+    "Common always-on sensor/controller power is assumed external to the recovered compute-heat term.",
+    "No motors, eolic generation, LLM weights, training or new X9 experiment."
+  ]
+}
