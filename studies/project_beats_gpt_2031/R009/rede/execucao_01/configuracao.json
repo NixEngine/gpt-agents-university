@@ -1,0 +1,77 @@
+{
+  "experiment": {
+    "duration_s": 16.0,
+    "send_hz": 50,
+    "plant_step_s": 0.005,
+    "ttl_ms": 100,
+    "fallback_after_ms": 150,
+    "delay_phase_ms": 180,
+    "reorder_delay_ms": 65,
+    "duplicate_delay_ms": 12,
+    "startup_s": 0.4,
+    "drain_s": 0.5,
+    "plant": {
+      "inertia_kg_m2": 0.08,
+      "viscous_Nm_s_rad": 0.12,
+      "spring_Nm_rad": 0.8,
+      "kp_Nm_rad": 6.0,
+      "kd_Nm_s_rad": 0.8,
+      "torque_limit_Nm": 2.0,
+      "emergency_torque_limit_Nm": 0.4
+    },
+    "phases": [
+      [
+        0,
+        2,
+        "nominal"
+      ],
+      [
+        2,
+        4,
+        "delay_180ms"
+      ],
+      [
+        4,
+        6,
+        "reorder_duplicate"
+      ],
+      [
+        6,
+        8,
+        "outage"
+      ],
+      [
+        8,
+        9.5,
+        "body_generation_change"
+      ],
+      [
+        9.5,
+        11,
+        "authority_revoked"
+      ],
+      [
+        11,
+        13,
+        "emergency_no_exploration"
+      ],
+      [
+        13,
+        16,
+        "explicit_reauthorization_recovery"
+      ]
+    ]
+  },
+  "session": "dcfc8708bb3349e0842c56c45a3641ed",
+  "start_mono_ns": 42546965634821,
+  "python": "3.12.16",
+  "platform": "Linux",
+  "clock": {
+    "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-09
+  },
+  "host_identity": "executor_not_X9",
+  "only_localhost_used": true
+}

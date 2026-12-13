@@ -1,0 +1,129 @@
+{
+  "schema": "GPT2031.R009.dual.v2",
+  "date": "2026-12-13",
+  "dt_s": 0.005,
+  "seconds": 10,
+  "synthetic_work_units_per_s_per_assumed_w": 20.0,
+  "seed": 2031009,
+  "power_bundles": {
+    "brain_cerebellum": "assumed aggregate SoC, RAM and associated storage; no measured breakdown",
+    "aux": "0.6W protection/BMS aggregate: 0.3W supervisor/BMS per biceps; central 0.6W in reference",
+    "sensor_radio_network": "assumed sensors, radio and network aggregate",
+    "thermal_gaps": "main pack heating, transient cold-start and active cooling power not modeled"
+  },
+  "policies": [
+    "SINGLE_FIFO",
+    "SINGLE_EDF",
+    "SPLIT_FIXED",
+    "SPLIT_DYNAMIC"
+  ],
+  "phases": [
+    [
+      0.0,
+      3.0,
+      "walk"
+    ],
+    [
+      3.0,
+      6.0,
+      "explore"
+    ],
+    [
+      6.0,
+      8.0,
+      "idle_alert"
+    ],
+    [
+      8.0,
+      10.0,
+      "emergency"
+    ]
+  ],
+  "mode_assumptions": {
+    "walk": {
+      "period_b": 0.2,
+      "work_b": 14.0,
+      "period_c": 0.01,
+      "work_c": 0.5,
+      "aux": 0.6,
+      "sensors_radio_network": 3.0,
+      "body_w": 100.0
+    },
+    "explore": {
+      "period_b": 0.1,
+      "work_b": 32.0,
+      "period_c": 0.01,
+      "work_c": 0.9,
+      "aux": 0.6,
+      "sensors_radio_network": 4.0,
+      "body_w": 150.0
+    },
+    "idle_alert": {
+      "period_b": 1.0,
+      "work_b": 6.0,
+      "period_c": 0.1,
+      "work_c": 0.03,
+      "aux": 0.6,
+      "sensors_radio_network": 1.0,
+      "body_w": 0.0
+    },
+    "emergency": {
+      "period_b": 0.5,
+      "work_b": 2.0,
+      "period_c": 0.1,
+      "work_c": 0.03,
+      "aux": 0.6,
+      "sensors_radio_network": 0.5,
+      "body_w": 0.0
+    }
+  },
+  "nominal_peak_brain_w": 18.0,
+  "nominal_peak_cerebellum_w": 7.0,
+  "all_watt_values_are_assumptions": true,
+  "no_llm_inference": true,
+  "no_hardware_power_measurement": true,
+  "pack_wh": {
+    "main_right": 350,
+    "main_left": 350,
+    "pelvic": 80,
+    "central_capsule": 20,
+    "calf_each": 100,
+    "biceps_each": 100
+  },
+  "layouts": {
+    "BASE_CALVES": 1000,
+    "BICEPS_REPLACE": 1000,
+    "BICEPS_ADD": 1200
+  },
+  "reference_hardware_mass_kg": 1.8,
+  "reference_pack_density_wh_kg": 200.0,
+  "reference_mass_assumptions_from_mechanics": "same 1.8 kg compute/aux hardware; symmetric 0.9/0.9 or asymmetric brainR1.2/cerebellumL0.6; ADD adds1kg battery",
+  "energy_factors": {
+    "soh": 0.8,
+    "soc_window": 0.8,
+    "availability": 0.7,
+    "conversion": 0.9,
+    "transition_wh": 1.0
+  },
+  "thermal": {
+    "tmin_c": 5.0,
+    "tmax_c": 45.0,
+    "recovered_compute_fraction": 0.8,
+    "central_UA": 0.12,
+    "arm_UA_each": 0.06,
+    "calf_UA_each": 0.03,
+    "central_aux_UA": 0.01
+  },
+  "auxiliary_placement": {
+    "reference": "0.6W central supervisor/BMS",
+    "biceps": "0.3W local supervisor/BMS in each surviving arm",
+    "right_arm": "brain + local supervisor + sensor/radio/network",
+    "left_arm": "cerebellum + local supervisor",
+    "central_capsule": "0.1W signaling/BMS/backup only; no inference"
+  },
+  "thermal_limits": "Stationary local-zone screen; no heat transfer between severed domains, no cold start/transients/cooling power; no chemistry-selected battery model.",
+  "routine_reserves": "Emergency modules excluded from routine energy pool. Only main/pelvic780Wh used routinely. Emergency uses connected dedicated reserves.",
+  "body_power": "100W walk/150W explore placeholders at nominal multiplier, NOT derived from biomechanics and NOT measured total gait demand.",
+  "comparison_limits": "No SINGLE_EDF_DYNAMIC comparator. Routine body demand is equal across layouts; it does not incorporate extra locomotor cost of added mass.",
+  "scheduler": "Time-driven synthetic work service; FIFO nonpreemptive baseline, EDF preemptive control, two independent lanes for split. Allocation updated every50ms for dynamic."
+}

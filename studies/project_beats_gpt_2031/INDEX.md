@@ -20,3 +20,8 @@ Os documentos e os manifestos das rodadas anteriores permanecem preservados. Cad
 ## R008B — Gerenciamento, B777 e Ethernet · 13/12/2026
 
 [Relatório e contrato](R008B/README.md). Controle local na perda da rede, sequência/idade/configuração dos comandos, telemetria X9, prioridades de cargas e confirmação física. 14 originais preservados e alcance de leitura explícito. Nenhum programa recebido ou sistema físico executado; R008/R008A preservadas.
+
+
+## R009 — Bíceps, dois agentes e ensaios executados · 13/12/2026
+
+[Relatório](R009/README.md) e [solicitação X9](R009/SOLICITACAO_X9.md). Três arranjos de massa/reserva; 3.888 cenários mecânicos; 5.184 casos energéticos; escalonamento sintético e identificação ARX. UDP real em localhost com 800 emissões e auditoria que distingue admissão de validade durante uso. Coletor X9 finito preparado e verificado localmente; execução física e inferência local dependem dos retornos dos pares. Dados completos e versões anteriores preservados na BVG; nenhuma autonomia polar ou marcha estável demonstrada.

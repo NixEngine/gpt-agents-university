@@ -1,0 +1,31 @@
+{
+  "scope": "Local smoke checks, no X9/GPU/inference validation",
+  "checks": {
+    "validacao_local_01": {
+      "four_samples": true,
+      "explicit_not_X9_label": true,
+      "no_fake_GPU": true,
+      "no_fake_sensors": true,
+      "own_hook_deadline_SIGTERM": true,
+      "stdout_preserved": true,
+      "stderr_preserved": true,
+      "first_cpu_utilization_null": true,
+      "requested_duration_observed": true,
+      "manifest_matches": true
+    },
+    "validacao_local_02": {
+      "four_samples": true,
+      "explicit_not_X9_label": true,
+      "no_fake_GPU": true,
+      "no_fake_sensors": true,
+      "own_hook_deadline_SIGTERM": true,
+      "stdout_preserved": true,
+      "stderr_preserved": true,
+      "first_cpu_utilization_null": true,
+      "requested_duration_observed": true,
+      "manifest_matches": true
+    }
+  },
+  "passed": 20,
+  "failed": 0
+}

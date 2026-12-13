@@ -1,0 +1,104 @@
+{
+  "gravity_m_s2": 9.80665,
+  "empty_body_kg": 40,
+  "torso_kg": 18,
+  "pelvis_kg": 6,
+  "thigh_each_kg": 4.5,
+  "shank_each_kg": 2,
+  "upperarm_effective_each_kg": 1.5,
+  "hip_height_m": 0.9,
+  "shoulder_height_m": 1.42,
+  "thigh_length_m": 0.42,
+  "shank_length_m": 0.42,
+  "upperarm_length_m": 0.3,
+  "central_compute_height_m": 1.3,
+  "support_half_length_m": 0.12,
+  "support_half_width_m": 0.17,
+  "hip_amplitude_rad": 0.35,
+  "knee_mean_rad": -0.35,
+  "knee_amplitude_rad": 0.3,
+  "knee_phase_rad": 0.6,
+  "drive_efficiency": 0.85,
+  "regeneration_fractions": [
+    0,
+    0.4,
+    0.7
+  ],
+  "pack_specific_energy_Wh_kg": [
+    150,
+    200,
+    250
+  ],
+  "compute_mass_scales": [
+    0.5,
+    1,
+    1.5
+  ],
+  "calf_module_from_knee_m": [
+    0.1,
+    0.22,
+    0.34
+  ],
+  "biceps_module_from_shoulder_m": [
+    0.08,
+    0.15,
+    0.23
+  ],
+  "cadence_steps_min": [
+    60,
+    90,
+    120,
+    150
+  ],
+  "postures": {
+    "FREE": {
+      "arm_mean_rad": 0,
+      "arm_amplitude_rad": 0.35,
+      "lateral_arm_m": 0.25
+    },
+    "TUCKED": {
+      "arm_mean_rad": 0.2,
+      "arm_amplitude_rad": 0.05,
+      "lateral_arm_m": 0.19
+    }
+  },
+  "compute_splits_kg": {
+    "SYMMETRIC": [
+      0.9,
+      0.9
+    ],
+    "ASYMMETRIC": [
+      1.2,
+      0.6
+    ]
+  },
+  "variants": {
+    "BASE_CALVES": {
+      "nominal_Wh": 1000,
+      "calf_reserve_Wh": 200,
+      "biceps_reserve_Wh": 0,
+      "compute_location": "central"
+    },
+    "BICEPS_REPLACE": {
+      "nominal_Wh": 1000,
+      "calf_reserve_Wh": 0,
+      "biceps_reserve_Wh": 200,
+      "compute_location": "biceps"
+    },
+    "BICEPS_ADD": {
+      "nominal_Wh": 1200,
+      "calf_reserve_Wh": 200,
+      "biceps_reserve_Wh": 200,
+      "compute_location": "biceps"
+    }
+  },
+  "samples_per_cycle": 801,
+  "limitations": [
+    "Prescribed fixed-base limb motion; no foot contacts, impact, forward progression, torso oscillation or contact-force solution",
+    "No demonstrated stable gait, fall risk, real total motor/thermal/LLM power or measured hardware",
+    "Uniform rod intrinsic inertia for nominal empty segments, point-mass battery/compute payloads",
+    "Static support margin is a geometric quasi-static bound under zero angular-momentum-rate approximation",
+    "200 Wh/kg is a pack-level hypothetical value, not a cell or selected product specification",
+    "Replacing calves means relocating emergency modules, preserving the physical shank structure"
+  ]
+}

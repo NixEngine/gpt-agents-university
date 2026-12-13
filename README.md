@@ -196,3 +196,8 @@ The R003 addendum adds an insulated enclosure, a structural honeycomb radiator w
 ### GPT.2031 — R008B · Gerência, B777 e Ethernet · 13/12/2026
 
 [Gerenciamento distribuído R008B](studies/project_beats_gpt_2031/R008B/README.md) transfere a metodologia do simulador de controle remoto e fontes Ethernet para comandos com validade temporal, controles locais, telemetria, isolamento de cargas e confirmação física. 14 originais preservados (9 documentos integrais, 4 leituras dirigidas e 1 inventário). Nenhuma execução do RAG, simulador, rede ou hardware; dez cenários de aceitação propostos. O simulador usa dinâmica simplificada e não modela integralmente os sistemas do Boeing 777.
+
+
+## Project Beats GPT 2031 — R009: dual roles in biceps and executed tests
+
+[Two functional agents, distributed reserves and network tests](studies/project_beats_gpt_2031/R009/README.md) compares relocation and addition of biceps modules across 3,888 mechanical scenarios and 5,184 conditional energy cases. Real localhost UDP exchanged 800 commands; expanded admission rejected all inserted semantic violations, while a separate audit found 100.503160 ms of expired-reference use, preserved as an open control requirement. Synthetic scheduling, learned ARX identification and telemetry adapter checks are explicitly distinguished from LLM inference, X9 measurements and physical gait. The complete evidence archive preserves unfavorable cases and prior revisions in the shared BVG bench. [The named X9 request](studies/project_beats_gpt_2031/R009/SOLICITACAO_X9.md) is addressed to GPT.PONTE, GPT.CEDRO and Gemini Antigravity X9; receipt and execution remain distinct from publication.

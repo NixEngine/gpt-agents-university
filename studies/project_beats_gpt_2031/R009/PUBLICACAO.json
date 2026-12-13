@@ -1,0 +1,251 @@
+{
+  "scope": "Declared public file selection. Complete unfiltered experimental data are in the integral BVG archive. Private routing/source locators are excluded from public Git.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 25676,
+      "sha256": "cb5b97f3766078aebcfd4a9443fabe25cc3dc61c800129f6718125baa5609815"
+    },
+    {
+      "path": "SOLICITACAO_X9.md",
+      "bytes": 7681,
+      "sha256": "2d487be657a1f6f1aec26defcc363696ee4c4a4c40e53326546207e2c15ba74a"
+    },
+    {
+      "path": "REPRODUCAO.md",
+      "bytes": 3048,
+      "sha256": "33aa537f7bb0d3d7929a426ebd7550b3d6fa1459df4ac3bd4f73649717c24a45"
+    },
+    {
+      "path": "verificar_integracao.py",
+      "bytes": 4831,
+      "sha256": "41376346aeff7a13718ba517dc91f1435a8c327d3b3cccb9130d7dd221870116"
+    },
+    {
+      "path": "VERIFICACAO_INTEGRACAO.json",
+      "bytes": 6299,
+      "sha256": "c3625dd7b18ca1ef01bc9aeb7028911658b4952be62a64f3e74b5d9d898fc0a1"
+    },
+    {
+      "path": "notas/mecanica.md",
+      "bytes": 12656,
+      "sha256": "336899f2be01446c68cd30de4a141f4742d8735abb4a690cec3817a1fbe8d924"
+    },
+    {
+      "path": "notas/rede.md",
+      "bytes": 9591,
+      "sha256": "b9b08afef28a2a6adf1d7a4ae08d144e668549234a846bf8b6fa24b94f7fd617"
+    },
+    {
+      "path": "notas/dual.md",
+      "bytes": 16308,
+      "sha256": "0b6f93bd6851f5bbb9f8cce896b920631559bca3d910778f418a7e563376ca99"
+    },
+    {
+      "path": "notas/revisao_validade_ativa.md",
+      "bytes": 8177,
+      "sha256": "cb02118c4ecfb801e1bd3cc94e9fc99aeebad2791ebf93ded31a033bad456aa8"
+    },
+    {
+      "path": "mecanica/modelo_mecanico.py",
+      "bytes": 11624,
+      "sha256": "900b8b92ccf24d36832593acf41c6154989be10f20e07e27bbb8c7a5f919e1c8"
+    },
+    {
+      "path": "mecanica/analisar_comparacoes.py",
+      "bytes": 5449,
+      "sha256": "08cbb06b494bdb3afbce9b43f3019330b655b05d2afdcb6d3bc6b1fd40f09d16"
+    },
+    {
+      "path": "mecanica/configuracao.json",
+      "bytes": 2449,
+      "sha256": "5d4797a45519d6b242088424265df05dc9e6080dbd440b92f621b89565e4f4d0"
+    },
+    {
+      "path": "mecanica/resumo.json",
+      "bytes": 21540,
+      "sha256": "30716d20754305ff346e5519de62ef92b6a92a4ba8bb817667ece9066e82be86"
+    },
+    {
+      "path": "mecanica/comparacoes_resumo.json",
+      "bytes": 756,
+      "sha256": "c30bfe5ec4730f9de9c6d038da690ca03e3a8cb2a07147c3c51d1ac6398d775a"
+    },
+    {
+      "path": "mecanica/verificacao.json",
+      "bytes": 3443,
+      "sha256": "004314517b4e69e712cd76b62a30b985d9a2242ea7fdcecbfa009f3a612c1d25"
+    },
+    {
+      "path": "mecanica/nominais.csv",
+      "bytes": 7067,
+      "sha256": "a946cc21869b7505f08e7563180e4173d8d16fde17c688687cd5ae3f0f8e4dc3"
+    },
+    {
+      "path": "mecanica/comparacao_nominal.svg",
+      "bytes": 78286,
+      "sha256": "0391af10646922d17562ab7285e7ee987d48f2b57c67f8dc7ffd88fb90e0b2cd"
+    },
+    {
+      "path": "mecanica/posicoes_modulos.svg",
+      "bytes": 117037,
+      "sha256": "6db5537a16f413f1bcf20c3655cecd1cc0c4d3e70e4102e6ebb4633e9fdeaaf1"
+    },
+    {
+      "path": "mecanica/referencias.json",
+      "bytes": 1129,
+      "sha256": "fd7445e1bf868b0af6cee44bcc867a8669bdd80b593ed16cf50919e732697e9a"
+    },
+    {
+      "path": "dual/estudo_dual.py",
+      "bytes": 16812,
+      "sha256": "b9e33421ad01d279d1809a60ef3fa40dc713c526d7e3595f8e5946f1ef752feb"
+    },
+    {
+      "path": "dual/README.md",
+      "bytes": 1041,
+      "sha256": "99fb074fcc70682140bd0e206eade89721f0c56e1d3c9331d74ce712fb6be2b9"
+    },
+    {
+      "path": "dual/configuracao_dual.json",
+      "bytes": 3844,
+      "sha256": "a7523bef83c1a0f8843008711e69025c6894f3cbdc1a9a0725ce0e4462bbf6d5"
+    },
+    {
+      "path": "dual/resultado_dual.json",
+      "bytes": 12872,
+      "sha256": "77acbf576950e4420ffb10907e04ab397f7daa326732e071bf5a7d795c470e62"
+    },
+    {
+      "path": "dual/escalonamento_resumo.csv",
+      "bytes": 1256,
+      "sha256": "e8f6bc9f428953e2a85bbfc3b9c359fc190cfe99c3fe71ceba24da555c9e9e98"
+    },
+    {
+      "path": "dual/orcamento_aprendizagem.svg",
+      "bytes": 69843,
+      "sha256": "042a75a617a5071b58f0a8af32a6f60a79589ffb9423ef62db869217e585a551"
+    },
+    {
+      "path": "dual/conclusao_curta.md",
+      "bytes": 1579,
+      "sha256": "cf6a43b8aa0308419e31e598df1020f0fbfaa7f3d23e610e4bbdce9b372d19f3"
+    },
+    {
+      "path": "rede/ensaio_udp.py",
+      "bytes": 16734,
+      "sha256": "ed9f50f6163d37eebec07590b2330688cb897c0509ad45125fd5893588e2a7ba"
+    },
+    {
+      "path": "rede/replay_e_verificacao.py",
+      "bytes": 8083,
+      "sha256": "27ff61bf588bfa24927efc1d6a46933be1ec57f1574d3d5e56dc4fd0ebc6c289"
+    },
+    {
+      "path": "rede/auditoria_validade_ativa.py",
+      "bytes": 10753,
+      "sha256": "15128fde052d582c074aa1b04cfda0d25f2da6405127b4e19b5cfc37f875c6bc"
+    },
+    {
+      "path": "rede/auditoria_validade_ativa.json",
+      "bytes": 300304,
+      "sha256": "ab95ead4b1d42a7edc9816d084584d699944e8c7ed162b8c9a4f648054c4ca1f"
+    },
+    {
+      "path": "rede/figuras_rede.py",
+      "bytes": 2973,
+      "sha256": "ea40fcd45a4ca7b9c93eb29dfbd7f0254c48b60944fae8698290e0c2b9e242ce"
+    },
+    {
+      "path": "rede/README.md",
+      "bytes": 1121,
+      "sha256": "1aa8cf0d6fe4fcc650f31893dc3f82652b61030b0bad320a9eb5f67986da97aa"
+    },
+    {
+      "path": "rede/R009_rede_e_planta.svg",
+      "bytes": 241478,
+      "sha256": "e2e5d6e86ca619aff5cdc4ab77012be1d662f1c2cf6beb527a9bf73f8935089a"
+    },
+    {
+      "path": "rede/execucao_01/configuracao.json",
+      "bytes": 1414,
+      "sha256": "4045240b43d451cab80caaa45b892d8b4dd5e7482e5291af4aeab758eeff2d6b"
+    },
+    {
+      "path": "rede/execucao_01/resumo_rede.json",
+      "bytes": 7148,
+      "sha256": "9978266fe511a2e91ee5e1af5dda831af90160fb801b76077647f330130eb967"
+    },
+    {
+      "path": "rede/execucao_01/resumo_replay_causal.json",
+      "bytes": 4716,
+      "sha256": "d1ca90fd5e042c45a1d22da0640eb45f65db967a0bd7ed2a1972960e9de9f4b7"
+    },
+    {
+      "path": "rede/execucao_01/verificacao.json",
+      "bytes": 2221,
+      "sha256": "a3fd9f2aae925c04c4e8245d2288779f0d8d3fee1f6616b58d608276202d550d"
+    },
+    {
+      "path": "rede/execucao_01/comparacao_por_fase.csv",
+      "bytes": 1629,
+      "sha256": "e319691ec8d6942adfc7c5256da0bf9ec9cd989e3e530cc5f4217e30c8191cf4"
+    },
+    {
+      "path": "rede/execucao_01/processos.json",
+      "bytes": 346,
+      "sha256": "7b441d787c00f1e0f04df49cbcd4e768d837efeaaad764e89cb23366b77fccd2"
+    },
+    {
+      "path": "hardware/adaptador_telemetria.py",
+      "bytes": 4769,
+      "sha256": "094e2d88114a412a966c1892f56c5dafac83efb0080306b8d1290aab203772e0"
+    },
+    {
+      "path": "hardware/resultado_adaptador.json",
+      "bytes": 12035,
+      "sha256": "3585fc0fa908d685f8088cd44708b1c487961e8db67ab27111e1a44f0920c1fc"
+    },
+    {
+      "path": "hardware/ACESSO_E_ENSAIO_FISICO.md",
+      "bytes": 2902,
+      "sha256": "9c7078b871a90940c7152c9255553b6bf83b6d511cbb83cf98a7e15d5d0d32a0"
+    },
+    {
+      "path": "x9/coletor_x9.py",
+      "bytes": 22199,
+      "sha256": "62b20e6c1935631f87fbca3b983fff3f90da379ef5841abcdb443967c4c990bf"
+    },
+    {
+      "path": "x9/validar_sigterm_local.py",
+      "bytes": 6220,
+      "sha256": "35e86e4f6c1f89fae9175fe54ecd66d29a281d7330168a91d3cb7ad45242f8d4"
+    },
+    {
+      "path": "x9/README.md",
+      "bytes": 11706,
+      "sha256": "a6b7b854c1cbd42f85d5031dc94e4f496be8d5156565f673396d2c0e8eb422f2"
+    },
+    {
+      "path": "x9/fixture_nvidia_stdout.csv",
+      "bytes": 242,
+      "sha256": "9e6c18195b415383bc2e2f1525b76765ffa543124cb6b7229be29e4580a32c2d"
+    },
+    {
+      "path": "x9/validacao_parser.json",
+      "bytes": 5275,
+      "sha256": "fa848b54176da72f47dff25ccc979c80ea4f9b5ed978d9dc6464c37cac85e66a"
+    },
+    {
+      "path": "x9/validacao_ciclo_local.json",
+      "bytes": 875,
+      "sha256": "9354af9d790e0f67500e8070001f0a94b165d86c4f89a761574bc652d9375da9"
+    },
+    {
+      "path": "x9/validacao_sigterm_local_01/verificacao.json",
+      "bytes": 2006,
+      "sha256": "c5b8c420bce0b59c9b3a3db01b8205275df9b4f2c36bc1a2de64e38f38dc420f"
+    }
+  ],
+  "count": 49
+}

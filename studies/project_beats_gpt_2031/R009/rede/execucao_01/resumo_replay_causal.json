@@ -1,0 +1,129 @@
+{
+  "status": "authoritative_numerical_replay_of_recorded_packet_arrivals",
+  "network_run_repeated": false,
+  "causal_rule": "Accepted commands applied only at their recorded arrival time; integration splits at arrivals, fallback deadlines and authority/mode boundaries.",
+  "online_plant_simulated_jsonl": "Preserved diagnostic output; its wall-clock catch-up can advance a command by up to the catch-up interval. Use this causal replay for plant metrics.",
+  "steps_recorded": 6400,
+  "integration_substeps": 3923,
+  "policies": {
+    "sequence_only_hold": {
+      "tracking_rmse_rad": 0.30106017176795524,
+      "positive_mechanical_work_J": 2.1022543719818563,
+      "negative_mechanical_work_J": -1.0818882656362798,
+      "maximum_abs_angle_rad": 0.5721881030830976,
+      "mode_duration_s": {
+        "remote_reference_hold": 16.0
+      }
+    },
+    "gated_local_fallback": {
+      "tracking_rmse_rad": 0.20789132703796298,
+      "positive_mechanical_work_J": 0.8615791988952254,
+      "negative_mechanical_work_J": -0.40102001984131525,
+      "maximum_abs_angle_rad": 0.5248177302391477,
+      "mode_duration_s": {
+        "local_fallback": 4.502632472,
+        "remote_reference_hold": 7.997367528,
+        "authority_passive": 1.5,
+        "emergency_fallback": 2.0
+      }
+    }
+  },
+  "by_phase": {
+    "nominal": {
+      "sequence_only_hold": {
+        "tracking_rmse_rad": 0.09283043063982468,
+        "positive_mechanical_work_J": 0.10949900899159092,
+        "max_abs_angle_rad": 0.3343972695720083
+      },
+      "gated_local_fallback": {
+        "tracking_rmse_rad": 0.09283043063982468,
+        "positive_mechanical_work_J": 0.10949900899159092,
+        "max_abs_angle_rad": 0.3343972695720083
+      }
+    },
+    "delay_180ms": {
+      "sequence_only_hold": {
+        "tracking_rmse_rad": 0.2609723971125264,
+        "positive_mechanical_work_J": 0.3375379497740048,
+        "max_abs_angle_rad": 0.35849678523539974
+      },
+      "gated_local_fallback": {
+        "tracking_rmse_rad": 0.40253912153569094,
+        "positive_mechanical_work_J": 0.07300314207873232,
+        "max_abs_angle_rad": 0.30882470929542355
+      }
+    },
+    "reorder_duplicate": {
+      "sequence_only_hold": {
+        "tracking_rmse_rad": 0.23709475205398386,
+        "positive_mechanical_work_J": 0.5470118283822845,
+        "max_abs_angle_rad": 0.5466967146591624
+      },
+      "gated_local_fallback": {
+        "tracking_rmse_rad": 0.15068250837404895,
+        "positive_mechanical_work_J": 0.263930830316925,
+        "max_abs_angle_rad": 0.5248177302391477
+      }
+    },
+    "outage": {
+      "sequence_only_hold": {
+        "tracking_rmse_rad": 0.5064190748190842,
+        "positive_mechanical_work_J": 0.006322886471642715,
+        "max_abs_angle_rad": 0.5410306056155758
+      },
+      "gated_local_fallback": {
+        "tracking_rmse_rad": 0.17113728993602859,
+        "positive_mechanical_work_J": 0.18021675267454518,
+        "max_abs_angle_rad": 0.48529586418207604
+      }
+    },
+    "body_generation_change": {
+      "sequence_only_hold": {
+        "tracking_rmse_rad": 0.29634905783912596,
+        "positive_mechanical_work_J": 0.612565406880604,
+        "max_abs_angle_rad": 0.4855196890140688
+      },
+      "gated_local_fallback": {
+        "tracking_rmse_rad": 0.34576849855131336,
+        "positive_mechanical_work_J": 0.17899603741994904,
+        "max_abs_angle_rad": 0.429816955659443
+      }
+    },
+    "authority_revoked": {
+      "sequence_only_hold": {
+        "tracking_rmse_rad": 0.10700886243726805,
+        "positive_mechanical_work_J": 0.12046193143380414,
+        "max_abs_angle_rad": 0.3969311732770759
+      },
+      "gated_local_fallback": {
+        "tracking_rmse_rad": 0.19539697750047666,
+        "positive_mechanical_work_J": 0.0,
+        "max_abs_angle_rad": 0.3968377937417825
+      }
+    },
+    "emergency_no_exploration": {
+      "sequence_only_hold": {
+        "tracking_rmse_rad": 0.5059668740247877,
+        "positive_mechanical_work_J": 0.3109331913619529,
+        "max_abs_angle_rad": 0.5721881030830976
+      },
+      "gated_local_fallback": {
+        "tracking_rmse_rad": 0.005621934690587431,
+        "positive_mechanical_work_J": 5.137151293909486e-05,
+        "max_abs_angle_rad": 0.03712983531692103
+      }
+    },
+    "explicit_reauthorization_recovery": {
+      "sequence_only_hold": {
+        "tracking_rmse_rad": 0.059114641998452316,
+        "positive_mechanical_work_J": 0.05792216868597247,
+        "max_abs_angle_rad": 0.5291428923243706
+      },
+      "gated_local_fallback": {
+        "tracking_rmse_rad": 0.05638277573910164,
+        "positive_mechanical_work_J": 0.0558820559005439,
+        "max_abs_angle_rad": 0.23886263616084108
+      }
+    }
+  }
+}

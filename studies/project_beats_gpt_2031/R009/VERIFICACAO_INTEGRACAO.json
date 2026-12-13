@@ -1,0 +1,215 @@
+{
+  "scope": "Independent integration reconciliation; not new physical or inference validation",
+  "checks": [
+    {
+      "name": "mechanics complete grid has 3888 rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dual current grid has 5184 rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scheduler preserves 2764 jobs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mechanics mass and energy relation across full grid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mechanics finite nominal outputs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "emergency pools and ordinary pools remain distinct",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent Decimal bus energy BASE_CALVES",
+      "passed": true,
+      "detail": "87.70400"
+    },
+    {
+      "name": "selected duration equals available energy divided by load BASE_CALVES",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent Decimal bus energy BICEPS_REPLACE",
+      "passed": true,
+      "detail": "87.70400"
+    },
+    {
+      "name": "selected duration equals available energy divided by load BICEPS_REPLACE",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent Decimal bus energy BICEPS_ADD",
+      "passed": true,
+      "detail": "168.34400"
+    },
+    {
+      "name": "selected duration equals available energy divided by load BICEPS_ADD",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lost brain has no credited active agent duration",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unprovided heat rejection invalidates service",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no real agent service claimed by grid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "datagram counts reconcile with inserted events",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "admission comparison preserves both sides",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all network checks passed under their declared scope",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "active validity limitation retained as separate audit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "earlier auxiliary version preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "signal validation belongs to current collector",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "owned hook actually terminated after collector SIGTERM",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior archive unchanged Project_Beats_GPT_2031_R008_Completo.zip",
+      "passed": true,
+      "detail": "da46902d42ea650ce3a661e1efa2d73b1cd68954a19762dcb6c4c9f2e267b8c7"
+    },
+    {
+      "name": "prior archive unchanged Project_Beats_GPT_2031_R008A_Completo.zip",
+      "passed": true,
+      "detail": "5ef2b790d297267e8d2c76963195b1ea61f5a51b56a9a9a00f0961258b83a6c1"
+    },
+    {
+      "name": "prior archive unchanged Project_Beats_GPT_2031_R008B_Completo.zip",
+      "passed": true,
+      "detail": "484fc96692184cc11298b06491f73f3b5142df853ed862ff7be1977f95a22330"
+    }
+  ],
+  "passed": 25,
+  "failed": 0,
+  "selected_emergency": [
+    {
+      "case": "1678",
+      "layout": "BASE_CALVES",
+      "policy": "SPLIT_DYNAMIC",
+      "mode": "emergency",
+      "fault": "INTACT",
+      "ambient_c": "-40.0",
+      "ua_scale": "1.0",
+      "body_power_multiplier": "1.0",
+      "routine_nominal_wh": "780.0",
+      "reserve_nominal_wh": "220.0",
+      "selected_pool_nominal_wh": "220.0",
+      "bus_energy_after_transition_wh": "87.70400000000001",
+      "brain_assumed_w": "1.5",
+      "cerebellum_assumed_w": "0.2",
+      "electronics_w": "2.9",
+      "heater_w": "5.779999999999999",
+      "additional_body_assumed_w": "0.0",
+      "total_assumed_w": "8.68",
+      "required_extra_heat_rejection_w": "0.0",
+      "energy_only_h": "10.104147465437789",
+      "essential_executor_present": "True",
+      "motion_available": "True",
+      "conditional_service_h": "10.104147465437789",
+      "real_agent_service_verified": "False",
+      "local_dependencies_assumed_present": "True"
+    },
+    {
+      "case": "3406",
+      "layout": "BICEPS_REPLACE",
+      "policy": "SPLIT_DYNAMIC",
+      "mode": "emergency",
+      "fault": "INTACT",
+      "ambient_c": "-40.0",
+      "ua_scale": "1.0",
+      "body_power_multiplier": "1.0",
+      "routine_nominal_wh": "780.0",
+      "reserve_nominal_wh": "220.0",
+      "selected_pool_nominal_wh": "220.0",
+      "bus_energy_after_transition_wh": "87.70400000000001",
+      "brain_assumed_w": "1.5",
+      "cerebellum_assumed_w": "0.2",
+      "electronics_w": "2.9",
+      "heater_w": "3.53",
+      "additional_body_assumed_w": "0.0",
+      "total_assumed_w": "6.43",
+      "required_extra_heat_rejection_w": "0.0",
+      "energy_only_h": "13.6398133748056",
+      "essential_executor_present": "True",
+      "motion_available": "True",
+      "conditional_service_h": "13.6398133748056",
+      "real_agent_service_verified": "False",
+      "local_dependencies_assumed_present": "True"
+    },
+    {
+      "case": "5134",
+      "layout": "BICEPS_ADD",
+      "policy": "SPLIT_DYNAMIC",
+      "mode": "emergency",
+      "fault": "INTACT",
+      "ambient_c": "-40.0",
+      "ua_scale": "1.0",
+      "body_power_multiplier": "1.0",
+      "routine_nominal_wh": "780.0",
+      "reserve_nominal_wh": "420.0",
+      "selected_pool_nominal_wh": "420.0",
+      "bus_energy_after_transition_wh": "168.344",
+      "brain_assumed_w": "1.5",
+      "cerebellum_assumed_w": "0.2",
+      "electronics_w": "3.0",
+      "heater_w": "6.1499999999999995",
+      "additional_body_assumed_w": "0.0",
+      "total_assumed_w": "9.149999999999999",
+      "required_extra_heat_rejection_w": "0.0",
+      "energy_only_h": "18.39825136612022",
+      "essential_executor_present": "True",
+      "motion_available": "True",
+      "conditional_service_h": "18.39825136612022",
+      "real_agent_service_verified": "False",
+      "local_dependencies_assumed_present": "True"
+    }
+  ]
+}

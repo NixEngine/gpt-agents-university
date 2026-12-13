@@ -1,0 +1,25 @@
+{
+  "accessed_date": "2026-12-13",
+  "sources": [
+    {
+      "title": "MIT Underactuated Robotics — Multi-body Dynamics",
+      "url": "https://underactuated.mit.edu/multibody.html",
+      "retrieval_ref": "turn144683370view0",
+      "scope": "Primary derivation of multibody dynamics; does not validate GPT.2031 geometry or results."
+    },
+    {
+      "title": "MIT Underactuated Robotics — Walking",
+      "url": "https://underactuated.mit.edu/simple_legs.html",
+      "retrieval_ref": "turn144683370view1",
+      "scope": "Contact and hybrid dynamics distinguish actual walking from fixed-base prescribed motion."
+    },
+    {
+      "title": "MIT Underactuated Robotics — Humanoid Robots",
+      "url": "https://underactuated.mit.edu/humanoids.html",
+      "retrieval_ref": "turn712231463view0",
+      "additional_ref": "turn712231463view1",
+      "scope": "Center of pressure/ZMP and contact constraints; static acceleration screening in this work is derived under explicit simplifications."
+    }
+  ],
+  "root_citation_instruction": "Open sources before using child-agent retrieval refs in user-facing citations."
+}

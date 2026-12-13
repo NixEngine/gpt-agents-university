@@ -1,0 +1,20 @@
+{
+  "children": [
+    {
+      "name": "r009_receiver",
+      "exitcode": 0,
+      "alive_after_join": false
+    },
+    {
+      "name": "r009_proxy",
+      "exitcode": 0,
+      "alive_after_join": false
+    },
+    {
+      "name": "r009_emitter",
+      "exitcode": 0,
+      "alive_after_join": false
+    }
+  ],
+  "all_own_processes_closed": true
+}

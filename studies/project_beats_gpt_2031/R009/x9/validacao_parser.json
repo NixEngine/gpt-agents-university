@@ -1,0 +1,234 @@
+{
+  "evidence": "synthetic stdout fixture; not GPU measurement",
+  "checks": {
+    "four_rows_preserved": true,
+    "quoted_comma_name": true,
+    "zero_temp_preserved": true,
+    "zero_power_preserved": true,
+    "zero_memory_preserved": true,
+    "memory_unit_MiB": true,
+    "NA_null": true,
+    "unsupported_null": true,
+    "negative_C_valid": true,
+    "nan_rejected": true,
+    "infinity_rejected": true,
+    "invalid_text_rejected": true,
+    "malformed_row_preserved": true,
+    "millidegC_conversion": true,
+    "uW_conversion": true,
+    "uJ_conversion": true,
+    "no_sensor_is_null": true
+  },
+  "passed": 17,
+  "failed": 0,
+  "parsed_rows": [
+    {
+      "raw_csv_fields": [
+        "0",
+        "GPU-fixture-0",
+        "Fixture, GPU",
+        "test",
+        "0",
+        "0.00",
+        "250.0",
+        "0",
+        "0",
+        "24576",
+        "0"
+      ],
+      "status": "ok",
+      "identity": {
+        "index": "0",
+        "uuid": "GPU-fixture-0",
+        "name": "Fixture, GPU",
+        "driver_version": "test"
+      },
+      "metrics": {
+        "temperature.gpu": {
+          "raw": "0",
+          "value": 0.0,
+          "unit": "degC",
+          "status": "ok"
+        },
+        "power.draw": {
+          "raw": "0.00",
+          "value": 0.0,
+          "unit": "W",
+          "status": "ok"
+        },
+        "power.limit": {
+          "raw": "250.0",
+          "value": 250.0,
+          "unit": "W",
+          "status": "ok"
+        },
+        "utilization.gpu": {
+          "raw": "0",
+          "value": 0.0,
+          "unit": "%",
+          "status": "ok"
+        },
+        "memory.used": {
+          "raw": "0",
+          "value": 0.0,
+          "unit": "MiB",
+          "status": "ok"
+        },
+        "memory.total": {
+          "raw": "24576",
+          "value": 24576.0,
+          "unit": "MiB",
+          "status": "ok"
+        },
+        "clocks.current.sm": {
+          "raw": "0",
+          "value": 0.0,
+          "unit": "MHz",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "raw_csv_fields": [
+        "1",
+        "GPU-fixture-1",
+        "Unavailable GPU",
+        "test",
+        "N/A",
+        "[Not Supported]",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A"
+      ],
+      "status": "ok",
+      "identity": {
+        "index": "1",
+        "uuid": "GPU-fixture-1",
+        "name": "Unavailable GPU",
+        "driver_version": "test"
+      },
+      "metrics": {
+        "temperature.gpu": {
+          "raw": "N/A",
+          "value": null,
+          "unit": "degC",
+          "status": "unavailable"
+        },
+        "power.draw": {
+          "raw": "[Not Supported]",
+          "value": null,
+          "unit": "W",
+          "status": "unavailable"
+        },
+        "power.limit": {
+          "raw": "N/A",
+          "value": null,
+          "unit": "W",
+          "status": "unavailable"
+        },
+        "utilization.gpu": {
+          "raw": "N/A",
+          "value": null,
+          "unit": "%",
+          "status": "unavailable"
+        },
+        "memory.used": {
+          "raw": "N/A",
+          "value": null,
+          "unit": "MiB",
+          "status": "unavailable"
+        },
+        "memory.total": {
+          "raw": "N/A",
+          "value": null,
+          "unit": "MiB",
+          "status": "unavailable"
+        },
+        "clocks.current.sm": {
+          "raw": "N/A",
+          "value": null,
+          "unit": "MHz",
+          "status": "unavailable"
+        }
+      }
+    },
+    {
+      "raw_csv_fields": [
+        "2",
+        "GPU-fixture-2",
+        "Invalid GPU",
+        "test",
+        "-10",
+        "nan",
+        "inf",
+        "texto",
+        "0",
+        "100",
+        "30"
+      ],
+      "status": "ok",
+      "identity": {
+        "index": "2",
+        "uuid": "GPU-fixture-2",
+        "name": "Invalid GPU",
+        "driver_version": "test"
+      },
+      "metrics": {
+        "temperature.gpu": {
+          "raw": "-10",
+          "value": -10.0,
+          "unit": "degC",
+          "status": "ok"
+        },
+        "power.draw": {
+          "raw": "nan",
+          "value": null,
+          "unit": "W",
+          "status": "invalid_numeric_text"
+        },
+        "power.limit": {
+          "raw": "inf",
+          "value": null,
+          "unit": "W",
+          "status": "invalid_numeric_text"
+        },
+        "utilization.gpu": {
+          "raw": "texto",
+          "value": null,
+          "unit": "%",
+          "status": "invalid_numeric_text"
+        },
+        "memory.used": {
+          "raw": "0",
+          "value": 0.0,
+          "unit": "MiB",
+          "status": "ok"
+        },
+        "memory.total": {
+          "raw": "100",
+          "value": 100.0,
+          "unit": "MiB",
+          "status": "ok"
+        },
+        "clocks.current.sm": {
+          "raw": "30",
+          "value": 30.0,
+          "unit": "MHz",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "raw_csv_fields": [
+        "malformed",
+        "row"
+      ],
+      "status": "unexpected_column_count",
+      "expected_columns": 11
+    }
+  ],
+  "fixture_sha256": "9e6c18195b415383bc2e2f1525b76765ffa543124cb6b7229be29e4580a32c2d",
+  "collector_sha256": "567b801e07737230d346e37e24b53254ce334ce623794cdc8262c2c41db8f221"
+}

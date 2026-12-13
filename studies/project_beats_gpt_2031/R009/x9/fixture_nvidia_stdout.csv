@@ -1,0 +1,4 @@
+0, GPU-fixture-0, "Fixture, GPU", test, 0, 0.00, 250.0, 0, 0, 24576, 0
+1, GPU-fixture-1, Unavailable GPU, test, N/A, [Not Supported], N/A, N/A, N/A, N/A, N/A
+2, GPU-fixture-2, Invalid GPU, test, -10, nan, inf, texto, 0, 100, 30
+malformed,row

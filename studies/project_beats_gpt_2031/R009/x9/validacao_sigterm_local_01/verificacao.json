@@ -1,0 +1,52 @@
+{
+  "scope": "One actual local SIGTERM plus small pure-function fixtures; not X9/inference",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/1b2ba400d818/GPT2031_R009/x9/coletor_x9.py",
+    "--output",
+    "/workspace/scratch/1b2ba400d818/GPT2031_R009/x9/validacao_sigterm_local_01/coleta",
+    "--label",
+    "executor_local_nao_X9_SIGTERM_sem_inferencia",
+    "--duration",
+    "10",
+    "--interval",
+    "0.25",
+    "--hook-argv-json",
+    "/workspace/scratch/1b2ba400d818/GPT2031_R009/x9/validacao_sigterm_local_01/hook_argv.json"
+  ],
+  "signal_sent_mono_ns": 43387566476346,
+  "elapsed_s": 2.0165799230017,
+  "collector_exit_code": 143,
+  "before_hook_proc": {
+    "path": "/proc/7/stat",
+    "raw": "7 (python) R 5 7 7 0 -1 4194304 885 0 0 0 0 0 0 0 20 0 1 0 4338562 33738752 640 18446744073709551615 8159232 30288704 140725364073312 0 0 0 0 0 0 0 0 0 17 6 0 0 0 0 0 20971520 30288704 371351552 140725364075060 140725364075217 140725364075217 140725364080559 0\n",
+    "error": null
+  },
+  "after_hook_proc": {
+    "path": "/proc/7/stat",
+    "raw": null,
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: '/proc/7/stat'"
+  },
+  "hook_process_group_absent": true,
+  "checks": {
+    "hook_started": true,
+    "collector_SIGTERM_status_143": true,
+    "summary_status_matches_process": true,
+    "summary_signal_reason": true,
+    "signal_recorded": true,
+    "hook_reaped_with_SIGTERM": true,
+    "hook_no_proc_entry": true,
+    "hook_process_group_absent": true,
+    "stdout_preserved": true,
+    "all_manifest_hashes_match": true,
+    "temporary_handlers_installed": true,
+    "previous_handlers_restored": true,
+    "budget_counts_both_files_without_PID_test": true,
+    "budget_equal_is_not_exceeded": true,
+    "budget_exit_is_nonzero_2": true,
+    "normal_exit_remains_0": true
+  },
+  "passed": 16,
+  "failed": 0,
+  "collector_sha256": "62b20e6c1935631f87fbca3b983fff3f90da379ef5841abcdb443967c4c990bf"
+}

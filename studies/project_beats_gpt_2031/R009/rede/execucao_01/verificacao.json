@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "name": "800 unique emitted sequence values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "every forwarded datagram accounted at receiver",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "each receipt accounted by an application ack",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "100 deliberate drop events",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "20 deliberate duplicate forwards",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no accepted packet exceeds explicit arrival deadline",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no accepted packet has wrong body generation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no accepted packet during revoked authority interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no accepted exploration during emergency interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no accepted clock-domain mismatch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "accepted sequences strictly increase",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline admits expired packets demonstrating contrast",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outage does not erase in-flight packets",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "numerical authority interval is passive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "emergency fallback has zero target",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all own child processes terminated cleanly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same actual datagram receipts drive both policies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no physical confirmation claim",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 18,
+  "failed": 0,
+  "scope": "Recorded transport, gate behavior, causal numerical replay; not physical qualification."
+}

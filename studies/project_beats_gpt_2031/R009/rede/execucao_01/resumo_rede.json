@@ -1,0 +1,230 @@
+{
+  "transport": "real UDP over loopback in this executor",
+  "plant": "simulated RK4 torsional joint, prescribed goal and disturbance",
+  "injected_faults_are_synthetic": true,
+  "ethernet_hardware_measured": false,
+  "X9_measured": false,
+  "model_inference_executed": false,
+  "sent": 800,
+  "received_including_duplicates": 720,
+  "injected_drops": 100,
+  "duplicates_forwarded": 20,
+  "observed_application_age_ms": {
+    "nominal": {
+      "count": 100,
+      "min": 0.203052,
+      "median": 0.255989,
+      "p95": 0.43331,
+      "max": 2.536819
+    },
+    "delay_180ms": {
+      "count": 91,
+      "min": 180.196042,
+      "median": 180.270692,
+      "p95": 182.017495,
+      "max": 184.58071
+    },
+    "reorder_duplicate": {
+      "count": 128,
+      "min": 0.157305,
+      "median": 0.50352,
+      "p95": 180.285413,
+      "max": 180.932355
+    },
+    "outage": {
+      "count": 1,
+      "min": 65.688232,
+      "median": 65.688232,
+      "p95": 65.688232,
+      "max": 65.688232
+    },
+    "body_generation_change": {
+      "count": 75,
+      "min": 0.14083,
+      "median": 0.207058,
+      "p95": 0.661276,
+      "max": 7.875962
+    },
+    "authority_revoked": {
+      "count": 75,
+      "min": 0.155782,
+      "median": 0.235861,
+      "p95": 0.380917,
+      "max": 0.478212
+    },
+    "emergency_no_exploration": {
+      "count": 100,
+      "min": 0.163263,
+      "median": 0.2587005,
+      "p95": 0.369791,
+      "max": 4.221425
+    },
+    "explicit_reauthorization_recovery": {
+      "count": 150,
+      "min": 0.164665,
+      "median": 0.24710300000000002,
+      "p95": 0.402729,
+      "max": 10.318367
+    }
+  },
+  "policies": {
+    "sequence_only_hold": {
+      "accepted": 659,
+      "rejected": 61,
+      "accepted_semantic_violation_packets": 306,
+      "accepted_expired_packets": 92,
+      "accepted_wrong_body_generation": 38,
+      "accepted_revoked_authority": 75,
+      "accepted_emergency_exploration": 100,
+      "rejection_reasons": {
+        "non_increasing_sequence": 61
+      },
+      "simulated_tracking_rmse_rad": 0.30162194974078677,
+      "simulated_positive_mechanical_work_J": 2.1047935268275726,
+      "simulated_negative_mechanical_work_J": -1.083852683621198,
+      "simulated_max_abs_angle_rad": 0.5722141445156173,
+      "simulated_modes_s": {
+        "remote_reference_hold": 16.0
+      }
+    },
+    "gated_local_fallback": {
+      "accepted": 353,
+      "rejected": 367,
+      "accepted_semantic_violation_packets": 0,
+      "accepted_expired_packets": 0,
+      "accepted_wrong_body_generation": 0,
+      "accepted_revoked_authority": 0,
+      "accepted_emergency_exploration": 0,
+      "rejection_reasons": {
+        "expired": 100,
+        "non_increasing_sequence": 61,
+        "body_generation_mismatch": 38,
+        "authority_revoked_or_generation_mismatch": 75,
+        "exploration_forbidden_in_emergency": 100,
+        "clock_or_session_mismatch": 1
+      },
+      "simulated_tracking_rmse_rad": 0.20850584359829277,
+      "simulated_positive_mechanical_work_J": 0.8623954101741534,
+      "simulated_negative_mechanical_work_J": -0.399955440227875,
+      "simulated_max_abs_angle_rad": 0.5248647959407479,
+      "simulated_modes_s": {
+        "local_fallback": 4.5,
+        "remote_reference_hold": 8.0,
+        "authority_passive": 1.5,
+        "emergency_fallback": 2.0
+      }
+    }
+  },
+  "by_phase": {
+    "nominal": {
+      "sequence_only_hold": {
+        "rmse_rad": 0.09371310689878168,
+        "positive_work_J": 0.10960073378640976,
+        "max_abs_angle_rad": 0.3344182735089601
+      },
+      "gated_local_fallback": {
+        "rmse_rad": 0.09371310689878168,
+        "positive_work_J": 0.10960073378640976,
+        "max_abs_angle_rad": 0.3344182735089601
+      }
+    },
+    "delay_180ms": {
+      "sequence_only_hold": {
+        "rmse_rad": 0.260818084121027,
+        "positive_work_J": 0.3380097235046779,
+        "max_abs_angle_rad": 0.35854211149949544
+      },
+      "gated_local_fallback": {
+        "rmse_rad": 0.40342815226739376,
+        "positive_work_J": 0.07306989598557971,
+        "max_abs_angle_rad": 0.3088247208305559
+      }
+    },
+    "reorder_duplicate": {
+      "sequence_only_hold": {
+        "rmse_rad": 0.24055150515764834,
+        "positive_work_J": 0.5479626264254167,
+        "max_abs_angle_rad": 0.5467382941532646
+      },
+      "gated_local_fallback": {
+        "rmse_rad": 0.1528763555724565,
+        "positive_work_J": 0.26447430776031505,
+        "max_abs_angle_rad": 0.5248647959407479
+      }
+    },
+    "outage": {
+      "sequence_only_hold": {
+        "rmse_rad": 0.5064190700366513,
+        "positive_work_J": 0.006323004006302571,
+        "max_abs_angle_rad": 0.5410306031463609
+      },
+      "gated_local_fallback": {
+        "rmse_rad": 0.17270884230979186,
+        "positive_work_J": 0.18017646531729137,
+        "max_abs_angle_rad": 0.4852958944761138
+      }
+    },
+    "body_generation_change": {
+      "sequence_only_hold": {
+        "rmse_rad": 0.298506416029471,
+        "positive_work_J": 0.6131420005662337,
+        "max_abs_angle_rad": 0.4855930034474024
+      },
+      "gated_local_fallback": {
+        "rmse_rad": 0.3457212633082346,
+        "positive_work_J": 0.17909761071207345,
+        "max_abs_angle_rad": 0.4298273319782948
+      }
+    },
+    "authority_revoked": {
+      "sequence_only_hold": {
+        "rmse_rad": 0.10686065228632056,
+        "positive_work_J": 0.12061342029374574,
+        "max_abs_angle_rad": 0.39689764090732166
+      },
+      "gated_local_fallback": {
+        "rmse_rad": 0.19539913249029794,
+        "positive_work_J": 0,
+        "max_abs_angle_rad": 0.39680872239235154
+      }
+    },
+    "emergency_no_exploration": {
+      "sequence_only_hold": {
+        "rmse_rad": 0.5060213028781845,
+        "positive_work_J": 0.3111190604291775,
+        "max_abs_angle_rad": 0.5722141445156173
+      },
+      "gated_local_fallback": {
+        "rmse_rad": 0.005625346154694461,
+        "positive_work_J": 5.1366023136091746e-05,
+        "max_abs_angle_rad": 0.037156062990004776
+      }
+    },
+    "explicit_reauthorization_recovery": {
+      "sequence_only_hold": {
+        "rmse_rad": 0.05899923984814593,
+        "positive_work_J": 0.058022957815608525,
+        "max_abs_angle_rad": 0.5290826196165588
+      },
+      "gated_local_fallback": {
+        "rmse_rad": 0.056284370743946883,
+        "positive_work_J": 0.055925030589347974,
+        "max_abs_angle_rad": 0.23887095555422175
+      }
+    }
+  },
+  "cpu_time_s": {
+    "emitter": 0.196839697,
+    "proxy": 0.368071329,
+    "receiver": 0.647969405
+  },
+  "limitations": [
+    "One run only; no hard-real-time or packet-loss bound inferred.",
+    "Clock domain is one host monotonic clock; cross-host synchronization not exercised.",
+    "Synthetic fault envelopes and torsional dynamics are not a walking humanoid.",
+    "Positive mechanical work is not electrical power or agent inference energy.",
+    "Authority schedule is a test fixture, not the deployed Zero_Core implementation.",
+    "Fallback target zero is predefined locally, not inferred or learned.",
+    "ACK indicates receipt/admission only; all plant feedback is simulated."
+  ]
+}

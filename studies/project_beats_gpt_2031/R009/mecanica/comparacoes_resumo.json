@@ -1,0 +1,18 @@
+{
+  "BICEPS_REPLACE": {
+    "matched_cases": 1296,
+    "mechanical_component_change_pct_min": -34.740462896132954,
+    "mechanical_component_change_pct_max": 4.8078493081812335,
+    "cases_component_lower_than_reference": 1270,
+    "cases_component_higher_than_reference": 26,
+    "caution": "Grid case counts are not probabilities or frequency estimates of real operation."
+  },
+  "BICEPS_ADD": {
+    "matched_cases": 1296,
+    "mechanical_component_change_pct_min": -0.6815134568257664,
+    "mechanical_component_change_pct_max": 12.632551376630907,
+    "cases_component_lower_than_reference": 108,
+    "cases_component_higher_than_reference": 1188,
+    "caution": "Grid case counts are not probabilities or frequency estimates of real operation."
+  }
+}
