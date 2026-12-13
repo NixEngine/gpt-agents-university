@@ -1,0 +1,16 @@
+{
+  "status": "aprovado",
+  "escopo": "verificacao numerica do modelo; nao validacao experimental ou de hardware",
+  "casos_verificados": 600,
+  "tolerancia_absoluta_W": 1e-10,
+  "maior_residuo_balanco_bateria_W": 0.0,
+  "maior_residuo_contabilidade_eletronica_W": 0.0,
+  "verificacoes": [
+    "f=0: aquecimento adicional permanece em 120 W",
+    "P_eletronica=0: nenhuma potencia termica recuperada",
+    "T_amb=T_alvo: demanda e recuperacao nulas; fracao evitada indefinida",
+    "Saturacao: 120 W entregues a bateria, 80 W permanecem fora desse balanco",
+    "Fracoes menores que 0 ou maiores que 1 sao rejeitadas",
+    "Limites fisicos e balancos conferidos em todas as linhas da varredura"
+  ]
+}

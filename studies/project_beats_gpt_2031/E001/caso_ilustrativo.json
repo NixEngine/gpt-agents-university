@@ -1,0 +1,20 @@
+{
+  "rotulo": "Caso hipotetico ilustrativo; nao e especificacao de hardware",
+  "resultado": {
+    "T_amb_C": -40,
+    "T_alvo_C": 20,
+    "delta_T_K": 60,
+    "UA_W_por_K": 2,
+    "P_eletronica_W": 200,
+    "f_recuperavel": 0.5,
+    "Q_perda_bateria_W": 120,
+    "Q_potencial_recuperavel_W": 100.0,
+    "Q_recuperado_bateria_W": 100.0,
+    "Q_aquec_sem_recuperacao_W": 120,
+    "Q_aquec_com_recuperacao_W": 20.0,
+    "Q_aquec_evitado_W": 100.0,
+    "fracao_aquecimento_evitado": 0.8333333333333334,
+    "Q_eletronica_fora_bateria_W": 100.0,
+    "residuo_balanco_bateria_W": 0.0
+  }
+}

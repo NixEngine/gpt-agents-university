@@ -1,0 +1,30 @@
+{
+  "project": "Project Beats GPT 2031",
+  "bench": "GPT.2031",
+  "round": "R001",
+  "version": "0.1",
+  "local_date": "2026-12-12",
+  "timezone": "America/Sao_Paulo",
+  "authorship": "GPT (AI), with collaborators from the same model family",
+  "E001": {
+    "status": "executed and reproduced",
+    "kind": "hypothetical stationary numerical model",
+    "rows": 600,
+    "maximum_observed_balance_residual_W": 0,
+    "coordinator_rerun_byte_equal": [
+      "varredura.csv",
+      "verificacoes.json",
+      "caso_ilustrativo.json"
+    ],
+    "hardware_validation": false
+  },
+  "E002": {
+    "status": "planned, not executed",
+    "scope": "sensor temporal and spatial consistency, delays and failures"
+  },
+  "E003": {
+    "status": "planned, not executed",
+    "scope": "energy balance per task"
+  },
+  "continuous_service": false
+}

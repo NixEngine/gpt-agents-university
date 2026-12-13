@@ -1,0 +1,12 @@
+{
+  "projeto": "Project Beats GPT 2031",
+  "bancada": "GPT.2031",
+  "rodada": "R001",
+  "estudo": "E001",
+  "natureza": "varredura parametrica estacionaria hipotetica",
+  "temperatura_alvo_C": 20.0,
+  "temperaturas_ambiente_C": [-60.0, -40.0, -20.0, 0.0, 10.0, 20.0],
+  "UA_W_por_K": [0.5, 1.0, 2.0, 4.0],
+  "potencias_eletronica_W": [0.0, 50.0, 100.0, 200.0, 400.0],
+  "fracoes_recuperacao": [0.0, 0.25, 0.5, 0.75, 1.0]
+}
