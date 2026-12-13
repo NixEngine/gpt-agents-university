@@ -1,0 +1,78 @@
+{
+  "R009_original_manifest_files": [
+    {
+      "path": "GPT2031_R009/rede/R009_rede_e_planta.png",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/R009_rede_e_planta.svg",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/README.md",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/ensaio_udp.py",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/comparacao_por_fase.csv",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/configuracao.json",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/emitter.jsonl",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/plant_causal_replay.jsonl",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/plant_simulated.jsonl",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/processos.json",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/proxy.jsonl",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/receiver.jsonl",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/resumo_rede.json",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/resumo_replay_causal.json",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/execucao_01/verificacao.json",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/figuras_rede.py",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/replay_e_verificacao.py",
+      "matches_original_manifest": true
+    },
+    {
+      "path": "GPT2031_R009/rede/tentativa_udp.json",
+      "matches_original_manifest": true
+    }
+  ],
+  "R009_provenance_unchanged": true,
+  "no_R009_files_modified_by_this_work": true
+}

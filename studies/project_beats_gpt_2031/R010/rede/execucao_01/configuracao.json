@@ -1,0 +1,102 @@
+{
+  "experiment": {
+    "duration_s": 16,
+    "send_hz": 50,
+    "plant_step_ns": 5000000,
+    "ttl_ns": 100000000,
+    "legacy_watchdog_ns": 150000000,
+    "delay_ns": 180000000,
+    "reorder_delay_ns": 65000000,
+    "duplicate_delay_ns": 12000000,
+    "startup_s": 0.4,
+    "drain_s": 0.5,
+    "generation_change_ns": 7007000000,
+    "issuer_generation_update_ns": 7750000000,
+    "phases": [
+      [
+        0,
+        2,
+        "nominal"
+      ],
+      [
+        2,
+        4,
+        "delay_180ms"
+      ],
+      [
+        4,
+        6,
+        "reorder_duplicate"
+      ],
+      [
+        6,
+        7.007,
+        "fresh_before_generation"
+      ],
+      [
+        7.007,
+        8,
+        "body_generation_change"
+      ],
+      [
+        8,
+        9.5,
+        "outage"
+      ],
+      [
+        9.5,
+        11,
+        "authority_revoked"
+      ],
+      [
+        11,
+        13,
+        "emergency_no_exploration"
+      ],
+      [
+        13,
+        16,
+        "recovery"
+      ]
+    ],
+    "plant": {
+      "inertia_kg_m2": 0.08,
+      "viscous_Nm_s_rad": 0.12,
+      "spring_Nm_rad": 0.8,
+      "kp_Nm_rad": 6.0,
+      "kd_Nm_s_rad": 0.8,
+      "torque_limit_Nm": 2.0,
+      "emergency_torque_limit_Nm": 0.4
+    }
+  },
+  "session": "170aacf335db4dc5962b24ce62fd911b",
+  "epoch_ns": 43920114118694,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "clock": {
+    "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-09
+  },
+  "machine": "executor_not_X9",
+  "policy_names": [
+    "sequence_only_hold",
+    "gated_r009_causal_replay",
+    "strict_contract_during_use"
+  ],
+  "socket_addresses": [
+    [
+      "127.0.0.1",
+      42795
+    ],
+    [
+      "127.0.0.1",
+      35915
+    ],
+    [
+      "127.0.0.1",
+      58705
+    ]
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "mono_ns": 43920114118694,
+    "elapsed_ns": 0,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 0,
+      "authority_generation": 0,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43922114118694,
+    "elapsed_ns": 2000000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 0,
+      "authority_generation": 0,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43924114118694,
+    "elapsed_ns": 4000000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 0,
+      "authority_generation": 0,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43926114118694,
+    "elapsed_ns": 6000000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 0,
+      "authority_generation": 0,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43927121118694,
+    "elapsed_ns": 7007000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 1,
+      "authority_generation": 0,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43928114118694,
+    "elapsed_ns": 8000000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 1,
+      "authority_generation": 0,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43928514118694,
+    "elapsed_ns": 8400000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 1,
+      "authority_generation": 0,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43929314118694,
+    "elapsed_ns": 9200000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 1,
+      "authority_generation": 0,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43929614118694,
+    "elapsed_ns": 9500000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 1,
+      "authority_generation": 0,
+      "authority_allowed": false,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43931114118694,
+    "elapsed_ns": 11000000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 1,
+      "authority_generation": 1,
+      "authority_allowed": true,
+      "mode": "emergency"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43933114118694,
+    "elapsed_ns": 13000000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 1,
+      "authority_generation": 1,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  },
+  {
+    "mono_ns": 43936114118694,
+    "elapsed_ns": 16000000000,
+    "source": "predeclared_local_test_fixture",
+    "context_at_boundary": {
+      "body_generation": 1,
+      "authority_generation": 1,
+      "authority_allowed": true,
+      "mode": "normal"
+    },
+    "physical_reaction_latency_measured": false
+  }
+]

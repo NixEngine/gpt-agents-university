@@ -1,0 +1,382 @@
+{
+  "tests": [
+    {
+      "name": "TTL expires inside a 5 ms tick",
+      "evidence": "deterministic offline fixture",
+      "arrival_ns": 20000000,
+      "contract": {
+        "schema_version": 2,
+        "session": "fixture_ttl",
+        "clock_domain": "fixture_ttl",
+        "issuer": "brain_stub",
+        "receiver": "joint_stub",
+        "sequence": 1,
+        "issued_mono_ns": 2000000,
+        "expires_mono_ns": 102000000,
+        "body_generation": 0,
+        "authority_generation": 0,
+        "allowed_modes": [
+          "normal"
+        ],
+        "kind": "coordination",
+        "target_rad": 0.35,
+        "ack_port": 0
+      },
+      "strict_intervals": [
+        {
+          "start_ns": 99000000,
+          "end_ns": 102000000,
+          "interval": "[start_ns,end_ns)",
+          "mode": "remote_reference_hold",
+          "target_rad": 0.35,
+          "causes": [],
+          "remote_contract_active": true,
+          "context_start": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "context_last_ns": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "active_contract_violations": [],
+          "cache": {
+            "cached_contract": {
+              "schema_version": 2,
+              "session": "fixture_ttl",
+              "clock_domain": "fixture_ttl",
+              "issuer": "brain_stub",
+              "receiver": "joint_stub",
+              "sequence": 1,
+              "issued_mono_ns": 2000000,
+              "expires_mono_ns": 102000000,
+              "body_generation": 0,
+              "authority_generation": 0,
+              "allowed_modes": [
+                "normal"
+              ],
+              "kind": "coordination",
+              "target_rad": 0.35,
+              "ack_port": 0
+            },
+            "accepted_arrival_ns": 20000000,
+            "last_accepted_sequence": 1,
+            "retired_at_ns": null,
+            "retired_reasons": []
+          }
+        },
+        {
+          "start_ns": 102000000,
+          "end_ns": 104000000,
+          "interval": "[start_ns,end_ns)",
+          "mode": "local_fallback",
+          "target_rad": 0.0,
+          "causes": [
+            "expired"
+          ],
+          "remote_contract_active": false,
+          "context_start": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "context_last_ns": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "active_contract_violations": [],
+          "cache": {
+            "cached_contract": {
+              "schema_version": 2,
+              "session": "fixture_ttl",
+              "clock_domain": "fixture_ttl",
+              "issuer": "brain_stub",
+              "receiver": "joint_stub",
+              "sequence": 1,
+              "issued_mono_ns": 2000000,
+              "expires_mono_ns": 102000000,
+              "body_generation": 0,
+              "authority_generation": 0,
+              "allowed_modes": [
+                "normal"
+              ],
+              "kind": "coordination",
+              "target_rad": 0.35,
+              "ack_port": 0
+            },
+            "accepted_arrival_ns": 20000000,
+            "last_accepted_sequence": 1,
+            "retired_at_ns": 102000000,
+            "retired_reasons": [
+              "expired"
+            ]
+          }
+        }
+      ],
+      "legacy_intervals": [
+        {
+          "start_ns": 99000000,
+          "end_ns": 102000000,
+          "interval": "[start_ns,end_ns)",
+          "mode": "remote_reference_hold",
+          "target_rad": 0.35,
+          "causes": [],
+          "remote_contract_active": true,
+          "context_start": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "context_last_ns": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "active_contract_violations": [],
+          "cache": {
+            "cached_contract": {
+              "schema_version": 2,
+              "session": "fixture_ttl",
+              "clock_domain": "fixture_ttl",
+              "issuer": "brain_stub",
+              "receiver": "joint_stub",
+              "sequence": 1,
+              "issued_mono_ns": 2000000,
+              "expires_mono_ns": 102000000,
+              "body_generation": 0,
+              "authority_generation": 0,
+              "allowed_modes": [
+                "normal"
+              ],
+              "kind": "coordination",
+              "target_rad": 0.35,
+              "ack_port": 0
+            },
+            "accepted_arrival_ns": 20000000,
+            "last_accepted_sequence": 1,
+            "retired_at_ns": null,
+            "retired_reasons": []
+          }
+        },
+        {
+          "start_ns": 102000000,
+          "end_ns": 104000000,
+          "interval": "[start_ns,end_ns)",
+          "mode": "remote_reference_hold",
+          "target_rad": 0.35,
+          "causes": [],
+          "remote_contract_active": true,
+          "context_start": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "context_last_ns": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "active_contract_violations": [
+            "expired"
+          ],
+          "cache": {
+            "cached_contract": {
+              "schema_version": 2,
+              "session": "fixture_ttl",
+              "clock_domain": "fixture_ttl",
+              "issuer": "brain_stub",
+              "receiver": "joint_stub",
+              "sequence": 1,
+              "issued_mono_ns": 2000000,
+              "expires_mono_ns": 102000000,
+              "body_generation": 0,
+              "authority_generation": 0,
+              "allowed_modes": [
+                "normal"
+              ],
+              "kind": "coordination",
+              "target_rad": 0.35,
+              "ack_port": 0
+            },
+            "accepted_arrival_ns": 20000000,
+            "last_accepted_sequence": 1,
+            "retired_at_ns": null,
+            "retired_reasons": []
+          }
+        }
+      ],
+      "strict_remote_duration_ns": 3000000,
+      "strict_invalid_active_ns": 0,
+      "legacy_invalid_active_ns": 2000000,
+      "passed": true
+    },
+    {
+      "name": "Fresh command crosses generation change inside a 5 ms tick",
+      "evidence": "deterministic offline fixture; no preceding outage",
+      "arrival_ns": 7000000000,
+      "contract": {
+        "schema_version": 2,
+        "session": "fixture_generation",
+        "clock_domain": "fixture_generation",
+        "issuer": "brain_stub",
+        "receiver": "joint_stub",
+        "sequence": 1,
+        "issued_mono_ns": 6999000000,
+        "expires_mono_ns": 7099000000,
+        "body_generation": 0,
+        "authority_generation": 0,
+        "allowed_modes": [
+          "normal"
+        ],
+        "kind": "coordination",
+        "target_rad": 0.55,
+        "ack_port": 0
+      },
+      "strict_intervals": [
+        {
+          "start_ns": 7005000000,
+          "end_ns": 7007000000,
+          "interval": "[start_ns,end_ns)",
+          "mode": "remote_reference_hold",
+          "target_rad": 0.55,
+          "causes": [],
+          "remote_contract_active": true,
+          "context_start": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "context_last_ns": {
+            "body_generation": 0,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "active_contract_violations": [],
+          "cache": {
+            "cached_contract": {
+              "schema_version": 2,
+              "session": "fixture_generation",
+              "clock_domain": "fixture_generation",
+              "issuer": "brain_stub",
+              "receiver": "joint_stub",
+              "sequence": 1,
+              "issued_mono_ns": 6999000000,
+              "expires_mono_ns": 7099000000,
+              "body_generation": 0,
+              "authority_generation": 0,
+              "allowed_modes": [
+                "normal"
+              ],
+              "kind": "coordination",
+              "target_rad": 0.55,
+              "ack_port": 0
+            },
+            "accepted_arrival_ns": 7000000000,
+            "last_accepted_sequence": 1,
+            "retired_at_ns": null,
+            "retired_reasons": []
+          }
+        },
+        {
+          "start_ns": 7007000000,
+          "end_ns": 7010000000,
+          "interval": "[start_ns,end_ns)",
+          "mode": "local_fallback",
+          "target_rad": 0.0,
+          "causes": [
+            "body_generation_mismatch"
+          ],
+          "remote_contract_active": false,
+          "context_start": {
+            "body_generation": 1,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "context_last_ns": {
+            "body_generation": 1,
+            "authority_generation": 0,
+            "authority_allowed": true,
+            "mode": "normal"
+          },
+          "active_contract_violations": [],
+          "cache": {
+            "cached_contract": {
+              "schema_version": 2,
+              "session": "fixture_generation",
+              "clock_domain": "fixture_generation",
+              "issuer": "brain_stub",
+              "receiver": "joint_stub",
+              "sequence": 1,
+              "issued_mono_ns": 6999000000,
+              "expires_mono_ns": 7099000000,
+              "body_generation": 0,
+              "authority_generation": 0,
+              "allowed_modes": [
+                "normal"
+              ],
+              "kind": "coordination",
+              "target_rad": 0.55,
+              "ack_port": 0
+            },
+            "accepted_arrival_ns": 7000000000,
+            "last_accepted_sequence": 1,
+            "retired_at_ns": 7007000000,
+            "retired_reasons": [
+              "body_generation_mismatch"
+            ]
+          }
+        }
+      ],
+      "subsequent_old_generation_rejection": {
+        "accepted": false,
+        "reasons": [
+          "body_generation_mismatch"
+        ],
+        "cache": {
+          "cached_contract": {
+            "schema_version": 2,
+            "session": "fixture_generation",
+            "clock_domain": "fixture_generation",
+            "issuer": "brain_stub",
+            "receiver": "joint_stub",
+            "sequence": 1,
+            "issued_mono_ns": 6999000000,
+            "expires_mono_ns": 7099000000,
+            "body_generation": 0,
+            "authority_generation": 0,
+            "allowed_modes": [
+              "normal"
+            ],
+            "kind": "coordination",
+            "target_rad": 0.55,
+            "ack_port": 0
+          },
+          "accepted_arrival_ns": 7000000000,
+          "last_accepted_sequence": 1,
+          "retired_at_ns": 7007000000,
+          "retired_reasons": [
+            "body_generation_mismatch"
+          ]
+        }
+      },
+      "strict_invalid_active_ns": 0,
+      "passed": true
+    }
+  ],
+  "passed": 2,
+  "failed": 0
+}

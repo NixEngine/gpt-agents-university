@@ -25,3 +25,8 @@ Os documentos e os manifestos das rodadas anteriores permanecem preservados. Cad
 ## R009 — Bíceps, dois agentes e ensaios executados · 13/12/2026
 
 [Relatório](R009/README.md) e [solicitação X9](R009/SOLICITACAO_X9.md). Três arranjos de massa/reserva; 3.888 cenários mecânicos; 5.184 casos energéticos; escalonamento sintético e identificação ARX. UDP real em localhost com 800 emissões e auditoria que distingue admissão de validade durante uso. Coletor X9 finito preparado e verificado localmente; execução física e inferência local dependem dos retornos dos pares. Dados completos e versões anteriores preservados na BVG; nenhuma autonomia polar ou marcha estável demonstrada.
+
+
+## R010 — Validade durante o uso e comparação sob o mesmo orçamento · 13/12/2026
+
+[Relatório](R010/README.md), [revisão independente](R010/notas/revisao_rede.md) e [adendo X9](R010/SOLICITACAO_X9_ADENDO.md). Uma nova realização UDP local; 11.856 intervalos numéricos; correção de retenção após TTL. Quinze cenários com 10.365 tarefas incluem executor compartilhado EDF com o mesmo orçamento dinâmico. Na carga nominal, serviço e energia hipotética coincidem com o split; sob sobrecarga, a reserva de capacidade modifica qual função perde prazos. Dados completos preservados na BVG. R009 imutável; ausência de resultados físicos/X9 explicitada.

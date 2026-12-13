@@ -1,0 +1,16 @@
+policy,load_multiplier,cpu_time_ns_measured,wall_time_ns_measured,scope
+SINGLE_FIFO,1.0,89108436,89156353,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SINGLE_EDF,1.0,75877614,75890267,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SPLIT_FIXED,1.0,101980937,101982745,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SPLIT_DYNAMIC,1.0,101850033,101852100,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SINGLE_EDF_DYNAMIC,1.0,78116994,78118318,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SINGLE_FIFO,1.25,79642675,79644301,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SINGLE_EDF,1.25,76044451,76045592,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SPLIT_FIXED,1.25,100521644,100523292,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SPLIT_DYNAMIC,1.25,99698554,99700748,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SINGLE_EDF_DYNAMIC,1.25,79966514,79991919,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SINGLE_FIFO,1.5,78475636,78527038,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SINGLE_EDF,1.5,79468978,79621089,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SPLIT_FIXED,1.5,98885789,98909432,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SPLIT_DYNAMIC,1.5,107747225,107749105,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency
+SINGLE_EDF_DYNAMIC,1.5,82601520,82603561,Python synthetic scheduler loop only; excludes CSV/figure writing; not device energy or inference latency

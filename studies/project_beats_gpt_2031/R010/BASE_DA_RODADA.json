@@ -1,0 +1,17 @@
+{
+  "round": "R010",
+  "date": "2026-12-13",
+  "project": "Project Beats GPT 2031",
+  "scope": "Focused continuation: validity during use and equal dynamic budget scheduling control",
+  "parent_round": "R009",
+  "parent_git_commit": "e7c7469be99335186bb7702825f5766518b3035f",
+  "parent_archive": "Project_Beats_GPT_2031_R009_Completo.zip",
+  "parent_archive_sha256": "fe988d685c24381636144271863ee83600c61e8a1fc3e7e32c717ab70b0f32c8",
+  "questions": [
+    "Can expiry and generation changes retire a cached reference over the entire numerical actuation interval?",
+    "Does a shared EDF executor with the same mode budget retain the apparent advantage attributed to split execution?"
+  ],
+  "physical_X9_results_included": false,
+  "prior_evidence_immutable": true,
+  "publication_does_not_imply_recipient_acknowledgement": true
+}

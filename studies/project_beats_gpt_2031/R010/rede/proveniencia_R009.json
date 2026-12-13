@@ -1,0 +1,139 @@
+{
+  "scope": "Read-only provenance; R009 files including original plots and summaries remain unchanged",
+  "legacy_policy_source": "rede/replay_e_verificacao.py plus receiver admission in rede/ensaio_udp.py",
+  "comparison_note": "R010 legacy retains R009 causal replay use guards; it is not admission-only. New local schedule and allowed_modes metadata are declared in R010.",
+  "original_files": [
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/MANIFESTO_REDE.json",
+      "relative_to_R009": "rede/MANIFESTO_REDE.json",
+      "bytes": 3017,
+      "sha256": "1a3a897b3acede9de77d8776d540eed0544feea6e805598dd1f3f5aef162c189"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/R009_rede_e_planta.png",
+      "relative_to_R009": "rede/R009_rede_e_planta.png",
+      "bytes": 279839,
+      "sha256": "f5036eefff3d45f32ce7463971862fc3ac649dc97469edf3a96195109225962f"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/R009_rede_e_planta.svg",
+      "relative_to_R009": "rede/R009_rede_e_planta.svg",
+      "bytes": 241478,
+      "sha256": "e2e5d6e86ca619aff5cdc4ab77012be1d662f1c2cf6beb527a9bf73f8935089a"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/README.md",
+      "relative_to_R009": "rede/README.md",
+      "bytes": 1121,
+      "sha256": "1aa8cf0d6fe4fcc650f31893dc3f82652b61030b0bad320a9eb5f67986da97aa"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/auditoria_validade_ativa.json",
+      "relative_to_R009": "rede/auditoria_validade_ativa.json",
+      "bytes": 300304,
+      "sha256": "ab95ead4b1d42a7edc9816d084584d699944e8c7ed162b8c9a4f648054c4ca1f"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/auditoria_validade_ativa.py",
+      "relative_to_R009": "rede/auditoria_validade_ativa.py",
+      "bytes": 10753,
+      "sha256": "15128fde052d582c074aa1b04cfda0d25f2da6405127b4e19b5cfc37f875c6bc"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/ensaio_udp.py",
+      "relative_to_R009": "rede/ensaio_udp.py",
+      "bytes": 16734,
+      "sha256": "ed9f50f6163d37eebec07590b2330688cb897c0509ad45125fd5893588e2a7ba"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/comparacao_por_fase.csv",
+      "relative_to_R009": "rede/execucao_01/comparacao_por_fase.csv",
+      "bytes": 1629,
+      "sha256": "e319691ec8d6942adfc7c5256da0bf9ec9cd989e3e530cc5f4217e30c8191cf4"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/configuracao.json",
+      "relative_to_R009": "rede/execucao_01/configuracao.json",
+      "bytes": 1414,
+      "sha256": "4045240b43d451cab80caaa45b892d8b4dd5e7482e5291af4aeab758eeff2d6b"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/emitter.jsonl",
+      "relative_to_R009": "rede/execucao_01/emitter.jsonl",
+      "bytes": 640662,
+      "sha256": "603cefd0fded007908b2fa2e079c1aad5deb726f1fc368fc28b9c4ed65b5ab9d"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/plant_causal_replay.jsonl",
+      "relative_to_R009": "rede/execucao_01/plant_causal_replay.jsonl",
+      "bytes": 2946919,
+      "sha256": "24f59085e94beda4c61dcad0709f6a7cb9af873b61c4013eaf5e7779140d1b3f"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/plant_simulated.jsonl",
+      "relative_to_R009": "rede/execucao_01/plant_simulated.jsonl",
+      "bytes": 3140649,
+      "sha256": "19f5e4f5331aec2464d920ce22ab59bbf4800730b37b52fdd1449b3bcbcda8ae"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/processos.json",
+      "relative_to_R009": "rede/execucao_01/processos.json",
+      "bytes": 346,
+      "sha256": "7b441d787c00f1e0f04df49cbcd4e768d837efeaaad764e89cb23366b77fccd2"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/proxy.jsonl",
+      "relative_to_R009": "rede/execucao_01/proxy.jsonl",
+      "bytes": 233623,
+      "sha256": "770ed4ff5a5666feb9111a6e7b1e67b620841ef99299182497b3eed306866741"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/receiver.jsonl",
+      "relative_to_R009": "rede/execucao_01/receiver.jsonl",
+      "bytes": 633588,
+      "sha256": "af9f23c70652970929bf966fc97d566997156a73c987ea27914300fd6d78aaec"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/resumo_rede.json",
+      "relative_to_R009": "rede/execucao_01/resumo_rede.json",
+      "bytes": 7148,
+      "sha256": "9978266fe511a2e91ee5e1af5dda831af90160fb801b76077647f330130eb967"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/resumo_replay_causal.json",
+      "relative_to_R009": "rede/execucao_01/resumo_replay_causal.json",
+      "bytes": 4716,
+      "sha256": "d1ca90fd5e042c45a1d22da0640eb45f65db967a0bd7ed2a1972960e9de9f4b7"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/execucao_01/verificacao.json",
+      "relative_to_R009": "rede/execucao_01/verificacao.json",
+      "bytes": 2221,
+      "sha256": "a3fd9f2aae925c04c4e8245d2288779f0d8d3fee1f6616b58d608276202d550d"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/figuras_rede.py",
+      "relative_to_R009": "rede/figuras_rede.py",
+      "bytes": 2973,
+      "sha256": "ea40fcd45a4ca7b9c93eb29dfbd7f0254c48b60944fae8698290e0c2b9e242ce"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/replay_e_verificacao.py",
+      "relative_to_R009": "rede/replay_e_verificacao.py",
+      "bytes": 8083,
+      "sha256": "27ff61bf588bfa24927efc1d6a46933be1ec57f1574d3d5e56dc4fd0ebc6c289"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/rede/tentativa_udp.json",
+      "relative_to_R009": "rede/tentativa_udp.json",
+      "bytes": 435,
+      "sha256": "0aaa398dcaddd6b0b664d4fd1fd74fda0ded322c5947bdb87cabebe48c26d2e4"
+    },
+    {
+      "original_path": "/workspace/scratch/1b2ba400d818/GPT2031_R009/notas/rede.md",
+      "relative_to_R009": "notas/rede.md",
+      "bytes": 9591,
+      "sha256": "b9b08afef28a2a6adf1d7a4ae08d144e668549234a846bf8b6fa24b94f7fd617"
+    }
+  ]
+}

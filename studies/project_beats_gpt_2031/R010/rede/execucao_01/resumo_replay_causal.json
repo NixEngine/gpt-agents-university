@@ -1,0 +1,337 @@
+{
+  "status": "authoritative_causal_numerical_replay_of_one_real_UDP_run",
+  "time_convention": "integer monotonic ns, half-open [start,end)",
+  "network_run_repeated": false,
+  "online_plant_was_executed": false,
+  "physical_termination_latency_measured": false,
+  "counts": {
+    "intervals": 11856,
+    "admissions_replayed": 2235,
+    "admission_equivalence_failures": 0
+  },
+  "policies": {
+    "sequence_only_hold": {
+      "admission": {
+        "admitted_messages": 683,
+        "rejected_messages": 62,
+        "admitted_with_semantic_violation": 304,
+        "rejection_reasons": {
+          "non_increasing_sequence": 62
+        }
+      },
+      "usage": {
+        "remote_active_s": 15.998015925,
+        "invalid_remote_active_ns": 7613172751,
+        "invalid_remote_active_s": 7.613172751,
+        "invalid_active_ns_by_reason": {
+          "expired": 3340492676,
+          "body_generation_mismatch": 753273945,
+          "authority_revoked_or_generation_mismatch": 1500296297,
+          "mode_not_allowed_by_contract": 2000000000,
+          "exploration_forbidden_in_emergency": 1999703703,
+          "clock_or_session_mismatch": 19691628
+        },
+        "mode_duration_s": {
+          "local_initial": 0.001984075,
+          "remote_reference_hold": 15.998015925
+        }
+      },
+      "numerical_plant": {
+        "tracking_rmse_rad": 0.26880293132698596,
+        "positive_mechanical_work_J": 2.1146099272034005,
+        "negative_mechanical_work_J": -1.0948310660035698,
+        "maximum_abs_angle_rad": 0.5721955459501606
+      }
+    },
+    "gated_r009_causal_replay": {
+      "admission": {
+        "admitted_messages": 379,
+        "rejected_messages": 366,
+        "admitted_with_semantic_violation": 0,
+        "rejection_reasons": {
+          "expired": 100,
+          "non_increasing_sequence": 62,
+          "body_generation_mismatch": 37,
+          "authority_revoked_or_generation_mismatch": 75,
+          "mode_not_allowed_by_contract": 100,
+          "exploration_forbidden_in_emergency": 100,
+          "clock_or_session_mismatch": 1
+        }
+      },
+      "usage": {
+        "remote_active_s": 8.504712497,
+        "invalid_remote_active_ns": 100573974,
+        "invalid_remote_active_s": 0.100573974,
+        "invalid_active_ns_by_reason": {
+          "expired": 100573974
+        },
+        "mode_duration_s": {
+          "local_initial": 0.001984075,
+          "remote_reference_hold": 8.504712497,
+          "local_fallback": 3.993303428,
+          "authority_passive": 1.5,
+          "emergency_fallback": 2.0
+        }
+      },
+      "numerical_plant": {
+        "tracking_rmse_rad": 0.2104267925950318,
+        "positive_mechanical_work_J": 1.0038078492716296,
+        "negative_mechanical_work_J": -0.5451677226846728,
+        "maximum_abs_angle_rad": 0.5248147650688251
+      }
+    },
+    "strict_contract_during_use": {
+      "admission": {
+        "admitted_messages": 379,
+        "rejected_messages": 366,
+        "admitted_with_semantic_violation": 0,
+        "rejection_reasons": {
+          "expired": 100,
+          "non_increasing_sequence": 62,
+          "body_generation_mismatch": 37,
+          "authority_revoked_or_generation_mismatch": 75,
+          "mode_not_allowed_by_contract": 100,
+          "exploration_forbidden_in_emergency": 100,
+          "clock_or_session_mismatch": 1
+        }
+      },
+      "usage": {
+        "remote_active_s": 8.404138523,
+        "invalid_remote_active_ns": 0,
+        "invalid_remote_active_s": 0.0,
+        "invalid_active_ns_by_reason": {},
+        "mode_duration_s": {
+          "local_initial": 0.001984075,
+          "remote_reference_hold": 8.404138523,
+          "local_fallback": 4.093877402,
+          "authority_passive": 1.5,
+          "emergency_fallback": 2.0
+        }
+      },
+      "numerical_plant": {
+        "tracking_rmse_rad": 0.206770367867547,
+        "positive_mechanical_work_J": 0.9912907476080268,
+        "negative_mechanical_work_J": -0.5286499589089102,
+        "maximum_abs_angle_rad": 0.5248149914988717
+      }
+    }
+  },
+  "fresh_command_before_generation_change": {
+    "covered_by_actual_receipt": true,
+    "boundary_ns": 43927121118694,
+    "receipt_record": 371,
+    "sequence": 350,
+    "receipt_before_boundary_ns": 6680580,
+    "ttl_remaining_at_boundary_ns": 93071100,
+    "post_boundary_intervals": {
+      "sequence_only_hold": {
+        "policy": "sequence_only_hold",
+        "start_ns": 43927121118694,
+        "end_ns": 43927124118694,
+        "interval": "[start_ns,end_ns)",
+        "mode": "remote_reference_hold",
+        "target_rad": 0.55,
+        "causes": [],
+        "remote_contract_active": true,
+        "context_start": {
+          "body_generation": 1,
+          "authority_generation": 0,
+          "authority_allowed": true,
+          "mode": "normal"
+        },
+        "context_last_ns": {
+          "body_generation": 1,
+          "authority_generation": 0,
+          "authority_allowed": true,
+          "mode": "normal"
+        },
+        "active_contract_violations": [
+          "body_generation_mismatch"
+        ],
+        "cache": {
+          "cached_contract": {
+            "schema_version": 2,
+            "session": "170aacf335db4dc5962b24ce62fd911b",
+            "clock_domain": "170aacf335db4dc5962b24ce62fd911b",
+            "issuer": "brain_stub",
+            "receiver": "joint_stub",
+            "sequence": 350,
+            "issued_mono_ns": 43927114189794,
+            "expires_mono_ns": 43927214189794,
+            "body_generation": 0,
+            "authority_generation": 0,
+            "allowed_modes": [
+              "normal"
+            ],
+            "kind": "coordination",
+            "target_rad": 0.55,
+            "ack_port": 58705
+          },
+          "accepted_arrival_ns": 43927114438114,
+          "last_accepted_sequence": 350,
+          "retired_at_ns": null,
+          "retired_reasons": []
+        },
+        "elapsed_start_ns": 7007000000,
+        "elapsed_end_ns": 7010000000,
+        "duration_ns": 3000000,
+        "phase": "body_generation_change",
+        "q_before_rad": 0.4852941352903815,
+        "qd_before_rad_s": 1.0086134410002977e-07,
+        "q_after_rad": 0.48529413558101087,
+        "qd_after_rad_s": 9.289609325952995e-08,
+        "torque_Nm": 0.38823510756863594,
+        "work_J": 1.1283251848026542e-10,
+        "external_torque_Nm": 0.0,
+        "plant_is_simulated": true,
+        "physical_confirmation": false,
+        "known_schedule_reaction_is_ideal_in_model": true
+      },
+      "gated_r009_causal_replay": {
+        "policy": "gated_r009_causal_replay",
+        "start_ns": 43927121118694,
+        "end_ns": 43927124118694,
+        "interval": "[start_ns,end_ns)",
+        "mode": "local_fallback",
+        "target_rad": 0.0,
+        "causes": [
+          "body_generation_mismatch"
+        ],
+        "remote_contract_active": false,
+        "context_start": {
+          "body_generation": 1,
+          "authority_generation": 0,
+          "authority_allowed": true,
+          "mode": "normal"
+        },
+        "context_last_ns": {
+          "body_generation": 1,
+          "authority_generation": 0,
+          "authority_allowed": true,
+          "mode": "normal"
+        },
+        "active_contract_violations": [],
+        "cache": {
+          "cached_contract": {
+            "schema_version": 2,
+            "session": "170aacf335db4dc5962b24ce62fd911b",
+            "clock_domain": "170aacf335db4dc5962b24ce62fd911b",
+            "issuer": "brain_stub",
+            "receiver": "joint_stub",
+            "sequence": 350,
+            "issued_mono_ns": 43927114189794,
+            "expires_mono_ns": 43927214189794,
+            "body_generation": 0,
+            "authority_generation": 0,
+            "allowed_modes": [
+              "normal"
+            ],
+            "kind": "coordination",
+            "target_rad": 0.55,
+            "ack_port": 58705
+          },
+          "accepted_arrival_ns": 43927114438114,
+          "last_accepted_sequence": 350,
+          "retired_at_ns": null,
+          "retired_reasons": []
+        },
+        "elapsed_start_ns": 7007000000,
+        "elapsed_end_ns": 7010000000,
+        "duration_ns": 3000000,
+        "phase": "body_generation_change",
+        "q_before_rad": 0.48529413022436213,
+        "qd_before_rad_s": 1.9635114251171335e-08,
+        "q_after_rad": 0.48515999433546897,
+        "qd_after_rad_s": -0.08935625856810564,
+        "torque_Nm": -2.0,
+        "work_J": 0.00026827177778632194,
+        "external_torque_Nm": 0.0,
+        "plant_is_simulated": true,
+        "physical_confirmation": false,
+        "known_schedule_reaction_is_ideal_in_model": true
+      },
+      "strict_contract_during_use": {
+        "policy": "strict_contract_during_use",
+        "start_ns": 43927121118694,
+        "end_ns": 43927124118694,
+        "interval": "[start_ns,end_ns)",
+        "mode": "local_fallback",
+        "target_rad": 0.0,
+        "causes": [
+          "body_generation_mismatch"
+        ],
+        "remote_contract_active": false,
+        "context_start": {
+          "body_generation": 1,
+          "authority_generation": 0,
+          "authority_allowed": true,
+          "mode": "normal"
+        },
+        "context_last_ns": {
+          "body_generation": 1,
+          "authority_generation": 0,
+          "authority_allowed": true,
+          "mode": "normal"
+        },
+        "active_contract_violations": [],
+        "cache": {
+          "cached_contract": {
+            "schema_version": 2,
+            "session": "170aacf335db4dc5962b24ce62fd911b",
+            "clock_domain": "170aacf335db4dc5962b24ce62fd911b",
+            "issuer": "brain_stub",
+            "receiver": "joint_stub",
+            "sequence": 350,
+            "issued_mono_ns": 43927114189794,
+            "expires_mono_ns": 43927214189794,
+            "body_generation": 0,
+            "authority_generation": 0,
+            "allowed_modes": [
+              "normal"
+            ],
+            "kind": "coordination",
+            "target_rad": 0.55,
+            "ack_port": 58705
+          },
+          "accepted_arrival_ns": 43927114438114,
+          "last_accepted_sequence": 350,
+          "retired_at_ns": 43927121118694,
+          "retired_reasons": [
+            "body_generation_mismatch"
+          ]
+        },
+        "elapsed_start_ns": 7007000000,
+        "elapsed_end_ns": 7010000000,
+        "duration_ns": 3000000,
+        "phase": "body_generation_change",
+        "q_before_rad": 0.48529413022443707,
+        "qd_before_rad_s": 1.9635031105622156e-08,
+        "q_after_rad": 0.48515999433554363,
+        "qd_after_rad_s": -0.08935625856819063,
+        "torque_Nm": -2.0,
+        "work_J": 0.00026827177778687705,
+        "external_torque_Nm": 0.0,
+        "plant_is_simulated": true,
+        "physical_confirmation": false,
+        "known_schedule_reaction_is_ideal_in_model": true
+      }
+    },
+    "coverage_rule": "last strict-admitted receipt within 50 ms before boundary; original TTL still future",
+    "replay_boundary_is_ideal_local_event_not_measured_hardware_reaction": true
+  },
+  "integrity": {
+    "all_replayed_admissions_match_transport": true,
+    "three_complete_16s_timelines": true,
+    "strict_has_no_invalid_active_interval": true,
+    "same_actual_receipts_for_all_policies": true,
+    "receiver_has_no_online_plant": true
+  },
+  "limitations": [
+    "Ideal event-driven local invalidation in the numerical model, not measured OS/actuator stop latency.",
+    "Shared host monotonic clock; cross-machine synchronization and authentication not exercised.",
+    "Own schema-valid messages; malformed-packet security parsing outside this harness.",
+    "Mechanical work is not electrical energy, battery autonomy or model inference energy.",
+    "The local test schedule is not the deployed Zero_Core.",
+    "A body can retain numerical velocity after a command is invalidated; this is distinct from active use of that command."
+  ]
+}

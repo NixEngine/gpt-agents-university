@@ -1,0 +1,52 @@
+{
+  "round": "R010",
+  "status": "PASS",
+  "checks": {
+    "dual_internal_checks_all_pass": true,
+    "complete_scheduling_row_inventory": true,
+    "summary_matches_full_jobs_and_step_energy": true,
+    "equal_dynamic_nominal_service_and_energy": true,
+    "all_five_reference_snapshots_match": true,
+    "transport_conservation_and_ack_reconciliation": true,
+    "own_transport_processes_closed_successfully": true,
+    "independent_audit_all_pass_no_errors": true,
+    "audited_inputs_still_exact": true,
+    "complete_network_row_inventory": true,
+    "three_complete_timelines_match_replay_and_auditor": true,
+    "strict_validity_and_fresh_generation_coverage": true,
+    "two_focal_boundary_cases_pass": true,
+    "evidence_scope_flags_preserved": true,
+    "available_prior_archives_unchanged": true
+  },
+  "passed": 15,
+  "failed": 0,
+  "details": {
+    "scheduling_discrepancies": [],
+    "prior_archive_observations": {
+      "Project_Beats_GPT_2031_R008_Completo.zip": {
+        "present": true,
+        "unchanged": true
+      },
+      "Project_Beats_GPT_2031_R008A_Completo.zip": {
+        "present": true,
+        "unchanged": true
+      },
+      "Project_Beats_GPT_2031_R008B_Completo.zip": {
+        "present": true,
+        "unchanged": true
+      },
+      "Project_Beats_GPT_2031_R009_Completo.zip": {
+        "present": true,
+        "unchanged": true
+      }
+    },
+    "counts": {
+      "jobs": 10365,
+      "steps": 30000,
+      "network_intervals": 11856,
+      "replayed_admissions": 2235,
+      "plant_samples": 9600
+    }
+  },
+  "method": "Artifact consistency and immutable-input hashes; no new experiment executed."
+}

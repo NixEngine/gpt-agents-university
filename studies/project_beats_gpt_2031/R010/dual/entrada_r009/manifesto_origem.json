@@ -1,0 +1,32 @@
+[
+  {
+    "name": "configuracao_dual.json",
+    "source": "/workspace/scratch/1b2ba400d818/GPT2031_R009/dual/configuracao_dual.json",
+    "bytes": 3844,
+    "sha256": "a7523bef83c1a0f8843008711e69025c6894f3cbdc1a9a0725ce0e4462bbf6d5"
+  },
+  {
+    "name": "resultado_dual.json",
+    "source": "/workspace/scratch/1b2ba400d818/GPT2031_R009/dual/resultado_dual.json",
+    "bytes": 12872,
+    "sha256": "77acbf576950e4420ffb10907e04ab397f7daa326732e071bf5a7d795c470e62"
+  },
+  {
+    "name": "escalonamento_passos_completos.csv",
+    "source": "/workspace/scratch/1b2ba400d818/GPT2031_R009/dual/escalonamento_passos_completos.csv",
+    "bytes": 524572,
+    "sha256": "22043cd484c8faa84a4db2d99b031f151109da3e13015260fe571c6316fe2632"
+  },
+  {
+    "name": "escalonamento_jobs_completos.csv",
+    "source": "/workspace/scratch/1b2ba400d818/GPT2031_R009/dual/escalonamento_jobs_completos.csv",
+    "bytes": 315980,
+    "sha256": "f899e8fb841786255e9256271ee5eede3bfce467305f39e1ad715b1d76c29226"
+  },
+  {
+    "name": "escalonamento_resumo.csv",
+    "source": "/workspace/scratch/1b2ba400d818/GPT2031_R009/dual/escalonamento_resumo.csv",
+    "bytes": 1256,
+    "sha256": "e8f6bc9f428953e2a85bbfc3b9c359fc190cfe99c3fe71ceba24da555c9e9e98"
+  }
+]

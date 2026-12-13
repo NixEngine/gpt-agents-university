@@ -1,0 +1,24 @@
+{
+  "children": [
+    {
+      "name": "r010_receiver",
+      "exitcode": 0,
+      "alive_after_join": false
+    },
+    {
+      "name": "r010_proxy",
+      "exitcode": 0,
+      "alive_after_join": false
+    },
+    {
+      "name": "r010_emitter",
+      "exitcode": 0,
+      "alive_after_join": false
+    }
+  ],
+  "all_own_processes_closed": true,
+  "cpu_limit_per_child_s": [
+    5,
+    6
+  ]
+}

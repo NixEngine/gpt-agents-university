@@ -1,0 +1,136 @@
+{
+  "date_client": "2026-12-13",
+  "scope": "R010 only; R009 original evidence unchanged",
+  "files": [
+    {
+      "path": "R010_resposta_articulacao.png",
+      "bytes": 264451,
+      "sha256": "8c2709541dfe80f58230b4960a4ce74ef20d07b72a8c89ad78ecf399cb66d957"
+    },
+    {
+      "path": "R010_resposta_articulacao.svg",
+      "bytes": 122389,
+      "sha256": "3f9d17ed36b9fdbea42d4e7738745de6151c47247c6c8c760e5e923f4c7e180b"
+    },
+    {
+      "path": "R010_validade_durante_uso.png",
+      "bytes": 219182,
+      "sha256": "11395db4a7020cdc3e5c7c1dd165af881bf4d829c2f3cc6f70038e5a8f483bc3"
+    },
+    {
+      "path": "R010_validade_durante_uso.svg",
+      "bytes": 271589,
+      "sha256": "c59d523524ece03b83852a04f2ebee0c846657834d6e27c2d9e804ceeed51e8f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3920,
+      "sha256": "32b24d55c141f862727dd673b659de3e83f5c7f68313093a9875dba7956452be"
+    },
+    {
+      "path": "ensaio_udp.py",
+      "bytes": 10385,
+      "sha256": "0e9dcf17be18479a87d877e12a9147df4bb0e33fcea41e30623e4618c9fc0348"
+    },
+    {
+      "path": "execucao_01/admissoes_replay.jsonl",
+      "bytes": 2620854,
+      "sha256": "c3830fe79e75a43ba35931d9bc65dcf4861935471f66e78f77c0443c2f7aee42"
+    },
+    {
+      "path": "execucao_01/comparacao_por_fase.csv",
+      "bytes": 2772,
+      "sha256": "cabf7b64964df223704383985be0afcb566bb919d850323aaf44e7a394a1ca72"
+    },
+    {
+      "path": "execucao_01/configuracao.json",
+      "bytes": 1847,
+      "sha256": "8306eaa5af63b764a00da8bbe629be51c7676d6c6b8fa8aa127632803dfac544"
+    },
+    {
+      "path": "execucao_01/emitter.jsonl",
+      "bytes": 1479838,
+      "sha256": "2e611c0cdeb617f02ba1eb1a344149323c32fb8d81e333b768fe222ff303a9e7"
+    },
+    {
+      "path": "execucao_01/eventos_locais_planejados.json",
+      "bytes": 3829,
+      "sha256": "b771cfd2f003dcc9df312efbaeba437fd815806bca84f333d382576e68dfc530"
+    },
+    {
+      "path": "execucao_01/intervalos_controle.jsonl",
+      "bytes": 17006857,
+      "sha256": "9c5919ffdaa1e2b6a137f6f08bf8792a10d84e44fe2e4777357b27df9a06204a"
+    },
+    {
+      "path": "execucao_01/planta_replay_causal.jsonl",
+      "bytes": 4421467,
+      "sha256": "ed262932aec287fc83fffd83476367a8f7fae8511368f02b7d818e7b23452958"
+    },
+    {
+      "path": "execucao_01/processos.json",
+      "bytes": 393,
+      "sha256": "a051b749d466e5ad06812b74dd89f84325b812a1314501df932e705b7d5e1814"
+    },
+    {
+      "path": "execucao_01/proxy.jsonl",
+      "bytes": 599720,
+      "sha256": "25cf59fc949d53fa596cb3639878b0287869494f51992430f0ffe47bcdb2b018"
+    },
+    {
+      "path": "execucao_01/receiver.jsonl",
+      "bytes": 2248281,
+      "sha256": "a2c64ee1a10f6ad783ec04d639062e9327f8b50715a1baa9e1fb665f3fba921d"
+    },
+    {
+      "path": "execucao_01/resumo_replay_causal.json",
+      "bytes": 11958,
+      "sha256": "1621c801a5db4837a77d4101ccc05fd117748a11b7f0eacd43e07e9f8807df72"
+    },
+    {
+      "path": "execucao_01/resumo_transporte.json",
+      "bytes": 1663,
+      "sha256": "94a046568b1001c3194b4b172cc101c8af0fc6a08e57dbdb2497aca48e62c5bd"
+    },
+    {
+      "path": "figuras.py",
+      "bytes": 5340,
+      "sha256": "14a6597b5704ba3d276404d8b5e9f5acf9ae725a7b16a20a63512d948f88498b"
+    },
+    {
+      "path": "integridade_origem_R009.json",
+      "bytes": 2178,
+      "sha256": "65d0efe55cc050c0b6fd64c41e0208b3f08252bd150c500ba43d091d261f0eb9"
+    },
+    {
+      "path": "nota_R010.md",
+      "bytes": 9214,
+      "sha256": "d6e41bdfebe0573a67fa20f9893c997763cf9156979cdc4e674fd2730c963a0a"
+    },
+    {
+      "path": "politica.py",
+      "bytes": 8573,
+      "sha256": "1ae6941cafc11f357e3242b4db60ef0c42f0209563ed422afbb51130db092f22"
+    },
+    {
+      "path": "proveniencia_R009.json",
+      "bytes": 6525,
+      "sha256": "c4b1ab620d49a02beab1958921a2f63cf15ef3bf2de2172cfc62030545b7909e"
+    },
+    {
+      "path": "replay_causal.py",
+      "bytes": 11657,
+      "sha256": "65ce3fdf31b8dc83692ece64b641600167a01dd1d48db46b346d3e3e371143dd"
+    },
+    {
+      "path": "testes_fronteira.json",
+      "bytes": 11808,
+      "sha256": "6887bcc46de8cece4b84688df81f04ed1b15ebf602f352715c94990ef1659c54"
+    },
+    {
+      "path": "testes_fronteira.py",
+      "bytes": 3121,
+      "sha256": "3edf04ff80c0422d28668cb3a93d65aff414b074f7107ef5833149caf938c503"
+    }
+  ]
+}

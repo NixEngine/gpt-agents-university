@@ -1,0 +1,53 @@
+{
+  "transport": "real UDP between three own localhost processes",
+  "only_one_real_udp_execution": true,
+  "plant_executed_online": false,
+  "X9_measured": false,
+  "physical_Ethernet_measured": false,
+  "model_inference_executed": false,
+  "faults_are_synthetic": true,
+  "sent": 800,
+  "received_including_duplicates": 745,
+  "deliberate_drops": 75,
+  "duplicate_forwards": 20,
+  "policies": {
+    "sequence_only_hold": {
+      "admitted_messages": 683,
+      "rejected_messages": 62,
+      "admitted_with_semantic_violation": 304,
+      "rejection_reasons": {
+        "non_increasing_sequence": 62
+      }
+    },
+    "gated_r009_causal_replay": {
+      "admitted_messages": 379,
+      "rejected_messages": 366,
+      "admitted_with_semantic_violation": 0,
+      "rejection_reasons": {
+        "expired": 100,
+        "non_increasing_sequence": 62,
+        "body_generation_mismatch": 37,
+        "authority_revoked_or_generation_mismatch": 75,
+        "mode_not_allowed_by_contract": 100,
+        "exploration_forbidden_in_emergency": 100,
+        "clock_or_session_mismatch": 1
+      }
+    },
+    "strict_contract_during_use": {
+      "admitted_messages": 379,
+      "rejected_messages": 366,
+      "admitted_with_semantic_violation": 0,
+      "rejection_reasons": {
+        "expired": 100,
+        "non_increasing_sequence": 62,
+        "body_generation_mismatch": 37,
+        "authority_revoked_or_generation_mismatch": 75,
+        "mode_not_allowed_by_contract": 100,
+        "exploration_forbidden_in_emergency": 100,
+        "clock_or_session_mismatch": 1
+      }
+    }
+  },
+  "forwarded_receipts_reconciled": true,
+  "receipts_acks_reconciled": true
+}

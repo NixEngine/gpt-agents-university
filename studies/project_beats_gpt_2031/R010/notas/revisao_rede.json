@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "method": "Independent integer-nanosecond audit; no imports of examined policy, no network or plant rerun.",
+  "scope": "Recorded admissions and active intervals in the numerical replay; not physical timing qualification.",
+  "checks": {
+    "independent_admission_cache_mode_and_context_match": true,
+    "strict_zero_active_invalid_nanoseconds": true,
+    "strict_fresh_command_generation_case_observed": true,
+    "strict_generation_boundary_not_remote": true,
+    "legacy_exposes_TTL_lacuna": true,
+    "offline_boundary_fixtures_independently_valid": true,
+    "original_files_unchanged": true
+  },
+  "errors": [],
+  "policies": {
+    "sequence_only_hold": {
+      "intervals_checked": 3952,
+      "receipts_checked": 745,
+      "accepted_packets": 683,
+      "accepted_semantic_violation_packets_independent": 304,
+      "active_remote_duration_ns": 15998015925,
+      "independent_active_invalid_ns_by_reason": {
+        "union_any_invalid": 7613172751,
+        "expired": 3340492676,
+        "body_generation_mismatch": 753273945,
+        "authority_revoked_or_generation_mismatch": 1500296297,
+        "mode_not_allowed_by_contract": 2000000000,
+        "exploration_forbidden_in_emergency": 1999703703,
+        "clock_or_session_mismatch": 19691628
+      },
+      "mode_mismatches": 0,
+      "cache_mismatches": 0,
+      "fresh_command_immediately_before_generation": [
+        {
+          "sequence": 350,
+          "arrival_ns": 43927114438114,
+          "expires_ns": 43927214189794,
+          "interval_start_ns": 43927119118694,
+          "interval_end_ns": 43927121118694
+        }
+      ],
+      "generation_boundary_first_interval": [
+        {
+          "start_ns": 43927121118694,
+          "end_ns": 43927124118694,
+          "mode": "remote_reference_hold",
+          "remote_contract_active": true
+        }
+      ]
+    },
+    "gated_r009_causal_replay": {
+      "intervals_checked": 3952,
+      "receipts_checked": 745,
+      "accepted_packets": 379,
+      "accepted_semantic_violation_packets_independent": 0,
+      "active_remote_duration_ns": 8504712497,
+      "independent_active_invalid_ns_by_reason": {
+        "union_any_invalid": 100573974,
+        "expired": 100573974
+      },
+      "mode_mismatches": 0,
+      "cache_mismatches": 0,
+      "fresh_command_immediately_before_generation": [
+        {
+          "sequence": 350,
+          "arrival_ns": 43927114438114,
+          "expires_ns": 43927214189794,
+          "interval_start_ns": 43927119118694,
+          "interval_end_ns": 43927121118694
+        }
+      ],
+      "generation_boundary_first_interval": [
+        {
+          "start_ns": 43927121118694,
+          "end_ns": 43927124118694,
+          "mode": "local_fallback",
+          "remote_contract_active": false
+        }
+      ]
+    },
+    "strict_contract_during_use": {
+      "intervals_checked": 3952,
+      "receipts_checked": 745,
+      "accepted_packets": 379,
+      "accepted_semantic_violation_packets_independent": 0,
+      "active_remote_duration_ns": 8404138523,
+      "independent_active_invalid_ns_by_reason": {},
+      "mode_mismatches": 0,
+      "cache_mismatches": 0,
+      "fresh_command_immediately_before_generation": [
+        {
+          "sequence": 350,
+          "arrival_ns": 43927114438114,
+          "expires_ns": 43927214189794,
+          "interval_start_ns": 43927119118694,
+          "interval_end_ns": 43927121118694
+        }
+      ],
+      "generation_boundary_first_interval": [
+        {
+          "start_ns": 43927121118694,
+          "end_ns": 43927124118694,
+          "mode": "local_fallback",
+          "remote_contract_active": false
+        }
+      ]
+    }
+  },
+  "replayed_admission_records_independently_compared": 2235,
+  "fixture_checks": [
+    {
+      "name": "TTL expires inside a 5 ms tick",
+      "strict_invalid_active_ns_independent": 0,
+      "admitted_before_use": true,
+      "valid_service_preserved_until_invalidation": true,
+      "strict_full_contract_preserved": true
+    },
+    {
+      "name": "Fresh command crosses generation change inside a 5 ms tick",
+      "strict_invalid_active_ns_independent": 0,
+      "admitted_before_use": true,
+      "valid_service_preserved_until_invalidation": true,
+      "strict_full_contract_preserved": true
+    }
+  ],
+  "input_sha256": {
+    "rede/execucao_01/configuracao.json": "8306eaa5af63b764a00da8bbe629be51c7676d6c6b8fa8aa127632803dfac544",
+    "rede/execucao_01/receiver.jsonl": "a2c64ee1a10f6ad783ec04d639062e9327f8b50715a1baa9e1fb665f3fba921d",
+    "rede/execucao_01/admissoes_replay.jsonl": "c3830fe79e75a43ba35931d9bc65dcf4861935471f66e78f77c0443c2f7aee42",
+    "rede/execucao_01/intervalos_controle.jsonl": "9c5919ffdaa1e2b6a137f6f08bf8792a10d84e44fe2e4777357b27df9a06204a",
+    "rede/testes_fronteira.json": "6887bcc46de8cece4b84688df81f04ed1b15ebf602f352715c94990ef1659c54",
+    "rede/politica.py": "1ae6941cafc11f357e3242b4db60ef0c42f0209563ed422afbb51130db092f22",
+    "rede/ensaio_udp.py": "0e9dcf17be18479a87d877e12a9147df4bb0e33fcea41e30623e4618c9fc0348"
+  },
+  "limitations": [
+    "Generation and authority schedule are injected local test events.",
+    "Exact subinterval invalidation does not measure physical interrupt or actuation latency.",
+    "One finite network realization plus two deterministic boundary fixtures; no general real-time guarantee."
+  ]
+}
