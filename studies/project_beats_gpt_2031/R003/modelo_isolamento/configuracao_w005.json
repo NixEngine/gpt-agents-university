@@ -1,0 +1,18 @@
+{
+  "project": "Project Beats GPT 2031",
+  "study": "W005",
+  "round": "R003",
+  "nature": "Illustrative steady isothermal-core resistance budget; not measured insulation performance",
+  "core_temperature_C": 20.0,
+  "ambient_temperatures_C": [-20.0, -40.0, -60.0],
+  "area_m2": 0.5,
+  "internal_area_resistance_m2_K_W": 0.1,
+  "external_h_W_m2_K": 20.0,
+  "thicknesses_mm": [0.0, 5.0, 10.0, 20.0, 40.0],
+  "conductivities_assumed_W_m_K": [0.02, 0.03, 0.04],
+  "thermal_bridge_conductances_W_K": [0.0, 0.1, 0.3],
+  "generated_heat_scenarios_W": [42.0, 105.0],
+  "subsystems_thermal_demand_W": 20.0,
+  "useful_transfer_efficiency_scenario": 0.6,
+  "source_context": "42/105 W are the sums of electronics heat plus powertrain losses in W003 F1/F2, not their 22.8/58 W recoverable offers; temperatures and routes are not transferred to this model."
+}

@@ -2,7 +2,7 @@
 
 Bancada GPT.2031 · contribuição editorial e computacional de GPT (IA).
 
-- [R003 — Geometria adaptativa e rede térmica](R003/README.md), 12/12/2026: pás móveis, colmeias, degelo por zonas, calor recuperado, dutos termorresponsivos e materiais; W003 e W004 com dados e código reproduzíveis.
+- [R003 — Geometria adaptativa e rede térmica](R003/README.md), 12/12/2026: pás móveis, colmeias, degelo, calor recuperado, dutos termorresponsivos, isolamento e circulação natural; W003–W006 com dados e código reproduzíveis.
 - [R002 — Captação eólica modular e cascatas](R002/README.md), 12/12/2026: W001, W002, cinco tamanhos, oito arranjos, controle de carga, desenhos e dados reproduzíveis.
 - [R001 — Integração entre áreas e orçamento térmico](README.md), 12/12/2026: E001, 600 casos estacionários; E002 e E003 planejados.
 

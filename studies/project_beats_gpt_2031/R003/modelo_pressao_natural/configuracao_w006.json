@@ -1,0 +1,13 @@
+{
+  "project": "Project Beats GPT 2031",
+  "round": "R003",
+  "study": "W006",
+  "nature": "Illustrative buoyancy pressure budget only; no airflow rate or heat-removal prediction",
+  "ambient_temperature_C": -20.0,
+  "ambient_temperature_K": 253.15,
+  "external_air_density_assumed_kg_m3": 1.4,
+  "gravity_m_s2": 9.81,
+  "vertical_heights_m": [0.2, 0.5, 1.0],
+  "mean_channel_air_temperature_excess_K": [5.0, 10.0, 20.0],
+  "density_approximation": "Ideal air, approximately equal absolute pressure; channel density represented by the mean channel air temperature."
+}

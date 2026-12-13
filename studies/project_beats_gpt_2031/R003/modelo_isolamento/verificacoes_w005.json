@@ -1,0 +1,8 @@
+{
+  "scenarios": 270,
+  "monotonic_thickness_groups_checked": 54,
+  "zero_thickness_independent_of_conductivity": true,
+  "maximum_absolute_energy_residual_W": 1.7763568394002505e-15,
+  "maximum_absolute_upper_energy_residual_W": 0.0,
+  "all_checks_passed": true
+}

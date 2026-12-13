@@ -3,8 +3,13 @@
   "round": "R003",
   "edition": "public original work",
   "date_reference": "2026-12-12",
-  "files_count_excluding_manifest": 40,
+  "files_count_excluding_manifest": 56,
   "files": [
+    {
+      "path": "Project_Beats_GPT_2031_R003_Adendo_Isolamento_Colmeia.md",
+      "bytes": 14038,
+      "sha256": "cc690d1a88c3ff1767b7e2f1006609d1891e2261e8a49590413309eb45b63c06"
+    },
     {
       "path": "Project_Beats_GPT_2031_R003_Geometria_e_Rede_Termica.md",
       "bytes": 21802,
@@ -12,13 +17,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 1917,
-      "sha256": "8586401b49e98bbb0379a5fcc093c58440dc04f7db1250034c2773cefa4fe497"
+      "bytes": 2611,
+      "sha256": "d91b3d628e067d84bb614054e2de29847ee421877978247ed9a03e03934e9dca"
     },
     {
       "path": "RELATORIO_SELECAO.json",
-      "bytes": 499,
-      "sha256": "975dfd5480c8d243ba5ee1a3d5ee77148a7dfb914583718d7d8a949a21dd9d0b"
+      "bytes": 500,
+      "sha256": "9e72de1e9de9f7dfbc32d93e41c47f92dede3256314c72870c840a4a2c4ee68b"
     },
     {
       "path": "cadernos/01_aero_geometria_colmeia.md",
@@ -41,6 +46,11 @@
       "sha256": "26d711edc76058050f4d6d5c6e58a3461f5a19066e1c1b0603a911a33a49f19e"
     },
     {
+      "path": "cadernos/06_isolamento_e_envoltoria.md",
+      "bytes": 10244,
+      "sha256": "7d1328ecd4e78223b5b09a80e2f02dd615b08e0965977bb976ab448187866735"
+    },
+    {
       "path": "desenhos/geometria_variavel_colmeia.svg",
       "bytes": 63500,
       "sha256": "9cfa9b6b7e90039e4c3c9fd416cdc6533750bf5c3fe0c742a94208c51eb8de77"
@@ -49,6 +59,16 @@
       "path": "desenhos/gerar_prancha_aero.py",
       "bytes": 11754,
       "sha256": "207090133b9581948a02dbc86776fc999f4eb586ef0e0f18547bf0d984fee705"
+    },
+    {
+      "path": "figuras/envoltoria_isolante_r003.svg",
+      "bytes": 31635,
+      "sha256": "f8bd6bbaa05c892e8fe786ec2c84afe6fccf29b5eca9dfbc3c722fe09d4f7d02"
+    },
+    {
+      "path": "figuras/gerar_envoltoria_isolante_r003.py",
+      "bytes": 7042,
+      "sha256": "2f543248268ae8a80c484651f89ac01b4727fbf5af3eceb8c10450572bccf469"
     },
     {
       "path": "figuras/gerar_rede_termica_r003.py",
@@ -166,6 +186,46 @@
       "sha256": "b7f902480cfda8cf131adead639ca3e2a44b022e7f20cd91966a1d43a5b1de71"
     },
     {
+      "path": "modelo_isolamento/README.md",
+      "bytes": 6932,
+      "sha256": "bde404bbc4d6ee9fe064904db47b5f0a5b0a906fe718552ee581fd24a3fb4abc"
+    },
+    {
+      "path": "modelo_isolamento/cenarios_isolamento_w005.csv",
+      "bytes": 77448,
+      "sha256": "0271ee531ecb007840cb8835532cbeb65a463e0053d3ca6586e38e2b52233db7"
+    },
+    {
+      "path": "modelo_isolamento/configuracao_w005.json",
+      "bytes": 848,
+      "sha256": "7af9633f5444a7dc7d743b3d83334dac169e19b69a1d39198003a9435695503b"
+    },
+    {
+      "path": "modelo_isolamento/graficos_w005.py",
+      "bytes": 2780,
+      "sha256": "624d712bc716b46718faee5f8fe85fc84286d7cbd2120a6b0eab9e710d78cc5f"
+    },
+    {
+      "path": "modelo_isolamento/isolamento_w005.py",
+      "bytes": 6991,
+      "sha256": "755a03d2121ddec485cab01335047d8b1eee1c5d8ed484e892f700ae77fea263"
+    },
+    {
+      "path": "modelo_isolamento/resumo_isolamento_w005.csv",
+      "bytes": 3984,
+      "sha256": "b8a135ea94ffa02f0d4ae21319be37da0ec916196d23ee584f81ba2c301f515e"
+    },
+    {
+      "path": "modelo_isolamento/sensibilidade_isolamento.svg",
+      "bytes": 107543,
+      "sha256": "5dbae994e388e349bed0ab4347f659292042bb67d91038e15f68165f51ecbd7c"
+    },
+    {
+      "path": "modelo_isolamento/verificacoes_w005.json",
+      "bytes": 265,
+      "sha256": "eacb94df9b3f26cbe41dec010ea0205b009d3e74c2c76ac06194fba3024454d3"
+    },
+    {
       "path": "modelo_passivo/README.md",
       "bytes": 6199,
       "sha256": "a575a19ee72168dfd9510b9be0bdff7db4c037e2140171b532ad0ee26fc966de"
@@ -199,6 +259,26 @@
       "path": "modelo_passivo/sensibilidade_raio.svg",
       "bytes": 14785,
       "sha256": "d7942c0d70756e3348565932b7cf2c37eee99869ccb296719e31d10b47e8f5a0"
+    },
+    {
+      "path": "modelo_pressao_natural/README.md",
+      "bytes": 3872,
+      "sha256": "5c4e6cb8fc746cab802abf0efef2fc6b02effdad6f73fc0693b66ad56a842893"
+    },
+    {
+      "path": "modelo_pressao_natural/configuracao_w006.json",
+      "bytes": 568,
+      "sha256": "299363d48abac40e469f8cd1d2ecf00e9af88790fa630c2d130b4e3005931dc9"
+    },
+    {
+      "path": "modelo_pressao_natural/orcamento_pressao_w006.csv",
+      "bytes": 1169,
+      "sha256": "09fd4add2956f8a71c47b5f8408b0f6090cfbf5986488454d71850e84ca3d0f6"
+    },
+    {
+      "path": "modelo_pressao_natural/pressao_natural_w006.py",
+      "bytes": 2910,
+      "sha256": "5776962b887d1d3d6cc6052ab428c9889d6f0cdf5d12561fb402ee30ca5b957e"
     },
     {
       "path": "tabelas/alternativas_aero.csv",
