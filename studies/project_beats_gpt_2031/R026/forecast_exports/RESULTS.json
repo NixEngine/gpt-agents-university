@@ -1,0 +1,59 @@
+{
+  "kind": "context_export_validation",
+  "new_forecasts_created": 0,
+  "new_model_executions": 0,
+  "exported_existing_forecasts": 256,
+  "probabilistic": 128,
+  "possibilities_only": 128,
+  "checks_passed": 10,
+  "checks_total": 10,
+  "checks": [
+    {
+      "name": "256_envelopes_256_unique_existing_IDs",
+      "passed": true
+    },
+    {
+      "name": "raw_record_bytes_identical",
+      "passed": true
+    },
+    {
+      "name": "parsed_record_content_identical",
+      "passed": true
+    },
+    {
+      "name": "raw_record_hashes_match",
+      "passed": true
+    },
+    {
+      "name": "snapshot_hashes_recomputed",
+      "passed": true
+    },
+    {
+      "name": "model_hashes_recomputed",
+      "passed": true
+    },
+    {
+      "name": "128_probabilistic_envelopes_carry_declared_prior",
+      "passed": true
+    },
+    {
+      "name": "128_set_only_envelopes_have_prior_null",
+      "passed": true
+    },
+    {
+      "name": "envelope_hashes_recomputed",
+      "passed": true
+    },
+    {
+      "name": "source_forecasts_unchanged",
+      "passed": true
+    }
+  ],
+  "original_forecasts_file_sha256": "901f79fe36f553abd605d450446558f6e29998627df33707570e5ac41f6cd329",
+  "model_definition_sha256": "0078f984ece36de5bb82408b26db6962456d3c8f9acdccb8189d62e4e117b0a0",
+  "prior_definition_sha256": "3c3101cdcd6aaa7c59f2bcba2dc71beaf7504820d5e95b1b3131bed766e8159f",
+  "envelopes_file_sha256": "0451cb685a4ba96f7c4b946aba295a7b4d811123b5701525fe445e97fb111554",
+  "producer_code_sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8",
+  "producer_requirements_sha256": "9e00ec4b826103adac224733dc87fdd2137a0e41b5049d13e20beae98dfab8da",
+  "timestamp_authentication": false
+}

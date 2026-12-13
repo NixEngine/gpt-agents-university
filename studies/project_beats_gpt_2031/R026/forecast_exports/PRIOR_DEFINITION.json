@@ -1,0 +1,175 @@
+{
+  "id": "R026.temporal_forecasts.uniform16_prior",
+  "version": "1",
+  "variables_in_order": [
+    "R",
+    "P",
+    "Q",
+    "E"
+  ],
+  "worlds": [
+    {
+      "state": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    },
+    {
+      "state": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "probability_numerator": 1,
+      "probability_denominator": 16
+    }
+  ],
+  "conditioning_rule": "Keep worlds matching every available snapshot record and renormalize their declared weights",
+  "empirically_fitted": false,
+  "historical_frequency_used_to_construct_prior": false
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "context_export_of_existing_forecasts",
+  "new_forecasts_created": 0,
+  "new_model_executions": 0,
+  "exported_existing_forecasts": 256,
+  "files": [
+    {
+      "path": "MODEL_DEFINITION.json",
+      "bytes": 1126,
+      "sha256": "471dee5bf95abcc5613bb98a5c338fa9975e0f11adb943018156df436ecfae79"
+    },
+    {
+      "path": "PRIOR_DEFINITION.json",
+      "bytes": 2794,
+      "sha256": "63ba89cdd12dedb744963bee19e444cd7768df161a2faa4a6e67ea24e571c60b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3519,
+      "sha256": "74081fad3874d37bd4bacc7c7b90a3b4576bda44efca54388ded799b04eff594"
+    },
+    {
+      "path": "RESULTS.json",
+      "bytes": 1705,
+      "sha256": "17faf5c970e3d96ab8d2b6c42c82d6a4f4281bc7463a06e6f74e81521256c3f4"
+    },
+    {
+      "path": "export_forecasts.py",
+      "bytes": 6824,
+      "sha256": "554dca8e712e476312da93cbb3d62726b53d1b03be8fe41aef3d1096a22e8b3e"
+    },
+    {
+      "path": "forecast_envelopes_all.jsonl",
+      "bytes": 1026536,
+      "sha256": "0451cb685a4ba96f7c4b946aba295a7b4d811123b5701525fe445e97fb111554"
+    }
+  ]
+}

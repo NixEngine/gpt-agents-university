@@ -1,0 +1,206 @@
+{
+  "round": "R026",
+  "kind": "finite_future_forecasts_with_snapshot_freeze",
+  "target_epoch": 4,
+  "uniform_probabilistic_model": true,
+  "physical_experiment": false,
+  "costs_measured": false,
+  "counts": {
+    "forecasts": 256,
+    "candidate_checks": 4096,
+    "outcomes": 16,
+    "scores": 128,
+    "set_only_unscored": 128,
+    "historical_records": 8,
+    "interventions": 16
+  },
+  "checks": [
+    {
+      "name": "complete_denominators",
+      "actual": [
+        256,
+        4096,
+        16,
+        128,
+        128,
+        8,
+        16
+      ],
+      "expected": [
+        256,
+        4096,
+        16,
+        128,
+        128,
+        8,
+        16
+      ],
+      "passed": true
+    },
+    {
+      "name": "forecast_content_unchanged_after_outcomes",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "identical_information_identical_forecast",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all_actual_outcomes_in_support",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "only_probabilistic_forecasts_scored",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "set_only_has_no_invented_probability",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "all_scores_after_target",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "exact_Brier_by_emission",
+      "actual": [
+        "15/256",
+        "7/128",
+        "1/32",
+        "1/32",
+        "15/256",
+        "7/128",
+        "1/32",
+        "0"
+      ],
+      "expected": [
+        "15/256",
+        "7/128",
+        "1/32",
+        "1/32",
+        "15/256",
+        "7/128",
+        "1/32",
+        "0"
+      ],
+      "passed": true
+    },
+    {
+      "name": "historical_frequency_differs_conditional_future",
+      "actual": [
+        0,
+        "1/8"
+      ],
+      "expected": [
+        0,
+        "1/8"
+      ],
+      "passed": true
+    },
+    {
+      "name": "future_conditional_Brier_improves_on_historical_zero",
+      "actual": [
+        "1/8",
+        "7/64"
+      ],
+      "expected": [
+        "1/8",
+        "7/64"
+      ],
+      "passed": true
+    },
+    {
+      "name": "realized_news_can_raise_entropy",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "unobserved_innovation_keeps_ambiguity",
+      "actual": [
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "observed_innovation_resolves_declared_model",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "expected_entropy_nonincreasing",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "explicit_causal_intervention_model",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "future_outcome_or_mutable_input_rejected",
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "name": "snapshots_and_forecasts_frozen",
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "passed": true
+    }
+  ],
+  "checks_passed": 17,
+  "checks_total": 17,
+  "code_sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8",
+  "requirements_sha256": "9e00ec4b826103adac224733dc87fdd2137a0e41b5049d13e20beae98dfab8da",
+  "limits": [
+    "Declared finite structural model and exact sensor records",
+    "Uniform prior is assumed, not fitted from past frequencies",
+    "Scores compare synthetic forecasts and later synthetic outcomes",
+    "Causal intervention assumes manipulability and equation replacement",
+    "Candidate evaluation count is implementation work, not empirical acquisition cost or universal horizon law"
+  ]
+}

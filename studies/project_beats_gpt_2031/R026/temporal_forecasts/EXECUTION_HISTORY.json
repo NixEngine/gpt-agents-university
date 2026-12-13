@@ -1,0 +1,32 @@
+{
+  "initial_checks": 17,
+  "initial_passed": 17,
+  "final_checks": 17,
+  "final_passed": 17,
+  "failed_executions": [],
+  "change": "Explicit rejection of mutable observation collection; expanded immutability checks.",
+  "initial_result_files_identical_except_summary": {
+    "results/aggregates.csv": true,
+    "results/aggregates.jsonl": true,
+    "results/candidate_checks_all_including_rejected.csv": true,
+    "results/candidate_checks_all_including_rejected.jsonl": true,
+    "results/causal_intervention_all.csv": true,
+    "results/causal_intervention_all.jsonl": true,
+    "results/forecasts_all.csv": true,
+    "results/forecasts_all.jsonl": true,
+    "results/future_regime_comparison_all.csv": true,
+    "results/future_regime_comparison_all.jsonl": true,
+    "results/historical_records_all.csv": true,
+    "results/historical_records_all.jsonl": true,
+    "results/illustrative_branches.csv": true,
+    "results/illustrative_branches.jsonl": true,
+    "results/outcomes_all.csv": true,
+    "results/outcomes_all.jsonl": true,
+    "results/scores_all.csv": true,
+    "results/scores_all.jsonl": true,
+    "results/unscored_possibility_forecasts.csv": true,
+    "results/unscored_possibility_forecasts.jsonl": true
+  },
+  "final_code_sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8",
+  "frozen": true
+}

@@ -1,0 +1,480 @@
+{
+  "producer_sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8",
+  "producer_imported_or_executed": false,
+  "method": "Bitset intersection with explicit masks; rational counts and losses; exact file comparisons; static source inspection.",
+  "checks_passed": 15,
+  "checks_total": 15,
+  "checks": [
+    {
+      "name": "frozen_producer_hash",
+      "passed": true,
+      "details": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8"
+    },
+    {
+      "name": "all_record_counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "four_issue_times_and_only_available_observations",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all_256_forecasts_by_independent_bitset_inference",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "information_equivalence_and_truth_containment",
+      "passed": true,
+      "details": {
+        "snapshot_mode_classes": 38
+      }
+    },
+    {
+      "name": "all_4096_candidate_rows_including_rejections",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "128_exact_Brier_and128_set_only_unscored",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all_outcomes_and8_aggregate_rows",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "individual_entropy_can_rise_while_mean_falls",
+      "passed": true,
+      "details": {
+        "individual_branch15": [
+          0.3372900666170139,
+          0.5435644431995964,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "historical_frequency_and_future_model_separated",
+      "passed": true,
+      "details": {
+        "future_mean_losses": [
+          "1/8",
+          "7/64"
+        ]
+      }
+    },
+    {
+      "name": "16_separate_structural_interventions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "static_prediction_interface_and_normal_use_freezing",
+      "passed": true,
+      "details": {
+        "arguments": [
+          "s",
+          "mode"
+        ],
+        "forbidden_names_found": [],
+        "dataclasses_frozen": {
+          "Observation": true,
+          "Snapshot": true,
+          "Forecast": true
+        },
+        "scope": "Static inspection plus complete output reconstruction; not an adversarial tamper-proof or real-time preregistration guarantee."
+      }
+    },
+    {
+      "name": "all10_CSV_JSONL_pairs",
+      "passed": true,
+      "details": [
+        {
+          "name": "aggregates",
+          "rows": 8,
+          "equivalent": true
+        },
+        {
+          "name": "candidate_checks_all_including_rejected",
+          "rows": 4096,
+          "equivalent": true
+        },
+        {
+          "name": "causal_intervention_all",
+          "rows": 16,
+          "equivalent": true
+        },
+        {
+          "name": "forecasts_all",
+          "rows": 256,
+          "equivalent": true
+        },
+        {
+          "name": "future_regime_comparison_all",
+          "rows": 8,
+          "equivalent": true
+        },
+        {
+          "name": "historical_records_all",
+          "rows": 8,
+          "equivalent": true
+        },
+        {
+          "name": "illustrative_branches",
+          "rows": 8,
+          "equivalent": true
+        },
+        {
+          "name": "outcomes_all",
+          "rows": 16,
+          "equivalent": true
+        },
+        {
+          "name": "scores_all",
+          "rows": 128,
+          "equivalent": true
+        },
+        {
+          "name": "unscored_possibility_forecasts",
+          "rows": 128,
+          "equivalent": true
+        }
+      ]
+    },
+    {
+      "name": "counterexamples_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "producer_hash_unchanged_after_review",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "forecasts": 256,
+    "candidate_rows": 4096,
+    "scores": 128,
+    "unscored": 128,
+    "outcomes": 16,
+    "historical": 8,
+    "interventions": 16
+  },
+  "recomputed_aggregates": [
+    {
+      "protocol": "precursors_only",
+      "issued_epoch": 0,
+      "mean_brier_exact": "15/256",
+      "expected_entropy_bits": 0.3372900666170139
+    },
+    {
+      "protocol": "precursors_only",
+      "issued_epoch": 1,
+      "mean_brier_exact": "7/128",
+      "expected_entropy_bits": 0.2717822215997982
+    },
+    {
+      "protocol": "precursors_only",
+      "issued_epoch": 2,
+      "mean_brier_exact": "1/32",
+      "expected_entropy_bits": 0.125
+    },
+    {
+      "protocol": "precursors_only",
+      "issued_epoch": 3,
+      "mean_brier_exact": "1/32",
+      "expected_entropy_bits": 0.125
+    },
+    {
+      "protocol": "innovation_sensor",
+      "issued_epoch": 0,
+      "mean_brier_exact": "15/256",
+      "expected_entropy_bits": 0.3372900666170139
+    },
+    {
+      "protocol": "innovation_sensor",
+      "issued_epoch": 1,
+      "mean_brier_exact": "7/128",
+      "expected_entropy_bits": 0.2717822215997982
+    },
+    {
+      "protocol": "innovation_sensor",
+      "issued_epoch": 2,
+      "mean_brier_exact": "1/32",
+      "expected_entropy_bits": 0.125
+    },
+    {
+      "protocol": "innovation_sensor",
+      "issued_epoch": 3,
+      "mean_brier_exact": "0",
+      "expected_entropy_bits": 0.0
+    }
+  ],
+  "individual_branch15": [
+    {
+      "forecast_id": "w15:precursors_only:probabilistic:t0",
+      "world_id_join_only": 15,
+      "issued_epoch": 0,
+      "protocol": "precursors_only",
+      "mode": "probabilistic",
+      "candidate_bitset": 65535,
+      "candidate_count": 16,
+      "compatible_world_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "possible_outcomes": [
+        0,
+        1
+      ],
+      "p_one": "1/16",
+      "entropy_bits": 0.3372900666170139,
+      "truth": 1,
+      "truth_in_support": true
+    },
+    {
+      "forecast_id": "w15:precursors_only:probabilistic:t1",
+      "world_id_join_only": 15,
+      "issued_epoch": 1,
+      "protocol": "precursors_only",
+      "mode": "probabilistic",
+      "candidate_bitset": 65280,
+      "candidate_count": 8,
+      "compatible_world_ids": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "possible_outcomes": [
+        0,
+        1
+      ],
+      "p_one": "1/8",
+      "entropy_bits": 0.5435644431995964,
+      "truth": 1,
+      "truth_in_support": true
+    },
+    {
+      "forecast_id": "w15:precursors_only:probabilistic:t2",
+      "world_id_join_only": 15,
+      "issued_epoch": 2,
+      "protocol": "precursors_only",
+      "mode": "probabilistic",
+      "candidate_bitset": 49152,
+      "candidate_count": 2,
+      "compatible_world_ids": [
+        14,
+        15
+      ],
+      "possible_outcomes": [
+        0,
+        1
+      ],
+      "p_one": "1/2",
+      "entropy_bits": 1.0,
+      "truth": 1,
+      "truth_in_support": true
+    },
+    {
+      "forecast_id": "w15:precursors_only:probabilistic:t3",
+      "world_id_join_only": 15,
+      "issued_epoch": 3,
+      "protocol": "precursors_only",
+      "mode": "probabilistic",
+      "candidate_bitset": 49152,
+      "candidate_count": 2,
+      "compatible_world_ids": [
+        14,
+        15
+      ],
+      "possible_outcomes": [
+        0,
+        1
+      ],
+      "p_one": "1/2",
+      "entropy_bits": 1.0,
+      "truth": 1,
+      "truth_in_support": true
+    }
+  ],
+  "counterexamples": {
+    "historical_nonidentification": {
+      "past_regime": "R=0, all eight P,Q,E combinations, all Y=0",
+      "same_history_under_three_laws": true,
+      "all_model_comparisons": [
+        {
+          "world_id": 0,
+          "R": 0,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 0
+        },
+        {
+          "world_id": 1,
+          "R": 0,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 0
+        },
+        {
+          "world_id": 2,
+          "R": 0,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 0
+        },
+        {
+          "world_id": 3,
+          "R": 0,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 0
+        },
+        {
+          "world_id": 4,
+          "R": 0,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 0
+        },
+        {
+          "world_id": 5,
+          "R": 0,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 0
+        },
+        {
+          "world_id": 6,
+          "R": 0,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 0
+        },
+        {
+          "world_id": 7,
+          "R": 0,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 0
+        },
+        {
+          "world_id": 8,
+          "R": 1,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 1
+        },
+        {
+          "world_id": 9,
+          "R": 1,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 1
+        },
+        {
+          "world_id": 10,
+          "R": 1,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 1
+        },
+        {
+          "world_id": 11,
+          "R": 1,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 1
+        },
+        {
+          "world_id": 12,
+          "R": 1,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 1
+        },
+        {
+          "world_id": 13,
+          "R": 1,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 1
+        },
+        {
+          "world_id": 14,
+          "R": 1,
+          "Y_always_zero": 0,
+          "Y_declared_model": 0,
+          "Y_equals_R": 1
+        },
+        {
+          "world_id": 15,
+          "R": 1,
+          "Y_always_zero": 0,
+          "Y_declared_model": 1,
+          "Y_equals_R": 1
+        }
+      ],
+      "laws": [
+        {
+          "law": "Y=0",
+          "P_one_given_R1": "0"
+        },
+        {
+          "law": "Y=R*P*Q*E",
+          "P_one_given_R1": "1/8"
+        },
+        {
+          "law": "Y=R",
+          "P_one_given_R1": "1"
+        }
+      ],
+      "meaning": "Past zero frequency alone cannot identify which future structural law holds."
+    },
+    "same_possibility_support_different_positive_prior": {
+      "uniform_prior_P_Y1": "1/16",
+      "alternative_positive_weights": "weight9 on world15; weight1 on each other world; total24",
+      "alternative_P_Y1": "3/8",
+      "uniform_prior_P_Y1_given_R1": "1/8",
+      "alternative_P_Y1_given_R1": "9/16",
+      "support_in_both_models": [
+        0,
+        1
+      ],
+      "meaning": "Positive weights preserve all model possibilities while changing their probabilities; the synthetic uniform prior is an explicit choice."
+    }
+  },
+  "limitations": [
+    "No external physical validation.",
+    "E is a variable with delayed availability in a fixed finite world; no external ontological novelty is proved.",
+    "Frozen dataclasses and saved hashes are ordinary program invariants, not an external trusted timestamp.",
+    "Information not present in the declared world can make all declared candidates inadequate."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "historical_nonidentification": {
+    "past_regime": "R=0, all eight P,Q,E combinations, all Y=0",
+    "same_history_under_three_laws": true,
+    "all_model_comparisons": [
+      {
+        "world_id": 0,
+        "R": 0,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 0
+      },
+      {
+        "world_id": 1,
+        "R": 0,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 0
+      },
+      {
+        "world_id": 2,
+        "R": 0,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 0
+      },
+      {
+        "world_id": 3,
+        "R": 0,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 0
+      },
+      {
+        "world_id": 4,
+        "R": 0,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 0
+      },
+      {
+        "world_id": 5,
+        "R": 0,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 0
+      },
+      {
+        "world_id": 6,
+        "R": 0,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 0
+      },
+      {
+        "world_id": 7,
+        "R": 0,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 0
+      },
+      {
+        "world_id": 8,
+        "R": 1,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 1
+      },
+      {
+        "world_id": 9,
+        "R": 1,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 1
+      },
+      {
+        "world_id": 10,
+        "R": 1,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 1
+      },
+      {
+        "world_id": 11,
+        "R": 1,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 1
+      },
+      {
+        "world_id": 12,
+        "R": 1,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 1
+      },
+      {
+        "world_id": 13,
+        "R": 1,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 1
+      },
+      {
+        "world_id": 14,
+        "R": 1,
+        "Y_always_zero": 0,
+        "Y_declared_model": 0,
+        "Y_equals_R": 1
+      },
+      {
+        "world_id": 15,
+        "R": 1,
+        "Y_always_zero": 0,
+        "Y_declared_model": 1,
+        "Y_equals_R": 1
+      }
+    ],
+    "laws": [
+      {
+        "law": "Y=0",
+        "P_one_given_R1": "0"
+      },
+      {
+        "law": "Y=R*P*Q*E",
+        "P_one_given_R1": "1/8"
+      },
+      {
+        "law": "Y=R",
+        "P_one_given_R1": "1"
+      }
+    ],
+    "meaning": "Past zero frequency alone cannot identify which future structural law holds."
+  },
+  "same_possibility_support_different_positive_prior": {
+    "uniform_prior_P_Y1": "1/16",
+    "alternative_positive_weights": "weight9 on world15; weight1 on each other world; total24",
+    "alternative_P_Y1": "3/8",
+    "uniform_prior_P_Y1_given_R1": "1/8",
+    "alternative_P_Y1_given_R1": "9/16",
+    "support_in_both_models": [
+      0,
+      1
+    ],
+    "meaning": "Positive weights preserve all model possibilities while changing their probabilities; the synthetic uniform prior is an explicit choice."
+  }
+}

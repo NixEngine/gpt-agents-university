@@ -1,0 +1,64 @@
+{
+  "round": "R026",
+  "producer": "GPT /root/rap1_c18_r024",
+  "recorded_at_utc": "2026-12-13T23:45:44.993869+00:00",
+  "scope": "producer root files only; independent review subdirectory and runtime caches excluded",
+  "self_excluded": "MANIFEST.json",
+  "files": [
+    {
+      "path": "DEMO_RESULTADO.json",
+      "bytes": 377,
+      "sha256": "0ca08c6bc9ad27c509f074e1901ffed0dad6559346edaa8547d0cdc212687c8c"
+    },
+    {
+      "path": "JOURNAL_DEMO.jsonl",
+      "bytes": 8265,
+      "sha256": "4eec2ce349e6ac0d6662e191a387aeb5f82eb571b0d804e2cb0ab92950c62a66"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6032,
+      "sha256": "f49ec7b5436d8d44c634888577ae1424a033eaee378389b822349592b0c6ac0b"
+    },
+    {
+      "path": "REQUISITOS.md",
+      "bytes": 5117,
+      "sha256": "53250f9b6cff47fb0b55e66efd556ee207aa0037bab1842e139945c8345fb8fb"
+    },
+    {
+      "path": "STATUS.json",
+      "bytes": 1425,
+      "sha256": "64901d29eb0c0ae0a7bbfff2e49567902fd57279484646127dc44f0ed8bd8db3"
+    },
+    {
+      "path": "TESTES_PRODUTOR.json",
+      "bytes": 3198,
+      "sha256": "293bc894a6f574144957b70d4c005f993e3ffe4390c30e762f03fa7e053e81fd"
+    },
+    {
+      "path": "TESTES_PRODUTOR.txt",
+      "bytes": 4173,
+      "sha256": "1046f13386a52c949f0584a2684e7bfb03999558231ffdbbee2300a1483fd1c3"
+    },
+    {
+      "path": "demo.py",
+      "bytes": 4000,
+      "sha256": "a9e2e379b4a40c65d82c34e2e2169daf68d21fdc20b317ae2bd097b007088c56"
+    },
+    {
+      "path": "run_checks.py",
+      "bytes": 1944,
+      "sha256": "63845ddee2e5dd2a6f0f4376b1d9feb9f89728b55b2a5441056152dc4efbcfe6"
+    },
+    {
+      "path": "temporal_ledger.py",
+      "bytes": 12106,
+      "sha256": "73d690c35cbefbd9f63217b247e1ccdd1556fad452e14d9611b376ee07c6de8c"
+    },
+    {
+      "path": "test_temporal_ledger.py",
+      "bytes": 13643,
+      "sha256": "6696d32650ab804bcd5ee90bcc4e2440b194e5a2783e4aa92a667bdf086ab534"
+    }
+  ]
+}

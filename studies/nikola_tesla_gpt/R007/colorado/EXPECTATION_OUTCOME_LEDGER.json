@@ -1,0 +1,101 @@
+{
+  "round": "Tesla R007",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "status": "historical reconstruction, not prospective preregistration",
+  "time_semantics": {
+    "historical_note_date": "date printed in consulted edition",
+    "exact_record_time": "not available from this excerpt",
+    "observation_target_time": "time the historical statement addresses, often approximate",
+    "current_audit_date": "2026-12-13",
+    "modern_proposals": "not executed"
+  },
+  "records": [
+    {
+      "id": "T01",
+      "pdf_pages": [
+        93,
+        94
+      ],
+      "historical_note_date": "1899-07-23",
+      "target": "past storm comparison as narrated",
+      "observed_report": "All three detectors respond to estimated30mile distance; rotating ones continue regularly to estimated50miles; tapper becomes irregular after sensitivity adjustment.",
+      "interpretation": "Rotation may improve sensitivity/recovery. Disturbance cessation probably storm cessation.",
+      "open": "No independent event list or exact timing; settings not wholly constant.",
+      "forecast_or_possibility": "Useful candidate instrument; no quantified universal range bound inferred."
+    },
+    {
+      "id": "T02",
+      "pdf_pages": [
+        95
+      ],
+      "historical_note_date": "1899-07-23",
+      "target": "previous evening trial and current interpretation",
+      "earlier_response": "7500V trial had seemed effective; later repeat unsatisfactory.",
+      "later_explanation": "A bad jar is said to have shorted one bank during previous trial.",
+      "epistemic_class": "retrospective diagnosis in narrative",
+      "open": "No independent failure measurement shown; preserve prior assumed and later inferred apparatus separately."
+    },
+    {
+      "id": "T03",
+      "pdf_pages": [
+        96
+      ],
+      "historical_note_date": "1899-07-24",
+      "target": "outcomes of sequential changes to primary capacity",
+      "expectation": "After totalfourfold capacity, considerable response expected at firstundertone.",
+      "reported_outcome": "Almost nothing despite repeated adjustments.",
+      "candidate_explanations": [
+        "small arc might fail to establish oscillation, author judges less probable",
+        "resonance may be narrow enough to miss during adjustment"
+      ],
+      "time_order_evidence": "Narrative states expectation/outcome; exact time of writing unavailable.",
+      "not_inferred": "No frequency of success and no probability distribution supplied."
+    },
+    {
+      "id": "T04",
+      "pdf_pages": [
+        97,
+        98
+      ],
+      "historical_note_date": "1899-07-24",
+      "target": "explanation of maximum with some regulating turns still included",
+      "first_explanation": "Removing regulation raises excitation.",
+      "discriminating_observation": "Maximum is reached before all regulating turns are removed.",
+      "revised_explanation": "Tradeoff between increased excitation and detuning in coupled systems.",
+      "author_confidence": "Strong confidence stated by author; length-based interpretation rejected as improbable.",
+      "review_status": "Interpretive sequence preserved; no independent model selection performed."
+    },
+    {
+      "id": "T05",
+      "pdf_pages": [
+        98,
+        99
+      ],
+      "historical_note_date": "1899-07-24",
+      "target": "future possible reception range",
+      "reported_reference": "Sparks associated with grounding points60feet apart.",
+      "assumptions": [
+        "voltage inversely proportional to distance squared",
+        "reference voltage estimated10000V",
+        "receiver threshold assumed0.0001V"
+      ],
+      "derived_range_miles_approximately": 113.63636363636364,
+      "record_class": "conditional extrapolation",
+      "future_outcome_needed": "Actual reception records across distance and controlled propagation paths.",
+      "not_inferred": "No reported reception at114miles in this excerpt; no probability assigned."
+    },
+    {
+      "id": "T06",
+      "pdf_pages": [
+        96,
+        100
+      ],
+      "historical_note_date": "1899-07-24",
+      "target": "future communications using sharp tuning or rarefied vessels",
+      "basis": "Observed sharp adjustment; idealized surface/capacitance arguments and claimed prior experience with bulbs.",
+      "record_class": "possibilities and intended applications",
+      "open": "Neither nearabsoluteprivacy nor equivalent-capacity performance of a compact particle ensemble demonstrated here.",
+      "separation": "Mutual-screening exclusion is a mathematical assumption, not observed universal absence of interaction."
+    }
+  ]
+}

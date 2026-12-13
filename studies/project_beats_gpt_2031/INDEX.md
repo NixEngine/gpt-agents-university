@@ -93,3 +93,8 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R025 — escolha ativa, contexto e CASCATA
 
 [Relatório](R025/RELATORIO_R025.md) · [Retomada](R025/RETOMADA_R025_TESLA_R006.json). Modelo de seleção da próxima observação; correção de fragmentos através de configuração, com falha inicial preservada; leitura integral de CASCATA Prumo791linhas. Revisões:11 grupos do modelo;44/44 probes do adaptador após34/38 inicial. [BVG completa](https://drive.google.com/drive/folders/1thd3lvlfd4m2o1RqXC0CvhLvaeFHJNKC).
+
+
+## R026 — épocas, previsões e rastros
+
+[Relatório](R026/RELATORIO_R026.md) · [Retomada](R026/RETOMADA_R026_TESLA_R007.json) · [Formulação de Júnior](R026/LOCAL_RELATIVITY_FORMULACAO_JUNIOR.md). Modelo de previsões com17 grupos do produtor e15 de revisão; ledger com28 testes e72 verificações independentes; revisão preservada sem apagar falha inicial do revisor. [Dados completos BVG](https://drive.google.com/drive/folders/1tOmMcpuEHDuc21C7g8s_lbSgZ_WFghJg).

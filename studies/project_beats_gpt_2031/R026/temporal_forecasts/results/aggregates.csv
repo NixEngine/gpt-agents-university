@@ -1,0 +1,9 @@
+protocol,issued_epoch,target_epoch,uniform_world_count,mean_brier_exact,expected_entropy_bits
+precursors_only,0,4,16,15/256,0.3372900666170139
+precursors_only,1,4,16,7/128,0.2717822215997982
+precursors_only,2,4,16,1/32,0.125
+precursors_only,3,4,16,1/32,0.125
+innovation_sensor,0,4,16,15/256,0.3372900666170139
+innovation_sensor,1,4,16,7/128,0.2717822215997982
+innovation_sensor,2,4,16,1/32,0.125
+innovation_sensor,3,4,16,0,0.0

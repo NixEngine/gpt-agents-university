@@ -1,0 +1,7 @@
+{
+  "source": "temporal_forecasts/results/forecasts_all.csv",
+  "sha256": "0693d879d113c7d2294e9aea1a4cb66a58873d2ccc6e93658a983a14db19ab9b",
+  "points": 8,
+  "selection": "all probabilistic records for mean; world15 named before visualization",
+  "simulation": true
+}

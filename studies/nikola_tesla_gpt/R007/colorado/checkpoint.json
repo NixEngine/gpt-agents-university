@@ -1,0 +1,22 @@
+{
+  "round": "Tesla R007",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_edition_year": 1978,
+  "completed_pdf_pages": [
+    93,
+    100
+  ],
+  "completed_printed_pages": [
+    98,
+    105
+  ],
+  "next_pdf_page": 101,
+  "next_printed_page": 106,
+  "historical_entry_in_progress": "1899-07-24",
+  "last_context": "Capacitance from equal surface arrangements; mutual-screening exclusion; wire-diameter/logarithmic comparison. Next page not read in this round.",
+  "text_lines_read": 400,
+  "full_page_images_inspected": 8,
+  "extra_formula_details_inspected": 1,
+  "arithmetic_reconstructions": 7,
+  "remote_publication_by_this_agent": false
+}

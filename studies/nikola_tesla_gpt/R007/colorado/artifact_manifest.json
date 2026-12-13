@@ -1,0 +1,133 @@
+{
+  "round": "Tesla R007",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "files": [
+    {
+      "path": "ESTUDO_COLORADO_R007.md",
+      "bytes": 12059,
+      "sha256": "3198f670813395e28b0c3342b402cbbcac4a5e0ffa81d4ec36ecfbbbc525b804"
+    },
+    {
+      "path": "EXPECTATION_OUTCOME_LEDGER.json",
+      "bytes": 4672,
+      "sha256": "0c5b7fd6e107109d2ca3de5cc43bb39be3ba2c5835ab8f554c7825be21ac2f72"
+    },
+    {
+      "path": "VISUAL_NOTES.md",
+      "bytes": 2504,
+      "sha256": "aeca3ca203c043cbd1781b1e456ac0bb458a5625ee2f460945332430eab1c5e1"
+    },
+    {
+      "path": "audit_quantities.py",
+      "bytes": 6169,
+      "sha256": "f4753f86919e95dcd75ccb551ede97f5b5f0ea385d210d34d896e3c7928ea241"
+    },
+    {
+      "path": "checkpoint.json",
+      "bytes": 693,
+      "sha256": "e0d3d6dd287aa5cf2f9ca2b0407b8f2351cf58eaef40c6f3a7596a7680d8edb5"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 1787,
+      "sha256": "5f0fd2afaeabc3adb70a87b00c6978cf60b9c5a18ea1501201b06e4bcf717ad7"
+    },
+    {
+      "path": "coverage.json",
+      "bytes": 4832,
+      "sha256": "dc3e5faf5771e005ee0c0b8edda5f47bd4a1b78e18485680fa35789393feb22e"
+    },
+    {
+      "path": "images/pdf_093.png",
+      "bytes": 260628,
+      "sha256": "9d4b6efd1b6df858bf58bd478b9599fe0fa501bf6accb3a6c15092f2d5cebc3c"
+    },
+    {
+      "path": "images/pdf_094.png",
+      "bytes": 213664,
+      "sha256": "ca4982028ea4392eb0fe401785b6ceb9ed7931a730ac2a4ff31dc67f3d23565f"
+    },
+    {
+      "path": "images/pdf_095.png",
+      "bytes": 302532,
+      "sha256": "63c0991902c24f82d3a8e1f2b195dd56fe2d93f1d3322ad3166ae1d7c878300b"
+    },
+    {
+      "path": "images/pdf_096.png",
+      "bytes": 225126,
+      "sha256": "bfe80614c11e11cc3b5f9152afaad625576b523484fc5be233c9d3e3cb919d60"
+    },
+    {
+      "path": "images/pdf_097.png",
+      "bytes": 212894,
+      "sha256": "635ea9c3884c36ba504bab32708249929b276c7ad9bd92dbb7f911da647b7d7e"
+    },
+    {
+      "path": "images/pdf_098.png",
+      "bytes": 232365,
+      "sha256": "59fb35cb598faacac1e4656550a80e7adf20940275a191b80e6fedcfd320e2ae"
+    },
+    {
+      "path": "images/pdf_099.png",
+      "bytes": 151777,
+      "sha256": "4827b0f4817180f1b87e5076928ae51c134375f78e8a6448447a0bc342d8b81d"
+    },
+    {
+      "path": "images/pdf_099_formula_detail.png",
+      "bytes": 223824,
+      "sha256": "13501117b077b50f3308741dc9922ef7ae0f16e42e5914e786bce71b2b554330"
+    },
+    {
+      "path": "images/pdf_100.png",
+      "bytes": 209501,
+      "sha256": "8f7efdeec2290f9933204a9dc9a0df2269b7d06431f1760b239e52a2d821373c"
+    },
+    {
+      "path": "quantities_audit.json",
+      "bytes": 5420,
+      "sha256": "f2f10fe6b0cc51961133df5bd46744d939851e3d0d24b8d6e113b1eadbbe38e0"
+    },
+    {
+      "path": "text/pdf_093.txt",
+      "bytes": 4244,
+      "sha256": "2729f3db0ffac45bbc9ae65b06a43e745739972d9abcfa9f4c37b8624375e21d"
+    },
+    {
+      "path": "text/pdf_094.txt",
+      "bytes": 3207,
+      "sha256": "61453d7658a5c8048dfcc58d42fda0e25820a5a0852325953fdf873730f75703"
+    },
+    {
+      "path": "text/pdf_095.txt",
+      "bytes": 4940,
+      "sha256": "ecb978ffdd42d54662a85cbbad5eaadabf3e490b73dc0bea6bc6e4a7998c27f0"
+    },
+    {
+      "path": "text/pdf_096.txt",
+      "bytes": 3343,
+      "sha256": "06c38d61ff3e14b0198b930d6b3c66372b47a0cca378a385ec771ebe6be7483c"
+    },
+    {
+      "path": "text/pdf_097.txt",
+      "bytes": 3490,
+      "sha256": "52cdf6121357fce2d7eba2ff0fa93b4dd11d3fefcba370766596ff97a878bb0e"
+    },
+    {
+      "path": "text/pdf_098.txt",
+      "bytes": 3640,
+      "sha256": "fc5089f158889c36ab2366f25c6b6c7a6b8b76dd14ca4ac4e7fd035a30b5dd97"
+    },
+    {
+      "path": "text/pdf_099.txt",
+      "bytes": 1957,
+      "sha256": "f10c1c7d10ff2650fb7f1737e881b26d4afeb0f9d9c1a0258650d03160d74a08"
+    },
+    {
+      "path": "text/pdf_100.txt",
+      "bytes": 3046,
+      "sha256": "8a653beb4a3217e0305315bebd7b983e40b45608643a5e8627973b9ec5ff374c"
+    }
+  ],
+  "self_excluded": true,
+  "remote_publication_by_this_agent": false
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Kalman1960",
+    "url": "https://cs-www.cs.yale.edu/homes/yry/readings/general/Kalman1960.pdf",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "name": "Dawid1984",
+    "url": "https://people.csail.mit.edu/jrennie/trg/papers/dawid-prequential-84.pdf",
+    "bytes": 1929130,
+    "sha256": "18e1ec7f8a8dde32578b771aed7b5387c988c0d0903579ef0095ad06cdfacc79",
+    "pages": 16
+  },
+  {
+    "name": "Gneiting2007",
+    "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+    "bytes": 556804,
+    "sha256": "d31a0c5f0ae8fec1a0a6544db5d056645b2d7296d71b44a2e8efb293c7d87ba2",
+    "pages": 20
+  }
+]

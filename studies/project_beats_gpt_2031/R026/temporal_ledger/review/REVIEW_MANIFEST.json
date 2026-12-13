@@ -1,0 +1,36 @@
+{
+  "kind": "independent_temporal_ledger_review",
+  "producer_modified": false,
+  "files": [
+    {
+      "path": "RESULTS.json",
+      "bytes": 310,
+      "sha256": "338b3f37f795c81ea9c5877ec5c4250c36078ee1a80559d5de1ca626edb79e06"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 6982,
+      "sha256": "d5e59b809c81fc78734c3409662bec80ab8e4e318cbc53e68cc60c12f4222138"
+    },
+    {
+      "path": "journals_all.jsonl",
+      "bytes": 16819,
+      "sha256": "17d236f01cee3f10f0374d8efc2628ba4fc21e6f0d040aa01629c9572267de06"
+    },
+    {
+      "path": "probes_independent.py",
+      "bytes": 14247,
+      "sha256": "7b5e828d07946f4189d465e83150db1017da35b30e7dc2ef7fc7aa4c9a90b0a1"
+    },
+    {
+      "path": "receipts_all.jsonl",
+      "bytes": 39452,
+      "sha256": "fe2ad7332083de7d90be6fad3dd235fb11d89aa81bd32e6bd18479d0a1c298b1"
+    }
+  ],
+  "checks_passed": 72,
+  "checks_total": 72,
+  "ledger_instances": 7,
+  "receipt_rows": 72,
+  "journal_rows": 31
+}

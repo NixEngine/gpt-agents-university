@@ -1,0 +1,17 @@
+world_id,world,observed_epoch,observed_Y,regime_R,precursor_A,innovation_E,status
+0,"[0, 0, 0, 0]",4,0,0,0,0,synthetic_later_outcome
+1,"[0, 0, 0, 1]",4,0,0,0,1,synthetic_later_outcome
+2,"[0, 0, 1, 0]",4,0,0,0,0,synthetic_later_outcome
+3,"[0, 0, 1, 1]",4,0,0,0,1,synthetic_later_outcome
+4,"[0, 1, 0, 0]",4,0,0,0,0,synthetic_later_outcome
+5,"[0, 1, 0, 1]",4,0,0,0,1,synthetic_later_outcome
+6,"[0, 1, 1, 0]",4,0,0,1,0,synthetic_later_outcome
+7,"[0, 1, 1, 1]",4,0,0,1,1,synthetic_later_outcome
+8,"[1, 0, 0, 0]",4,0,1,0,0,synthetic_later_outcome
+9,"[1, 0, 0, 1]",4,0,1,0,1,synthetic_later_outcome
+10,"[1, 0, 1, 0]",4,0,1,0,0,synthetic_later_outcome
+11,"[1, 0, 1, 1]",4,0,1,0,1,synthetic_later_outcome
+12,"[1, 1, 0, 0]",4,0,1,0,0,synthetic_later_outcome
+13,"[1, 1, 0, 1]",4,0,1,0,1,synthetic_later_outcome
+14,"[1, 1, 1, 0]",4,0,1,1,0,synthetic_later_outcome
+15,"[1, 1, 1, 1]",4,1,1,1,1,synthetic_later_outcome

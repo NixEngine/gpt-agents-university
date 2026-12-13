@@ -1,0 +1,15 @@
+{
+  "initial_execution": "failed",
+  "initial_exception": "ZeroDivisionError",
+  "initial_code_sha256": "f14ac15b420c1652d130421aaad6583b1ee1e6cfb8364bf722f9dece8d99c96a",
+  "cause": "Reviewer assigned A mask0x8888 for wrong bit positions.",
+  "correction": "A mask0xc0c0; actual P,Q are bits4 and2.",
+  "producer_changed": false,
+  "initial_failure_preserved": true,
+  "corrected_execution": "15/15 passed",
+  "final_strengthened_execution": "15/15 passed; additionally complete forecast-ID grid, outcome fields and explicit counterexample world tables checked",
+  "final_code_sha256": "4195b870beb7e40730465b9bef8c3f9739a7f23261f4e7d64db5efa5bd4f008d",
+  "repeated_successes_not_added_as_new_cases": true,
+  "plot_inspected": true,
+  "plot_layout_revision": "Caption spacing corrected after visual inspection; final PNG inspected."
+}

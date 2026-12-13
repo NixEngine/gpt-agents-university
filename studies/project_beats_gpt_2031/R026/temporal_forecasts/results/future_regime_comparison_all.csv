@@ -1,0 +1,9 @@
+world_id,condition,historical_frequency_one,conditional_model_probability_one,later_outcome,historical_zero_brier,conditional_model_brier
+8,future regime R=1,0,1/8,0,0,1/64
+9,future regime R=1,0,1/8,0,0,1/64
+10,future regime R=1,0,1/8,0,0,1/64
+11,future regime R=1,0,1/8,0,0,1/64
+12,future regime R=1,0,1/8,0,0,1/64
+13,future regime R=1,0,1/8,0,0,1/64
+14,future regime R=1,0,1/8,0,0,1/64
+15,future regime R=1,0,1/8,1,1,49/64

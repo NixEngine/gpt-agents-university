@@ -1,0 +1,70 @@
+{
+  "review": "R026 independent temporal forecast review",
+  "producer_sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8",
+  "files": [
+    {
+      "path": "INDEPENDENT_RESULTS.json",
+      "bytes": 11493,
+      "sha256": "28fc5b1f906c96a3ecd8038e5cde4071492f5f891f4f618474a1a6a074a756b6"
+    },
+    {
+      "path": "REVIEW_EXECUTION_HISTORY.json",
+      "bytes": 836,
+      "sha256": "a36c7784a2fe393b9498a1fb62d967cb7e303ea88eb6ad27c7a83d60dbf5bf43"
+    },
+    {
+      "path": "REVISAO_INDEPENDENTE_R026.md",
+      "bytes": 5660,
+      "sha256": "cae7053c3966b95d0f95b7f5ab146e497a68d34206649d2178ef040ccc482be9"
+    },
+    {
+      "path": "build_figure.py",
+      "bytes": 2093,
+      "sha256": "155d8817eab39be42bfb489c5bb2c5dedb0acbb5911516ec465ab5a6dc9d3686"
+    },
+    {
+      "path": "counterexamples.json",
+      "bytes": 3264,
+      "sha256": "d666c6017458813dca16293112ff051a79d4caec79f5d210d8784cb39aa0c91b"
+    },
+    {
+      "path": "entropy_individual_and_mean.png",
+      "bytes": 140409,
+      "sha256": "12b003f537a4d5ae34a9b41d9c77309ca0ae7244113421bec5c14233f247eb2e"
+    },
+    {
+      "path": "entropy_individual_and_mean.svg",
+      "bytes": 85184,
+      "sha256": "86d6a7fcd24a8928c71f3b3e099a53016404417fa58b9568f9f850d5628cb23c"
+    },
+    {
+      "path": "history/INITIAL_FAILURE.txt",
+      "bytes": 303,
+      "sha256": "2bc432d4afe94b66cb8307d094ed1f8a1ccf39639953100a76efda080025cf17"
+    },
+    {
+      "path": "history/INITIAL_REVIEW.py",
+      "bytes": 13404,
+      "sha256": "f14ac15b420c1652d130421aaad6583b1ee1e6cfb8364bf722f9dece8d99c96a"
+    },
+    {
+      "path": "independent_review.py",
+      "bytes": 14262,
+      "sha256": "4195b870beb7e40730465b9bef8c3f9739a7f23261f4e7d64db5efa5bd4f008d"
+    },
+    {
+      "path": "recomputed_scores_all.jsonl",
+      "bytes": 22743,
+      "sha256": "a9fb678feb4f38c3561e644d7579061e622a25cb51f331a9f6a38c3cc254071e"
+    },
+    {
+      "path": "reconstructed_forecasts_all.jsonl",
+      "bytes": 94524,
+      "sha256": "e1848c82a9a2cb04be1b047b4875e3f840bbda78501aa3dd54ab7e257b774e6c"
+    }
+  ],
+  "self_excluded": true,
+  "producer_imported_or_executed": false,
+  "producer_modified": false,
+  "remote_publication_by_this_agent": false
+}

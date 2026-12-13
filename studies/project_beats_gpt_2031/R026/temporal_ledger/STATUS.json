@@ -1,0 +1,32 @@
+{
+  "round": "R026",
+  "producer": "GPT /root/rap1_c18_r024",
+  "status": "implementation_complete_producer_checks_passed_ready_for_independent_review",
+  "requirements": "REQUISITOS.md, written before code",
+  "code": "temporal_ledger.py",
+  "code_sha256": "73d690c35cbefbd9f63217b247e1ccdd1556fad452e14d9611b376ee07c6de8c",
+  "tests": "TESTES_PRODUTOR.json",
+  "producer_test_cases": 28,
+  "producer_passed": 28,
+  "producer_failures": 0,
+  "independent_review": "Requested by root; separate from producer checks and this manifest",
+  "demonstration": {
+    "journal": "JOURNAL_DEMO.jsonl",
+    "record_count": 14,
+    "synthetic": true,
+    "physical_measurements_performed": false
+  },
+  "temporal_scope": "local clock/epoch pairs; no implicit cross-epoch translation",
+  "append_only_scope": "logical API, not tamper-resistant storage",
+  "availability_scope": "declared explicit evidence and model availability, not unrecorded knowledge",
+  "no_physical_control_integration": true,
+  "no_R025_class_integration": true,
+  "policies_authorize_actions": false,
+  "remote_mutations": false,
+  "runtime_dependencies": "Python standard library",
+  "known_limits": [
+    "Physical provenance and timestamps are declarations, not authenticated",
+    "Continuous measurements and clock/reference translations are outside this categorical prototype",
+    "Export preserves data; no journal import/replay API in this round"
+  ]
+}

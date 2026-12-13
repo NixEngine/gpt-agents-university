@@ -1,0 +1,150 @@
+{
+  "round": "GPT2031_R026",
+  "tesla_round": "R007",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "previous_closed_commit": "c3405a81a5d24ac625b5e292805b99b3cab13ba0",
+  "origin": "Júnior: observadores com épocas-alvo distintas; possibilidades, probabilidades e rastros",
+  "latest_user_formulation": "Observado (probabilidades), Observação (colapso das possibilidades futuras), Observador (epoch)",
+  "formulation_status": "User philosophical proposal preserved with attribution; operational mapping separately documented",
+  "forecast_model": {
+    "producer_checks": 17,
+    "independent_review_groups": 15,
+    "counts": {
+      "forecasts": 256,
+      "candidate_checks": 4096,
+      "outcomes": 16,
+      "scores": 128,
+      "set_only_unscored": 128,
+      "historical_records": 8,
+      "interventions": 16
+    },
+    "code_sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8",
+    "probabilities": "uniform prior declared, not inferred from historical frequencies",
+    "novelty": "E becomes available to the observer; it already belongs to declared finite world",
+    "reviewer_initial_failure": "ZeroDivisionError from wrong reviewer bit mask; preserved; producer unchanged"
+  },
+  "ledger": {
+    "producer_tests": 28,
+    "independent_review_checks": 72,
+    "review_instances": 7,
+    "review_receipts": 72,
+    "review_journal_records": 31,
+    "demo_records": 14,
+    "code_sha256": "73d690c35cbefbd9f63217b247e1ccdd1556fad452e14d9611b376ee07c6de8c",
+    "physical_provenance_authenticated": false,
+    "logical_append_only": true,
+    "integrated_with_R025_control": false
+  },
+  "forecast_exports": {
+    "count": 256,
+    "new_forecasts": 0,
+    "results": {
+      "kind": "context_export_validation",
+      "new_forecasts_created": 0,
+      "new_model_executions": 0,
+      "exported_existing_forecasts": 256,
+      "probabilistic": 128,
+      "possibilities_only": 128,
+      "checks_passed": 10,
+      "checks_total": 10,
+      "checks": [
+        {
+          "name": "256_envelopes_256_unique_existing_IDs",
+          "passed": true
+        },
+        {
+          "name": "raw_record_bytes_identical",
+          "passed": true
+        },
+        {
+          "name": "parsed_record_content_identical",
+          "passed": true
+        },
+        {
+          "name": "raw_record_hashes_match",
+          "passed": true
+        },
+        {
+          "name": "snapshot_hashes_recomputed",
+          "passed": true
+        },
+        {
+          "name": "model_hashes_recomputed",
+          "passed": true
+        },
+        {
+          "name": "128_probabilistic_envelopes_carry_declared_prior",
+          "passed": true
+        },
+        {
+          "name": "128_set_only_envelopes_have_prior_null",
+          "passed": true
+        },
+        {
+          "name": "envelope_hashes_recomputed",
+          "passed": true
+        },
+        {
+          "name": "source_forecasts_unchanged",
+          "passed": true
+        }
+      ],
+      "original_forecasts_file_sha256": "901f79fe36f553abd605d450446558f6e29998627df33707570e5ac41f6cd329",
+      "model_definition_sha256": "0078f984ece36de5bb82408b26db6962456d3c8f9acdccb8189d62e4e117b0a0",
+      "prior_definition_sha256": "3c3101cdcd6aaa7c59f2bcba2dc71beaf7504820d5e95b1b3131bed766e8159f",
+      "envelopes_file_sha256": "0451cb685a4ba96f7c4b946aba295a7b4d811123b5701525fe445e97fb111554",
+      "producer_code_sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8",
+      "producer_requirements_sha256": "9e00ec4b826103adac224733dc87fdd2137a0e41b5049d13e20beae98dfab8da",
+      "timestamp_authentication": false
+    }
+  },
+  "tesla": {
+    "round": "Tesla R007",
+    "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+    "source_edition_year": 1978,
+    "completed_pdf_pages": [
+      93,
+      100
+    ],
+    "completed_printed_pages": [
+      98,
+      105
+    ],
+    "next_pdf_page": 101,
+    "next_printed_page": 106,
+    "historical_entry_in_progress": "1899-07-24",
+    "last_context": "Capacitance from equal surface arrangements; mutual-screening exclusion; wire-diameter/logarithmic comparison. Next page not read in this round.",
+    "text_lines_read": 400,
+    "full_page_images_inspected": 8,
+    "extra_formula_details_inspected": 1,
+    "arithmetic_reconstructions": 7,
+    "remote_publication_by_this_agent": false
+  },
+  "peer_reading": {
+    "source": "1zg53X5O0DoowGvwuQKJnm7iNhoPp1uQzaG-moTNIXZM",
+    "modified": "2026-12-13T23:05:25.478Z",
+    "full_returned_text_read": true,
+    "source_lines": 97,
+    "linked_attachments_read": false,
+    "source_results_reproduced": false
+  },
+  "open_threads": [
+    "Tesla PDF101/printed106; entry24July1899",
+    "Integrate forecast envelopes and ledger with real ingress provenance",
+    "Explicit clock/reference translation with uncertainty",
+    "Evaluate observation and intervention costs against action deadline",
+    "Import Cedro/Gemini drainage time series; keep acquisition intervals",
+    "Prumo fault class timing within reported1.602ms; spatial/transient thermal replacement",
+    "RAP1 C18 full article access remains pending; no new pages inR026",
+    "DJI no new reading inR026; preserve R024 mode/firmware conditions"
+  ],
+  "folders": {
+    "R026": "https://drive.google.com/drive/folders/1tOmMcpuEHDuc21C7g8s_lbSgZ_WFghJg",
+    "Tesla_R007": "https://drive.google.com/drive/folders/111FOLXWspWUpOzIfx_ZTOCB0MmNVCGp_"
+  },
+  "start_checkpoint": "https://drive.google.com/file/d/1CdHqZte-nNDyyhgfhLF4fNQmfcd21rgF/view",
+  "physical_experiment": false,
+  "hardware_authority": false,
+  "publication_receipt": "RECIBO_FINAL_R026_TESLA_R007.json is created only after remote verification"
+}

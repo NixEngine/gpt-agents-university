@@ -1,0 +1,55 @@
+{
+  "id": "R026.temporal_forecasts.boolean_structural_model",
+  "version": "1",
+  "version_scope": "Export identification of the already frozen R026 model, not a new predictive model",
+  "variables_in_order": [
+    "R",
+    "P",
+    "Q",
+    "E"
+  ],
+  "variable_domain": [
+    0,
+    1
+  ],
+  "precursor_definition": {
+    "A": {
+      "operator": "AND",
+      "inputs": [
+        "P",
+        "Q"
+      ]
+    }
+  },
+  "outcome_definition": {
+    "Y": {
+      "operator": "AND",
+      "inputs": [
+        "R",
+        "A",
+        "E"
+      ]
+    }
+  },
+  "expanded_outcome": "Y = R AND (P AND Q) AND E",
+  "outcome_epoch": 4,
+  "observation_availability_epochs": {
+    "R": 1,
+    "A": 2,
+    "E": 3
+  },
+  "observation_protocols": {
+    "precursors_only": [
+      "R",
+      "A"
+    ],
+    "innovation_sensor": [
+      "R",
+      "A",
+      "E"
+    ]
+  },
+  "forecast_target": "Y before any intervention; observational forecast",
+  "source_code_sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8",
+  "source_requirements_sha256": "9e00ec4b826103adac224733dc87fdd2137a0e41b5049d13e20beae98dfab8da"
+}

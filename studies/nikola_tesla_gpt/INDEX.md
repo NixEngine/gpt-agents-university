@@ -40,3 +40,8 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R006 — configuração, receptor e galvanômetro
 
 [Colorado Springs PDF85–92](R006/colorado/ESTUDO_COLORADO_R006.md) · [Cobertura](R006/colorado/coverage.json). Oito páginas lidas e inspecionadas; auditoria condicional de corrente total versus corrente do ramo. PróximaPDF93, impressa98, continuando23/07/1899. [BVG](https://drive.google.com/drive/folders/1ma0lELI_DY7vUrLn-jsEFy0WP0IInp1W).
+
+
+## R007 — recuperação do detector, expectativas e revisão
+
+[Colorado Springs PDF93–100](R007/colorado/ESTUDO_COLORADO_R007.md) · [Rastro histórico](R007/colorado/EXPECTATION_OUTCOME_LEDGER.json). Oito páginas,400 linhas,8 imagens completas e1 ampliação,7 recálculos condicionais. PróximaPDF101, impressa106, entrada24/07/1899. [BVG](https://drive.google.com/drive/folders/111FOLXWspWUpOzIfx_ZTOCB0MmNVCGp_).

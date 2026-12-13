@@ -1,0 +1,11 @@
+{
+  "kind": "independent_temporal_ledger_API_review",
+  "producer_tests_imported": false,
+  "source_sha256": "73d690c35cbefbd9f63217b247e1ccdd1556fad452e14d9611b376ee07c6de8c",
+  "checks_passed": 72,
+  "checks_total": 72,
+  "ledger_instances": 7,
+  "receipt_rows": 72,
+  "journal_rows": 31,
+  "failures": []
+}

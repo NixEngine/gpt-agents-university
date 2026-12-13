@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "physical_measurements_performed": false,
+  "record_count": 14,
+  "original_forecast_still_issued_at": 110,
+  "original_evidence_unchanged": [
+    "obs-A-1",
+    "obs-foreign-event"
+  ],
+  "revision_temporal_class": "retrodiction/smoothing",
+  "comparison_v1_probability": 0.3,
+  "comparison_v2_probability": 0.7,
+  "policy_authorizes_action": false
+}

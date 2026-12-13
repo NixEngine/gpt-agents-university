@@ -1,0 +1,147 @@
+{
+  "root": "R026/temporal_forecasts",
+  "producer_frozen": true,
+  "files": [
+    {
+      "path": "ESTUDO_PREVISOES_TEMPORAIS_R026.md",
+      "bytes": 8392,
+      "sha256": "89d267cfd7b9ba44f9511a9ca7e0e77f7c864833a606e6db3d634e4ab142816a"
+    },
+    {
+      "path": "EXECUTION_HISTORY.json",
+      "bytes": 1343,
+      "sha256": "42aa83a4f60c061687d46b12fe70b3fa203ec7eeb870d2912966ea58dca66e34"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 2539,
+      "sha256": "9e00ec4b826103adac224733dc87fdd2137a0e41b5049d13e20beae98dfab8da"
+    },
+    {
+      "path": "history/INITIAL_PRODUCER.py",
+      "bytes": 13626,
+      "sha256": "53e92f8d21129b6dccf750c2bf04d05af71a24ff0530e31084d9ffd54de8b4f2"
+    },
+    {
+      "path": "history/INITIAL_RESULTS.json",
+      "bytes": 4133,
+      "sha256": "ab36109895979fd71eb406da9aa65c319b01d405ba49dceeaaaf1794af3e9e3a"
+    },
+    {
+      "path": "history/INITIAL_RESULT_HASHES.json",
+      "bytes": 2253,
+      "sha256": "bbe910b30d74c97af0abe0a3af9ed811192c181147d82d73c506ca4d2d849156"
+    },
+    {
+      "path": "results/RESULTS.json",
+      "bytes": 4197,
+      "sha256": "b994f9fc1492b03d579d5e4e8fe877fc1254e0bf53e1fe0846bbc6afe7d9949c"
+    },
+    {
+      "path": "results/aggregates.csv",
+      "bytes": 436,
+      "sha256": "5b759c121bf086dc49ead279ca7d5765bce5985f434286fbc3693e381aab781c"
+    },
+    {
+      "path": "results/aggregates.jsonl",
+      "bytes": 1317,
+      "sha256": "eaf8db1fcd3104a0844f6e580a73f058ecac3ad6160dd4740510032e56902d1a"
+    },
+    {
+      "path": "results/candidate_checks_all_including_rejected.csv",
+      "bytes": 315946,
+      "sha256": "422e5ce4cf23473746434901f0fd9c583eeb4b86eca58dde000cc7da61fe8bff"
+    },
+    {
+      "path": "results/candidate_checks_all_including_rejected.jsonl",
+      "bytes": 774608,
+      "sha256": "c08098ee518e4bfe3bf41a9f0169a543b70d1ae5ba15769741a670c1f914b5fd"
+    },
+    {
+      "path": "results/causal_intervention_all.csv",
+      "bytes": 1646,
+      "sha256": "9d8682df3643063c74e8ed96ca72a4497cf6369a241b8a36a646573af6405aa0"
+    },
+    {
+      "path": "results/causal_intervention_all.jsonl",
+      "bytes": 4678,
+      "sha256": "30c3b65777be18151acd3b568c0d1b5c0f13be370aee36d69b58adcf7ad5ed25"
+    },
+    {
+      "path": "results/forecasts_all.csv",
+      "bytes": 85531,
+      "sha256": "0693d879d113c7d2294e9aea1a4cb66a58873d2ccc6e93658a983a14db19ab9b"
+    },
+    {
+      "path": "results/forecasts_all.jsonl",
+      "bytes": 148360,
+      "sha256": "901f79fe36f553abd605d450446558f6e29998627df33707570e5ac41f6cd329"
+    },
+    {
+      "path": "results/future_regime_comparison_all.csv",
+      "bytes": 434,
+      "sha256": "6a204330185fc959040714eefa15bdce1bed88e7b612b9ba2b03f8b7750b4612"
+    },
+    {
+      "path": "results/future_regime_comparison_all.jsonl",
+      "bytes": 1703,
+      "sha256": "10c2d83b0dd79a3d2d3b3bf69e4a1e2399ba93b28f1a7a503312246e0326eb3f"
+    },
+    {
+      "path": "results/historical_records_all.csv",
+      "bytes": 142,
+      "sha256": "2f965321fb9d7b0ff04cb08c9f759d67ecd933daadfb8762d5c3d1c22b2f1742"
+    },
+    {
+      "path": "results/historical_records_all.jsonl",
+      "bytes": 592,
+      "sha256": "6f83db2f277733e6834f0e57b92cf808d2ee5b8d31ebb68c6043a8837fb66b5e"
+    },
+    {
+      "path": "results/illustrative_branches.csv",
+      "bytes": 1052,
+      "sha256": "d5059da2ecfe5a5242abad688805e29d79b4c60b724a88b1590ec43d605654ca"
+    },
+    {
+      "path": "results/illustrative_branches.jsonl",
+      "bytes": 1560,
+      "sha256": "3460344ac21c17e8fb46313ce3fe5e3cea3e708fd9a257f6acb4e5e9592bfa7c"
+    },
+    {
+      "path": "results/outcomes_all.csv",
+      "bytes": 921,
+      "sha256": "f2cf15248abfefaeb1e6e774a7bf6e9644eff6dd4a3052cb0fa4c266373cd53f"
+    },
+    {
+      "path": "results/outcomes_all.jsonl",
+      "bytes": 2662,
+      "sha256": "03628edae204d03d754babe572f9ad3cdb92bcf627546b2adf38e93966eadbad"
+    },
+    {
+      "path": "results/scores_all.csv",
+      "bytes": 11053,
+      "sha256": "08f2419d458ef76d64ed621f02f5251d57a4d93b5a4fa2c49c663d2ed100c8ce"
+    },
+    {
+      "path": "results/scores_all.jsonl",
+      "bytes": 37395,
+      "sha256": "a0479df59293d48e49cbea2ce39b5b455baa9ccae5969e47ee1fa6c255358b70"
+    },
+    {
+      "path": "results/unscored_possibility_forecasts.csv",
+      "bytes": 11972,
+      "sha256": "6d5cfb16c1d644c5025f56eb126afe19238ae916d89b3117cb9b273c315da15a"
+    },
+    {
+      "path": "results/unscored_possibility_forecasts.jsonl",
+      "bytes": 15920,
+      "sha256": "f9d0518b685638451ff7e38f85cfff01edac622440fc574dac010594045e9d0d"
+    },
+    {
+      "path": "temporal_forecasts.py",
+      "bytes": 13839,
+      "sha256": "58aaf7beebe544712f94d88e5f63360798413ea8d9a0e0f13f1d179e762ee5e8"
+    }
+  ],
+  "physical_experiment": false
+}
