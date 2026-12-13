@@ -1,0 +1,18 @@
+{
+  "date_local": "2026-12-13",
+  "scope": "Provenance and package checks; no control simulation or hardware validation",
+  "original_count": 14,
+  "original_bytes": 1201454,
+  "all_original_sizes_and_sha256_match_current_preserved_metadata": true,
+  "full_document_reads_recorded": 9,
+  "directed_source_reads_recorded": 4,
+  "inventory_files_inspected": 1,
+  "parent_packages_unchanged": [
+    "Project_Beats_GPT_2031_R008_Completo.zip",
+    "Project_Beats_GPT_2031_R008A_Completo.zip"
+  ],
+  "new_control_runs": 0,
+  "new_hardware_tests": 0,
+  "proposed_scenarios_unexecuted": 10,
+  "review_resolution": "CPU telemetry mapping clarified as an explicit unit contract with conversion only when the target requires it."
+}

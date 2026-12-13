@@ -16,3 +16,7 @@ Os documentos e os manifestos das rodadas anteriores permanecem preservados. Cad
 ## R008A — Px, Zero_Core e aprendizagem motora · 13/12/2026
 
 [Relatório e contrato](R008A/README.md). Mapeamento de código existente e proposta de integração com a cápsula ativa, com aprendizagem corporal progressiva. 19 originais preservados; leitura e limites rastreados. Adendo documental, sem execução de fontes, firmware ou testes físicos; R008 preservada.
+
+## R008B — Gerenciamento, B777 e Ethernet · 13/12/2026
+
+[Relatório e contrato](R008B/README.md). Controle local na perda da rede, sequência/idade/configuração dos comandos, telemetria X9, prioridades de cargas e confirmação física. 14 originais preservados e alcance de leitura explícito. Nenhum programa recebido ou sistema físico executado; R008/R008A preservadas.

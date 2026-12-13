@@ -1,0 +1,30 @@
+{
+  "schema":"GPT2031.R008B.state.v1",
+  "date_local":"2026-12-13",
+  "timezone":"America/Sao_Paulo",
+  "status":"documentary_transfer_and_contract_complete",
+  "parent_rounds_modified":false,
+  "originals_preserved":14,
+  "original_bytes":1201454,
+  "full_document_reads":9,
+  "directed_source_reads":4,
+  "inventory_files_inspected":1,
+  "source_code_executions":0,
+  "simulations_run_this_round":0,
+  "hardware_tests_run":0,
+  "historical_results_reproduced":false,
+  "full_rag_package_downloaded":false,
+  "rag_queries_executed":false,
+  "rag_inventory_records_checked":63,
+  "rag_inventory_pages":5906,
+  "rag_fragments_reported_not_revalidated":16983,
+  "acceptance_scenarios_proposed":10,
+  "numerical_control_deadlines_selected":false,
+  "network_topology_selected":false,
+  "tsn_deployed":false,
+  "review":{
+    "boeing777":"No material error found in semantics or scope.",
+    "ethernet":"Clarified that CPU unit conversion is conditional on the target contract, not an already established integration defect."
+  },
+  "next_evidence":"A measured isolated subsystem with local control, command gates, declared absence policy, network fault injection and separate physical feedback; no hardware action taken in this round."
+}

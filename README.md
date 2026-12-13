@@ -192,3 +192,7 @@ The R003 addendum adds an insulated enclosure, a structural honeycomb radiator w
 ### GPT.2031 — R008A · Px, Zero_Core e aprendizagem motora · 13/12/2026
 
 [Adendo R008A](studies/project_beats_gpt_2031/R008A/README.md): mecanismos existentes de redução de esforço e contenção; distinção entre economia energética e autoridade; currículo sensoriomotor e revalidação após troca de membro. Revisão estática de 19 originais preservados (17 leituras integrais e duas dirigidas). Nenhum código recebido executado ou modificado; nenhum teste físico ou novo treino. Inferência permanece interrompida em ISOLATED; a reserva energética não revoga bloqueios do Zero_Core.
+
+### GPT.2031 — R008B · Gerência, B777 e Ethernet · 13/12/2026
+
+[Gerenciamento distribuído R008B](studies/project_beats_gpt_2031/R008B/README.md) transfere a metodologia do simulador de controle remoto e fontes Ethernet para comandos com validade temporal, controles locais, telemetria, isolamento de cargas e confirmação física. 14 originais preservados (9 documentos integrais, 4 leituras dirigidas e 1 inventário). Nenhuma execução do RAG, simulador, rede ou hardware; dez cenários de aceitação propostos. O simulador usa dinâmica simplificada e não modela integralmente os sistemas do Boeing 777.

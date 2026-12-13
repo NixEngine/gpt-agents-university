@@ -1,0 +1,74 @@
+{
+  "schema":"GPT2031.R008B.distributed_management_proposal.v1",
+  "date_local":"2026-12-13",
+  "status":"documentary_proposal_not_deployed",
+  "parent_rounds":["R008","R008A"],
+  "physical_actions_executed":false,
+  "source_code_executed":false,
+  "command_fields":["schema_version","issuer_id","issuer_generation","receiver_id","receiver_generation","body_configuration_id","reference_epoch","sequence","time_domain","issued_at","clock_uncertainty","application_deadline","requested_action","units","local_limits","authority_reference","absence_policy_id"],
+  "command_applicability":[
+    "Valid current authority and allowed work class",
+    "Identity and generation correspond to the current module and body configuration",
+    "Sequence ordering does not replace age or reference checks",
+    "Age bound is valid under the declared clock relationship",
+    "Local physical limits and the current state allow the requested action",
+    "Delayed arrivals after a communication outage remain subject to every gate"
+  ],
+  "execution_evidence_states":["requested","admitted","applied","physically_confirmed","rejected","expired","unconfirmed","unknown"],
+  "ack_is_physical_confirmation":false,
+  "message_authenticity_is_current_applicability":false,
+  "clock_contract":{
+    "source_timestamp_required":true,
+    "collector_timestamp_distinct_from_sensor_timestamp":true,
+    "monotonic_domain_includes_process_and_boot_generation":true,
+    "cross_domain_subtraction_requires_valid_clock_relation":true,
+    "maximum_clock_uncertainty_ms":null,
+    "maximum_command_age_ms":null,
+    "maximum_actuation_confirmation_ms":null,
+    "historical_simulator_20_60_ms_adopted":false
+  },
+  "telemetry_contract":{
+    "source":"X9 R84 schema and Ethernet read guide examined",
+    "existing_source_is_read_only":true,
+    "existing_source_control_authority":false,
+    "observed_link_fields":["admin_up","carrier","link_speed","rx_crc_errors","rx_frame_errors","carrier_changes"],
+    "missing_value":null,
+    "missing_reason_required":true,
+    "proposed_additions":["message_age_bound","sequence","queue_state","deadline_missed","clock_health","module_generation","application_service_health","physical_effect_confirmation"],
+    "cpu_unit_adapter":"Confirm the target contract; normalize percentage only if the target expects a fraction.",
+    "temperature_adapter":"Signed representation, explicit unit and validity; collector plausibility range is not the new hardware operating limit."
+  },
+  "flow_registry_template":{
+    "fields":["flow_id","producer","consumer","essential_dependencies","payload_bytes","frequency_hz","burst_bytes","queue_budget","latency_bound_ms","allowed_loss","priority_class","power_domain","clock_domain","absence_policy","reentry_conditions"],
+    "numeric_values_measured":false,
+    "candidate_classes":["protection_supervision","movement_coordination","minimum_perception","bulk_data","learning","maintenance"],
+    "ethernet_speed_is_deadline_guarantee":false,
+    "tsn_selected_or_installed":false,
+    "erps_selected_or_installed":false
+  },
+  "local_function_contracts":[
+    {"function":"electrical protection","network_loss_policy":"Independent local protection within the qualified electrical envelope","numerical_limits":null},
+    {"function":"essential thermal support","network_loss_policy":"Continue qualified local regulation if available energy and authority allow it; do not equate link loss with pump-off","numerical_limits":null},
+    {"function":"motor actuation","network_loss_policy":"Use a mechanically qualified absence policy considering support, torque, locks and energy; hold-last and power-off are not generic substitutes","numerical_limits":null},
+    {"function":"capsule agent service","network_loss_policy":"Maintain own compute, memory, perception, timing, power, thermal path and support communication while permitted","numerical_limits":null},
+    {"function":"learning and bulk work","network_loss_policy":"Defer within the current Px/Zero_Core budget; suspend exploration and candidate promotion in emergency","numerical_limits":null}
+  ],
+  "power_domain_registry_fields":["domain_id","source_ids","physical_presence","consumers","essential_dependencies","measured_power_w","state_dependent_priority","isolation_device","isolation_deadline_ms","confirmation_sensor","restoration_conditions"],
+  "redundancy_requirements":["Describe common switches, sources, connectors, sensors and software", "Loss of a shared data/power path must be represented for both services", "PoE does not create an independent energy reserve", "VLAN separation is not electrical isolation"],
+  "alert_procedure_fields":["event_id","observation","quality","age","severity","affected_domains","cause_hypothesis","hypothesis_confidence","admitted_action","deadline","expected_confirmation","actual_confirmation","raw_child_events","procedure_version","reference_sources"],
+  "raw_consequential_events_retained":true,
+  "rag_retrieval_grants_actuation_authority":false,
+  "reentry_checks":["module identity and generation", "body configuration and affected motor skills", "clock relation and fresh observations", "power and thermal conditions", "authority latches", "discard or reject old queued commands", "qualified stabilization before restored work"],
+  "proposed_scenarios":[
+    {"id":"GB01","condition":"enabled interface without carrier","executed":false},
+    {"id":"GB02","condition":"carrier up but application silent","executed":false},
+    {"id":"GB03","condition":"newer sequence carrying an expired command","executed":false},
+    {"id":"GB04","condition":"command addressed to the previous body configuration","executed":false},
+    {"id":"GB05","condition":"outage with in-flight commands still arriving","executed":false},
+    {"id":"GB06","condition":"bulk traffic competing for endpoint and link resources","executed":false},
+    {"id":"GB07","condition":"failure of shared data and power path","executed":false},
+    {"id":"GB08","condition":"node restart and clock generation change","executed":false},
+    {"id":"GB09","condition":"isolation requested but physical effect unconfirmed","executed":false},
+    {"id":"GB10","condition":"complete body-network disconnection","executed":false}
+  ]
+}

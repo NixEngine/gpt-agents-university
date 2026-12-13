@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "public_sources": [
+    {
+      "label": "P1",
+      "title": "IEEE 802.1 Time-Sensitive Networking Task Group",
+      "url": "https://1.ieee802.org/tsn/",
+      "web_ref": "turn275187274view0",
+      "scope": "Overview and families of standards; not complete normative standard",
+      "claims": [
+        "TSN is a set of standards",
+        "bounded latency low delay variation low loss objective",
+        "802.1AS synchronization and 802.1CB reliability exist in family"
+      ]
+    },
+    {
+      "label": "P2",
+      "title": "Introducing the Ethernet Alliance Power-over-Ethernet Certification Program",
+      "url": "https://ethernetalliance.org/wp-content/uploads/2018/06/Introducing-The-Ethernet-Alliance-Power-over-Ethernet-Certification-program.pdf",
+      "web_ref": "turn275187274view1",
+      "scope": "Technical PSE/PD detection/classification section, physical PDF page6; historical 2018 slide deck",
+      "claims": [
+        "PSE supplies power",
+        "PD receives it",
+        "detection and classification for compatibility and power budget"
+      ]
+    }
+  ]
+}

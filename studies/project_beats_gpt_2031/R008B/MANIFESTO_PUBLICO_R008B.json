@@ -1,0 +1,51 @@
+{
+  "date_local": "2026-12-13",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1631,
+      "sha256": "fcaa92883fe90498e762731ee4d7fb42c71ae8cd449d1834d8b48306e7fc5a6f"
+    },
+    {
+      "path": "Project_Beats_GPT_2031_R008B_B777_Ethernet.md",
+      "bytes": 16446,
+      "sha256": "fd897a703464830d11803efd466534bb0b461168c2881b6e88b5dde27f9a8f29"
+    },
+    {
+      "path": "contrato_gerenciamento_R008B.json",
+      "bytes": 6261,
+      "sha256": "a2c1f483aad78bdbdd000b97b233092458149d23c9fbf1ae79919ac89dffe450"
+    },
+    {
+      "path": "ESTADO_R008B.json",
+      "bytes": 1235,
+      "sha256": "c92f296b86b9fccfc4bec995b0023a91953dfa82165a71265791c0fb5f48c730"
+    },
+    {
+      "path": "VERIFICACAO_R008B.json",
+      "bytes": 722,
+      "sha256": "560d1ae68bc30b181d27c4952e74ee95a5408980a113081202a41128c1a7d4d8"
+    },
+    {
+      "path": "referencias_boeing777.json",
+      "bytes": 1062,
+      "sha256": "970b4f9dbef0842dff1f8ca7eecbeca39a25146346ca7037b1fdf453c342d11d"
+    },
+    {
+      "path": "referencias_ethernet.json",
+      "bytes": 1115,
+      "sha256": "44f8ab0e05223fed1f63f990f7ad51ad6c68c952e686fbea2de1dbc254231738"
+    },
+    {
+      "path": "notas/boeing777_gerenciamento.md",
+      "bytes": 14806,
+      "sha256": "d489c52007bcf9e6846aa11cebcfa84a3407818340a4c8a343ec2d5ac09a6628"
+    },
+    {
+      "path": "notas/ethernet_gerenciamento.md",
+      "bytes": 14362,
+      "sha256": "2df6bbed3c86621bd8b00e87b8d50de3a8fc3794916e1073119e15d96b096ad9"
+    }
+  ],
+  "private_identifiers_or_originals_in_public_selection": false
+}

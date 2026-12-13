@@ -1,0 +1,24 @@
+{
+  "date_local": "2026-12-13",
+  "sources": [
+    {
+      "id": "P1",
+      "title": "FAA AD 2014-11-01",
+      "url": "https://ad.easa.europa.eu/blob/20141101.pdf/AD_US-2014-11-01_1",
+      "reading_scope": "Historical summary of the FAA AD; root opened and checked the official EASA copy. No determination of current aircraft applicability."
+    },
+    {
+      "id": "P2",
+      "title": "FAA AC 25.1322-1, Flightcrew Alerting",
+      "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25.1322-1.pdf",
+      "reading_scope": "Leitura direcionada §§5–10, especialmente integridade/cascatas, prioridade, mensagens/checklists; não leitura integral das 42 páginas."
+    },
+    {
+      "id": "P3",
+      "title": "Boeing 777 Design Highlights",
+      "url": "https://www.boeing.com/content/theboeingcompany/us/en/commercial/777/design-highlights.html",
+      "reading_scope": "Seção Flight Deck, linhas de extração 108–115."
+    }
+  ],
+  "purpose": "Engineering reference and bounded transfer; not aircraft compliance assessment"
+}
