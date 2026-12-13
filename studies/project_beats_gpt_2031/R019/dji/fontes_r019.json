@@ -1,0 +1,215 @@
+{
+  "sources": [
+    {
+      "id": "T01",
+      "title": "ActiveTrackOperator — Mobile SDK legado",
+      "url": "https://developer.dji.com/api-reference/android-api/Components/Missions/DJIActiveTrackMissionOperator.html",
+      "citable_ref": "turn297899745view3",
+      "reading_scope": "Métodos e fluxo; ressalvas por modelo Mavic Air2/Air2S e M300RTK; inconsistência em acceptConfirmation observada em turn582001806view6.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T02",
+      "title": "ActiveTrackTrackingState — Mobile SDK legado",
+      "url": "https://developer.dji.com/api-reference/android-api/Components/Missions/DJIActiveTrackTrackingState.html",
+      "citable_ref": "turn297899745view4",
+      "reading_scope": "Índice, retângulo, categorias, confiança e cannotConfirmReason; não apresenta identidade biométrica ou estabilidade global do índice.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T03",
+      "title": "ActiveTrackMissionEvent — Mobile SDK legado",
+      "url": "https://developer.dji.com/api-reference/android-api/Components/Missions/DJIActiveTrackMissionEvent.html",
+      "citable_ref": "turn297899745view5",
+      "reading_scope": "Validade condicional do campo trackingState e estado anterior/atual.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T04",
+      "title": "ActiveTrackMission — Mobile SDK legado",
+      "url": "https://developer.dji.com/api-reference/android-api/Components/Missions/DJIActiveTrackMission.html",
+      "citable_ref": "turn297899745view6",
+      "reading_scope": "Seleção por retângulo versus índice; métodos usam campos diferentes.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T05",
+      "title": "ActiveTrackState — Mobile SDK legado",
+      "url": "https://developer.dji.com/api-reference/android-api/Components/Missions/DJIActiveTrackMissionState.html",
+      "citable_ref": "turn336561714view4",
+      "reading_scope": "FINDING_TRACKED_TARGET significa perda e busca do alvo anterior.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T06",
+      "title": "Air3S User Manual v1.0,2024.10",
+      "url": "https://dl.djicdn.com/downloads/DJI_Air_3S/UM/20260423/DJI_Air_3S_um_en.pdf",
+      "citable_ref": "turn336561714view2",
+      "reading_scope": "Leitura dirigida FocusTrack, páginas29–31 impressas, especialmente página30; diretório20260423 não é versão do conteúdo.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T07",
+      "title": "Mavic4Pro User Manual v1.2,2025.09",
+      "url": "https://dl.djicdn.com/downloads/mavic-4-pro/20250925/DJI_Mavic_4_Pro_User_Manual_v1.2_en.pdf",
+      "citable_ref": "turn627764185view5",
+      "reading_scope": "Leitura dirigida FocusTrack,páginas30–33 impressas; modos, limites, trocas de sujeitos próximos.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T08",
+      "title": "DJI Support — FAQs FocusTrack/ActiveTrack",
+      "url": "https://repair.dji.com/help/content?customId=01700006813&lang=en&paperDocType=ARTICLE&re=US&spaceId=17",
+      "citable_ref": "turn582001806view2",
+      "reading_scope": "Causas de falha e troca: luz,enquadramento,movimento,postura,alvo semelhante próximo; lista multissérie não substitui manual de modelo.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T09",
+      "title": "IIntelligentFlightManager — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager.html",
+      "citable_ref": "turn917804551view6",
+      "reading_scope": "API desde5.14; auto sensing, gestores separados, tipos de alvoINDEX/LOCATION/RECT.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T10",
+      "title": "IntelligentFlightInfo — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_IntelligentFlightInfo.html",
+      "citable_ref": "turn706857755view0",
+      "reading_scope": "Lista de missões suportadas pelo dispositivo conectado, missão em execução,auto sensing.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T11",
+      "title": "AutoSensingTarget — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_AutoSensingTarget.html",
+      "citable_ref": "turn706857755view1",
+      "reading_scope": "Tipo,índice,retângulo,label; contrato não declara índice como identidade persistente.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T12",
+      "title": "ISmartTrackMissionManager — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_ISmartTrackMissionManager.html",
+      "citable_ref": "turn627764185view2",
+      "reading_scope": "Callbacksstart/stop/updateMissionTarget e listenersde capacidade/informação; disponibilidade precisa qualificação por dispositivo.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T13",
+      "title": "SmartTrackInfo — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_SmartTrackMissionManager_SmartTrackInfo.html",
+      "citable_ref": "turn706857755view2",
+      "reading_scope": "isRunning é informação de execução; não é enum de confiança ou prova de identidade.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T14",
+      "title": "SmartTrackTarget — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_SmartTrackMissionManager_SmartTrackTarget.html",
+      "citable_ref": "turn706857755view3",
+      "reading_scope": "getIndex/setIndex; nenhuma garantia publicada nesta página de persistência global.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T15",
+      "title": "AutoSensingInfoListener — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_AutoSensingInfoListener.html",
+      "citable_ref": "turn917804551view7",
+      "reading_scope": "Callbacksde alvo e mudança do modelo em execução; atualização não equivale a instante de aquisição comprovado.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T16",
+      "title": "SmartTrackCapability — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_SmartTrackMissionManager_SmartTrackCapability.html",
+      "citable_ref": "turn379015597view2",
+      "reading_scope": "getSupportedTargetTypes; não é garantia sobre todos modelos.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T17",
+      "title": "AutoSensingInfo — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_AutoSensingInfo.html",
+      "citable_ref": "turn379015597view0",
+      "reading_scope": "Lista de candidatos e estado do auto sensing.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    },
+    {
+      "id": "T18",
+      "title": "SpotLightTarget — MSDKv5.21.0",
+      "url": "https://developer.dji.com/api-reference-v5/android-api/Components/IIntelligentFlightManager/IIntelligentFlightManager_SpotLightManager_SpotLightTarget.html",
+      "citable_ref": "turn379015597view1",
+      "reading_scope": "Tipos de alvoíndice,localização e retângulo; leitura dirigida dos membros.",
+      "source_type": "primary_manufacturer",
+      "retrieved_date": "2026-12-13",
+      "read_mode": "directed",
+      "physical_validation": false
+    }
+  ],
+  "source_count": 18,
+  "R018_catalog_reused": 29,
+  "R018_catalog_is_not_R019_full_rereading": true,
+  "raw_response_files": [
+    "raw_web_01.json",
+    "raw_web_02.json",
+    "raw_web_03.json",
+    "raw_web_04.json",
+    "raw_web_05.json",
+    "raw_web_06.json",
+    "raw_web_07.json",
+    "raw_web_08.json"
+  ]
+}

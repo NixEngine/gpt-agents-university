@@ -1,0 +1,32 @@
+[
+  {
+    "path": "PROBES_DIRIGIDOS_APOS.json",
+    "bytes": 16865,
+    "sha256": "f77c33c0c81fecf32299c094f5e00a70b52ebba3c503c8d91158c380535a23f3"
+  },
+  {
+    "path": "VERSAO_CORRIGIDA.json",
+    "bytes": 285,
+    "sha256": "3fa962713ca5fd984785b7ff574f88d298040e5298831c76f02edb9a219a9e4f"
+  },
+  {
+    "path": "contrato_observacao_r018.py",
+    "bytes": 10286,
+    "sha256": "13cbdb92dd163184aae30f5103de383b2c7f5d89e42926ab4ceaa4bc68aa1fc4"
+  },
+  {
+    "path": "contrato_rastreamento_v1.py",
+    "bytes": 13994,
+    "sha256": "7f6cd5dc0cbe1edf72757457934566ac1384c677881bd013acb7fba709202c19"
+  },
+  {
+    "path": "fixtures_independentes.py",
+    "bytes": 2201,
+    "sha256": "b8a6302eecd76513d42d6e2e59fc8e5c5b66c5e80a02d2258e858bae8b646760"
+  },
+  {
+    "path": "probes_dirigidos_apos.py",
+    "bytes": 5399,
+    "sha256": "229b97d2bfc592a3b27c99bb673a3d99e87e5387cdf3a6617bf521372da5ee86"
+  }
+]

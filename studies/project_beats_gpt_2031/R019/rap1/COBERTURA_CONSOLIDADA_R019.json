@@ -1,0 +1,62 @@
+{
+  "schema": "GPT2031-R019/consolidated-reading/v1",
+  "materialized_ids": 18,
+  "distinct_versions": 15,
+  "new_versions": 14,
+  "new_lines_total": 63314,
+  "new_versions_completely_read": 8,
+  "new_lines_completely_read": 24170,
+  "ids_with_full_reading_or_byte_equivalence": 12,
+  "one_version_75_lines_already_read_R018": true,
+  "remaining_versions": 6,
+  "remaining_lines": 39144,
+  "remaining": [
+    {
+      "id": "1j-26AvqtjAwOM3lT3J7L9mxY2ZOBtC2S",
+      "title": "RAP1_Technical_Content_Consolidated.pdf.analise.md",
+      "sha256": "38a4003c7576a9e909bbed47eff44eb0a8389a75dd2e6f2917195bc38906e5e0",
+      "lines": 13137,
+      "next_line": 1
+    },
+    {
+      "id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+      "title": "claim_map_v0.633.1.md",
+      "sha256": "b059c8f3ec120b1c63da955ffc96d53018cbebd47d68f5be7a548417ebb5afbc",
+      "lines": 3728,
+      "next_line": 1
+    },
+    {
+      "id": "1aD-xIvLB_S06ulHOWKTsP9EnNosWiZrN",
+      "title": "claim_map_v0.632.1.md",
+      "sha256": "0ab05ef308a6faeeba3127dcf4c8b3bbb20df48d6002eb65dd4b62f46dee8091",
+      "lines": 3684,
+      "next_line": 1
+    },
+    {
+      "id": "1BCgu_kArHARmHFYY1SPn6ZITWgn8mMHk",
+      "title": "source_registry_v0.632.1.md",
+      "sha256": "d7dab38350ec08ab375f110c648f05eef0484cd2c71fd223365b33dd3c18c99b",
+      "lines": 7560,
+      "next_line": 1
+    },
+    {
+      "id": "1QLWJ_7-cZkfYXTYBALzqixfh9lgMboZR",
+      "title": "claim_map_v0.630.1.md",
+      "sha256": "dc86a77760e08a9cd55450446f850de47bccd19d7e77be544ff5b6611580a910",
+      "lines": 3621,
+      "next_line": 1
+    },
+    {
+      "id": "1lVQk8-mYLXDgOHMMBzC3HdgveaR0LVcP",
+      "title": "source_registry_v0.630.1.md",
+      "sha256": "aee28a234bd83f528932b19fc2d6e6dc15352cb8bd5f0beaf4fa270daf825a64",
+      "lines": 7414,
+      "next_line": 1
+    }
+  ],
+  "main_front_lines": 16508,
+  "registry_front_lines": 7662,
+  "parent_R018_read_lines_not_repeated": 42558,
+  "outside_18_group_not_reclassified_here": 50,
+  "target_sources_inherited_read_status": false
+}

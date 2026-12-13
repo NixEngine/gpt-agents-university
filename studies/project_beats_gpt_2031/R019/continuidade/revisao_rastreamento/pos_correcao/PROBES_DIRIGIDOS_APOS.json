@@ -1,0 +1,410 @@
+{
+  "module_sha256": "7f6cd5dc0cbe1edf72757457934566ac1384c677881bd013acb7fba709202c19",
+  "dependency_sha256": "13cbdb92dd163184aae30f5103de383b2c7f5d89e42926ab4ceaa4bc68aa1fc4",
+  "cases": 8,
+  "passed": 8,
+  "failed": 0,
+  "results": [
+    {
+      "name": "surrogate_is_rejected_without_exception",
+      "observed": {
+        "out": {
+          "state": "SUSPENDED",
+          "reason": "missing_track_id",
+          "continuity_claim": "none",
+          "selection_generation": 1,
+          "local_instance_id": "f8725c07754f75bf19fbc27910d095f3",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "explicit-local-decision",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "da80437a2a2d084f8431ea7ad0a41f9ef977d39b15dbba7309c2850e29f32a3b"
+          },
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": null,
+          "valid_until_ns": null,
+          "checked_at_ns": 1000000001,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        },
+        "after": {
+          "state": "SUSPENDED",
+          "reason": "current_local_state",
+          "continuity_claim": "none",
+          "selection_generation": 1,
+          "local_instance_id": "f8725c07754f75bf19fbc27910d095f3",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "explicit-local-decision",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "da80437a2a2d084f8431ea7ad0a41f9ef977d39b15dbba7309c2850e29f32a3b"
+          },
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": null,
+          "valid_until_ns": null,
+          "checked_at_ns": 1000000002,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "duplicate_sequence_conflict_suspends",
+      "observed": {
+        "state": "SUSPENDED",
+        "reason": "conflicting_payload_for_event_sequence",
+        "continuity_claim": "none",
+        "selection_generation": 1,
+        "local_instance_id": "0c3d0663460962fcb7fa5f5128d0cd70",
+        "selected": {
+          "track_id": "17",
+          "target_class": "person",
+          "generation": 1,
+          "decision_ref": "explicit-local-decision",
+          "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+          "tracklet_id": "fbc1d9aacb546d6df9549bdb7101919a0480c35290ae30b1924ad7347378cd04"
+        },
+        "candidate_token": null,
+        "candidate_ref": null,
+        "observation_ref": null,
+        "valid_until_ns": null,
+        "checked_at_ns": 1000000001,
+        "identity_verified": false,
+        "selection_request_authenticated": false,
+        "actuator_authority": false,
+        "physical_actuation_state": "not_observed_by_this_contract"
+      },
+      "pass": true
+    },
+    {
+      "name": "identical_duplicate_still_does_not_renew",
+      "observed": {
+        "out": {
+          "state": "TRACKING_CONDITIONALLY",
+          "reason": "duplicate_or_out_of_order_event_ignored",
+          "continuity_claim": "conditional_tracklet",
+          "selection_generation": 1,
+          "local_instance_id": "d9211f27a7e5da8f021007815cce5f90",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "explicit-local-decision",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "a82f57d4978e43cdb8077671383b8013403a981356189f7b0ac7ab69a146e924"
+          },
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+          "valid_until_ns": 1000000099,
+          "checked_at_ns": 1000000001,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        },
+        "later": {
+          "state": "SUSPENDED",
+          "reason": "observation_expired",
+          "continuity_claim": "none",
+          "selection_generation": 1,
+          "local_instance_id": "d9211f27a7e5da8f021007815cce5f90",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "explicit-local-decision",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "a82f57d4978e43cdb8077671383b8013403a981356189f7b0ac7ab69a146e924"
+          },
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": null,
+          "valid_until_ns": null,
+          "checked_at_ns": 1000000100,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "token_snapshot_serialized_with_new_candidate",
+      "observed": {
+        "confirmation_holds_lock": true,
+        "competitor_completed_before_release": false,
+        "confirm": {
+          "state": "TRACKING_CONDITIONALLY",
+          "reason": "new_tracklet_explicitly_selected",
+          "continuity_claim": "conditional_tracklet",
+          "selection_generation": 1,
+          "local_instance_id": "76c0a51d52ac7f2a7d42477147dad78c",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "decision-A",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "e2c51d652206c865aa2d946a99ba964fb12d48a3605923a1ea06956eb894cd2a"
+          },
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+          "valid_until_ns": 1000000099,
+          "checked_at_ns": 1000000000,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        },
+        "interleaved": {
+          "state": "REASSOCIATION_PENDING",
+          "reason": "explicit_new_selection_required",
+          "continuity_claim": "none",
+          "selection_generation": 1,
+          "local_instance_id": "76c0a51d52ac7f2a7d42477147dad78c",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "decision-A",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "e2c51d652206c865aa2d946a99ba964fb12d48a3605923a1ea06956eb894cd2a"
+          },
+          "candidate_token": "78ef34282b7d47c44932417edeaaf34267f3998d79d82d0e1fc0b3d7215e8cde",
+          "candidate_ref": "efaedec85bbf849e591c2cd23c46871f25b1bebab860745a667ba78001101357",
+          "observation_ref": null,
+          "valid_until_ns": 1000000100,
+          "checked_at_ns": 1000000001,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        },
+        "final": {
+          "state": "SUSPENDED",
+          "reason": "observation_expired",
+          "continuity_claim": "none",
+          "selection_generation": 1,
+          "local_instance_id": "76c0a51d52ac7f2a7d42477147dad78c",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "decision-A",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "e2c51d652206c865aa2d946a99ba964fb12d48a3605923a1ea06956eb894cd2a"
+          },
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": null,
+          "valid_until_ns": null,
+          "checked_at_ns": 1000001000,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "cancel_linearizes_after_confirmation",
+      "observed": {
+        "confirmation_holds_lock": true,
+        "competitor_completed_before_release": false,
+        "confirm": {
+          "state": "TRACKING_CONDITIONALLY",
+          "reason": "new_tracklet_explicitly_selected",
+          "continuity_claim": "conditional_tracklet",
+          "selection_generation": 1,
+          "local_instance_id": "c86f04c3d84c9324544feabc79dcf593",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "decision-A",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "9e7889572155fc921826e5ba79816b6cb5de760498f5fdbd9c15e5ffd14b4f61"
+          },
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+          "valid_until_ns": 1000000099,
+          "checked_at_ns": 1000000000,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        },
+        "interleaved": {
+          "state": "UNSELECTED",
+          "reason": "selection_cancelled_locally",
+          "continuity_claim": "none",
+          "selection_generation": 2,
+          "local_instance_id": "c86f04c3d84c9324544feabc79dcf593",
+          "selected": null,
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": null,
+          "valid_until_ns": null,
+          "checked_at_ns": 1000000001,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        },
+        "final": {
+          "state": "UNSELECTED",
+          "reason": "current_local_state",
+          "continuity_claim": "none",
+          "selection_generation": 2,
+          "local_instance_id": "c86f04c3d84c9324544feabc79dcf593",
+          "selected": null,
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": null,
+          "valid_until_ns": null,
+          "checked_at_ns": 1000001000,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "same_scope_new_instance_rejects_old_token",
+      "observed": {
+        "first": {
+          "state": "SELECTION_PENDING",
+          "reason": "explicit_new_selection_required",
+          "continuity_claim": "none",
+          "selection_generation": 0,
+          "local_instance_id": "b7c76a4fdc00d3ee2aeaa47b15eb7b8c",
+          "selected": null,
+          "candidate_token": "e565734b8d358f72e852fa22afb55f33717d3b41ca8ed47b0dfaa5bd4ad83f88",
+          "candidate_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+          "observation_ref": null,
+          "valid_until_ns": 1000000099,
+          "checked_at_ns": 1000000000,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        },
+        "second": {
+          "state": "SELECTION_PENDING",
+          "reason": "explicit_new_selection_required",
+          "continuity_claim": "none",
+          "selection_generation": 0,
+          "local_instance_id": "417561e3a43229f2c3b36bde41520846",
+          "selected": null,
+          "candidate_token": "d18ce7264df042f695cf1f8f4400db32d8f158e23a6ff54621a4cada47363403",
+          "candidate_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+          "observation_ref": null,
+          "valid_until_ns": 1000000099,
+          "checked_at_ns": 1000000000,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        },
+        "reject": {
+          "state": "SELECTION_PENDING",
+          "reason": "candidate_token_not_current",
+          "continuity_claim": "none",
+          "selection_generation": 0,
+          "local_instance_id": "417561e3a43229f2c3b36bde41520846",
+          "selected": null,
+          "candidate_token": "d18ce7264df042f695cf1f8f4400db32d8f158e23a6ff54621a4cada47363403",
+          "candidate_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+          "observation_ref": null,
+          "valid_until_ns": 1000000099,
+          "checked_at_ns": 1000000000,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        }
+      },
+      "pass": true
+    },
+    {
+      "name": "crop_geometry_change_requires_new_scope",
+      "observed": {
+        "state": "SUSPENDED",
+        "reason": "scope_mismatch_requires_new_session",
+        "continuity_claim": "none",
+        "selection_generation": 1,
+        "local_instance_id": "938ef31fba6936ce7c7a33fcf11689a3",
+        "selected": {
+          "track_id": "17",
+          "target_class": "person",
+          "generation": 1,
+          "decision_ref": "explicit-local-decision",
+          "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+          "tracklet_id": "ebf871cca7b5d9804779bd5bafa7089287963c0a405f8391ee7baf33b6f7904b"
+        },
+        "candidate_token": null,
+        "candidate_ref": null,
+        "observation_ref": null,
+        "valid_until_ns": null,
+        "checked_at_ns": 1000000001,
+        "identity_verified": false,
+        "selection_request_authenticated": false,
+        "actuator_authority": false,
+        "physical_actuation_state": "not_observed_by_this_contract"
+      },
+      "pass": true
+    },
+    {
+      "name": "hidden_identity_oracle_remains_unverified",
+      "observed": {
+        "oracle_before": "physical-A",
+        "oracle_after": "physical-B",
+        "oracle_not_in_input": true,
+        "out": {
+          "state": "TRACKING_CONDITIONALLY",
+          "reason": "same_tracklet_conditionally_continues",
+          "continuity_claim": "conditional_tracklet",
+          "selection_generation": 1,
+          "local_instance_id": "ace412b74bd70fec417e97510ebad7f9",
+          "selected": {
+            "track_id": "17",
+            "target_class": "person",
+            "generation": 1,
+            "decision_ref": "explicit-local-decision",
+            "initial_observation_ref": "9d2bcce9aee0194d61b49d14d5fd83c909515cf15ef4d6662e34f8f6e96331e6",
+            "tracklet_id": "25f4ca1c3efad530b54733a411f130a193a42da820ebb5c655065c9b32663ca9"
+          },
+          "candidate_token": null,
+          "candidate_ref": null,
+          "observation_ref": "1f6245931c65b2ab7f9c63193826877daae59193026ea24d3e93756093be1724",
+          "valid_until_ns": 1000000100,
+          "checked_at_ns": 1000000001,
+          "identity_verified": false,
+          "selection_request_authenticated": false,
+          "actuator_authority": false,
+          "physical_actuation_state": "not_observed_by_this_contract"
+        }
+      },
+      "pass": true
+    }
+  ],
+  "method": "directed follow-up only; frozen prior version preserved; no actuator IO"
+}

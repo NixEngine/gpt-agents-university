@@ -1,0 +1,1 @@
+{"schema": "GPT2031-R019/tracklet-replay/v1", "synthetic_only": true, "physical_validation": false, "actuator_authority": false, "passed": 45, "total": 45}

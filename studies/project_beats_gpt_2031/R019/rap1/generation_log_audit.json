@@ -1,0 +1,3306 @@
+{
+  "method": "mechanical audit performed after complete sequential reading; counts are of log records, not independently verified executions or target contents",
+  "sha256": "e750e7175035a89cf36ea6bd5acab956061423467a33261d78a33a6b40ec1354",
+  "lines": 5442,
+  "event_counts": {
+    "main_start": 3,
+    "iter_files_done": 3,
+    "source_start": 1953,
+    "hash_start": 903,
+    "hash_done": 901,
+    "text_start": 835,
+    "text_done": 837,
+    "write_artifacts_start": 3,
+    "main_done": 3
+  },
+  "malformed_lines": [
+    {
+      "line": 2477,
+      "raw": "tes=3398780"
+    }
+  ],
+  "clock_order_reversals": [
+    {
+      "previous_line": 565,
+      "previous_timestamp": "2026-05-26T15:34:39.413305Z",
+      "line": 566,
+      "timestamp": "2026-05-26T15:34:39.413059Z"
+    }
+  ],
+  "markers": [
+    {
+      "line": 1,
+      "timestamp": "2026-05-26T15:33:32.356140Z",
+      "event": "main_start",
+      "detail": null
+    },
+    {
+      "line": 2,
+      "timestamp": "2026-05-26T15:33:32.527666Z",
+      "event": "iter_files_done",
+      "detail": "count=651"
+    },
+    {
+      "line": 234,
+      "timestamp": "2026-05-26T15:34:18.361612Z",
+      "event": "main_start",
+      "detail": null
+    },
+    {
+      "line": 235,
+      "timestamp": "2026-05-26T15:34:18.453336Z",
+      "event": "iter_files_done",
+      "detail": "count=651"
+    },
+    {
+      "line": 2858,
+      "timestamp": "2026-05-26T15:36:29.795809Z",
+      "event": "main_start",
+      "detail": null
+    },
+    {
+      "line": 2859,
+      "timestamp": "2026-05-26T15:36:29.848810Z",
+      "event": "iter_files_done",
+      "detail": "count=651"
+    },
+    {
+      "line": 3931,
+      "timestamp": "2026-05-26T15:36:59.143372Z",
+      "event": "write_artifacts_start",
+      "detail": null
+    },
+    {
+      "line": 3937,
+      "timestamp": "2026-05-26T15:36:59.244094Z",
+      "event": "main_done",
+      "detail": null
+    },
+    {
+      "line": 5025,
+      "timestamp": "2026-05-26T15:37:39.411096Z",
+      "event": "write_artifacts_start",
+      "detail": null
+    },
+    {
+      "line": 5026,
+      "timestamp": "2026-05-26T15:37:39.478549Z",
+      "event": "main_done",
+      "detail": null
+    },
+    {
+      "line": 5441,
+      "timestamp": "2026-05-26T15:38:25.044549Z",
+      "event": "write_artifacts_start",
+      "detail": null
+    },
+    {
+      "line": 5442,
+      "timestamp": "2026-05-26T15:38:25.160913Z",
+      "event": "main_done",
+      "detail": null
+    }
+  ],
+  "unique_numeric_source_ids": 651,
+  "per_source_id_event_counts": {
+    "1": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "2": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "3": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "4": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "5": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "6": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "7": {
+      "source_start": 3
+    },
+    "8": {
+      "source_start": 3
+    },
+    "9": {
+      "source_start": 3
+    },
+    "10": {
+      "source_start": 3
+    },
+    "11": {
+      "source_start": 3
+    },
+    "12": {
+      "source_start": 3
+    },
+    "13": {
+      "source_start": 3
+    },
+    "14": {
+      "source_start": 3
+    },
+    "15": {
+      "source_start": 3
+    },
+    "16": {
+      "source_start": 3
+    },
+    "17": {
+      "source_start": 3
+    },
+    "18": {
+      "source_start": 3
+    },
+    "19": {
+      "source_start": 3
+    },
+    "20": {
+      "source_start": 3
+    },
+    "21": {
+      "source_start": 3
+    },
+    "22": {
+      "source_start": 3
+    },
+    "23": {
+      "source_start": 3
+    },
+    "24": {
+      "source_start": 3
+    },
+    "25": {
+      "source_start": 3
+    },
+    "26": {
+      "source_start": 3
+    },
+    "27": {
+      "source_start": 3
+    },
+    "28": {
+      "source_start": 3
+    },
+    "29": {
+      "source_start": 3
+    },
+    "30": {
+      "source_start": 3
+    },
+    "31": {
+      "source_start": 3
+    },
+    "32": {
+      "source_start": 3
+    },
+    "33": {
+      "source_start": 3
+    },
+    "34": {
+      "source_start": 3
+    },
+    "35": {
+      "source_start": 3
+    },
+    "36": {
+      "source_start": 3
+    },
+    "37": {
+      "source_start": 3
+    },
+    "38": {
+      "source_start": 3
+    },
+    "39": {
+      "source_start": 3
+    },
+    "40": {
+      "source_start": 3
+    },
+    "41": {
+      "source_start": 3
+    },
+    "42": {
+      "source_start": 3
+    },
+    "43": {
+      "source_start": 3
+    },
+    "44": {
+      "source_start": 3
+    },
+    "45": {
+      "source_start": 3
+    },
+    "46": {
+      "source_start": 3
+    },
+    "47": {
+      "source_start": 3
+    },
+    "48": {
+      "source_start": 3
+    },
+    "49": {
+      "source_start": 3
+    },
+    "50": {
+      "source_start": 3
+    },
+    "51": {
+      "source_start": 3
+    },
+    "52": {
+      "source_start": 3
+    },
+    "53": {
+      "source_start": 3
+    },
+    "54": {
+      "source_start": 3
+    },
+    "55": {
+      "source_start": 3
+    },
+    "56": {
+      "source_start": 3
+    },
+    "57": {
+      "source_start": 3
+    },
+    "58": {
+      "source_start": 3
+    },
+    "59": {
+      "source_start": 3
+    },
+    "60": {
+      "source_start": 3
+    },
+    "61": {
+      "source_start": 3
+    },
+    "62": {
+      "source_start": 3
+    },
+    "63": {
+      "source_start": 3
+    },
+    "64": {
+      "source_start": 3
+    },
+    "65": {
+      "source_start": 3
+    },
+    "66": {
+      "source_start": 3
+    },
+    "67": {
+      "source_start": 3
+    },
+    "68": {
+      "source_start": 3
+    },
+    "69": {
+      "source_start": 3
+    },
+    "70": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "71": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "72": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "73": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "74": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "75": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "76": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 2,
+      "text_done": 3
+    },
+    "77": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "78": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "79": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "80": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "81": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "82": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "83": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "84": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "85": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "86": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "87": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "88": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "89": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "90": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "91": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "92": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "93": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "94": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 2,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "95": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "96": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "97": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "98": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "99": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "100": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "101": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "102": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "103": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "104": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "105": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "106": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "107": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "108": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "109": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "110": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "111": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "112": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "113": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "114": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "115": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "116": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "117": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "118": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "119": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "120": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "121": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "122": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "123": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "124": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "125": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "126": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "127": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "128": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "129": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "130": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "131": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "132": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "133": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "134": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "135": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "136": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "137": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "138": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "139": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "140": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "141": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "142": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "143": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "144": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "145": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "146": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "147": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "148": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "149": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "150": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "151": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "152": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "153": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "154": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "155": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "156": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "157": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "158": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "159": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "160": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "161": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "162": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "163": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "164": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 2,
+      "text_done": 3
+    },
+    "165": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "166": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "167": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "168": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "169": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "170": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "171": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "172": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "173": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "174": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "175": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "176": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "177": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "178": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "179": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "180": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "181": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "182": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "183": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "184": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "185": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "186": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "187": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "188": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "189": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "190": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "191": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "192": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "193": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "194": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "195": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "196": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "197": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "198": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "199": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "200": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "201": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "202": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "203": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "204": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "205": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "206": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "207": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "208": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "209": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "210": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "211": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "212": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "213": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "214": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "215": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "216": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "217": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "218": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "219": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "220": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "221": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "222": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "223": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "224": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "225": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "226": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "227": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "228": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "229": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "230": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "231": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "232": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "233": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "234": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "235": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "236": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "237": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "238": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "239": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "240": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "241": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "242": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "243": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "244": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "245": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "246": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "247": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "248": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "249": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "250": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "251": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "252": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "253": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "254": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "255": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "256": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "257": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "258": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "259": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "260": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "261": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "262": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "263": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "264": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "265": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "266": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "267": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "268": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "269": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "270": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 2,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "271": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "272": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "273": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "274": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "275": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "276": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "277": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "278": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "279": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "280": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "281": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "282": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "283": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "284": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "285": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "286": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "287": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "288": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "289": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "290": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "291": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "292": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "293": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "294": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "295": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "296": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "297": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "298": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "299": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "300": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "301": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "302": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "303": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "304": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "305": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "306": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "307": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "308": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "309": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "310": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "311": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "312": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "313": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "314": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "315": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "316": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "317": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "318": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "319": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "320": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "321": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "322": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "323": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "324": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "325": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "326": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "327": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "328": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "329": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "330": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "331": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "332": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "333": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "334": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "335": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "336": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "337": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "338": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "339": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "340": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "341": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "342": {
+      "source_start": 3
+    },
+    "343": {
+      "source_start": 3
+    },
+    "344": {
+      "source_start": 3
+    },
+    "345": {
+      "source_start": 3
+    },
+    "346": {
+      "source_start": 3
+    },
+    "347": {
+      "source_start": 3
+    },
+    "348": {
+      "source_start": 3
+    },
+    "349": {
+      "source_start": 3
+    },
+    "350": {
+      "source_start": 3
+    },
+    "351": {
+      "source_start": 3
+    },
+    "352": {
+      "source_start": 3
+    },
+    "353": {
+      "source_start": 3
+    },
+    "354": {
+      "source_start": 3
+    },
+    "355": {
+      "source_start": 3
+    },
+    "356": {
+      "source_start": 3
+    },
+    "357": {
+      "source_start": 3
+    },
+    "358": {
+      "source_start": 3
+    },
+    "359": {
+      "source_start": 3
+    },
+    "360": {
+      "source_start": 3
+    },
+    "361": {
+      "source_start": 3
+    },
+    "362": {
+      "source_start": 3
+    },
+    "363": {
+      "source_start": 3
+    },
+    "364": {
+      "source_start": 3
+    },
+    "365": {
+      "source_start": 3
+    },
+    "366": {
+      "source_start": 3
+    },
+    "367": {
+      "source_start": 3
+    },
+    "368": {
+      "source_start": 3
+    },
+    "369": {
+      "source_start": 3
+    },
+    "370": {
+      "source_start": 3
+    },
+    "371": {
+      "source_start": 3
+    },
+    "372": {
+      "source_start": 3
+    },
+    "373": {
+      "source_start": 3
+    },
+    "374": {
+      "source_start": 3
+    },
+    "375": {
+      "source_start": 3
+    },
+    "376": {
+      "source_start": 3
+    },
+    "377": {
+      "source_start": 3
+    },
+    "378": {
+      "source_start": 3
+    },
+    "379": {
+      "source_start": 3
+    },
+    "380": {
+      "source_start": 3
+    },
+    "381": {
+      "source_start": 3
+    },
+    "382": {
+      "source_start": 3
+    },
+    "383": {
+      "source_start": 3
+    },
+    "384": {
+      "source_start": 3
+    },
+    "385": {
+      "source_start": 3
+    },
+    "386": {
+      "source_start": 3
+    },
+    "387": {
+      "source_start": 3
+    },
+    "388": {
+      "source_start": 3
+    },
+    "389": {
+      "source_start": 3
+    },
+    "390": {
+      "source_start": 3
+    },
+    "391": {
+      "source_start": 3
+    },
+    "392": {
+      "source_start": 3
+    },
+    "393": {
+      "source_start": 3
+    },
+    "394": {
+      "source_start": 3
+    },
+    "395": {
+      "source_start": 3
+    },
+    "396": {
+      "source_start": 3
+    },
+    "397": {
+      "source_start": 3
+    },
+    "398": {
+      "source_start": 3
+    },
+    "399": {
+      "source_start": 3
+    },
+    "400": {
+      "source_start": 3
+    },
+    "401": {
+      "source_start": 3
+    },
+    "402": {
+      "source_start": 3
+    },
+    "403": {
+      "source_start": 3
+    },
+    "404": {
+      "source_start": 3
+    },
+    "405": {
+      "source_start": 3
+    },
+    "406": {
+      "source_start": 3
+    },
+    "407": {
+      "source_start": 3
+    },
+    "408": {
+      "source_start": 3
+    },
+    "409": {
+      "source_start": 3
+    },
+    "410": {
+      "source_start": 3
+    },
+    "411": {
+      "source_start": 3
+    },
+    "412": {
+      "source_start": 3
+    },
+    "413": {
+      "source_start": 3
+    },
+    "414": {
+      "source_start": 3
+    },
+    "415": {
+      "source_start": 3
+    },
+    "416": {
+      "source_start": 3
+    },
+    "417": {
+      "source_start": 3
+    },
+    "418": {
+      "source_start": 3
+    },
+    "419": {
+      "source_start": 3
+    },
+    "420": {
+      "source_start": 3
+    },
+    "421": {
+      "source_start": 3
+    },
+    "422": {
+      "source_start": 3
+    },
+    "423": {
+      "source_start": 3
+    },
+    "424": {
+      "source_start": 3
+    },
+    "425": {
+      "source_start": 3
+    },
+    "426": {
+      "source_start": 3
+    },
+    "427": {
+      "source_start": 3
+    },
+    "428": {
+      "source_start": 3
+    },
+    "429": {
+      "source_start": 3
+    },
+    "430": {
+      "source_start": 3
+    },
+    "431": {
+      "source_start": 3
+    },
+    "432": {
+      "source_start": 3
+    },
+    "433": {
+      "source_start": 3
+    },
+    "434": {
+      "source_start": 3
+    },
+    "435": {
+      "source_start": 3
+    },
+    "436": {
+      "source_start": 3
+    },
+    "437": {
+      "source_start": 3
+    },
+    "438": {
+      "source_start": 3
+    },
+    "439": {
+      "source_start": 3
+    },
+    "440": {
+      "source_start": 3
+    },
+    "441": {
+      "source_start": 3
+    },
+    "442": {
+      "source_start": 3
+    },
+    "443": {
+      "source_start": 3
+    },
+    "444": {
+      "source_start": 3
+    },
+    "445": {
+      "source_start": 3
+    },
+    "446": {
+      "source_start": 3
+    },
+    "447": {
+      "source_start": 3
+    },
+    "448": {
+      "source_start": 3
+    },
+    "449": {
+      "source_start": 3
+    },
+    "450": {
+      "source_start": 3
+    },
+    "451": {
+      "source_start": 3
+    },
+    "452": {
+      "source_start": 3
+    },
+    "453": {
+      "source_start": 3
+    },
+    "454": {
+      "source_start": 3
+    },
+    "455": {
+      "source_start": 3
+    },
+    "456": {
+      "source_start": 3
+    },
+    "457": {
+      "source_start": 3
+    },
+    "458": {
+      "source_start": 3
+    },
+    "459": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "460": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "461": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "462": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "463": {
+      "source_start": 3
+    },
+    "464": {
+      "source_start": 3
+    },
+    "465": {
+      "source_start": 3
+    },
+    "466": {
+      "source_start": 3
+    },
+    "467": {
+      "source_start": 3
+    },
+    "468": {
+      "source_start": 3
+    },
+    "469": {
+      "source_start": 3
+    },
+    "470": {
+      "source_start": 3
+    },
+    "471": {
+      "source_start": 3
+    },
+    "472": {
+      "source_start": 3
+    },
+    "473": {
+      "source_start": 3
+    },
+    "474": {
+      "source_start": 3
+    },
+    "475": {
+      "source_start": 3
+    },
+    "476": {
+      "source_start": 3
+    },
+    "477": {
+      "source_start": 3
+    },
+    "478": {
+      "source_start": 3
+    },
+    "479": {
+      "source_start": 3
+    },
+    "480": {
+      "source_start": 3
+    },
+    "481": {
+      "source_start": 3
+    },
+    "482": {
+      "source_start": 3
+    },
+    "483": {
+      "source_start": 3
+    },
+    "484": {
+      "source_start": 3
+    },
+    "485": {
+      "source_start": 3
+    },
+    "486": {
+      "source_start": 3
+    },
+    "487": {
+      "source_start": 3
+    },
+    "488": {
+      "source_start": 3
+    },
+    "489": {
+      "source_start": 3
+    },
+    "490": {
+      "source_start": 3
+    },
+    "491": {
+      "source_start": 3
+    },
+    "492": {
+      "source_start": 3
+    },
+    "493": {
+      "source_start": 3
+    },
+    "494": {
+      "source_start": 3
+    },
+    "495": {
+      "source_start": 3
+    },
+    "496": {
+      "source_start": 3
+    },
+    "497": {
+      "source_start": 3
+    },
+    "498": {
+      "source_start": 3
+    },
+    "499": {
+      "source_start": 3
+    },
+    "500": {
+      "source_start": 3
+    },
+    "501": {
+      "source_start": 3
+    },
+    "502": {
+      "source_start": 3
+    },
+    "503": {
+      "source_start": 3
+    },
+    "504": {
+      "source_start": 3
+    },
+    "505": {
+      "source_start": 3
+    },
+    "506": {
+      "source_start": 3
+    },
+    "507": {
+      "source_start": 3
+    },
+    "508": {
+      "source_start": 3
+    },
+    "509": {
+      "source_start": 3
+    },
+    "510": {
+      "source_start": 3
+    },
+    "511": {
+      "source_start": 3
+    },
+    "512": {
+      "source_start": 3
+    },
+    "513": {
+      "source_start": 3
+    },
+    "514": {
+      "source_start": 3
+    },
+    "515": {
+      "source_start": 3
+    },
+    "516": {
+      "source_start": 3
+    },
+    "517": {
+      "source_start": 3
+    },
+    "518": {
+      "source_start": 3
+    },
+    "519": {
+      "source_start": 3
+    },
+    "520": {
+      "source_start": 3
+    },
+    "521": {
+      "source_start": 3
+    },
+    "522": {
+      "source_start": 3
+    },
+    "523": {
+      "source_start": 3
+    },
+    "524": {
+      "source_start": 3
+    },
+    "525": {
+      "source_start": 3
+    },
+    "526": {
+      "source_start": 3
+    },
+    "527": {
+      "source_start": 3
+    },
+    "528": {
+      "source_start": 3
+    },
+    "529": {
+      "source_start": 3
+    },
+    "530": {
+      "source_start": 3
+    },
+    "531": {
+      "source_start": 3
+    },
+    "532": {
+      "source_start": 3
+    },
+    "533": {
+      "source_start": 3
+    },
+    "534": {
+      "source_start": 3
+    },
+    "535": {
+      "source_start": 3
+    },
+    "536": {
+      "source_start": 3
+    },
+    "537": {
+      "source_start": 3
+    },
+    "538": {
+      "source_start": 3
+    },
+    "539": {
+      "source_start": 3
+    },
+    "540": {
+      "source_start": 3
+    },
+    "541": {
+      "source_start": 3
+    },
+    "542": {
+      "source_start": 3
+    },
+    "543": {
+      "source_start": 3
+    },
+    "544": {
+      "source_start": 3
+    },
+    "545": {
+      "source_start": 3
+    },
+    "546": {
+      "source_start": 3
+    },
+    "547": {
+      "source_start": 3
+    },
+    "548": {
+      "source_start": 3
+    },
+    "549": {
+      "source_start": 3
+    },
+    "550": {
+      "source_start": 3
+    },
+    "551": {
+      "source_start": 3
+    },
+    "552": {
+      "source_start": 3
+    },
+    "553": {
+      "source_start": 3
+    },
+    "554": {
+      "source_start": 3
+    },
+    "555": {
+      "source_start": 3
+    },
+    "556": {
+      "source_start": 3
+    },
+    "557": {
+      "source_start": 3
+    },
+    "558": {
+      "source_start": 3
+    },
+    "559": {
+      "source_start": 3
+    },
+    "560": {
+      "source_start": 3
+    },
+    "561": {
+      "source_start": 3
+    },
+    "562": {
+      "source_start": 3
+    },
+    "563": {
+      "source_start": 3
+    },
+    "564": {
+      "source_start": 3
+    },
+    "565": {
+      "source_start": 3
+    },
+    "566": {
+      "source_start": 3
+    },
+    "567": {
+      "source_start": 3
+    },
+    "568": {
+      "source_start": 3
+    },
+    "569": {
+      "source_start": 3
+    },
+    "570": {
+      "source_start": 3
+    },
+    "571": {
+      "source_start": 3
+    },
+    "572": {
+      "source_start": 3
+    },
+    "573": {
+      "source_start": 3
+    },
+    "574": {
+      "source_start": 3
+    },
+    "575": {
+      "source_start": 3
+    },
+    "576": {
+      "source_start": 3
+    },
+    "577": {
+      "source_start": 3
+    },
+    "578": {
+      "source_start": 3
+    },
+    "579": {
+      "source_start": 3
+    },
+    "580": {
+      "source_start": 3
+    },
+    "581": {
+      "source_start": 3
+    },
+    "582": {
+      "source_start": 3
+    },
+    "583": {
+      "source_start": 3
+    },
+    "584": {
+      "source_start": 3
+    },
+    "585": {
+      "source_start": 3
+    },
+    "586": {
+      "source_start": 3
+    },
+    "587": {
+      "source_start": 3
+    },
+    "588": {
+      "source_start": 3
+    },
+    "589": {
+      "source_start": 3
+    },
+    "590": {
+      "source_start": 3
+    },
+    "591": {
+      "source_start": 3
+    },
+    "592": {
+      "source_start": 3
+    },
+    "593": {
+      "source_start": 3
+    },
+    "594": {
+      "source_start": 3
+    },
+    "595": {
+      "source_start": 3
+    },
+    "596": {
+      "source_start": 3
+    },
+    "597": {
+      "source_start": 3
+    },
+    "598": {
+      "source_start": 3
+    },
+    "599": {
+      "source_start": 3
+    },
+    "600": {
+      "source_start": 3
+    },
+    "601": {
+      "source_start": 3
+    },
+    "602": {
+      "source_start": 3
+    },
+    "603": {
+      "source_start": 3
+    },
+    "604": {
+      "source_start": 3
+    },
+    "605": {
+      "source_start": 3
+    },
+    "606": {
+      "source_start": 3
+    },
+    "607": {
+      "source_start": 3
+    },
+    "608": {
+      "source_start": 3
+    },
+    "609": {
+      "source_start": 3
+    },
+    "610": {
+      "source_start": 3
+    },
+    "611": {
+      "source_start": 3
+    },
+    "612": {
+      "source_start": 3
+    },
+    "613": {
+      "source_start": 3
+    },
+    "614": {
+      "source_start": 3
+    },
+    "615": {
+      "source_start": 3
+    },
+    "616": {
+      "source_start": 3
+    },
+    "617": {
+      "source_start": 3
+    },
+    "618": {
+      "source_start": 3
+    },
+    "619": {
+      "source_start": 3
+    },
+    "620": {
+      "source_start": 3
+    },
+    "621": {
+      "source_start": 3
+    },
+    "622": {
+      "source_start": 3
+    },
+    "623": {
+      "source_start": 3
+    },
+    "624": {
+      "source_start": 3
+    },
+    "625": {
+      "source_start": 3
+    },
+    "626": {
+      "source_start": 3
+    },
+    "627": {
+      "source_start": 3
+    },
+    "628": {
+      "source_start": 3
+    },
+    "629": {
+      "source_start": 3
+    },
+    "630": {
+      "source_start": 3
+    },
+    "631": {
+      "source_start": 3
+    },
+    "632": {
+      "source_start": 3
+    },
+    "633": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "634": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "635": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 1,
+      "text_done": 1
+    },
+    "636": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "637": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "638": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "639": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3
+    },
+    "640": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "641": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "642": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "643": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "644": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "645": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "646": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "647": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "648": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "649": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "650": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    },
+    "651": {
+      "source_start": 3,
+      "hash_start": 3,
+      "hash_done": 3,
+      "text_start": 3,
+      "text_done": 3
+    }
+  },
+  "rap1_named_source_records": [
+    {
+      "line": 1791,
+      "timestamp": "2026-05-26T15:35:35.900160Z",
+      "event": "source_start",
+      "detail": "id=253 allowed=True path=freedom\\RAP1_Technical_Compendium.md"
+    },
+    {
+      "line": 2000,
+      "timestamp": "2026-05-26T15:35:44.224506Z",
+      "event": "source_start",
+      "detail": "id=253 allowed=True path=freedom\\RAP1_Technical_Compendium.md"
+    },
+    {
+      "line": 2118,
+      "timestamp": "2026-05-26T15:35:53.541705Z",
+      "event": "source_start",
+      "detail": "id=278 allowed=True path=freedom\\rivian_autonomy_processor_1_rap1_conteudo_tecnico.md"
+    },
+    {
+      "line": 2123,
+      "timestamp": "2026-05-26T15:35:54.891274Z",
+      "event": "source_start",
+      "detail": "id=279 allowed=True path=freedom\\rivian_autonomy_processor_1_rap1_technical_formula_compendium.md"
+    },
+    {
+      "line": 2496,
+      "timestamp": "2026-05-26T15:36:11.029908Z",
+      "event": "source_start",
+      "detail": "id=350 allowed=False path=handshake\\handshake_gpt_junior\\Apanhado_Presente_03_RAP1_ACM3_RivLink.md"
+    },
+    {
+      "line": 2970,
+      "timestamp": "2026-05-26T15:36:31.618698Z",
+      "event": "source_start",
+      "detail": "id=278 allowed=True path=freedom\\rivian_autonomy_processor_1_rap1_conteudo_tecnico.md"
+    },
+    {
+      "line": 2980,
+      "timestamp": "2026-05-26T15:36:32.807115Z",
+      "event": "source_start",
+      "detail": "id=279 allowed=True path=freedom\\rivian_autonomy_processor_1_rap1_technical_formula_compendium.md"
+    },
+    {
+      "line": 3417,
+      "timestamp": "2026-05-26T15:36:46.139791Z",
+      "event": "source_start",
+      "detail": "id=350 allowed=False path=handshake\\handshake_gpt_junior\\Apanhado_Presente_03_RAP1_ACM3_RivLink.md"
+    },
+    {
+      "line": 4585,
+      "timestamp": "2026-05-26T15:37:23.402201Z",
+      "event": "source_start",
+      "detail": "id=253 allowed=True path=freedom\\RAP1_Technical_Compendium.md"
+    },
+    {
+      "line": 4705,
+      "timestamp": "2026-05-26T15:37:28.177712Z",
+      "event": "source_start",
+      "detail": "id=278 allowed=True path=freedom\\rivian_autonomy_processor_1_rap1_conteudo_tecnico.md"
+    },
+    {
+      "line": 4710,
+      "timestamp": "2026-05-26T15:37:28.903261Z",
+      "event": "source_start",
+      "detail": "id=279 allowed=True path=freedom\\rivian_autonomy_processor_1_rap1_technical_formula_compendium.md"
+    },
+    {
+      "line": 5051,
+      "timestamp": "2026-05-26T15:37:40.515002Z",
+      "event": "source_start",
+      "detail": "id=350 allowed=False path=handshake\\handshake_gpt_junior\\Apanhado_Presente_03_RAP1_ACM3_RivLink.md"
+    }
+  ]
+}

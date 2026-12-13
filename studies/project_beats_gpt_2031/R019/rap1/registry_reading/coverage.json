@@ -1,0 +1,444 @@
+{
+  "source_path": "/workspace/scratch/6cf1ec619e6f/rap1_derived_r019/1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S.raw.txt",
+  "sha256": "a2abe84777b243f9db5d75d525f0abb08474ec044e2b5a789afec28ee8961b1b",
+  "bytes": 1462812,
+  "lines": 7662,
+  "mode": "sequential_model_visible_read",
+  "observed_ranges": [
+    [
+      1,
+      152
+    ],
+    [
+      153,
+      307
+    ],
+    [
+      308,
+      525
+    ],
+    [
+      526,
+      776
+    ],
+    [
+      777,
+      1033
+    ],
+    [
+      1034,
+      1286
+    ],
+    [
+      1287,
+      1556
+    ],
+    [
+      1557,
+      1816
+    ],
+    [
+      1817,
+      2040
+    ],
+    [
+      2041,
+      2274
+    ],
+    [
+      2275,
+      2440
+    ],
+    [
+      2441,
+      2609
+    ],
+    [
+      2610,
+      2842
+    ],
+    [
+      2843,
+      3077
+    ],
+    [
+      3078,
+      3343
+    ],
+    [
+      3344,
+      3615
+    ],
+    [
+      3616,
+      3835
+    ],
+    [
+      3836,
+      4034
+    ],
+    [
+      4035,
+      4266
+    ],
+    [
+      4267,
+      4459
+    ],
+    [
+      4460,
+      4632
+    ],
+    [
+      4633,
+      4819
+    ],
+    [
+      4820,
+      5007
+    ],
+    [
+      5008,
+      5208
+    ],
+    [
+      5209,
+      5411
+    ],
+    [
+      5412,
+      5607
+    ],
+    [
+      5608,
+      5800
+    ],
+    [
+      5801,
+      5981
+    ],
+    [
+      5982,
+      6170
+    ],
+    [
+      6171,
+      6366
+    ],
+    [
+      6367,
+      6529
+    ],
+    [
+      6530,
+      6724
+    ],
+    [
+      6725,
+      6901
+    ],
+    [
+      6902,
+      7097
+    ],
+    [
+      7098,
+      7255
+    ],
+    [
+      7256,
+      7446
+    ],
+    [
+      7447,
+      7662
+    ]
+  ],
+  "last_observed": 7662,
+  "complete": true,
+  "source_external_references_counted_as_read": false,
+  "notes": [
+    {
+      "range": [
+        1,
+        152
+      ],
+      "findings": "Abertura histórica v0.517-v0.514. Registro distingue cópias/hash de fonte independente, demonstração de produtora e validação física. Relata Φ 5,54 vs produtor limitado a 1, parâmetros/versões divergentes, scaffolds Rust TODO, scores LLM expandidos para vetores e referências/datasets apenas catalogados. Essas são alegações históricas do registro, não validações externas realizadas nesta leitura. Cabeçalho histórico não invalida versão cumulativa v0.633.1 por si só."
+    },
+    {
+      "range": [
+        153,
+        307
+      ],
+      "findings": "Continua v0.514, v0.513, v0.512 e abertura v0.511. Mundo Bob é apresentado como diálogo/ficção, p-valores rotulados sem dados/produtor. Digital Twin identifica linhagens 3.0 vs4.0, calibração que retorna None e conserva parâmetro padrão, Monte Carlo sem semente e arquivos VASP de entrada sem OUTCAR. Reprodução histórica de aritmética/AST não valida física. Declarações mantidas como conteúdo do registro, sem reexecutar código."
+    },
+    {
+      "range": [
+        308,
+        525
+      ],
+      "findings": "Primeira saída foi truncada no invólucro; intervalo completo reaberto sem truncamento (10.218 tokens). Registro v0.511-v0.506: tabelas EEG derivadas, residual real abaixo de pseudo sem reprodução do sinal; correção de contagem 359 para358; formatos/nomes colidentes não equivalem a identidade de conteúdo; pares Markdown/JSON e traduções não são testemunhos independentes; cadeia de dicionários e sínteses mantém lacunas e não valida arquitetura física."
+    },
+    {
+      "range": [
+        526,
+        776
+      ],
+      "findings": "Histórico v0.506-v0.501: genealogia cumulativa de dicionários, filename divergente de título interno; apanhado RAP1 GDR-CS004 é resumo, não fonte primária. Blueprint WORM/reconvergência ficcional ou proposto sem execução. Família v174 relata tags internas v173 vs nomes v174 e módulo ausente, pontos q=1 não discriminam fórmula ingênua/refinada. Distinção explícita entre aquisição integral e leitura parcial do inventário antigo."
+    },
+    {
+      "range": [
+        777,
+        1033
+      ],
+      "findings": "v0.501-v0.499 e ramos v0.477-v0.480: resultados JSON e fórmulas conferidos historicamente não equivalem a reconstruir matrizes/simulações; promoção LAW por caso único, finalizador não idempotente, condições formais incompatíveis com casos citados e cobertura15/15 com lacuna. Verificador de pacote predecessor falhava por20 caminhos ausentes. Cópias, reentradas e fragmentos de4096bytes foram diferenciados; resultados AUC/correlação sem código permanecem atribuídos."
+    },
+    {
+      "range": [
+        1034,
+        1286
+      ],
+      "findings": "Histórico v0.480-v0.486: reexecução preservada de programas não confirma a interpretação. Companheiros v79 eram v78; contagem intervalar16/16 corrige para15, H899-H913 anunciados vs5registros; polinômio mínimo/irredutibilidade não seguem das condições implementadas. Fórmula revogada reaparece em proposta. Tabela finita refuta teto6 mas não prova ilimitação. Relatos de execução pertencem ao registro, não à rodada atual."
+    },
+    {
+      "range": [
+        1287,
+        1556
+      ],
+      "findings": "Histórico v0.486-v0.492: fator enumerado não é fator sondado (218/181;1151/71); resultado vazio dentro do limite de128iterações não é ausência do objeto, probe300 recuperou partição. COMPLETE conflita com2/8 sondagens e interrupção. Resumos posteriores conservam camadas antigas; dom-only e partição completa devem ter coberturas separadas. Nenhuma execução histórica repetida por esta leitura."
+    },
+    {
+      "range": [
+        1557,
+        1816
+      ],
+      "findings": "v0.492-v0.498: universalidade alegada excede grades finitas; veredito inclui k16/20/24 não obtidos após timeout em k16. Falsidade algébrica do mecanismo de coprimalidade não implica falsidade das partições observadas. Previsão substituída sem registro, primeira ocorrência já existia; identidade de resultado não identifica mecanismo. Colisão de índice78 entre v173/v174 e atlas80 vs81ocorrências, texto temporal não sincronizado."
+    },
+    {
+      "range": [
+        1817,
+        2040
+      ],
+      "findings": "Fim ramo v0.498 e v0.518-v0.522. Versão v0.167 em ramos distintos não determina linhagem. Gerador TURR escolhe médias por condição e teste confirma separação construída, sem causalidade externa. Fórmula1/(4×30ms)=33,3Hz é reportada como erro (8,333Hz). Dados brutos são por vezes templates; inventário258/47PDF não é leitura desses itens. Relatórios p1,00/0,969 vs p1,2e-7/<1e-4 e energia35,48% vs<0,01% carecem cadeia executável da correção. Não valida clinicamente consciência."
+    },
+    {
+      "range": [
+        2041,
+        2274
+      ],
+      "findings": "v0.522-v0.527: pseudo-embedding SHA256/palavras-chave é demonstração, não semântica validada. Registro/claimmap inicial continha só cabeçalho. Normas editoriais não garantem cumprimento. Autobiografia tratada como relato autoral. Sidecars/logs/hash declarados tornam-se verificação apenas após insumos efetivos; parser reexecutado sobre logs não equivale a executar CTest. Snapshot final window.cpp ausente apesar de recibo de sucesso."
+    },
+    {
+      "range": [
+        2275,
+        2440
+      ],
+      "findings": "Tentativa ampla2275-2609 truncou; releitura em blocos menores iniciada,2275-2440 íntegro. v0.528-v0.531 registra reentradas sem multiplicar fontes. Placares/logs iguais podem ter bytes distintos; aprovação de teste não prova correção causal. Inventário soma3.848.944 vs total1.273.000, sem produtores científicos. Fontes de780+páginas apenas descritas aqui, não contadas nesta leitura."
+    },
+    {
+      "range": [
+        2441,
+        2609
+      ],
+      "findings": "Reabertura íntegra fecha a lacuna da saída ampla truncada. v0.532-v0.536: relatos TURR e cosmológicos mantidos como atribuições sem validação externa; sumário completo conserva protocolo futuro/variáveis ausentes/tabelas divergentes. CSVs rotulam a mesma data Lua Cheia100% e Nova0–1%; fonte recomendada não é recibo de aquisição. Busca nominal negativa corrigida por listagem direta que localiza arquivos."
+    },
+    {
+      "range": [
+        2610,
+        2842
+      ],
+      "findings": "v0.536-v0.542: corrigir erro barométrico não valida nova causalidade; variância pressão zero não produz fase triangular. Manuais com valores esperados e auto-geração CSV não provam experimento. Cinco espectros hashes diferentes são numericamente idênticos por exportação/delimitadores. Colunas phi divergentes por fator~9milhões e TRAVADO128 vs booleano98 exigem semânticas separadas. RESOLVIDA é valor textual sem demonstração."
+    },
+    {
+      "range": [
+        2843,
+        3077
+      ],
+      "findings": "v0.542–início v0.546: gerador phi escolhe médias por condição; reproduzir separação não demonstra causalidade narrativa. Ambiente NumPy/pandas fora dos requirements; schemas enriquecidos não coincidem com saídas do script. p=0 em 1000 permutações deve ser distinguido da correção (b+1)/(m+1). Séries sintéticas com classes codificadas; resultados ML conflitantes sem produtores. Janela 15/10–17/11 soma 34 dias, não 64; 12960 amostras a 5 min somam 45 dias. Expressão 2πc/7.83 Hz não produz milímetro. Tempos sem hardware/config comum não demonstram ganho causal. Derivada crítica 47 pontos versus 16 pontos não é mesma comparação. Arquivo busca binária com apenas LF não contém iterações; todos os 16 pontos unstable=True não estabelecem fronteira."
+    },
+    {
+      "range": [
+        3078,
+        3343
+      ],
+      "findings": "v0.546–v0.551: crítico −1.11 reproduzido historicamente por numpy.gradient é dominado por dois alpha≈−1.1 separados apenas 2.22e−16 com variâncias diferentes; bracket booleano −1.10..−1.15 não fixa crítico. Tabelas suaves sem produtor; R_coerencia=N_campo exatamente, não duas medidas. compute_R_triangle cancela fases e produz R≈1 por álgebra. SR-9713 p=1 e sem saída Granger apesar do nome. Mesmos símbolos R_delta/Re_S/critério ERC mudam definição. CSV/JSON são projeções e incorporações, não confirmação independente. Dez configurações SR-9734 têm uma única tupla de saída; geradores já impõem médias e depois imprimem causalidade. Compilar sintaxe não executa fragmentos dependentes ou chamadas antes da definição. Textos de 60 artigos externos são extrações secundárias, artigos não verificados nesta leitura."
+    },
+    {
+      "range": [
+        3344,
+        3615
+      ],
+      "findings": "v0.551–início v0.555: Rust hash textual/template primeira pessoa não evidencia LLM nem experiência. Métricas meta EWMA permanecem 0.5 sem atualização; genes podem descartar dados sem inversa. Dados brutos são resumos ou têm canais/colunas ausentes e datas incompatíveis; vazio não é zero. Registro histórico reconcilia LF de transporte com blob SHA1 antes de SHA256; homônimos não viram identidade. FFT de áudio iPhone não é EEG. Cinco CSV de serialização distinta contêm 1492 pares numericamente iguais, não cinco confirmações. Mapas 374/385 esgotados não significam corpus esgotado. v0.554.1 corrige IDs/hashes de governança e ponto de retomada: três documentos chamados ainda não lidos já tinham cobertura integral histórica, embora conversa particular estivesse na linha90. Novos artefatos R45 são listados além do universo anterior; 1175 gates ainda não avaliados."
+    },
+    {
+      "range": [
+        3616,
+        3835
+      ],
+      "findings": "v0.555–início v0.560: índices/manifestos de campanhas R45/R48 são autoria/revisão estática, sem execução nesta rodada histórica. Lease encerrada não autoriza falsa continuidade. VC24 distingue template/parâmetro/adaptador/sessão/recuperação y=F(x,theta,a,s,r), nove braços NOT_RUN; VC25 distingue representação/transporte/recuperação/decisão e suficiência informacional como requisito não prova. Acesso X9 não equivale reentrada formal. PULSAR modela gate observabilidade: nenhum alerta não prova nenhum dano; agregado +5 pode esconder segmento−40 e decisão pausa versus dano confirmado depende fixture. Download link, clique, bytes disco, restart, metadados remotos e hash declarado são evidências distintas. Ethernet RAG 63 PDFs/62 únicos e PGlite WASM declarado não é leitura dos PDFs, Docker nativo ou LLM. Não contei referências externas/arquivos listados como leitura própria."
+    },
+    {
+      "range": [
+        3836,
+        4034
+      ],
+      "findings": "v0.560–v0.563: coordenada monotônica/idade/hash/assinatura foram confundidos por feedback e corrigidos sem promover a treino ou portabilidade. Gate observabilidade, readback, reboot e sobrevida são afirmações distintas. Cancelar espera local não desfaz efeitos já processados pelo servidor; ações assíncronas precisam evidência remota. Sessão explícita não é herdada por outro app do mesmo assinante. Assinatura/desafio/frescor <15s sob sincronia não prova precisão física. Telemetria distingue null/warming_up/permission_denied/interface desligada/sem portadora; USB480Mbps não é taxa Ethernet. UI DOM/XML atual não garante estado servidor nem sensor calibrado. Restabelecer CRL não reenviou automaticamente assinatura: nova ação explícita, bom paralelo R019 sem transferência automática de autoridade."
+    },
+    {
+      "range": [
+        4035,
+        4266
+      ],
+      "findings": "v0.563–início v0.568: snapshot/playback/backtest são leitores sem reativação; RM273 passa critérios congelados, tendência nova suspende ampliação sem reescrever resultado anterior. SR-9922 resposta perdida exige reconciliar presença/autoria/entrega antes de repetir escrita; ausência observada não autoriza retry. Assinatura controle-chave não identidade organizacional; idiomas/relatórios agregadores não replicam experimento. Instalação/rollback mesmo binário versus diferentes runtimes são escopos distintos. Exportação/exclusão UI não prova apagar destino/backups. R134 audit completion_proven=false e zero aceites formais apesar de contagens técnicas. PULSAR hashes e aritmética impressa historicamente reproduzidos não demonstram simulador/semente/causalidade."
+    },
+    {
+      "range": [
+        4267,
+        4459
+      ],
+      "findings": "v0.568–início v0.572: backtest A2 com duas provas usava pesos de mesmo hash; A3 acrescentou fixture distinta sem apagar A2. Recibos espelhados não são duas execuções; digest interna não recalculada até bytes obtidos. RM274 passou C puro mas falhou fronteira0.49/0.51, max1.01 e descontinuidade0.060; RM275 suavização não autoriza implantação e parâmetros impressos não reexecutam replay. Matrizes integrais R135→136 e136→137 alteram quatro IDs diferentes, demais1171 preservados; parcial não aceite. Verificação Ed25519 com chave DER do pacote prova correspondência dos bytes/controle da chave fornecida, não confiança externa/autoria histórica/execução. Fontes-contêiner inspecionadas no histórico não se tornaram fontes lidas por mim; apenas o índice foi percorrido."
+    },
+    {
+      "range": [
+        4460,
+        4632
+      ],
+      "findings": "v0.572–v0.575: R612 código determinístico reproduziu quantização/atraso/perdas, mas não relógio/hardware; slew0.05/0.15 excede0.04 apesar saída S2 dentro de teto. R613 limitador corrige slew mas Q4 erro tracking0.30>0.25: estabilidade de comando não garante seguimento. R614 harness/JSON não localizado: apenas aritmética ideal0.23 versus robusta0.28 com teto0.25, não execução. R140 CURRENT predecessor hash diverge matriz R139 e conferência; preservado sem corrigir silenciosamente. PEP adotar instante assinado /M não é timestamp independente. TLS sessões existentes sobrevivem rotação. Fonte/ELF/licença Aurora são questões distintas e não resolvidas por hash. R615 só síntese parâmetros/resultados declarados no trecho, sem harness."
+    },
+    {
+      "range": [
+        4633,
+        4819
+      ],
+      "findings": "v0.575–início v0.579: dois limitadores0.24/0.04 deixam gargalo0.04; RM277 não diminui Q4 erro0.30 no relato sem harness. R616 saída obsoleta segura não significa disponibilidade (234/240 stale,2.5%útil). R142 resolve divergências R140/R141: matrix_predecessor_sha256 era hash do ponteiro Markdown, não matriz JSON; leitura comparadora adiciona correção sem apagar incerteza anterior. R617 distingue previsão e fonte fresca; R618 atribuição única primary/prediction/neutral e histerese reduzem transições em ensaio determinístico, não físico. R619 introduz correção de conhecimento sem reescrita da história operacional. Reinício do executor e reobtenção mesmo hash contam acesso, não nova fonte."
+    },
+    {
+      "range": [
+        4820,
+        5007
+      ],
+      "findings": "v0.579–início v0.583: R619 42previsões ligadas a medições tardias por correções append-only; duplicatas dedup e conflitos quarentena; calibração não retroativa. R620 projeção bitemporal e R621/622 disclosure separam AS_KNOWN_THEN/CURRENT e proveniência de joins/agregados. Falsa rejeição por legenda não conter literal current foi corrigida usando temporal_scope estruturado. R147/148 mantêm campos topo r146_* mas avançam referente/evidências: ambiguidade documental real, não a falsa comparação hash Markdown/JSON já resolvida. R623 OCR recupera digest inteiro mas perde métrica/valor/nfontes: hash sozinho não conserva semântica. Revogação sessão ociosa não desfaz chamadas em voo/efeitos. Novo erro hash LEIA_PRIMEIRO da v0.581 é corrigido aditivamente v0.582, sem retrovalidação."
+    },
+    {
+      "range": [
+        5008,
+        5208
+      ],
+      "findings": "v0.583–início v0.587: R624 dual digest exige vínculo representação exata+envelope semântico, mas hash não autentica emissor nem bloqueia substituição conjunta/replay. R625 programa antes não encontrado foi obtido por IDs de checkpoint e historicamente reproduzido: zero busca não era inexistência. R626 assinatura válida pode sustentar split-view; mesma época+hashes incompatíveis exige conflito, validade local não convergência. R627 só detecta quando checkpoints incompatíveis chegam a observador honesto; partição/silêncio não prova ausência de conflito. R149 resolve nome r146_* para novo material usando r149_* sem rebatizar história. Contagens inventário31/35, pasta34/38 e histórico37 são fronteiras/instantes diferentes. Cancelamento de espera antes/depois envio não é desfazer efeito remoto."
+    },
+    {
+      "range": [
+        5209,
+        5411
+      ],
+      "findings": "v0.587–início v0.591: R628 diâmetro estático não garante prazo com agenda/fanout; revisão GAU explica detecção como copresença de tokens, não autenticação,16asserções/12simulações, decisão fixa. R629 positivo caminho compacto; negativo exige log completo, incompleto indeterminado. Verificador isolado aceita paths vazio ou singleton sem domínio externo; wrapper Vetor rejeita no final mas ainda chama dependência e compara digest após importação/execução. Guarda separado demonstra zero chamadas em rejeições prévias sem provar integração/rollback. R630 janelas alinhadas passam enquanto deslizantes intermediárias falham; snapshot válido expira ao ampliar horizonte. R631 renovação incremental precisa âncora confiável+W−1sobreposição; cadeia alternativa autoconsistente possível se âncora substituída. Hash cauda não prova completude/autenticidade."
+    },
+    {
+      "range": [
+        5412,
+        5607
+      ],
+      "findings": "v0.591–início v0.595: R632 duas âncoras isoladas podem aceitar forks autoconsistentes; conflito só emerge em comparação, último recibo não prova história. Estado indeterminado difere ausência, cliente desconhece efeito backend. Acervo Gram manifesto versus D: custodial não confirmação independente; medições maio2026 não presentes. Mapas/heurísticas DNS/sinkhole/SNI/opacidade não provam causa/intenção; pseudo-MAC SHA1 de nomes não endereço interface. Dados geofísicos chamados observados estão hardcoded, reprodução aritmética não observação. Gerador context outputs falha Unicode surrogateescape; output histórico não é execução atual. Arte PCA/KNN/similaridade não acoplamento físico. Vários ZIPs apenas inventário versus membros lidos explicitamente delimitados pelo próprio índice."
+    },
+    {
+      "range": [
+        5608,
+        5800
+      ],
+      "findings": "v0.595–início v0.599: 693rotas=674nomes versus captura693nomes,45/64fora: contagem igual não população igual. Dados foco8alvos e geral38 têm mesmos horários mas populações diferentes; interface muda uma importação sem aparência básica. 267timestamps correspondem14fingerprints,217execuções sem mudança: evento de leitura não nova evidência nem mundo estável. Registro cria SR-10430/32/33/35/36 para hashes já SR-10368/66/67/69/70; mantenho como possível duplicidade de identidade documental, embora texto explique ocorrência/serialização. Capturas/folhas de contato não fontes primárias nem leitura integral miniaturas. Correção folha1 24slots→21imagens e total95→92; retomada seguinte ainda diz oito restantes após16, embora21−16=5: possível instrução de continuidade defasada a verificar na seção seguinte. Títulos Validados/finanças/crono dos PNG não prova dados/método."
+    },
+    {
+      "range": [
+        5801,
+        5981
+      ],
+      "findings": "v0.599–v0.602: séries de PNG chart*, digital_twin complete/final, MonteCarlo, métricas consciência, criptografia e mapas são saídas sem geradores/dados no lote. Prefixo/tema/metadado Matplotlib não estabelece identidade/procedência/mesma execução. Diagramas EVP Digest/KDF/MAC/PKEY/RAND descrevem transições possíveis, não execuções/segurança. Blueprint kill-switch/WORM não implantação. Referência oito originais restantes da primeira folha reaparece v0.599–601 apesar correção21células−16=5, persistindo provável retomada inconsistente. Card TURR validação completa convive com clínicaN≥300/interbrain propostas futuras; não harmonizar escopos. Rótulo reduzido turr_analise_summary resolvido como turr_analysis_summary é correção nominal, não duas fontes."
+    },
+    {
+      "range": [
+        5982,
+        6170
+      ],
+      "findings": "v0.602–v0.606: validação completa de processamento e validação clínica futura são domínios distintos. A v0.603 corrige novamente a contagem de contatos para 20 miniaturas, total 91 e 4 originais restantes; preserva-se a história das correções. Provas SHA-256/genesis reproduzidas no relato não demonstram inversão ou vantagem probabilística; equações sem carries diferem da adição modular. Arquivos JSON incluem truncamento literal ou fragmentos, impedindo completude presumida. Nomes de geradores não provam proveniência; imagens uniformes e diagramas não constituem matriz bruta. PaTH aparece como pesquisa arquitetural, sem demonstração de consciência. v0.606 separa 15 acessos de 3 novas identidades e registra reproduções históricas de hex_clean, payload e estatística; não foram reexecutadas nesta leitura."
+    },
+    {
+      "range": [
+        6171,
+        6366
+      ],
+      "findings": "v0.606–v0.610: pixels idênticos podem coexistir com bytes distintos por metadados; payloads tematicamente próximos não são o mesmo objeto. Relatos completos não fornecem anexos nem causalidade. Três vetores nonce/hash corretos não provam campanha nem aceleração, e PARAMS pode aparecer apenas em metadados. A v0.607 registra erro aritmético de tempo para 2^100 a 500 EH/s e rotações SHA-256 intermediárias erradas apesar do resultado final correto. v0.608 distingue fingerprint, warnings e lista de dependências de fontes, binários, horário ou runtime; nome invoked.timestamp não contém o tempo. v0.609 distingue fontes adquiridas, declarações de testes e execução: funções NEON delegam escalar, orquestração local não chama agentes remotos, decisões podem retornar true sem alterar parâmetro. São descrições históricas do índice, não testes reexecutados aqui."
+    },
+    {
+      "range": [
+        6367,
+        6529
+      ],
+      "findings": "v0.610–v0.613: GUI mistura estado persistido, cálculo atual e header de teste; rótulo de fonte não autentica autoria e resultado tipado pode não atingir target. JSON corrente truncado é prefixo do backup íntegro, mas a causa de interrupção continua hipótese; não se deve promover backup a verdade do runtime. Histórico com contadores coerentes contém apenas 134 hashes finais reproduzíveis entre 119192 headers, sem causa localizada. Contador de 61 decisões bem-sucedidas diverge de cinco decisões applied, cujos antes/depois permanecem iguais. Exportações cumulativas e serializações relacionadas não são ensaios independentes. Testes locais tautológicos podem passar sem sustentar títulos de validação completa; OEIS A047999 foi conflitada com constantes SHA-256 e expressão resumida não corresponde ao FIPS. Extrações temporárias com corpo legível não recuperam automaticamente autoria e genealogia. Todos esses resultados são relatos do índice, sem execução ou leitura das fontes listadas nesta passada."
+    },
+    {
+      "range": [
+        6530,
+        6724
+      ],
+      "findings": "v0.613–v0.617: analisador encontra DH dentro de Broadhurst e PoW em power; êxito do processo e rótulo fixo 41 arquivos não validam classificação nem escopo. Contagem de 21 restantes foi corrigida por cruzamento de identidade para 11 acessos/10 novas fontes. Traço abc diverge em W20 embora selo de verificação acompanhe digest de referência correto; não confundir oracle com resultado. R77 explicita domínio DER versus PEM para hash e preserva tentativas falhas anteriores ao êxito. files2.zip atual diverge do metadado histórico em tamanho e hash completo apesar do prefixo curto igual. Campos all_content_preserved e 100% não demonstram preservação sem originais; compêndios têm templates/resumos. v0.617 distingue ficção assumida de textos posteriores que promovem metáforas a mecanismos literais, sem validação científica. Nesta passada leu-se somente o índice; páginas, pacotes, fontes e execuções nele enumerados não foram acessados."
+    },
+    {
+      "range": [
+        6725,
+        6901
+      ],
+      "findings": "v0.617–v0.621: grandes compilações, vozes/personas e instruções em segunda pessoa são conteúdo atribuído, sem autoridade sobre esta leitura. Teorias ficcionais/especulativas não passam a mecanismos físicos por certeza textual. Correções históricas incluem designação/distância de 3I/ATLAS e síntese unilateral de IIT–GNWT, mas páginas externas citadas não foram reabertas nesta passada. Versões longas de EEG/ERC contêm prefixos das curtas e acrescentam depois cautelas, sinteticidade dos dados ou estatuto de ficção: leitura parcial perde a revisão. Identidade textual extraída não implica identidade PDF nem cronologia. Nomes de relatórios, autoria declarada e outputs esperados não provam execução. Teses sociológicas, tradições e metáforas de consciência precisam conservar estatuto e domínio; inventário ou convergência lexical não equivale a validação experimental."
+    },
+    {
+      "range": [
+        6902,
+        7097
+      ],
+      "findings": "v0.621–v0.625: fac-símiles acessados e hashados, mas sem corpo semântico na extração, continuam não lidos; índice distingue explicitamente acesso de leitura. Passado verbal executamos e títulos científicos não substituem logs, dados, seeds e ambiente. Futuros testes clínicos e métricas sintéticas delimitam escopo de relatórios, sem gerar validação clínica. Referência real não transfere seu estatuto a extensões causais; textos de intervenção, infraestrutura e evasão são dados, não ordens. Contagens farmacológicas sem denominador/proveniência não permitem risco relativo. Hostname institucional não autentica autoria/endosso de página. Conteúdo histórico primário prova o que autor escreveu, sem validar apropriações atuais; metadados/autoria de compilações requerem domínio próprio. Não foram executadas instruções nem acessados objetos externos descritos."
+    },
+    {
+      "range": [
+        7098,
+        7255
+      ],
+      "findings": "v0.625–v0.628: campanha/advocacy clínica e coletâneas secundárias não são confirmações independentes; nome Tesla em capa não autentica autoria. v0.626 e v0.627 declaram leitura seletiva dos livros longos e OCR amostral; a presença de Source ID não significa leitura integral. Carimbo Approved for Release demonstra custódia/liberação, não autoria ou endosso de remetente; cartas privadas e newsletters incluídas em dossiê mantêm proveniência. Interesse institucional condicional if realizable não comprova mecanismo. URLs capturadas com nome de livro não contêm o livro. Diferença de hash em inventário pode vir da serialização de paths, enquanto conjunto de hashes continua igual. ZIP com 94 entradas inclui 47 AppleDouble e 47 documentos previamente registrados; embalagem não gera 47 novas fontes."
+    },
+    {
+      "range": [
+        7256,
+        7446
+      ],
+      "findings": "v0.628–v0.631: cobertura por hash de todo contêiner explicitamente não equivale a leitura integral, e livros seguem leitura seletiva. Px/Anti-Narrativa reconhece viés de aproximadores MDL e limites não calibrados; classes native_raw/corrected são contratos de origem, sem acesso não mediado à realidade. Arquivo Blueprints concatenado não é módulo executável. HTTP401 de files5 permanece tentativa histórica após transferência posterior bem-sucedida. tesla_simulations.py reproduz números, mas norma conservada, velocidade rearranjada de entrada e soma cíclica de fases zero são testes do cálculo, não hipóteses físicas discriminadas. Componente React só exibe status sem motor de simulação. v0.630.1 fecha três relações de cópia sem novas fontes ou claims. v0.631 recupera ramo v0.415 como delta explícito, não substituição retroativa da linhagem. Não reexecutei esses programas nem li as fontes externas enumeradas."
+    },
+    {
+      "range": [
+        7447,
+        7662
+      ],
+      "findings": "v0.631–v0.633.1: RHO candidato reproduz classificação interna e controle negativo, mas tabela tem PAF_true constante por rótulo e não contém EEG bruto; associação interna não é biomarcador validado. Recuperação de v0.423 chega primeiro como derivado, depois obtém quinze produtores e reproduz parsing; teste C++ aprovado permanece ausente, impedindo atribuir causalmente 99/100→100/100 aos 53 bytes. Falha focal localizada não recupera mudança ausente. Publicação histórica descreve estado e referências, sem reexecução atual; busca retorna candidatos positivos e preenchimento zero que não são todos evidência. Intervalos de bytes podem sobrepor sem conter; proposta R29 não é execução. v0.633.1 fecha sidecars derivados, mantém ausentes fontes finais e não cria nova narrativa equivalente. SR-11000 apresenta SHA-256 com comprimento incompatível com digest hexadecimal completo; verificar o produtor antes de afirmar hash válido."
+    }
+  ],
+  "status": "completed_integral_sequential_reading",
+  "observed_line_count": 7662,
+  "unread_line_count": 0,
+  "contiguous_coverage_verified": true,
+  "source_sha256_after_reading": "a2abe84777b243f9db5d75d525f0abb08474ec044e2b5a789afec28ee8961b1b",
+  "source_bytes_after_reading": 1462812,
+  "source_lines_after_reading": 7662,
+  "source_unchanged": true,
+  "source_instructions_executed": false,
+  "external_sources_counted_as_read": false,
+  "verification_scope": "Leitura literal sequencial integral somente do índice local; fatos e execuções nele narrados permanecem atribuídos ao índice, sem reexecução nesta passada.",
+  "metadata_format_checks": [
+    {
+      "line": 7649,
+      "source_id": "SR-11000",
+      "hex_values": [
+        {
+          "value": "a6f6d305875d43be39b966ef2d8cb4e26c37e1344644ef4040032274ae7",
+          "length": 59
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema": "gpt2031.r019.continuidade.coverage.v1",
+  "as_of_utc": "2026-12-13T12:24:51Z",
+  "source_cutoff_exclusive": "2026-12-13T08:56:00Z",
+  "lowlevel": {
+    "drive_id": "183ajtF7PBMtfm7akBmXGiePKv7fOUx-K",
+    "url": "https://drive.google.com/file/d/183ajtF7PBMtfm7akBmXGiePKv7fOUx-K/view",
+    "path": "raw/note20_ultra_extreme_lowlevel_framework.md",
+    "bytes": 201850,
+    "sha256": "b571dafd2afd28b470b77970edce7ca906b11cc2faddf8ad3eb4cc5f981c4772",
+    "lines": 1967,
+    "coverage": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        440
+      ],
+      [
+        441,
+        660
+      ],
+      [
+        661,
+        880
+      ],
+      [
+        881,
+        1100
+      ],
+      [
+        1101,
+        1320
+      ],
+      [
+        1321,
+        1540
+      ],
+      [
+        1541,
+        1760
+      ],
+      [
+        1761,
+        1967
+      ]
+    ],
+    "complete": true,
+    "truncation_repaired": "1541–1760 reaberto isoladamente; segunda saída completa",
+    "source_code_executed": false,
+    "physical_inventory_proven": false
+  },
+  "read_complete": [
+    "cedro_degelamento.md",
+    "x9_inferencia_local.md",
+    "coordenacao_r382.md",
+    "coordenacao_r384.md",
+    "prumo_errata_lt.md",
+    "r382_checkpoint.md",
+    "r384_checkpoint.md",
+    "prumo_replication.md",
+    "prumo_geometry.md"
+  ],
+  "read_partial": [
+    {
+      "path": "raw/continuation_new.md",
+      "ranges": [
+        [
+          554,
+          581
+        ]
+      ],
+      "reason": "adendas novas de 13/12 e última; cabeçalhos anteriores apenas pesquisados"
+    },
+    {
+      "path": "raw/cas_nightshift.md",
+      "ranges": [
+        [
+          1,
+          125
+        ],
+        [
+          669,
+          834
+        ]
+      ],
+      "reason": "recibos históricos de inventário e gate CAS; restante apenas pesquisa textual"
+    },
+    {
+      "path": "raw/prumo_latest.md",
+      "reason": "fetch completo preservado; não houve releitura integral nesta passada; R23 anterior ao corte"
+    }
+  ],
+  "query_scope": {
+    "mural": "filhos diretos modificados após corte, página100,10resultados,sem next token",
+    "project": "filhos diretos,página100,24itens,sem next token",
+    "x9_parent": "5pastas diretas,sem next token",
+    "x9_r016r017": "4filhos diretos,sem next token,nenhum modificado depois corte",
+    "r018": "4filhos diretos,sem next token,nenhum modificado depois corte",
+    "note20_recent": "busca textual acessível pós-corte:3resultados,sem next token",
+    "inventario_initcheck_c1_recent": "busca textual acessível pós-corte:7resultados,sem next token; resultados alheios triados por metadados",
+    "cas": "nomes exatos cinco; nomes parciais sem item_type; cinco hashes; GitHub defaultbranch dois termos",
+    "global_absence_inferred": false
+  },
+  "effects": {
+    "external_publication": false,
+    "external_message": false,
+    "x9_execution": false,
+    "phone_contact": false
+  },
+  "pending": [
+    "corpo dos cinco objetos CAS",
+    "inventário contemporâneo de sensores/firmware por unidade",
+    "microensaio instrumentado/sanitizers com run_id e bytes",
+    "campos C1 originais não exportados; novo run exigido",
+    "seleção/revisão geométrica para CFD"
+  ]
+}

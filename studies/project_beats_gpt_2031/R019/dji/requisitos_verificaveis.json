@@ -1,0 +1,200 @@
+[
+  {
+    "id": "TR01",
+    "prioridade": "P0",
+    "requisito": "Separar missão, evidência do alvo e autoridade local.",
+    "cenario": "Missão running=true com alvo ausente/unknown.",
+    "resultado_esperado": "Não declarar continuidade válida; actuator_authority=false.",
+    "fontes": "T03,T13",
+    "natureza": "Inferência de contrato local"
+  },
+  {
+    "id": "TR02",
+    "prioridade": "P0",
+    "requisito": "Identificar seleção por sessão,epoch e origem de stream/modelo; índice do fornecedor é apenas campo.",
+    "cenario": "Mesmo índice reutilizado após reconexão/reinício ou por outra câmera.",
+    "resultado_esperado": "Não herdar seleção ou continuidade anterior.",
+    "fontes": "T04,T11,T14,T15",
+    "natureza": "Inferência de contrato local"
+  },
+  {
+    "id": "TR03",
+    "prioridade": "P0",
+    "requisito": "Nova seleção explícita gera novo selection_epoch.",
+    "cenario": "AlvoB selecionado apósA; depois chega evento deA.",
+    "resultado_esperado": "Evento antigo não alteraB nem restauraA.",
+    "fontes": "T04,T12",
+    "natureza": "Requisito local solicitado"
+  },
+  {
+    "id": "TR04",
+    "prioridade": "P0",
+    "requisito": "Confirmação vincula candidata,frame/origem e validade.",
+    "cenario": "Usuário confirma caixa da imagem anterior após troca de candidata.",
+    "resultado_esperado": "Rejeitar confirmação obsoleta.",
+    "fontes": "T04,T08",
+    "natureza": "Inferência de contrato local"
+  },
+  {
+    "id": "TR05",
+    "prioridade": "P0",
+    "requisito": "Perda ou oclusão reportada suspende continuidade local imediatamente.",
+    "cenario": "Estado perdido ou oclusão chega após observações válidas.",
+    "resultado_esperado": "Suspender a conclusão; nenhum comando físico.",
+    "fontes": "T05,T06",
+    "natureza": "Política local mais restritiva que alguns comportamentosDJI"
+  },
+  {
+    "id": "TR06",
+    "prioridade": "P0",
+    "requisito": "Reassociação detectada cria candidata sem identidade/autorização herdada.",
+    "cenario": "Alvo reaparece com mesmo índice e alta confiança.",
+    "resultado_esperado": "Exigir nova seleção/epoch; manter ausência de autoridade.",
+    "fontes": "T05,T06,T11",
+    "natureza": "Requisito local solicitado"
+  },
+  {
+    "id": "TR07",
+    "prioridade": "P0",
+    "requisito": "Rejeitar dados stale/replay por aquisição e sequência da origem.",
+    "cenario": "Callback chega agora comframe antigo,seqigual ou menor.",
+    "resultado_esperado": "Não renovar timeout nem promover estado.",
+    "fontes": "R018contrato_v2,T15",
+    "natureza": "Integração comR018"
+  },
+  {
+    "id": "TR08",
+    "prioridade": "P0",
+    "requisito": "Não comparar contadores de câmeras/sessões diferentes como linha temporal única.",
+    "cenario": "Nova câmera inicia seq0; antigacâmera envia seq100.",
+    "resultado_esperado": "Invalidar continuidade; novo stream_epoch e qualificação do clock.",
+    "fontes": "R018contrato_v2",
+    "natureza": "Projeto local"
+  },
+  {
+    "id": "TR09",
+    "prioridade": "P0",
+    "requisito": "Registrar callbacks de comandos separados de telemetria.",
+    "cenario": "ACKsuccess sem observação,ou ACKtardio apóscancelamento.",
+    "resultado_esperado": "Não declarar alvo observado nem ressuscitar seleção.",
+    "fontes": "T12,T13,T15",
+    "natureza": "Inferência de contrato local"
+  },
+  {
+    "id": "TR10",
+    "prioridade": "P0",
+    "requisito": "Não converter running,PERSON,índice ou score em identidade pessoal.",
+    "cenario": "Todos campos permanecem iguais mas cenário sintético troca sujeitoA porB.",
+    "resultado_esperado": "Não afirmar mesma pessoa; resultado máximo é condicional ao contrato de associação.",
+    "fontes": "T02,T06,T07,T11",
+    "natureza": "Sem biometria"
+  },
+  {
+    "id": "TR11",
+    "prioridade": "P0",
+    "requisito": "Estado null/unknown/erro mantém semântica explícita.",
+    "cenario": "trackingState=null fora dos quatro estados válidos.",
+    "resultado_esperado": "Não usar última caixa como observação atual nem mapear null para lost sem contexto.",
+    "fontes": "T03",
+    "natureza": "Contrato documentado e inferência local"
+  },
+  {
+    "id": "TR12",
+    "prioridade": "P0",
+    "requisito": "Timeout depende da última observação qualificada,com limite configurado e rastreável.",
+    "cenario": "Chegam duplicatas,heartbeat ou mensagensinválidas continuamente.",
+    "resultado_esperado": "Expirar no prazo original.",
+    "fontes": "R018contrato_v2,T15",
+    "natureza": "Política local; nenhum timeoutDJI universal encontrado"
+  },
+  {
+    "id": "TR13",
+    "prioridade": "P0",
+    "requisito": "Cancelamento/expiração revogam tokens pendentes.",
+    "cenario": "Confirmação eACKantigos apóscancel/expiry.",
+    "resultado_esperado": "Nenhuma transição automática para tracking.",
+    "fontes": "T01,T12",
+    "natureza": "Projeto local"
+  },
+  {
+    "id": "TR14",
+    "prioridade": "P1",
+    "requisito": "Mudança de câmera,lente,crop,rotação ou espelhamento altera contrato geométrico.",
+    "cenario": "Mesma bboxnormalizada é aplicada a outro enquadramento.",
+    "resultado_esperado": "Não reaproveitar bbox como evidência sem transformação qualificada e nova origem.",
+    "fontes": "T04,T18,R018contrato_v2",
+    "natureza": "Proposta local; não há garantia de identidade entre câmeras nas páginas lidas"
+  },
+  {
+    "id": "TR15",
+    "prioridade": "P1",
+    "requisito": "Capacidade deve ser qualificada para modelo/firmware/SDK/modo conectados.",
+    "cenario": "Simular modelo sem suporteou alteração da capacidade.",
+    "resultado_esperado": "Não aceitar evidência de API/modalidadeincompatível.",
+    "fontes": "T10,T12,T16",
+    "natureza": "Contrato por dispositivo"
+  },
+  {
+    "id": "TR16",
+    "prioridade": "P1",
+    "requisito": "Múltiplas candidatas próximas constituem ambiguidade explícita.",
+    "cenario": "Pessoas cruzam e caixas se sobrepõem; há candidato semelhante.",
+    "resultado_esperado": "Não trocar seleção silenciosamente; exigir resolução explícita.",
+    "fontes": "T06,T07,T08",
+    "natureza": "Inferência conservadora"
+  },
+  {
+    "id": "TR17",
+    "prioridade": "P1",
+    "requisito": "Mudança do modelo detector rompe comparabilidade da evidência.",
+    "cenario": "onRunningIntelligentModelUpdate ocorre durante seleção.",
+    "resultado_esperado": "Suspender até requalificar versão/semântica; não herdar scores.",
+    "fontes": "T15,R018contrato_v2",
+    "natureza": "Projeto local"
+  },
+  {
+    "id": "TR18",
+    "prioridade": "P1",
+    "requisito": "Invalidar conflitos para mesma aquisição.",
+    "cenario": "Mesmo source_epoch+seq contém dois índices/retângulosincompatíveis.",
+    "resultado_esperado": "Não escolher silenciosamente a última mensagem; registrar conflito.",
+    "fontes": "R018contrato_v2",
+    "natureza": "Projeto local"
+  },
+  {
+    "id": "TR19",
+    "prioridade": "P1",
+    "requisito": "Telemetria de pausa não prova inatividade física.",
+    "cenario": "WAITINGouSPOTLIGHT e rastreamento de câmeraativo.",
+    "resultado_esperado": "Saída afirma somente estado local de evidência; autoridadefísica permanecefalse.",
+    "fontes": "T01,T02,T07",
+    "natureza": "Separação semântica"
+  },
+  {
+    "id": "TR20",
+    "prioridade": "P1",
+    "requisito": "Distinguir perda do alvo,link,GNSS,capacidade e cancelamento.",
+    "cenario": "Linkretorna semnovaobservação doalvo.",
+    "resultado_esperado": "Reconexão não reassocia nem confirma automaticamente.",
+    "fontes": "T05,T06,R018contrato_v2",
+    "natureza": "Projeto local"
+  },
+  {
+    "id": "TR21",
+    "prioridade": "P1",
+    "requisito": "Testes sintéticos de associação precisam oráculo distinto do tracker_id.",
+    "cenario": "Tracker mantémID7 mas troca objetoA porB no cenário.",
+    "resultado_esperado": "Registrar falha de associação independentemente de caixas/IDs válidos.",
+    "fontes": "T06,T07,T08",
+    "natureza": "Critério de ensaio derivado"
+  },
+  {
+    "id": "TR22",
+    "prioridade": "P0",
+    "requisito": "Todo estado e resultado permanecem sem autorização de atuadores.",
+    "cenario": "Percorrer seleção,tracking,perda,reassociação,expiry,cancelamento.",
+    "resultado_esperado": "actuator_authority semprefalse; nenhumI/O de controle.",
+    "fontes": "EscopoR019",
+    "natureza": "Invariante de bancada"
+  }
+]

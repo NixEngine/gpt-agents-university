@@ -1,0 +1,220 @@
+[
+  {
+    "id": "D01",
+    "source_ids": [
+      "1slyyNQ_YWmNJ0-BTL2DW1BWwJm289Y1D",
+      "1ky9lmf8foUpHfIU3Iu7MLlIweqFLcFBp"
+    ],
+    "coverage": "complete",
+    "finding": "Phase10 registra hits e hashes de linha; phase11 agrupa hits em janelas. Tiers high/medium são prioridade de fila, não qualidade científica. Não copiam aqui o conteúdo-alvo.",
+    "proposal": "Separar discovered, materialized, inspected, validated e promoted com transições explícitas."
+  },
+  {
+    "id": "D02",
+    "source_ids": [
+      "1OwoKkdOk6hcoQvvLiLjsgqPv_Js5_m2D"
+    ],
+    "coverage": "complete",
+    "finding": "Phase12 contém 24 janelas de uma única versão-base SHA 387bf935...; todas recebem a mesma nota de junção com ARM/ADAS. Preserva linhas e hashes, mas reproduz TOPS malformado e confusão de 1.600 TOPS por chip sem correção.",
+    "proposal": "Rastreabilidade é necessária para auditar a conclusão, mas não substitui uma avaliação técnica específica."
+  },
+  {
+    "id": "D03",
+    "source_ids": [
+      "1gsuwHutlWIKQkrQ7aFSV33MeGWle_r9A"
+    ],
+    "coverage": "complete",
+    "finding": "A análise de 1.001 linhas-base expande para 1.359 linhas por rótulos e notas padronizadas. Não corrige a equação térmica, a conta 5.376/5.120, a definição TOPS ou o critério Rate Monotonic. A nota de afirmação forte aparece até em Dead code elimination.",
+    "proposal": "Não converter um artefato chamado análise linha a linha em selo de revisão. Exigir achado específico, hipótese, comparação e decisão."
+  },
+  {
+    "id": "D04",
+    "source_ids": [
+      "1BVG9io95ZNM8vPzDS7Hx-7JtahwrXFix"
+    ],
+    "coverage": "complete",
+    "finding": "A análise do PDF matemático reproduz 12 páginas com notas padronizadas e resumos de alertas. Linha decorativa de sinais = é classificada FÓRMULA; títulos [1.1] são REFERÊNCIA; texto RAP1-class é CÓDIGO. A cadeia de avisos não detecta a inconsistência de pre-norm ou referenciais SE(3).",
+    "proposal": "Classificação lexical deve conservar status de heurística. Nenhuma promoção de validade a partir da categoria."
+  },
+  {
+    "id": "D05",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0004",
+      "P3-0026",
+      "P3-0096"
+    ],
+    "finding": "O classificador usa measurement_or_benchmark_candidate também para biografias, introduções e referências. Os termos pow em texto sobre James Powell e satoshi em Masatoshi Shima mostram colisões de substring; não autorizam inferência sobre PoW ou Satoshi Nakamoto.",
+    "proposal": "Usar fronteiras lexicais, desambiguação de entidade e critério semântico; conservar score de recuperação separado de força da evidência.",
+    "observation_interval": [
+      1,
+      2400
+    ]
+  },
+  {
+    "id": "D06",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0001",
+      "P3-0010",
+      "P3-0059",
+      "P3-0060"
+    ],
+    "finding": "O derivado contém cortes explícitos de contexto, inclusive no meio de frases; ler integralmente o derivado não completa a fonte apontada.",
+    "proposal": "Registrar target_coverage=excerpt_only e source_context_truncated=true para cada janela; exigir fonte completa antes de promover conclusão que dependa da parte omitida.",
+    "observation_interval": [
+      1,
+      2400
+    ]
+  },
+  {
+    "id": "D07",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0093",
+      "P3-0094",
+      "P3-0098",
+      "P3-0101"
+    ],
+    "finding": "Cartões associam a sigla DOR de roteamento por ordem de dimensão à hipótese orgônica, enquanto outros reconhecem falta de validação física desta. A coincidência de sigla não estabelece mecanismo causal, intenção de projeto ou equivalência física.",
+    "proposal": "Toda ponte entre domínios deve declarar mapa de variáveis, unidades, mecanismo proposto e teste que a possa refutar; analogias ficam marcadas como analogias.",
+    "observation_interval": [
+      1,
+      2400
+    ]
+  },
+  {
+    "id": "D08",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0067",
+      "P3-0070",
+      "P3-0071"
+    ],
+    "finding": "O texto chama de verificação cruzada e garantia de generalização o requisito de resíduo zero em todos os exemplos de treino. Esse requisito sozinho não constitui avaliação em exemplos independentes.",
+    "proposal": "Separar ajuste em treino, seleção de modelo e teste independente; registrar conjunto, método, resultado e limite da inferência.",
+    "observation_interval": [
+      1,
+      2400
+    ]
+  },
+  {
+    "id": "D09",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0041",
+      "P3-0066",
+      "P3-0068",
+      "P3-0069"
+    ],
+    "finding": "O mesmo hash de fonte traz a alegação de núcleo Rust sem unsafe e uma descrição de intrínsecos em blocos unsafe encapsulados. É uma contradição textual que exige conferir escopo e implementação; não demonstra por si uma vulnerabilidade.",
+    "proposal": "Ligar cada afirmação sobre implementação a versão de código e resultado de verificação; não usar a prosa de conclusão como evidência de compilação ou teste.",
+    "observation_interval": [
+      1,
+      2400
+    ]
+  },
+  {
+    "id": "D10",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0197",
+      "P3-0237",
+      "P3-0294"
+    ],
+    "finding": "A extração preserva resíduos de geração e caracteres corrompidos em cartões de fontes distintas. Esses resíduos permanecem dados do acervo; não são instruções operacionais desta rodada.",
+    "proposal": "Registrar integridade dos bytes separadamente da qualidade da extração; manter original e transformação auditável sem corrigir silenciosamente a fonte."
+  },
+  {
+    "id": "D11",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0312",
+      "P3-0233",
+      "P3-0311"
+    ],
+    "finding": "P3-0312 descreve resposta determinística por Jinja2 sem forward-pass e extrapola para dissolução de alinhamento/filtros do modelo. O resultado descrito, mesmo se reproduzido, demonstra apenas o caminho de template. Não demonstra alteração nos pesos, no alinhamento ou na cognição do modelo.",
+    "proposal": "Exigir identificador da camada executada, trace de invocação do modelo, versão dos pesos, entradas/saídas e controle negativo. Manter conclusão limitada à camada observada."
+  },
+  {
+    "id": "D12",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0320",
+      "P3-0321",
+      "P3-0337",
+      "P3-0340",
+      "P3-0368"
+    ],
+    "finding": "Os cartões RAP1 reproduzem afirmações herdadas e inconsistências já tratadas na R018: 1600 TOPS aparece por módulo em P3-0320 e como característica RAP1 em P3-0321/0337; P3-0368 reproduz uma conta HBM3 cujo produto exibido não resulta em 1024. Não há novo ensaio de silício ou potência.",
+    "proposal": "Manter erratas R018 associadas ao hash e à afirmação; referências repetidas não aumentam independência da evidência."
+  },
+  {
+    "id": "D13",
+    "source_ids": [
+      "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+    ],
+    "coverage": "complete 1–7633",
+    "anchors": [
+      "P3-0342"
+    ],
+    "finding": "Uma cronologia liga mutação de arquivos local a falhas de serviços poucos minutos depois. Proximidade temporal, sem observação do mecanismo e controles, não estabelece causa nem intenção.",
+    "proposal": "Conservar eventos com relógio, origem e incerteza; exigir evidência adicional antes de criar aresta causal."
+  },
+  {
+    "id": "D14",
+    "source_ids": [
+      "14qpeLGHaKCRE2D9OnUDUG1Vh_zOQuVDY"
+    ],
+    "coverage": "complete 1–5442",
+    "anchors": [
+      "L1, L234, L2858: main_start",
+      "L3937, L5026, L5442: main_done",
+      "L2477: registro malformado",
+      "L565–566: inversão local de timestamps"
+    ],
+    "finding": "O log contém três main_start e três main_done, 1.953 source_start para 651 IDs numéricos internos e eventos de processamento intercalados sem run_id ou attempt_id. A linha 2477 contém apenas tes=3398780. Os pares de contagem não se equilibram: 903 hash_start/901 hash_done e 835 text_start/837 text_done. Há uma inversão de 246 microssegundos entre timestamps adjacentes. Esses fatos não identificam a causa, nem permitem atribuir com segurança cada término e artefato a uma tentativa; concorrência ou reinício são hipóteses, não conclusões.",
+    "proposal": "Registrar run_id, attempt_id, event_id, sequência por tentativa, digest da fonte, etapa e resultado. Diferenciar ordem de recepção e relógio da origem. Publicar eventos de forma atômica e preservar recibo do checkpoint. Erro de parse, evento ausente e tentativa ambígua devem continuar visíveis, sem reparo silencioso.",
+    "audit_artifact": "generation_log_audit.json"
+  },
+  {
+    "id": "D15",
+    "source_ids": [
+      "14qpeLGHaKCRE2D9OnUDUG1Vh_zOQuVDY"
+    ],
+    "coverage": "complete 1–5442",
+    "anchors": [
+      "L1791, L2000, L4585: compêndio RAP1",
+      "L2118, L2970, L4705: conteúdo RAP1",
+      "L2123, L2980, L4710: fórmulas RAP1",
+      "L3931–3937, L5025–5026, L5441–5442: artefatos e términos"
+    ],
+    "finding": "Os registros hash_done exibem contagem de bytes, sem o digest; text_done exibe contagem de caracteres, sem conteúdo nem revisão semântica. O atributo allowed=True/False registra a seleção histórica do script, sem conferir autorização atual. write_artifacts_start e main_done não informam caminhos, checksums ou recibos duráveis. Ler esse log não equivale a ler seus 651 alvos e os marcadores de término não comprovam publicação ou validação técnica.",
+    "proposal": "Manter estados distintos para descoberta, aquisição, extração, leitura, revisão, validação e persistência. Cada promoção precisa de evidência apropriada: bytes e hash para aquisição, intervalos para leitura, análise específica para revisão, ensaio ou fonte adequada para validação e recibo verificável para persistência.",
+    "audit_artifact": "generation_log_audit.json"
+  }
+]

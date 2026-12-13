@@ -1,0 +1,10 @@
+{
+  "command": "python3 rastreamento/replay_rastreamento.py",
+  "returncode": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "executed_at_utc": "2026-12-13T12:39:14.737206+00:00",
+  "module_sha256": "7f6cd5dc0cbe1edf72757457934566ac1384c677881bd013acb7fba709202c19",
+  "results_sha256": "d892ffab07523128bccc99a2b1b7e54257f21c3cd3f255331a164e09f68b93b4",
+  "synthetic_only": true,
+  "physical_validation": false
+}

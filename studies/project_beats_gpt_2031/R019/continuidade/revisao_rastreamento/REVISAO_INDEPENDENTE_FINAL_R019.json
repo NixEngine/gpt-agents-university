@@ -1,0 +1,25 @@
+{
+  "schema": "gpt2031.r019.independent_review.v1",
+  "reviewed_at_utc": "2026-12-13T12:33:51Z",
+  "status": "closed_for_directed_findings",
+  "prior": {
+    "sha256": "d0ac03aa77897e2a06206e475d10256723d4ea1b1db4f885ad2d4d3a4483cb36",
+    "cases": 27,
+    "passed": 23,
+    "failed": 4
+  },
+  "corrected": {
+    "sha256": "7f6cd5dc0cbe1edf72757457934566ac1384c677881bd013acb7fba709202c19",
+    "cases": 8,
+    "passed": 8,
+    "failed": 0,
+    "raw_sha256": "f77c33c0c81fecf32299c094f5e00a70b52ebba3c503c8d91158c380535a23f3"
+  },
+  "dependency_sha256": "13cbdb92dd163184aae30f5103de383b2c7f5d89e42926ab4ceaa4bc68aa1fc4",
+  "physical_validation": false,
+  "identity_verification": false,
+  "actuator_authority": false,
+  "code_modified_by_reviewer": false,
+  "author_replay_reproduced": false,
+  "open_directed_findings": []
+}

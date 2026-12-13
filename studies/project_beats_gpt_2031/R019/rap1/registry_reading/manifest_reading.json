@@ -1,0 +1,39 @@
+{
+  "source_path": "/workspace/scratch/6cf1ec619e6f/rap1_derived_r019/1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S.raw.txt",
+  "source_sha256": "a2abe84777b243f9db5d75d525f0abb08474ec044e2b5a789afec28ee8961b1b",
+  "source_bytes": 1462812,
+  "source_lines": 7662,
+  "coverage": "1-7662 integral literal sequential",
+  "read_blocks": 37,
+  "all_intervals_contiguous": true,
+  "source_unchanged": true,
+  "external_sources_read": 0,
+  "source_code_executed": false,
+  "artifacts": [
+    {
+      "path": "achados.csv",
+      "bytes": 3041,
+      "sha256": "da501a934bca1a93c08508faa8d4cd2d9a019cf45237a4cbda4aeefcc737a9bd"
+    },
+    {
+      "path": "achados.json",
+      "bytes": 4579,
+      "sha256": "396bb4724ae0d86db765023d8c514326e02441e0acac7f1802bf1612d0bf52fc"
+    },
+    {
+      "path": "coverage.json",
+      "bytes": 32476,
+      "sha256": "62859a41b11b42e42127874e193e1f2337ec80edee8c421ac8602525c00842df"
+    },
+    {
+      "path": "coverage_intervals.csv",
+      "bytes": 1506,
+      "sha256": "db1e769bb944212388fa7dc06c3e18b5299f50324fd83e6243902d28c12edb9d"
+    },
+    {
+      "path": "relatorio_leitura_integral.md",
+      "bytes": 9232,
+      "sha256": "41210095488ccee30a346d3a2da554cd08c5d96aa20bad576003b923d3f435a4"
+    }
+  ]
+}

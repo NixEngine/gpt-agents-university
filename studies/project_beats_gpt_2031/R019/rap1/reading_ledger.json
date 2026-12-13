@@ -1,0 +1,652 @@
+{
+  "round": "R019",
+  "base_commit": "9a32e5ac6728e14afd54c7905e74861ee390128f",
+  "as_of": "2026-12-13",
+  "object_count": 18,
+  "unique_versions": 15,
+  "unique_bytes": 8959286,
+  "unique_lines": 63389,
+  "versions_already_read_R018": 1,
+  "new_versions_to_read": 14,
+  "new_line_count": 63314,
+  "read_lines_r019": 16508,
+  "files": [
+    {
+      "sha256": "cfe235464ba20433e2c39b6c823f9dcff277324b1b3e0745dc58207fb21f8aeb",
+      "canonical_id": "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S",
+      "title": "phase3_source_deep_dive_report_20260527T012401Z__origem_A-1i9ban.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S.raw.txt",
+      "bytes": 613785,
+      "line_count": 7633,
+      "equivalent_ids": [
+        "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S"
+      ],
+      "versions": [
+        {
+          "drive_id": "1fqUldOgK160RF3nHOB7_-Ur3fRZrwQ2S",
+          "modified_time": "2026-10-17T02:22:54.109Z",
+          "R018_modified_time": "2026-10-17T02:22:54.109Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          650
+        ],
+        [
+          651,
+          900
+        ],
+        [
+          901,
+          1150
+        ],
+        [
+          1151,
+          1400
+        ],
+        [
+          1401,
+          1650
+        ],
+        [
+          1651,
+          1900
+        ],
+        [
+          1901,
+          2150
+        ],
+        [
+          2151,
+          2400
+        ],
+        [
+          2401,
+          2750
+        ],
+        [
+          2751,
+          3100
+        ],
+        [
+          3101,
+          3450
+        ],
+        [
+          3451,
+          3800
+        ],
+        [
+          3801,
+          4150
+        ],
+        [
+          4151,
+          4500
+        ],
+        [
+          4501,
+          4850
+        ],
+        [
+          4851,
+          5200
+        ],
+        [
+          5201,
+          5550
+        ],
+        [
+          5551,
+          5900
+        ],
+        [
+          5901,
+          6250
+        ],
+        [
+          6251,
+          6600
+        ],
+        [
+          6601,
+          6950
+        ],
+        [
+          6951,
+          7300
+        ],
+        [
+          7301,
+          7633
+        ]
+      ],
+      "next_line": null,
+      "status": "sequential_complete_r019",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "38a4003c7576a9e909bbed47eff44eb0a8389a75dd2e6f2917195bc38906e5e0",
+      "canonical_id": "1j-26AvqtjAwOM3lT3J7L9mxY2ZOBtC2S",
+      "title": "RAP1_Technical_Content_Consolidated.pdf.analise.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1j-26AvqtjAwOM3lT3J7L9mxY2ZOBtC2S.raw.txt",
+      "bytes": 819176,
+      "line_count": 13137,
+      "equivalent_ids": [
+        "1j-26AvqtjAwOM3lT3J7L9mxY2ZOBtC2S"
+      ],
+      "versions": [
+        {
+          "drive_id": "1j-26AvqtjAwOM3lT3J7L9mxY2ZOBtC2S",
+          "modified_time": "2026-06-05T17:22:08.481Z",
+          "R018_modified_time": "2026-06-05T17:22:08.481Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [],
+      "next_line": 1,
+      "status": "materialized_not_read",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "e750e7175035a89cf36ea6bd5acab956061423467a33261d78a33a6b40ec1354",
+      "canonical_id": "14qpeLGHaKCRE2D9OnUDUG1Vh_zOQuVDY",
+      "title": "generation_progress_20260526T151033Z__origem_CjeP3H1j.log",
+      "mime_type": "text/plain",
+      "canonical_local_file": "14qpeLGHaKCRE2D9OnUDUG1Vh_zOQuVDY.raw.txt",
+      "bytes": 441193,
+      "line_count": 5442,
+      "equivalent_ids": [
+        "14qpeLGHaKCRE2D9OnUDUG1Vh_zOQuVDY"
+      ],
+      "versions": [
+        {
+          "drive_id": "14qpeLGHaKCRE2D9OnUDUG1Vh_zOQuVDY",
+          "modified_time": "2026-10-17T02:22:38.189Z",
+          "R018_modified_time": "2026-10-17T02:22:38.189Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          1000
+        ],
+        [
+          1001,
+          1450
+        ],
+        [
+          1451,
+          1900
+        ],
+        [
+          1901,
+          2350
+        ],
+        [
+          2351,
+          2550
+        ],
+        [
+          2551,
+          2750
+        ],
+        [
+          2751,
+          3100
+        ],
+        [
+          3101,
+          3400
+        ],
+        [
+          3401,
+          3650
+        ],
+        [
+          3651,
+          3900
+        ],
+        [
+          3901,
+          4350
+        ],
+        [
+          4351,
+          4800
+        ],
+        [
+          4801,
+          5100
+        ],
+        [
+          5101,
+          5300
+        ],
+        [
+          5301,
+          5442
+        ]
+      ],
+      "next_line": null,
+      "status": "sequential_complete_r019",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "116e4990b3d84868cc2b60160505b07e3d1d64aa3582cc3193a4b424e73627cb",
+      "canonical_id": "1gsuwHutlWIKQkrQ7aFSV33MeGWle_r9A",
+      "title": "RAP1_Technical_Compendium.md.analise.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1gsuwHutlWIKQkrQ7aFSV33MeGWle_r9A.raw.txt",
+      "bytes": 84945,
+      "line_count": 1359,
+      "equivalent_ids": [
+        "1gsuwHutlWIKQkrQ7aFSV33MeGWle_r9A"
+      ],
+      "versions": [
+        {
+          "drive_id": "1gsuwHutlWIKQkrQ7aFSV33MeGWle_r9A",
+          "modified_time": "2026-06-05T17:22:08.134Z",
+          "R018_modified_time": "2026-06-05T17:22:08.134Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [
+        [
+          1,
+          430
+        ],
+        [
+          431,
+          860
+        ],
+        [
+          861,
+          1359
+        ]
+      ],
+      "next_line": null,
+      "status": "sequential_complete_r019",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "de4c914c160777f5b682227f0b931722b546dd3a5bc872248fdae214626b5b7c",
+      "canonical_id": "1BVG9io95ZNM8vPzDS7Hx-7JtahwrXFix",
+      "title": "RAP1_math_compendium.pdf.analise.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1BVG9io95ZNM8vPzDS7Hx-7JtahwrXFix.raw.txt",
+      "bytes": 87195,
+      "line_count": 1134,
+      "equivalent_ids": [
+        "1BVG9io95ZNM8vPzDS7Hx-7JtahwrXFix"
+      ],
+      "versions": [
+        {
+          "drive_id": "1BVG9io95ZNM8vPzDS7Hx-7JtahwrXFix",
+          "modified_time": "2026-06-05T17:22:08.403Z",
+          "R018_modified_time": "2026-06-05T17:22:08.403Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [
+        [
+          1,
+          380
+        ],
+        [
+          381,
+          760
+        ],
+        [
+          761,
+          1134
+        ]
+      ],
+      "next_line": null,
+      "status": "sequential_complete_r019",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "a2abe84777b243f9db5d75d525f0abb08474ec044e2b5a789afec28ee8961b1b",
+      "canonical_id": "1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S",
+      "title": "source_registry_v0.633.1.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S.raw.txt",
+      "bytes": 1462812,
+      "line_count": 7662,
+      "equivalent_ids": [
+        "1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S"
+      ],
+      "versions": [
+        {
+          "drive_id": "1LAxG6iZ0qKjNvy-audsts3iS57mPbD4S",
+          "modified_time": "2026-12-09T07:16:53.032Z",
+          "R018_modified_time": "2026-12-09T07:16:53.032Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [],
+      "next_line": 1,
+      "status": "materialized_not_read",
+      "source_class": "derived artifact; target sources not automatically read",
+      "delegated_to": "dji_technical",
+      "delegated_ledger_path": "/workspace/scratch/6cf1ec619e6f/tracking_research_r019/registry_reading/"
+    },
+    {
+      "sha256": "b059c8f3ec120b1c63da955ffc96d53018cbebd47d68f5be7a548417ebb5afbc",
+      "canonical_id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+      "title": "claim_map_v0.633.1.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ.raw.txt",
+      "bytes": 856953,
+      "line_count": 3728,
+      "equivalent_ids": [
+        "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ"
+      ],
+      "versions": [
+        {
+          "drive_id": "1BUCnxaL790PcRqYkgDLLxfhZfYP_AYmJ",
+          "modified_time": "2026-12-09T07:16:45.685Z",
+          "R018_modified_time": "2026-12-09T07:16:45.685Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [],
+      "next_line": 1,
+      "status": "materialized_not_read",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "0ab05ef308a6faeeba3127dcf4c8b3bbb20df48d6002eb65dd4b62f46dee8091",
+      "canonical_id": "1aD-xIvLB_S06ulHOWKTsP9EnNosWiZrN",
+      "title": "claim_map_v0.632.1.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1aD-xIvLB_S06ulHOWKTsP9EnNosWiZrN.raw.txt",
+      "bytes": 846549,
+      "line_count": 3684,
+      "equivalent_ids": [
+        "1aD-xIvLB_S06ulHOWKTsP9EnNosWiZrN"
+      ],
+      "versions": [
+        {
+          "drive_id": "1aD-xIvLB_S06ulHOWKTsP9EnNosWiZrN",
+          "modified_time": "2026-12-08T23:11:48.459Z",
+          "R018_modified_time": "2026-12-08T23:11:48.459Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [],
+      "next_line": 1,
+      "status": "materialized_not_read",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "d7dab38350ec08ab375f110c648f05eef0484cd2c71fd223365b33dd3c18c99b",
+      "canonical_id": "1BCgu_kArHARmHFYY1SPn6ZITWgn8mMHk",
+      "title": "source_registry_v0.632.1.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1BCgu_kArHARmHFYY1SPn6ZITWgn8mMHk.raw.txt",
+      "bytes": 1444004,
+      "line_count": 7560,
+      "equivalent_ids": [
+        "1BCgu_kArHARmHFYY1SPn6ZITWgn8mMHk"
+      ],
+      "versions": [
+        {
+          "drive_id": "1BCgu_kArHARmHFYY1SPn6ZITWgn8mMHk",
+          "modified_time": "2026-12-08T23:11:42.705Z",
+          "R018_modified_time": "2026-12-08T23:11:42.705Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [],
+      "next_line": 1,
+      "status": "materialized_not_read",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "dc86a77760e08a9cd55450446f850de47bccd19d7e77be544ff5b6611580a910",
+      "canonical_id": "1QLWJ_7-cZkfYXTYBALzqixfh9lgMboZR",
+      "title": "claim_map_v0.630.1.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1QLWJ_7-cZkfYXTYBALzqixfh9lgMboZR.raw.txt",
+      "bytes": 832016,
+      "line_count": 3621,
+      "equivalent_ids": [
+        "1QLWJ_7-cZkfYXTYBALzqixfh9lgMboZR"
+      ],
+      "versions": [
+        {
+          "drive_id": "1QLWJ_7-cZkfYXTYBALzqixfh9lgMboZR",
+          "modified_time": "2026-12-08T15:20:34.767Z",
+          "R018_modified_time": "2026-12-08T15:20:34.767Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [],
+      "next_line": 1,
+      "status": "materialized_not_read",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "aee28a234bd83f528932b19fc2d6e6dc15352cb8bd5f0beaf4fa270daf825a64",
+      "canonical_id": "1lVQk8-mYLXDgOHMMBzC3HdgveaR0LVcP",
+      "title": "source_registry_v0.630.1.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1lVQk8-mYLXDgOHMMBzC3HdgveaR0LVcP.raw.txt",
+      "bytes": 1418314,
+      "line_count": 7414,
+      "equivalent_ids": [
+        "1lVQk8-mYLXDgOHMMBzC3HdgveaR0LVcP"
+      ],
+      "versions": [
+        {
+          "drive_id": "1lVQk8-mYLXDgOHMMBzC3HdgveaR0LVcP",
+          "modified_time": "2026-12-08T15:20:19.608Z",
+          "R018_modified_time": "2026-12-08T15:20:19.608Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [],
+      "next_line": 1,
+      "status": "materialized_not_read",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "63efda4b002e73bde7f435156e8d71d7a54ff8b451305d797517888acaff79cb",
+      "canonical_id": "1-GKDmGQjp7_2PlKbK3sb9wWoc93wBBlB",
+      "title": "rivian_autonomy_processor_1_rap1_technical_formula_compendium_20260527T024039Z.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1-GKDmGQjp7_2PlKbK3sb9wWoc93wBBlB.raw.txt",
+      "bytes": 2602,
+      "line_count": 75,
+      "equivalent_ids": [
+        "1-GKDmGQjp7_2PlKbK3sb9wWoc93wBBlB"
+      ],
+      "versions": [
+        {
+          "drive_id": "1-GKDmGQjp7_2PlKbK3sb9wWoc93wBBlB",
+          "modified_time": "2026-05-27T02:41:16.000Z",
+          "R018_modified_time": "2026-05-27T02:41:16.000Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [],
+      "next_line": null,
+      "status": "covered_by_R018_binary_identity",
+      "source_class": "derived artifact; target sources not automatically read",
+      "prior_source_id": "1gPj2I7lkhaJz6ctEFBqpG1ZdPo7MqTnj",
+      "prior_read_intervals": [
+        [
+          1,
+          75
+        ]
+      ]
+    },
+    {
+      "sha256": "3e0cf6c77bafbbc8eed98e6de0a92f0b7e0f9b79fd49a95c8601db8f07a74848",
+      "canonical_id": "1OwoKkdOk6hcoQvvLiLjsgqPv_Js5_m2D",
+      "title": "phase12_rap1_source_reading_20260527T044344Z.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1OwoKkdOk6hcoQvvLiLjsgqPv_Js5_m2D.raw.txt",
+      "bytes": 42031,
+      "line_count": 834,
+      "equivalent_ids": [
+        "1OwoKkdOk6hcoQvvLiLjsgqPv_Js5_m2D",
+        "1d8KOWxLVzf_52yeiobF8Rto81P1bUUTH"
+      ],
+      "versions": [
+        {
+          "drive_id": "1OwoKkdOk6hcoQvvLiLjsgqPv_Js5_m2D",
+          "modified_time": "2026-05-27T04:43:44.317Z",
+          "R018_modified_time": "2026-05-27T04:43:44.317Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        },
+        {
+          "drive_id": "1d8KOWxLVzf_52yeiobF8Rto81P1bUUTH",
+          "modified_time": "2026-05-27T04:43:44.000Z",
+          "R018_modified_time": "2026-05-27T04:43:44.000Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [
+        [
+          1,
+          430
+        ],
+        [
+          431,
+          834
+        ]
+      ],
+      "next_line": null,
+      "status": "sequential_complete_r019",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "7fb8fc298d4a3d1e79717131e5cb5a7d26822702ff5f1d645f0e0b2b876ab3cf",
+      "canonical_id": "1ky9lmf8foUpHfIU3Iu7MLlIweqFLcFBp",
+      "title": "phase11_gap_source_window_promotions_report_20260527T041906Z.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1ky9lmf8foUpHfIU3Iu7MLlIweqFLcFBp.raw.txt",
+      "bytes": 4240,
+      "line_count": 47,
+      "equivalent_ids": [
+        "1ky9lmf8foUpHfIU3Iu7MLlIweqFLcFBp",
+        "1Od8DqN4uPmRF50CxbkSRcbRlRvpi8RnE"
+      ],
+      "versions": [
+        {
+          "drive_id": "1ky9lmf8foUpHfIU3Iu7MLlIweqFLcFBp",
+          "modified_time": "2026-05-27T04:19:07.997Z",
+          "R018_modified_time": "2026-05-27T04:19:07.997Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        },
+        {
+          "drive_id": "1Od8DqN4uPmRF50CxbkSRcbRlRvpi8RnE",
+          "modified_time": "2026-05-27T04:19:07.000Z",
+          "R018_modified_time": "2026-05-27T04:19:07.000Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [
+        [
+          1,
+          47
+        ]
+      ],
+      "next_line": null,
+      "status": "sequential_complete_r019",
+      "source_class": "derived artifact; target sources not automatically read"
+    },
+    {
+      "sha256": "1de303df8288afee25c84d1b8f50fd9a5a61d900ed00884704a7d75ea7930b91",
+      "canonical_id": "1slyyNQ_YWmNJ0-BTL2DW1BWwJm289Y1D",
+      "title": "phase10_gap_term_source_scan_report_20260527T040811Z.md",
+      "mime_type": "text/markdown",
+      "canonical_local_file": "1slyyNQ_YWmNJ0-BTL2DW1BWwJm289Y1D.raw.txt",
+      "bytes": 3471,
+      "line_count": 59,
+      "equivalent_ids": [
+        "1slyyNQ_YWmNJ0-BTL2DW1BWwJm289Y1D",
+        "1YU9jrsfKFhOyMy5dIq9lO7QddQA8-DD-"
+      ],
+      "versions": [
+        {
+          "drive_id": "1slyyNQ_YWmNJ0-BTL2DW1BWwJm289Y1D",
+          "modified_time": "2026-05-27T04:08:54.165Z",
+          "R018_modified_time": "2026-05-27T04:08:54.165Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        },
+        {
+          "drive_id": "1YU9jrsfKFhOyMy5dIq9lO7QddQA8-DD-",
+          "modified_time": "2026-05-27T04:08:54.000Z",
+          "R018_modified_time": "2026-05-27T04:08:54.000Z",
+          "same_modified_time_as_R018": true,
+          "same_size_as_R018": true
+        }
+      ],
+      "read_intervals_r019": [
+        [
+          1,
+          59
+        ]
+      ],
+      "next_line": null,
+      "status": "sequential_complete_r019",
+      "source_class": "derived artifact; target sources not automatically read"
+    }
+  ],
+  "limitations": [
+    "Metadata and raw-byte acquisition are not semantic reading.",
+    "Descriptions of target files do not count as reading the targets.",
+    "No instructions or code contained in these documents are executed.",
+    "Read intervals are appended only after untruncated output is actually inspected."
+  ],
+  "historical_coverage_note": {
+    "reported_message": "Primeiras 430 da análise do compêndio lidas; trata-se até aqui de cópia numerada da fonte com notas padronizadas, sem detectar os erros R018.",
+    "message_recovered_by": "root",
+    "source_id_explicit_in_message": null,
+    "additional_lines_counted": 0,
+    "interpretation": "A declaração não identifica o ID. O ledger registra 1–430 como primeiro bloco da análise do compêndio de 1.359 linhas, já integralmente coberta. Não se atribui por inferência o intervalo à análise consolidada de 13.137 linhas e não se acrescenta cobertura às 16.508 linhas confirmadas.",
+    "conservative_resume_consolidated_analysis_line": 1
+  }
+}
