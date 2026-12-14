@@ -1,0 +1,106 @@
+{
+  "scope": "synthetic_contract_fixture",
+  "physical_measurements": 0,
+  "calibrations": [
+    {
+      "calibration_id": "synthetic-affine",
+      "version": "1",
+      "source_clock": "synthetic-counter",
+      "source_epoch": "declared-fixture-epoch",
+      "source_generation": "synthetic-generation-1",
+      "source_unit": "synthetic-tick",
+      "reference_clock": "synthetic-reference",
+      "reference_epoch": "fixture-origin",
+      "reference_unit": "synthetic-tick",
+      "rate": {
+        "low": "1",
+        "high": "1"
+      },
+      "offset": {
+        "low": "-2",
+        "high": "2"
+      },
+      "source_min": 0,
+      "source_max": 100,
+      "available_at": {
+        "clock": "synthetic-reference",
+        "epoch": "fixture-origin",
+        "unit": "synthetic-tick",
+        "tick": "0"
+      },
+      "received_at": {
+        "clock": "synthetic-reference",
+        "epoch": "fixture-origin",
+        "unit": "synthetic-tick",
+        "tick": "0"
+      },
+      "source_trace": "SYNTHETIC assumed affine parameters; not a calibration measurement",
+      "modulus": null
+    },
+    {
+      "calibration_id": "synthetic-affine",
+      "version": "2",
+      "source_clock": "synthetic-counter",
+      "source_epoch": "declared-fixture-epoch",
+      "source_generation": "synthetic-generation-1",
+      "source_unit": "synthetic-tick",
+      "reference_clock": "synthetic-reference",
+      "reference_epoch": "fixture-origin",
+      "reference_unit": "synthetic-tick",
+      "rate": {
+        "low": "1",
+        "high": "1"
+      },
+      "offset": {
+        "low": "-1",
+        "high": "1"
+      },
+      "source_min": 0,
+      "source_max": 100,
+      "available_at": {
+        "clock": "synthetic-reference",
+        "epoch": "fixture-origin",
+        "unit": "synthetic-tick",
+        "tick": "105"
+      },
+      "received_at": {
+        "clock": "synthetic-reference",
+        "epoch": "fixture-origin",
+        "unit": "synthetic-tick",
+        "tick": "106"
+      },
+      "source_trace": "SYNTHETIC assumed affine parameters; not a calibration measurement",
+      "modulus": null
+    }
+  ],
+  "source_context": {
+    "generation": "synthetic-generation-1",
+    "unit": "synthetic-tick",
+    "available_at": {
+      "clock": "synthetic-reference",
+      "epoch": "fixture-origin",
+      "unit": "synthetic-tick",
+      "tick": "0"
+    },
+    "received_at": {
+      "clock": "synthetic-reference",
+      "epoch": "fixture-origin",
+      "unit": "synthetic-tick",
+      "tick": "0"
+    },
+    "source_trace": "SYNTHETIC declared generation; no periodic counter; known at fixture cutoff",
+    "cycles": null,
+    "observation_id": null,
+    "observation_sha256": null
+  },
+  "raw_observations": {
+    "baseline": "{\"fixture_scope\":\"synthetic_contract_fixture\",\"real_measurement\":false,\"record\":{\"available_at\":{\"clock\":\"synthetic-reference\",\"epoch\":\"fixture-origin\",\"tick\":60},\"event_time\":{\"clock\":\"synthetic-counter\",\"epoch\":\"declared-fixture-epoch\",\"tick\":50},\"observer_id\":\"synthetic-observer\",\"received_at\":{\"clock\":\"synthetic-reference\",\"epoch\":\"fixture-origin\",\"tick\":61},\"recipient_id\":\"synthetic-recipient\",\"record_id\":\"synthetic-event-50\",\"source_kind\":\"physical_measurement\",\"source_trace\":\"SYNTHETIC FIXTURE; not an instrument record\",\"value\":\"SYNTHETIC STATE LABEL\"},\"record_type\":\"Observation\"}\n",
+    "wrong_domain": "{\"fixture_scope\":\"synthetic_contract_fixture\",\"real_measurement\":false,\"record\":{\"available_at\":{\"clock\":\"synthetic-reference\",\"epoch\":\"fixture-origin\",\"tick\":60},\"event_time\":{\"clock\":\"unknown-domain\",\"epoch\":\"declared-fixture-epoch\",\"tick\":50},\"observer_id\":\"synthetic-observer\",\"received_at\":{\"clock\":\"synthetic-reference\",\"epoch\":\"fixture-origin\",\"tick\":61},\"recipient_id\":\"synthetic-recipient\",\"record_id\":\"synthetic-wrong-domain\",\"source_kind\":\"physical_measurement\",\"source_trace\":\"SYNTHETIC FIXTURE; not an instrument record\",\"value\":\"SYNTHETIC STATE LABEL\"},\"record_type\":\"Observation\"}\n",
+    "wrong_epoch": "{\"fixture_scope\":\"synthetic_contract_fixture\",\"real_measurement\":false,\"record\":{\"available_at\":{\"clock\":\"synthetic-reference\",\"epoch\":\"fixture-origin\",\"tick\":60},\"event_time\":{\"clock\":\"synthetic-counter\",\"epoch\":\"other-declared-epoch\",\"tick\":50},\"observer_id\":\"synthetic-observer\",\"received_at\":{\"clock\":\"synthetic-reference\",\"epoch\":\"fixture-origin\",\"tick\":61},\"recipient_id\":\"synthetic-recipient\",\"record_id\":\"synthetic-wrong-epoch\",\"source_kind\":\"physical_measurement\",\"source_trace\":\"SYNTHETIC FIXTURE; not an instrument record\",\"value\":\"SYNTHETIC STATE LABEL\"},\"record_type\":\"Observation\"}\n",
+    "model_kind": "{\"fixture_scope\":\"synthetic_contract_fixture\",\"real_measurement\":false,\"record\":{\"available_at\":{\"clock\":\"synthetic-reference\",\"epoch\":\"fixture-origin\",\"tick\":60},\"event_time\":{\"clock\":\"synthetic-counter\",\"epoch\":\"declared-fixture-epoch\",\"tick\":50},\"observer_id\":\"synthetic-observer\",\"received_at\":{\"clock\":\"synthetic-reference\",\"epoch\":\"fixture-origin\",\"tick\":61},\"recipient_id\":\"synthetic-recipient\",\"record_id\":\"synthetic-model-kind\",\"source_kind\":\"model_time\",\"source_trace\":\"SYNTHETIC FIXTURE; not an instrument record\",\"value\":\"SYNTHETIC STATE LABEL\"},\"record_type\":\"Observation\"}\n"
+  },
+  "periodic_counter": false,
+  "cycles": null,
+  "legacy_kind_warning": "physical_measurement is a required R027 schema literal inside these synthetic fixtures. It does not authenticate origin or make these observations physical measurements.",
+  "host_or_model_time_mapping": null
+}

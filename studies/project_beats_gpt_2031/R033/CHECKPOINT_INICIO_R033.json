@@ -1,0 +1,32 @@
+{
+  "round": "R033",
+  "project": "GPT.2031",
+  "topic": "Roupagem: adaptador de aquisição entre produtor e consumidor",
+  "started_utc": "2026-12-14T03:11:13Z",
+  "timezone": "America/Sao_Paulo",
+  "previous_commit": "93b82c332750aebf9c7e3a0722f48c2ddf9259c7",
+  "previous_receipt": "ENTREGA_GPT2031_R032_TESLA_R012.json",
+  "bvg_folder": "1odHl6inwyAhq9USBzpj47TTmlG0S5Xf8",
+  "scope": [
+    "Envolver reprodutor de registros de séries R031 em processo filho, com diário R032 iniciado antes da ação.",
+    "Preservar bytes, fonte, configuração, estado de referência e informação conhecida em cada corte.",
+    "Confrontar tempo do modelo, tempo do observador e limites de tradução com R027.",
+    "Revisar o único ensaio e publicar código e dados completos, com falhas e versões.",
+    "Tesla permanece na retomada PDF141; a rodada atual concentra-se na roupagem."
+  ],
+  "constraints": [
+    "Sem sobrescrever R031/R032.",
+    "Sem execução em X9, GPU, sensor ou atuador.",
+    "Sem equiparar emissão histórica a tentativa pré-envio, nem tempo do modelo a tempo do host.",
+    "Sem repetir aquisição para selecionar resultado mais favorável.",
+    "Instabilidade nas últimas12–24h é relato do usuário; causa não estabelecida."
+  ],
+  "agents": {
+    "producer": "/root/r031_drenagem",
+    "reviewer": "/root/r031_revisao",
+    "clocks": "/root/tesla_r011"
+  },
+  "state": "em_andamento_checkpoint_inicial",
+  "done_when": "Contrato, código, ensaio finito integral, revisão independente, publicação e recibo de persistência. Caso interrupção: retomar deste plano e dos diretórios sem recriar eventos.",
+  "target_close_utc": "2026-12-14T03:34:00Z"
+}

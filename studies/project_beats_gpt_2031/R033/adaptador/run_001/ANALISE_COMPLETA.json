@@ -1,0 +1,325 @@
+{
+  "attempts": 12,
+  "events": 100,
+  "decisions": 12,
+  "horizons": 12,
+  "valid_payloads_observed": 7,
+  "valid_payloads_known_by_deadline": 6,
+  "valid_late_payloads_seen_by_horizon": 1,
+  "nonempty_stdout": 8,
+  "zero_signal_consumed": 3,
+  "denominators": {
+    "0": {
+      "N": 4,
+      "K_valid_known_by_deadline": 3
+    },
+    "1": {
+      "N": 7,
+      "K_valid_known_by_deadline": 2
+    },
+    "None": {
+      "N": 1,
+      "K_valid_known_by_deadline": 1
+    }
+  },
+  "physical_observations": 0,
+  "new_numerical_simulations": 0,
+  "excluded_attempts": 0,
+  "checks_passed": 73,
+  "checks_total": 73,
+  "checks": [
+    {
+      "name": "twelve_started",
+      "passed": true
+    },
+    {
+      "name": "P01_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P01_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P01_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P01_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P01_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P01_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P02_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P02_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P02_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P02_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P02_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P02_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P03_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P03_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P03_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P03_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P03_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P03_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P04_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P04_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P04_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P04_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P04_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P04_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P05_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P05_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P05_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P05_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P05_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P05_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P06_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P06_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P06_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P06_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P06_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P06_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P07_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P07_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P07_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P07_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P07_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P07_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P08_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P08_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P08_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P08_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P08_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P08_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P09_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P09_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P09_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P09_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P09_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P09_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P10_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P10_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P10_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P10_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P10_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P10_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P11_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P11_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P11_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P11_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P11_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P11_same_declared_reference_at_horizon",
+      "passed": true
+    },
+    {
+      "name": "P12_start_before_process_and_request",
+      "passed": true
+    },
+    {
+      "name": "P12_stdout_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P12_stderr_complete_bytes",
+      "passed": true
+    },
+    {
+      "name": "P12_request_bytes_complete",
+      "passed": true
+    },
+    {
+      "name": "P12_physical_state_unknown",
+      "passed": true
+    },
+    {
+      "name": "P12_same_declared_reference_at_horizon",
+      "passed": true
+    }
+  ],
+  "raw_ledger_sha256": "67bfe7cf9cc6e07dba3a392413603c4c6a47bd68854327f1fb3a41c803d9240b"
+}

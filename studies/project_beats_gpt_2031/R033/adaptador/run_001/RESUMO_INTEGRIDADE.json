@@ -1,0 +1,11 @@
+{
+  "attempts_started": 12,
+  "events": 100,
+  "decisions": 12,
+  "horizons": 12,
+  "hash_chain_head": "f62e79b96d794e2d593658e534ade00fa36c8676bebcab83b5d20bbabe629f32",
+  "raw_ledger_sha256": "67bfe7cf9cc6e07dba3a392413603c4c6a47bd68854327f1fb3a41c803d9240b",
+  "no_new_simulation": true,
+  "physical_observation_performed": false,
+  "run_repeated": false
+}

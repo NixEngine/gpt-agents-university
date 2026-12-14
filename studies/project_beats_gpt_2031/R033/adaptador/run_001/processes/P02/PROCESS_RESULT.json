@@ -1,0 +1,10 @@
+{
+  "attempt_id": "P02",
+  "pid": 8,
+  "returncode": 0,
+  "stdout_bytes": 1379,
+  "stderr_bytes": 0,
+  "stdout_sha256": "2440db86191a76fb4738bbeac60343e48cceba52cc6cd55ead422b43f1bbd771",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "mode": "normal"
+}

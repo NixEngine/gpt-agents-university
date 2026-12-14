@@ -1,0 +1,9 @@
+{
+  "kind": "reviewer implementation error before any probes/raw recount completed",
+  "source_sha256": "11bcbf1f406a1f134dfa350f3c70ae31d1333643041896e699c07aaa23da762a",
+  "exception": "FileNotFoundError",
+  "attempted_path": "/workspace/scratch/55d54173ee99/R031/drenagem/resultados/passos/case_32_steps.csv",
+  "cause": "ROOT used HERE.parents[2], one directory above gpt2031",
+  "correction": "ROOT=HERE.parents[1]",
+  "producer_files_changed": false
+}

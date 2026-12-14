@@ -1,0 +1,13 @@
+{"completed_attempt": "P01", "returncode": 0, "stdout_bytes": 1455, "mode": "normal"}
+{"completed_attempt": "P02", "returncode": 0, "stdout_bytes": 1379, "mode": "normal"}
+{"completed_attempt": "P03", "returncode": 0, "stdout_bytes": 1391, "mode": "normal"}
+{"completed_attempt": "P04", "returncode": 0, "stdout_bytes": 1465, "mode": "normal"}
+{"completed_attempt": "P05", "returncode": 0, "stdout_bytes": 1451, "mode": "delay"}
+{"completed_attempt": "P06", "returncode": 0, "stdout_bytes": 1498, "mode": "normal"}
+{"completed_attempt": "P07", "returncode": 0, "stdout_bytes": 1444, "mode": "normal"}
+{"completed_attempt": "P08", "returncode": 0, "stdout_bytes": 0, "mode": "empty"}
+{"completed_attempt": "P09", "returncode": -15, "stdout_bytes": 0, "mode": "cancel"}
+{"completed_attempt": "P10", "returncode": 7, "stdout_bytes": 0, "mode": "error"}
+{"completed_attempt": "P11", "returncode": 0, "stdout_bytes": 25, "mode": "malformed"}
+{"completed_attempt": "P12", "returncode": -15, "stdout_bytes": 0, "mode": "silent"}
+{"attempts_started": 12, "events": 100, "decisions": 12, "horizons": 12, "hash_chain_head": "f62e79b96d794e2d593658e534ade00fa36c8676bebcab83b5d20bbabe629f32", "raw_ledger_sha256": "67bfe7cf9cc6e07dba3a392413603c4c6a47bd68854327f1fb3a41c803d9240b", "no_new_simulation": true, "physical_observation_performed": false, "run_repeated": false}

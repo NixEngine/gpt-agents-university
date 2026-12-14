@@ -1,0 +1,91 @@
+{
+  "round": "R033",
+  "frozen_utc": "2026-12-14T03:26:13.269568+00:00",
+  "scope": "independent finite integration review; no publication; no new run",
+  "files": [
+    {
+      "path": "ADENDO_PREVIO_R021.md",
+      "bytes": 1055,
+      "sha256": "38d4f7d9a0d46d539a8a138adcee1f79c40f4591f78d5f37ea7318edf978ab28"
+    },
+    {
+      "path": "CRITERIOS_PREVIOS.md",
+      "bytes": 5164,
+      "sha256": "77db16b7a9ce8a34b7846f29ba615abcb9a5677abf6b6fb4012ee13a6574f340"
+    },
+    {
+      "path": "ORACULO_CONFERIDO.json",
+      "bytes": 5917,
+      "sha256": "43a33ca512ec2d3c0e2561bee311024f7a0148b0d51c6ced6ab3141dd924fe7a"
+    },
+    {
+      "path": "PRECOMMIT_CRITERIOS.json",
+      "bytes": 662,
+      "sha256": "d898ef06b98a65e308c63d444d5eb734493936efa92bc11608ed7e2a5a620b15"
+    },
+    {
+      "path": "PROBES_INTEGRACAO.json",
+      "bytes": 4740,
+      "sha256": "71addaa88877d7e51b8a292e087fe73e9f37b39ce0d4d9881f5df94cb4acc78e"
+    },
+    {
+      "path": "READING_COVERAGE.json",
+      "bytes": 10523,
+      "sha256": "e57da661d19f0f6fc6c6e95b31fc559c3b49127ce026cfbe16087d55b176b5c6"
+    },
+    {
+      "path": "RECONTAGEM_INTEGRAL.json",
+      "bytes": 8185,
+      "sha256": "17aa5153c1d34aa3122af1ffa3a88dc4e18478b671942e1e7bfef093e0524701"
+    },
+    {
+      "path": "REGISTROS_LIMITE_PREVIOS.json",
+      "bytes": 2018,
+      "sha256": "a3c3c5a18af4f8d94614c520863d5fafaffb1f64e112e6576ea59fa379a2a7f3"
+    },
+    {
+      "path": "REPRODUZIR_REVISAO.md",
+      "bytes": 1273,
+      "sha256": "a6b456d935f826cce4006b28708a23b2a6d4907b272968577b6249db52ae3853"
+    },
+    {
+      "path": "REVISAO_CONTRATO.json",
+      "bytes": 682,
+      "sha256": "e4290657e1e3c970dfe91de645791fd2c14f49e52675ae3511623a805336c1f6"
+    },
+    {
+      "path": "REVISAO_R033.md",
+      "bytes": 10427,
+      "sha256": "74eee00eacd511798aeb9f9902977a3a84c865998961ef2f8ad6f8870781f1c9"
+    },
+    {
+      "path": "historico_revisor/FALHA_CAMINHO.json",
+      "bytes": 458,
+      "sha256": "f49a1b1285ca7b3748bb8f5b3cce5061693f119b593b40bc781a45d8daf23b36"
+    },
+    {
+      "path": "historico_revisor/PROBE_INICIAL_FIXTURE_INCOMPLETA.json",
+      "bytes": 3477,
+      "sha256": "eea1190fd195573697007795dd3e871d543764d5feff63e4eec56036db544a34"
+    },
+    {
+      "path": "historico_revisor/adapter_observado_durante_probe_incompleto.py",
+      "bytes": 10987,
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde"
+    },
+    {
+      "path": "historico_revisor/revisar_integracao_path_initial.py",
+      "bytes": 16763,
+      "sha256": "11bcbf1f406a1f134dfa350f3c70ae31d1333643041896e699c07aaa23da762a"
+    },
+    {
+      "path": "revisar_integracao_r033.py",
+      "bytes": 16763,
+      "sha256": "fb702d6d3bf74858088af9f2a7fd73c08c07325d89b63300a6316764e545ad40"
+    }
+  ],
+  "excludes": [
+    "MANIFEST_REVISAO.json",
+    "__pycache__"
+  ]
+}

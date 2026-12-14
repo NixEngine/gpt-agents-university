@@ -1,0 +1,68 @@
+{
+  "scope": "synthetic_contract_fixture",
+  "physical_measurements": 0,
+  "physics_simulations": 0,
+  "host_to_model_calibrations": 0,
+  "epoch_authenticated": false,
+  "source_module_commit": "93b82c332750aebf9c7e3a0722f48c2ddf9259c7",
+  "source_module_sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c",
+  "legacy_type_literal": "physical_measurement is a schema requirement only for explicitly synthetic fixtures; it does not authenticate physical origin",
+  "excludes_self": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5171,
+      "sha256": "6d88dd627a5acf8790183176294bf7438ef4ddd2df66d04f3645c66ba9d190b8"
+    },
+    {
+      "path": "results/ATTEMPTS.jsonl",
+      "bytes": 12104,
+      "sha256": "7ea952f479dc448f43000cad5fef429c2e5a0fbec462ee39a09c4b4e451d9bb5"
+    },
+    {
+      "path": "results/DEADLINE_ASSESSMENTS.jsonl",
+      "bytes": 970,
+      "sha256": "7eaa6f36907dd3b8b0182f8c6736f600625c175d2ee980ef4f78dff00813e5fa"
+    },
+    {
+      "path": "results/INPUT_FIXTURES.json",
+      "bytes": 5772,
+      "sha256": "af5cad3af05cddc172345d3a1329c4c0dcbe6cd252fb75805fd33e9133cd4878"
+    },
+    {
+      "path": "results/RAW_SYNTHETIC_OBSERVATIONS.jsonl",
+      "bytes": 2374,
+      "sha256": "0ae55798488a7e3ba458df3616e64c8ef7649c7f8982525ed5f263eb58bb9442"
+    },
+    {
+      "path": "results/RECEIPTS.jsonl",
+      "bytes": 5113,
+      "sha256": "57a9b34578b008393b9297ac27a3f995de9218aa6dcc74a714532b25b4f4273c"
+    },
+    {
+      "path": "results/RESULTS.json",
+      "bytes": 3358,
+      "sha256": "054d687557122a4863854751829794311b1e63c2e1fd7fda50db7ff52fe3892e"
+    },
+    {
+      "path": "run_bridge.py",
+      "bytes": 7343,
+      "sha256": "837872338abf5f19ad11c88ec3f7aad625d689d69174a9404e80201235bc0cd7"
+    },
+    {
+      "path": "vendor/r027/ORIGIN.json",
+      "bytes": 1054,
+      "sha256": "d51f115d5036736f3b3cb548c37cdfb9d86dc4ff80fc10aab730a87284d7420d"
+    },
+    {
+      "path": "vendor/r027/clock_contract.py",
+      "bytes": 14547,
+      "sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c"
+    },
+    {
+      "path": "vendor/r027/run_study.py",
+      "bytes": 14365,
+      "sha256": "a145b0ced160a436b03dbf6de9d352d36e55760a37438c74a963a4f45b22e295"
+    }
+  ]
+}

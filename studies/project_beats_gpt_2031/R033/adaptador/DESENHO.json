@@ -1,0 +1,200 @@
+{
+  "round": "R033",
+  "configuration_id": "R033-archived-record-subprocess-v1",
+  "sequential": true,
+  "requests": [
+    {
+      "attempt_id": "P01",
+      "case_id": 32,
+      "k": 14472,
+      "mode": "normal",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+        "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+        "bytes": 8797281,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P02",
+      "case_id": 32,
+      "k": 14931,
+      "mode": "normal",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+        "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+        "bytes": 8797281,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P03",
+      "case_id": 32,
+      "k": 14932,
+      "mode": "normal",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+        "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+        "bytes": 8797281,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P04",
+      "case_id": 1749,
+      "k": 24603,
+      "mode": "normal",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_1749_steps.csv",
+        "sha256": "4c503afb8b59caf24e1d2b2dc9f3d2573059a38cda5c21cd71579cf5c59f8ab7",
+        "bytes": 9900578,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P05",
+      "case_id": 1749,
+      "k": 24604,
+      "mode": "delay",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_1749_steps.csv",
+        "sha256": "4c503afb8b59caf24e1d2b2dc9f3d2573059a38cda5c21cd71579cf5c59f8ab7",
+        "bytes": 9900578,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 1.5,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P06",
+      "case_id": 1560,
+      "k": 2694,
+      "mode": "normal",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_1560_steps.csv",
+        "sha256": "48f1a3a0eba74e0e12d91b67bf52b698254459768b91faf8835e6fed1026e1f1",
+        "bytes": 10139414,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P07",
+      "case_id": 1560,
+      "k": 2695,
+      "mode": "normal",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_1560_steps.csv",
+        "sha256": "48f1a3a0eba74e0e12d91b67bf52b698254459768b91faf8835e6fed1026e1f1",
+        "bytes": 10139414,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P08",
+      "case_id": 32,
+      "k": 14931,
+      "mode": "empty",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+        "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+        "bytes": 8797281,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P09",
+      "case_id": 32,
+      "k": 14932,
+      "mode": "cancel",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+        "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+        "bytes": 8797281,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": 0.15
+    },
+    {
+      "attempt_id": "P10",
+      "case_id": 32,
+      "k": 14932,
+      "mode": "error",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+        "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+        "bytes": 8797281,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P11",
+      "case_id": 32,
+      "k": 14932,
+      "mode": "malformed",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+        "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+        "bytes": 8797281,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    },
+    {
+      "attempt_id": "P12",
+      "case_id": 32,
+      "k": 14932,
+      "mode": "silent",
+      "source": {
+        "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+        "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+        "bytes": 8797281,
+        "rows": 48000
+      },
+      "deadline_delay_ns": 1000000000,
+      "horizon_delay_ns": 2500000000,
+      "controlled_delay_s": 0,
+      "cancel_after_s": null
+    }
+  ],
+  "run_once": true
+}

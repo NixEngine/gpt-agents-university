@@ -1,0 +1,113 @@
+{
+  "scope": "directed integration counterexample; malformed bytes are not a valid archived signal",
+  "at_utc": "2026-12-14T03:19:35.973748+00:00",
+  "adapter_sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+  "expected": "reject false validation claim or exclude from admitted signal",
+  "exception": "KeyError: 'selector'",
+  "snapshot": null,
+  "counterexample_confirmed": false,
+  "events": [
+    {
+      "seq": 0,
+      "kind": "config",
+      "attempt_id": null,
+      "recorded_time": {
+        "ns": 0,
+        "clock_id": "review_observer",
+        "epoch_id": "review_epoch"
+      },
+      "data": {
+        "configuration_id": "review",
+        "deadline_policy": "inclusive_scalar"
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "293355f00da52390c88cc990aa0b3e10295ca687010e56ab04b13d034409be73"
+    },
+    {
+      "seq": 1,
+      "kind": "started",
+      "attempt_id": "X",
+      "recorded_time": {
+        "ns": 10,
+        "clock_id": "review_observer",
+        "epoch_id": "review_epoch"
+      },
+      "data": {
+        "configuration_id": "review",
+        "request_time": {
+          "ns": 10,
+          "clock_id": "review_observer",
+          "epoch_id": "review_epoch"
+        },
+        "deadline": {
+          "ns": 100,
+          "clock_id": "review_observer",
+          "epoch_id": "review_epoch"
+        },
+        "horizon": {
+          "ns": 200,
+          "clock_id": "review_observer",
+          "epoch_id": "review_epoch"
+        },
+        "record_reference": {
+          "scope": "immutable_simulation_record",
+          "state": 0,
+          "missing_reason": null,
+          "model_event_time": {
+            "k": 14931,
+            "step_start_s": "746.55",
+            "step_end_s": "746.60",
+            "unit": "simulation_seconds",
+            "clock_domain": "model_only"
+          }
+        },
+        "physical_current_state": null,
+        "fresh_physical_observation": "not_demonstrated"
+      },
+      "prev_hash": "293355f00da52390c88cc990aa0b3e10295ca687010e56ab04b13d034409be73",
+      "hash": "d77b4c6748a5e51200ba3fb6930aa1ae156e4818e8fabb115310668ec489e68f"
+    },
+    {
+      "seq": 2,
+      "kind": "process_started",
+      "attempt_id": "X",
+      "recorded_time": {
+        "ns": 20,
+        "clock_id": "review_observer",
+        "epoch_id": "review_epoch"
+      },
+      "data": {
+        "pid": 123,
+        "observation_time": {
+          "ns": 20,
+          "clock_id": "review_observer",
+          "epoch_id": "review_epoch"
+        }
+      },
+      "prev_hash": "d77b4c6748a5e51200ba3fb6930aa1ae156e4818e8fabb115310668ec489e68f",
+      "hash": "d839b0c8ca798197922cdd32cb3eaef6a395f29cfc4831ee0ede331bc06812a8"
+    },
+    {
+      "seq": 3,
+      "kind": "stdout_chunk",
+      "attempt_id": "X",
+      "recorded_time": {
+        "ns": 30,
+        "clock_id": "review_observer",
+        "epoch_id": "review_epoch"
+      },
+      "data": {
+        "raw_base64": "e21hbGZvcm1lZA==",
+        "raw_bytes": 10,
+        "raw_sha256": "d94369f560e33258400e3e856e3be50fc380a5e7aa493b7f974fd3eaf36fb555",
+        "observation_time": {
+          "ns": 30,
+          "clock_id": "review_observer",
+          "epoch_id": "review_epoch"
+        }
+      },
+      "prev_hash": "d839b0c8ca798197922cdd32cb3eaef6a395f29cfc4831ee0ede331bc06812a8",
+      "hash": "8c416f534be4be6cb929a5ab7c4031dcc58d18a031e6c9ffdd6e002e2a1fc557"
+    }
+  ]
+}

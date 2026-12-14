@@ -1,0 +1,10 @@
+{
+  "attempt_id": "P11",
+  "pid": 17,
+  "returncode": 0,
+  "stdout_bytes": 25,
+  "stderr_bytes": 0,
+  "stdout_sha256": "225a9e227d4000b3d50098557ca2b5d85f0a0f134e042783624315573f6046d7",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "mode": "malformed"
+}

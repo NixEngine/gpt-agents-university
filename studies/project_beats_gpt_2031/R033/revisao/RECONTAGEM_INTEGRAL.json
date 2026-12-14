@@ -1,0 +1,286 @@
+{
+  "scope": "one run read in full; no child execution and no simulation rerun",
+  "ledger_sha256": "67bfe7cf9cc6e07dba3a392413603c4c6a47bd68854327f1fb3a41c803d9240b",
+  "event_count": 100,
+  "event_kinds": {
+    "config": 1,
+    "started": 12,
+    "process_started": 12,
+    "request_written": 12,
+    "stdout_chunk": 8,
+    "received": 12,
+    "process_exited": 12,
+    "decision": 12,
+    "horizon": 12,
+    "stderr_chunk": 3,
+    "cancelled": 1,
+    "termination_requested": 2,
+    "producer_error": 1
+  },
+  "attempt_count": 12,
+  "valid_complete_responses": 7,
+  "invalid_or_empty_complete_responses": 5,
+  "admitted_at_deadline": 6,
+  "denominators": {
+    "0": {
+      "N": 4,
+      "K_admitted_by_deadline": 3
+    },
+    "1": {
+      "N": 7,
+      "K_admitted_by_deadline": 2
+    },
+    "None": {
+      "N": 1,
+      "K_admitted_by_deadline": 1
+    }
+  },
+  "attempts": [
+    {
+      "attempt_id": "P01",
+      "declared_record_state": 0,
+      "valid_record": true,
+      "stdout_bytes": 1455,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": true,
+      "decision_outcome": "valid_record_by_deadline",
+      "horizon_admitted": true,
+      "horizon_outcome": "valid_record_by_deadline"
+    },
+    {
+      "attempt_id": "P02",
+      "declared_record_state": 0,
+      "valid_record": true,
+      "stdout_bytes": 1379,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": true,
+      "decision_outcome": "valid_record_by_deadline",
+      "horizon_admitted": true,
+      "horizon_outcome": "valid_record_by_deadline"
+    },
+    {
+      "attempt_id": "P03",
+      "declared_record_state": 1,
+      "valid_record": true,
+      "stdout_bytes": 1391,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": true,
+      "decision_outcome": "valid_record_by_deadline",
+      "horizon_admitted": true,
+      "horizon_outcome": "valid_record_by_deadline"
+    },
+    {
+      "attempt_id": "P04",
+      "declared_record_state": 0,
+      "valid_record": true,
+      "stdout_bytes": 1465,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": true,
+      "decision_outcome": "valid_record_by_deadline",
+      "horizon_admitted": true,
+      "horizon_outcome": "valid_record_by_deadline"
+    },
+    {
+      "attempt_id": "P05",
+      "declared_record_state": 1,
+      "valid_record": true,
+      "stdout_bytes": 1451,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": true,
+      "known_after_deadline": true,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": false,
+      "decision_outcome": "no_valid_record_known_by_deadline",
+      "horizon_admitted": false,
+      "horizon_outcome": "no_valid_record_known_by_deadline"
+    },
+    {
+      "attempt_id": "P06",
+      "declared_record_state": null,
+      "valid_record": true,
+      "stdout_bytes": 1498,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": true,
+      "decision_outcome": "valid_record_by_deadline",
+      "horizon_admitted": true,
+      "horizon_outcome": "valid_record_by_deadline"
+    },
+    {
+      "attempt_id": "P07",
+      "declared_record_state": 1,
+      "valid_record": true,
+      "stdout_bytes": 1444,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": true,
+      "decision_outcome": "valid_record_by_deadline",
+      "horizon_admitted": true,
+      "horizon_outcome": "valid_record_by_deadline"
+    },
+    {
+      "attempt_id": "P08",
+      "declared_record_state": 0,
+      "valid_record": false,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": false,
+      "decision_outcome": "empty_stdout_completed",
+      "horizon_admitted": false,
+      "horizon_outcome": "empty_stdout_completed"
+    },
+    {
+      "attempt_id": "P09",
+      "declared_record_state": 1,
+      "valid_record": false,
+      "stdout_bytes": 0,
+      "stderr_bytes": 23,
+      "returncode": -15,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": false,
+      "decision_outcome": "cancelled",
+      "horizon_admitted": false,
+      "horizon_outcome": "cancelled"
+    },
+    {
+      "attempt_id": "P10",
+      "declared_record_state": 1,
+      "valid_record": false,
+      "stdout_bytes": 0,
+      "stderr_bytes": 45,
+      "returncode": 7,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": false,
+      "decision_outcome": "producer_error",
+      "horizon_admitted": false,
+      "horizon_outcome": "producer_error"
+    },
+    {
+      "attempt_id": "P11",
+      "declared_record_state": 1,
+      "valid_record": false,
+      "stdout_bytes": 25,
+      "stderr_bytes": 0,
+      "returncode": 0,
+      "receipt_after_deadline": false,
+      "known_after_deadline": false,
+      "known_after_horizon": false,
+      "physical_current_state": null,
+      "decision_admitted": false,
+      "decision_outcome": "malformed_or_invalid_response",
+      "horizon_admitted": false,
+      "horizon_outcome": "malformed_or_invalid_response"
+    },
+    {
+      "attempt_id": "P12",
+      "declared_record_state": 1,
+      "valid_record": false,
+      "stdout_bytes": 0,
+      "stderr_bytes": 23,
+      "returncode": -15,
+      "receipt_after_deadline": true,
+      "known_after_deadline": true,
+      "known_after_horizon": true,
+      "physical_current_state": null,
+      "decision_admitted": false,
+      "decision_outcome": "no_valid_record_known_by_deadline",
+      "horizon_admitted": false,
+      "horizon_outcome": "no_valid_record_known_by_deadline"
+    }
+  ],
+  "snapshot_errors": [],
+  "checks": [
+    {
+      "name": "all predeclared attempts retained once",
+      "passed": true
+    },
+    {
+      "name": "complete envelope hashes sequence and order",
+      "passed": true
+    },
+    {
+      "name": "all sources and selected records match precommit",
+      "passed": true
+    },
+    {
+      "name": "durable start precedes recorded process and stdin actions",
+      "passed": true
+    },
+    {
+      "name": "start reference fixed to plan and oracle, never physical state",
+      "passed": true
+    },
+    {
+      "name": "observer clocks one qualified domain",
+      "passed": true
+    },
+    {
+      "name": "all process bytes stdin stdout stderr and returns retained",
+      "passed": true
+    },
+    {
+      "name": "all 24 snapshots obey independent raw as-of oracle",
+      "passed": true
+    },
+    {
+      "name": "each receipt raw hash and observation precede record",
+      "passed": true
+    },
+    {
+      "name": "complete late and malformed data remain present",
+      "passed": true
+    },
+    {
+      "name": "P06 withholding remains declared not inferred",
+      "passed": true
+    },
+    {
+      "name": "zero does not imply geometrical narrowing",
+      "passed": true
+    }
+  ],
+  "groups_passed": 12,
+  "groups_total": 12,
+  "all_passed": true
+}

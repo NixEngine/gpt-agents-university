@@ -1,0 +1,100 @@
+{
+  "round": "R033",
+  "scope": "real local application acquisition of immutable simulated records",
+  "single_run": "run_001",
+  "plan_and_oracle_preregistered": true,
+  "contract_independently_reviewed_before_run": true,
+  "precommit_sha256": "dfb7d80fed0becfb6ff3e710995192b3599470068955bfc84966efeda406f95b",
+  "precommit_files_unchanged_after_run": true,
+  "executed_sources": [
+    {
+      "path": "vendor/r032_ledger.py",
+      "bytes": 9927,
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d"
+    },
+    {
+      "path": "adapter_ledger.py",
+      "bytes": 10987,
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde"
+    },
+    {
+      "path": "producer_child.py",
+      "bytes": 2308,
+      "sha256": "9b1002b0b3db8f5dc62f623a40d063c4348a51752009340755320036b774d5d3"
+    },
+    {
+      "path": "run_once.py",
+      "bytes": 8667,
+      "sha256": "83790a8b566e5109331a08256c003b06df4fbf9f417ec1ba69233cde2dd1feb7"
+    },
+    {
+      "path": "controles.py",
+      "bytes": 6846,
+      "sha256": "2c5a3e6a0089d812983dbcb9da3766101c04088bbe5bb179cd9bb2a9c40f540a"
+    }
+  ],
+  "input_dependencies": {
+    "32": {
+      "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+      "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+      "bytes": 8797281,
+      "rows": 48000
+    },
+    "1749": {
+      "relative_path": "R031/drenagem/resultados/passos/case_1749_steps.csv",
+      "sha256": "4c503afb8b59caf24e1d2b2dc9f3d2573059a38cda5c21cd71579cf5c59f8ab7",
+      "bytes": 9900578,
+      "rows": 48000
+    },
+    "1560": {
+      "relative_path": "R031/drenagem/resultados/passos/case_1560_steps.csv",
+      "sha256": "48f1a3a0eba74e0e12d91b67bf52b698254459768b91faf8835e6fed1026e1f1",
+      "bytes": 10139414,
+      "rows": 48000
+    }
+  },
+  "vendor_origin": {
+    "origin": "GPT.2031/R032/aquisicao/ledger.py",
+    "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+    "unmodified": true,
+    "reused": [
+      "Clock",
+      "canonical",
+      "digest",
+      "compatible",
+      "classify_interval",
+      "Ledger defensive events property and initialization"
+    ],
+    "new_adapter_functions": [
+      "validate_adapter",
+      "snapshot_adapter",
+      "AdapterLedger.append"
+    ],
+    "not_reused_as_compatible": [
+      "R032 validate",
+      "R032 snapshot"
+    ]
+  },
+  "raw_ledger_sha256": "67bfe7cf9cc6e07dba3a392413603c4c6a47bd68854327f1fb3a41c803d9240b",
+  "raw_ledger_hash_head": "f62e79b96d794e2d593658e534ade00fa36c8676bebcab83b5d20bbabe629f32",
+  "real_execution_receipt": "RECIBO_EXECUCAO.json",
+  "physical_observation": false,
+  "new_numerical_simulation": false,
+  "clock_mapping_model_to_observer": false,
+  "clock_mapping_child_to_observer": false,
+  "attempts": 12,
+  "raw_events": 100,
+  "all_stream_bytes_preserved": true,
+  "run_repeated": false,
+  "external_publication_by_this_front": false,
+  "input_sources_are_R031_own_published_derived_CSVs": true,
+  "uncertainty_limits": [
+    "hash integrity is not authenticity",
+    "EOF is userspace completion, not kernel arrival",
+    "fresh packet does not imply fresh physical state",
+    "P06 label withheld by policy despite computable geometry",
+    "Popen/BrokenPipe general recovery not implemented",
+    "run_id label is not globally unique; epoch and ledger commitment distinguish executions"
+  ],
+  "frozen_utc": "2026-12-14T03:25:02.223784+00:00"
+}

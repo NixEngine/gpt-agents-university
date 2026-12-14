@@ -1,0 +1,63 @@
+{
+  "round": "R033",
+  "phase": "before first and only run",
+  "created_utc": "2026-12-14T03:21:05.223738+00:00",
+  "contract_reviewed_before_run": true,
+  "plan_fixed_requests": 12,
+  "deadline_delay_ns": 1000000000,
+  "horizon_delay_ns": 2500000000,
+  "files": [
+    {
+      "path": "CONTRATO_R033.md",
+      "bytes": 5310,
+      "sha256": "5f101d79ef89c445e69e1179c14dccf3d30e7427a3a6e1af635b6736c008370e"
+    },
+    {
+      "path": "DESENHO.json",
+      "bytes": 5910,
+      "sha256": "30f76a17956dcd6bbc54863592dd27bb55ce604accd126757183e78c383d6815"
+    },
+    {
+      "path": "ORACULO_PRECOMPROMETIDO.json",
+      "bytes": 15480,
+      "sha256": "b92f6e52877334029c676051e4e5e005aa0edb1590dbb3cac2aa4d2df4018f13"
+    },
+    {
+      "path": "vendor/r032_ledger.py",
+      "bytes": 9927,
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d"
+    },
+    {
+      "path": "vendor/ORIGEM.json",
+      "bytes": 505,
+      "sha256": "3854494ae25ff271b23b8b39be84147387c95bd14b8a28db2cf8c495c46ef5e2"
+    },
+    {
+      "path": "adapter_ledger.py",
+      "bytes": 10987,
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde"
+    },
+    {
+      "path": "producer_child.py",
+      "bytes": 2308,
+      "sha256": "9b1002b0b3db8f5dc62f623a40d063c4348a51752009340755320036b774d5d3"
+    },
+    {
+      "path": "run_once.py",
+      "bytes": 8667,
+      "sha256": "83790a8b566e5109331a08256c003b06df4fbf9f417ec1ba69233cde2dd1feb7"
+    },
+    {
+      "path": "controles.py",
+      "bytes": 6846,
+      "sha256": "2c5a3e6a0089d812983dbcb9da3766101c04088bbe5bb179cd9bb2a9c40f540a"
+    },
+    {
+      "path": "CONTROLES_PRE_RUN.json",
+      "bytes": 1905,
+      "sha256": "16a56e45f19faa32e439101ce66ba0f5fdef4664deb1b0412986847b29d33937"
+    }
+  ],
+  "clock_calibration_invented": false,
+  "new_simulation": false
+}

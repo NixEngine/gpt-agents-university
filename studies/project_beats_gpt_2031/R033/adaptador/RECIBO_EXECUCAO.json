@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R033/adaptador/run_once.py",
+    "--source-root",
+    "/workspace/scratch/55d54173ee99/gpt2031",
+    "--output-dir",
+    "/workspace/scratch/55d54173ee99/gpt2031/R033/adaptador/run_001"
+  ],
+  "started_utc_documentary": "2026-12-14T03:21:17.537455+00:00",
+  "finished_utc_documentary": "2026-12-14T03:21:47.814708+00:00",
+  "subprocess_returncode": 0,
+  "driver_wall_duration_s_observer": 30.27726126800553,
+  "run_repeated": false
+}

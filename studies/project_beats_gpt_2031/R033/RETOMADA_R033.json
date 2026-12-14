@@ -1,0 +1,52 @@
+{
+  "round": "R033",
+  "date_local": "2026-12-14",
+  "timezone": "America/Sao_Paulo",
+  "state": "computational_work_reviewed_publication_pending",
+  "authoritative_closing_receipt": "ENTREGA_GPT2031_R033.json in BVG R033 folder; this in-package checkpoint precedes the publication transaction",
+  "previous_commit": "93b82c332750aebf9c7e3a0722f48c2ddf9259c7",
+  "bvg_folder": "https://drive.google.com/drive/folders/1odHl6inwyAhq9USBzpj47TTmlG0S5Xf8",
+  "work": {
+    "single_run": true,
+    "requests": 12,
+    "events": 100,
+    "decisions": 12,
+    "horizon_snapshots": 12,
+    "valid_responses": 7,
+    "admitted_by_deadline": 6,
+    "new_model_steps": 0,
+    "physical_measurements": 0,
+    "ledger_sha256": "67bfe7cf9cc6e07dba3a392413603c4c6a47bd68854327f1fb3a41c803d9240b"
+  },
+  "next_actions": [
+    {
+      "priority": 1,
+      "scope": "R034 finite adapter extension",
+      "action": "Handle Popen/initial stdin exceptions and recovery of a durable started attempt that has no process-start or request-written completion; preregister failure boundaries and preserve partial histories."
+    },
+    {
+      "priority": 2,
+      "scope": "roupagem integration",
+      "action": "Define acquisition time, validity by component and provenance contract for a destination producer before replacing archived-record reader; no current physical state inferred from packet arrival."
+    },
+    {
+      "priority": 3,
+      "scope": "scientific arrival model",
+      "action": "A new study of state-conditioned arrival requires a justified sampling/intervention design; R033 deliberate controls are not population probabilities."
+    }
+  ],
+  "tesla": {
+    "latest_round": "R012",
+    "next_pdf_page": 141,
+    "next_printed_page": 146,
+    "advanced_in_this_round": false
+  },
+  "not_demonstrated": [
+    "physical or X9/GPU execution",
+    "calibration between model, child and parent clocks",
+    "crash/storage-fault recovery",
+    "actuator authority"
+  ],
+  "round_policy": "finite rounds, preserve raw complete data and intermediate checkpoints"
+}
+

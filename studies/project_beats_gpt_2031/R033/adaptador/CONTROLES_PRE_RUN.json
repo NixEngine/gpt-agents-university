@@ -1,0 +1,96 @@
+{
+  "fixture_only_no_producer_run": true,
+  "checks": [
+    {
+      "name": "complete_record_valid",
+      "passed": true
+    },
+    {
+      "name": "zero_consumed_as_zero",
+      "passed": true
+    },
+    {
+      "name": "physical_state_never_promoted",
+      "passed": true
+    },
+    {
+      "name": "child_claim_not_used_for_age",
+      "passed": true
+    },
+    {
+      "name": "withheld_oracle_remains_unknown_despite_geometry",
+      "passed": true
+    },
+    {
+      "name": "forged_valid_flag_on_malformed_raw_rejected",
+      "passed": true
+    },
+    {
+      "name": "forged_signal_rejected",
+      "passed": true
+    },
+    {
+      "name": "wrong_record_rejected",
+      "passed": true
+    },
+    {
+      "name": "empty_payload_observed_but_invalid",
+      "passed": true
+    },
+    {
+      "name": "scalar_equality_inclusive",
+      "passed": true
+    },
+    {
+      "name": "straddling_interval_indeterminate",
+      "passed": true
+    },
+    {
+      "name": "foreign_epoch_indeterminate",
+      "passed": true
+    },
+    {
+      "name": "observation_before_D_but_known_after_D_not_admitted",
+      "passed": true
+    },
+    {
+      "name": "later_review_does_not_reclassify_late_knowledge",
+      "passed": true
+    },
+    {
+      "name": "declared_snapshot_valid",
+      "passed": true
+    },
+    {
+      "name": "wrong_cutoff_rejected",
+      "passed": true
+    },
+    {
+      "name": "use_before_cutoff_rejected",
+      "passed": true
+    },
+    {
+      "name": "forged_physical_snapshot_rejected",
+      "passed": true
+    },
+    {
+      "name": "duplicate_start_rejected",
+      "passed": true
+    },
+    {
+      "name": "alias_input_isolated",
+      "passed": true
+    },
+    {
+      "name": "alias_return_isolated",
+      "passed": true
+    },
+    {
+      "name": "alias_public_history_isolated",
+      "passed": true
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "all_passed": true
+}

@@ -1,0 +1,50 @@
+{
+  "scope": "two archived numerical records chosen only for boundary expectations; no model rerun",
+  "written_utc": "2026-12-14T03:16:10.487470+00:00",
+  "source_relative": "R031/drenagem/resultados/passos/case_1749_steps.csv",
+  "source_sha256": "4c503afb8b59caf24e1d2b2dc9f3d2573059a38cda5c21cd71579cf5c59f8ab7",
+  "records": [
+    {
+      "case_id": "1749",
+      "k": "24603",
+      "step_start_s": "1230.15",
+      "step_end_s": "1230.2",
+      "outlet_increment_kg": "0.00000437688445829842",
+      "collected_end_kg": "0.0953541298092742",
+      "min_open_begin_geometry": "0.05002697817573354",
+      "ice_begin_kg": "0.004335851169692167",
+      "ice_end_kg": "0.004336046645411495",
+      "liquid_end_kg": "0.00010419138369089409",
+      "cavity_H_end_J": "37481.42167409649",
+      "pool_end_kg": "0",
+      "generated_melt_end_kg": "0.0997943678383703",
+      "outlet_or_wall_temp_end_C": "0",
+      "first95_k_sofar": "24523",
+      "firstChoke_k_sofar": "-1"
+    },
+    {
+      "case_id": "1749",
+      "k": "24604",
+      "step_start_s": "1230.2",
+      "step_end_s": "1230.25",
+      "outlet_increment_kg": "0",
+      "collected_end_kg": "0.0953541298092742",
+      "min_open_begin_geometry": "0.0499845696056882",
+      "ice_begin_kg": "0.004336046645411495",
+      "ice_end_kg": "0.00433624212113082",
+      "liquid_end_kg": "0.00010399590797156799",
+      "cavity_H_end_J": "37482.92167409649",
+      "pool_end_kg": "0.000004497751124432625",
+      "generated_melt_end_kg": "0.09979886558949473",
+      "outlet_or_wall_temp_end_C": "0",
+      "first95_k_sofar": "24523",
+      "firstChoke_k_sofar": "24604"
+    }
+  ],
+  "expectations": [
+    "positive versus zero is a known property of the archived row, not physical_current_state",
+    "null or absent outlet field cannot silently become numeric zero",
+    "model step times remain in model seconds; packet creation/host receipt/use use their own clocks",
+    "reception of these old records today does not renew any physical acquisition"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "repository": "NixEngine/gpt-agents-university",
+  "commit": "93b82c332750aebf9c7e3a0722f48c2ddf9259c7",
+  "source_directory": "studies/project_beats_gpt_2031/R027/clock_contract",
+  "files": [
+    {
+      "name": "clock_contract.py",
+      "source_path": "studies/project_beats_gpt_2031/R027/clock_contract/clock_contract.py",
+      "git_blob_sha": "50cce58a18b9bdc8ea0d6d43e090a618563d23ec",
+      "sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c",
+      "bytes": 14547,
+      "executed_in_R033": true
+    },
+    {
+      "name": "run_study.py",
+      "source_path": "studies/project_beats_gpt_2031/R027/clock_contract/run_study.py",
+      "git_blob_sha": "e0fd41f8aeb1acd80aa3439e48fa32b4220ed8fe",
+      "sha256": "a145b0ced160a436b03dbf6de9d352d36e55760a37438c74a963a4f45b22e295",
+      "bytes": 14365,
+      "executed_in_R033": false
+    }
+  ],
+  "transfer_note": "A escrita inicial acrescentou uma quebra final; removida antes da execução, com igualdade ao blob Git verificada. Módulos finais não modificados."
+}

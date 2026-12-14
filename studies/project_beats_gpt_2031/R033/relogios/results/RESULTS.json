@@ -1,0 +1,134 @@
+{
+  "scope": "synthetic_contract_fixture",
+  "module_sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c",
+  "physical_measurements": 0,
+  "physics_simulations": 0,
+  "host_to_model_calibrations": 0,
+  "attempts": 8,
+  "receipts": 2,
+  "rejected_attempts": 6,
+  "deadline_assessments": 3,
+  "checks_passed": 15,
+  "checks_total": 15,
+  "checks": [
+    {
+      "name": "v1_known_at_cutoff",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "interval_retained",
+      "passed": true,
+      "details": {
+        "low": "48",
+        "high": "52"
+      }
+    },
+    {
+      "name": "deadline_50",
+      "passed": true,
+      "details": {
+        "receipt_id": "v1_known_at_cutoff",
+        "receipt_sha256": "793e9430484a6a040a3d276c36719dd29e44fa502d8b34c20abb3d5f47563533",
+        "deadline": {
+          "clock": "synthetic-reference",
+          "epoch": "fixture-origin",
+          "unit": "synthetic-tick",
+          "tick": "50"
+        },
+        "status": "indeterminate",
+        "reason": "event interval crosses deadline",
+        "authorizes_action": false
+      }
+    },
+    {
+      "name": "deadline_52",
+      "passed": true,
+      "details": {
+        "receipt_id": "v1_known_at_cutoff",
+        "receipt_sha256": "793e9430484a6a040a3d276c36719dd29e44fa502d8b34c20abb3d5f47563533",
+        "deadline": {
+          "clock": "synthetic-reference",
+          "epoch": "fixture-origin",
+          "unit": "synthetic-tick",
+          "tick": "52"
+        },
+        "status": "within_deadline",
+        "reason": "entire event interval at/before deadline",
+        "authorizes_action": false
+      }
+    },
+    {
+      "name": "deadline_47",
+      "passed": true,
+      "details": {
+        "receipt_id": "v1_known_at_cutoff",
+        "receipt_sha256": "793e9430484a6a040a3d276c36719dd29e44fa502d8b34c20abb3d5f47563533",
+        "deadline": {
+          "clock": "synthetic-reference",
+          "epoch": "fixture-origin",
+          "unit": "synthetic-tick",
+          "tick": "47"
+        },
+        "status": "late",
+        "reason": "entire event interval strictly after deadline",
+        "authorizes_action": false
+      }
+    },
+    {
+      "name": "unknown_clock_rejected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "different_epoch_label_rejected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "model_kind_not_promoted_to_physical",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "calibration_unavailable_at_100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "calibration_available_but_not_received_at_105",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "context_arrives_after_cutoff",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_later_query_at_110",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "later_query_preserves_earlier_receipt",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "new_interval_is_separate_receipt",
+      "passed": true,
+      "details": {
+        "low": "49",
+        "high": "51"
+      }
+    },
+    {
+      "name": "no_hardware_authority",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "epoch_authenticated": false,
+  "new_hardware_authority": false
+}

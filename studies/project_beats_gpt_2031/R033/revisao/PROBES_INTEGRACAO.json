@@ -1,0 +1,223 @@
+{
+  "scope": "directed integrated boundaries, no process/model execution",
+  "adapter_sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+  "checks": [
+    {
+      "name": "valid zero is a known archived signal",
+      "expected": [
+        true,
+        "0"
+      ],
+      "actual": [
+        true,
+        "0"
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "null signal",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "missing signal",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "null record field",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "wrong source hash",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "wrong selector",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "wrong row bytes",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "physical state promotion",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "fresh physical observation promotion",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "unqualified child stamp",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "model seconds used as stamp shape",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "malformed JSON",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "invalid UTF8",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "empty output",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "nonfinite JSON",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "foreign child clock retained without age conversion",
+      "expected": [
+        true,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "known-after-deadline never becomes consumed at horizon",
+      "expected": [
+        null,
+        null,
+        1,
+        0
+      ],
+      "actual": [
+        null,
+        null,
+        1,
+        0
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "inclusive deadline admits zero but never physical freshness",
+      "expected": [
+        "0",
+        null,
+        "not_demonstrated",
+        false,
+        false
+      ],
+      "actual": [
+        "0",
+        null,
+        "not_demonstrated",
+        false,
+        false
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "model event time remains exact archived object",
+      "expected": {
+        "k": 14931,
+        "step_start_s": "746.5500000000001",
+        "step_end_s": "746.6",
+        "unit": "simulation_seconds",
+        "clock_domain": "R031_numerical_model_only"
+      },
+      "actual": {
+        "k": 14931,
+        "step_start_s": "746.5500000000001",
+        "step_end_s": "746.6",
+        "unit": "simulation_seconds",
+        "clock_domain": "R031_numerical_model_only"
+      },
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "late archived signal preserved without deadline admission",
+      "expected": [
+        1,
+        null
+      ],
+      "actual": [
+        1,
+        null
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "withheld oracle label not inferred from valid signal",
+      "expected": [
+        null,
+        true
+      ],
+      "actual": [
+        null,
+        true
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "ledger rederives validation instead of trusting true flag",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "unexpected_error": null
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "all_passed": true
+}

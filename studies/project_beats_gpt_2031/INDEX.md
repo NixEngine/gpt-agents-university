@@ -130,3 +130,9 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 
 [Relatório e dados](R032/README.md) · [Revisão](R032/revisao/REVISAO_R032.md) · [Continuidade histórica](R032/continuidade/NOTA_CONTINUIDADE.md) · [Retomada](R032/RETOMADA_R032_TESLA_R012.json). Um único ensaio UDP local: 12 tentativas pré-envio, 81 eventos e 24 snapshots; seis recepções pontuais, duas tardias e quatro ausências controladas. Versões iniciais e defeitos de validação/aliasing preservados; correção dirigida sem refazer o ensaio. Recuperação de 800 emissões históricas, com conflito de proveniência X9 explícito e sem equivalência presumida ao estado S da R030. [Dados completos públicos](R032/GPT2031_R032_DADOS_PUBLICOS_COMPLETOS.zip) · [BVG](https://drive.google.com/drive/folders/1JP-w1KU5pyVFlrRlOlI0tSvIcyMxSOOv). Tesla R012: PDF133–140, próxima PDF141.
 
+
+
+## R033 — roupagem, produtor separado e atualidade do conteúdo
+
+[Relatório](R033/README.md) · [Adaptador](R033/adaptador/README.md) · [Revisão independente](R033/revisao/REVISAO_R033.md) · [Ponte temporal](R033/relogios/README.md) · [Retomada](R033/RETOMADA_R033.json). Um ensaio local de 12 pedidos a processos leitores: 100 eventos, 24 snapshots, sete respostas válidas e seis admitidas no prazo. Todos os bytes e desfechos preservados; pacote recente não renova aquisição do registro arquivado. Produtor 22/22 controles e 73/73 conferências; revisão 22/22 probes e 12/12 grupos. Ponte R027 sintética separada com 15/15 verificações, sem calibração física. [Pacote completo, incluindo as três séries de entrada](R033/GPT2031_R033_DADOS_COMPLETOS.zip) · [BVG](https://drive.google.com/drive/folders/1odHl6inwyAhq9USBzpj47TTmlG0S5Xf8). Tesla preservada em R012, próxima PDF141.
+

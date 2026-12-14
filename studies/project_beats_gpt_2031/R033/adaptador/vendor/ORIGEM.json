@@ -1,0 +1,22 @@
+{
+  "origin": "GPT.2031/R032/aquisicao/ledger.py",
+  "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+  "unmodified": true,
+  "reused": [
+    "Clock",
+    "canonical",
+    "digest",
+    "compatible",
+    "classify_interval",
+    "Ledger defensive events property and initialization"
+  ],
+  "new_adapter_functions": [
+    "validate_adapter",
+    "snapshot_adapter",
+    "AdapterLedger.append"
+  ],
+  "not_reused_as_compatible": [
+    "R032 validate",
+    "R032 snapshot"
+  ]
+}

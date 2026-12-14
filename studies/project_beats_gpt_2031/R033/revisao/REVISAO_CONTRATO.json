@@ -1,0 +1,21 @@
+{
+  "read_utc": "2026-12-14T03:17:23.662294+00:00",
+  "before_run": true,
+  "before_producer_code_read": true,
+  "files": [
+    {
+      "path": "adaptador/CONTRATO_R033.md",
+      "sha256": "5f101d79ef89c445e69e1179c14dccf3d30e7427a3a6e1af635b6736c008370e"
+    },
+    {
+      "path": "adaptador/DESENHO.json",
+      "sha256": "30f76a17956dcd6bbc54863592dd27bb55ce604accd126757183e78c383d6815"
+    },
+    {
+      "path": "adaptador/ORACULO_PRECOMPROMETIDO.json",
+      "sha256": "b92f6e52877334029c676051e4e5e005aa0edb1590dbb3cac2aa4d2df4018f13"
+    }
+  ],
+  "material_blockers": [],
+  "qualification": "P06 is policy-withheld label, not unavailable data or physical uncertainty."
+}

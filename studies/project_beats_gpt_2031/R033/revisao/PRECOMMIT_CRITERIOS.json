@@ -1,0 +1,19 @@
+{
+  "written_utc": "2026-12-14T03:14:10.350580+00:00",
+  "criteria_sha256": "77db16b7a9ce8a34b7846f29ba615abcb9a5677abf6b6fb4012ee13a6574f340",
+  "before_R033_contract_code_or_results": true,
+  "sources_read": [
+    {
+      "path": "R032/RETOMADA_R032_TESLA_R012.json",
+      "sha256": "78df4f89085a8b8dc0d95375cab798b17c7c1336b526227bc4cb5947c8f96fdb"
+    },
+    {
+      "path": "R032/aquisicao/CONTRATO_R032.md",
+      "sha256": "59c5b4a6313ba9671b1b834cf1f674f15f20dfb9617764fa48aa798a55bbc210"
+    },
+    {
+      "path": "R032/aquisicao/CONTRATO_ADENDO_R032.md",
+      "sha256": "6280389927ce6763c606a8351d59f2894469d76f9bc6fe4481693c7b3fee617e"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "scope": "independent check of precommitted archive selections; no run/model execution",
+  "checked_utc": "2026-12-14T03:17:23.661817+00:00",
+  "sources": {
+    "R031/drenagem/resultados/passos/case_32_steps.csv": {
+      "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+      "bytes": 8797281,
+      "rows": 48000
+    },
+    "R031/drenagem/resultados/passos/case_1749_steps.csv": {
+      "sha256": "4c503afb8b59caf24e1d2b2dc9f3d2573059a38cda5c21cd71579cf5c59f8ab7",
+      "bytes": 9900578,
+      "rows": 48000
+    },
+    "R031/drenagem/resultados/passos/case_1560_steps.csv": {
+      "sha256": "48f1a3a0eba74e0e12d91b67bf52b698254459768b91faf8835e6fed1026e1f1",
+      "bytes": 10139414,
+      "rows": 48000
+    }
+  },
+  "attempt_checks": [
+    {
+      "attempt_id": "P01",
+      "case_id": 32,
+      "k": 14472,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 0,
+      "declared_state": 0,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0.000006666239896375101"
+    },
+    {
+      "attempt_id": "P02",
+      "case_id": 32,
+      "k": 14931,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 0,
+      "declared_state": 0,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    },
+    {
+      "attempt_id": "P03",
+      "case_id": 32,
+      "k": 14932,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 1,
+      "declared_state": 1,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    },
+    {
+      "attempt_id": "P04",
+      "case_id": 1749,
+      "k": 24603,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 0,
+      "declared_state": 0,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0.00000437688445829842"
+    },
+    {
+      "attempt_id": "P05",
+      "case_id": 1749,
+      "k": 24604,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 1,
+      "declared_state": 1,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    },
+    {
+      "attempt_id": "P06",
+      "case_id": 1560,
+      "k": 2694,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 0,
+      "declared_state": null,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0.00000559021528252323"
+    },
+    {
+      "attempt_id": "P07",
+      "case_id": 1560,
+      "k": 2695,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 1,
+      "declared_state": 1,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    },
+    {
+      "attempt_id": "P08",
+      "case_id": 32,
+      "k": 14931,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 0,
+      "declared_state": 0,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    },
+    {
+      "attempt_id": "P09",
+      "case_id": 32,
+      "k": 14932,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 1,
+      "declared_state": 1,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    },
+    {
+      "attempt_id": "P10",
+      "case_id": 32,
+      "k": 14932,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 1,
+      "declared_state": 1,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    },
+    {
+      "attempt_id": "P11",
+      "case_id": 32,
+      "k": 14932,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 1,
+      "declared_state": 1,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    },
+    {
+      "attempt_id": "P12",
+      "case_id": 32,
+      "k": 14932,
+      "source_identical": true,
+      "record_identical": true,
+      "row_hash_convention_matches": [
+        "including_newline"
+      ],
+      "computed_record_predicate": 1,
+      "declared_state": 1,
+      "state_consistent_with_declared_withholding": true,
+      "physical_current_state": null,
+      "signal_literal": "0"
+    }
+  ],
+  "all_passed": true,
+  "P06_limit": "Declared reference label is withheld by policy; record and predicate already permit computing 0. This is not physical ignorance."
+}
