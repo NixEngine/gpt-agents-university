@@ -1,0 +1,16 @@
+{
+  "route_calls": 62,
+  "checks": 111,
+  "passed": 111,
+  "failed": 0,
+  "head_commit": "4fb718b988a175a500bec8eb48261394ef0794e8",
+  "base_commit": "eae22eae8b594d29959230f1ca6dfeea2d1bcfb2",
+  "limitations": [
+    "No real SQLAlchemy/SQLite/PostgreSQL or HTTP routing stack was executed.",
+    "Source bodies are exact AST extraction; only named boundaries in each record were replaced.",
+    "Database predicates are a minimal in-memory adapter with UTC interpretation for naive timestamps.",
+    "No claim about actual runtime resumption/replay ownership; tests model stored snapshots and helpers.",
+    "Future and inconsistent rows were deliberately injected and do not demonstrate occurrence in production.",
+    "The batch helper comes from head for both branches; this PR does not change its file."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "http_calls": 8,
+  "checks": 14,
+  "passed": 14,
+  "failed": 0,
+  "source_commit": "4fb718b988a175a500bec8eb48261394ef0794e8",
+  "qualification": "Isolated FastAPI mounting of exact AST-extracted handler with synthetic SQL/auth/pricing; not production application integration."
+}

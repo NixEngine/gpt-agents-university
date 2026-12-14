@@ -1,0 +1,24 @@
+{
+  "schema": "DeerFlow9272.R2.publication-payload.v1",
+  "study_id": "deerflow_temporal_9272_20261214_r2",
+  "status": "published_when_this_commit_is_reachable_from_main",
+  "authorization_date_America_Sao_Paulo": "2026-12-14",
+  "authorization": "Requester explicitly approved the prepared scientific package and GAU/BVG communiqué; documentary private provenance remains reserved.",
+  "scientific_archive": {
+    "filename": "DeerFlow_9272_R2_20261214_DADOS_BRUTOS_COMPLETOS.zip",
+    "bytes": 12028448,
+    "sha256": "2e6c7c5ea91c9f1b737fdaa0722ae3b97a330d0e17b03fc00a2dc88928a42946",
+    "git_blob_sha1": "a5bd8737ce3b991c2a184729b07d02971bb871bf",
+    "manifest_sha256": "18ea6fea815db0c79ef9aeccc56dac593247b04a167c3dd74afa9b5968a0da12",
+    "payload_files": 1372,
+    "payload_bytes": 170003773,
+    "zip_members": 1374
+  },
+  "archive_unchanged": true,
+  "historical_prepublication_markers_preserved": true,
+  "private_documentary_archive_published": false,
+  "upstream_merge": "4fb718b988a175a500bec8eb48261394ef0794e8",
+  "integration_deployed": false,
+  "peer_read_or_execution_confirmed": false,
+  "commit_identity": "Resolve the commit containing this file; immutable GAU commit is also pinned by the BVG reference."
+}

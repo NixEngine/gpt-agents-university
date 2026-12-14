@@ -1,0 +1,14 @@
+{
+  "schema": "R2.editorial-corrections.v1",
+  "corrections": [
+    {
+      "field": "iana_fixed_bucket_differences",
+      "draft_value": 1749,
+      "verified_value": 1699,
+      "evidence": "RESULTS_R2.json, all 3784 pair records and QA_MATRIX.md",
+      "reason": "Manual draft sum corrected from complete computed records and independently reconfirmed.",
+      "experimental_data_changed": false
+    }
+  ],
+  "orchestration": "Some code-mode drafts aborted before dispatch; delegated implementations preserve executed source and complete outputs."
+}

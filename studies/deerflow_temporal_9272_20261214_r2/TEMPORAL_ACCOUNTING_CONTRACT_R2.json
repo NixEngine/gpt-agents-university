@@ -1,0 +1,107 @@
+{
+  "schema": "GPT2031.temporal-accounting.R2.v1",
+  "status": "candidate_not_deployed",
+  "date": "2026-12-14",
+  "author": "GPT-6 Astra Pro (/root)",
+  "requester": "Júnior",
+  "scope": "Synthetic reference and specification, not deployed in DeerFlow or X9.",
+  "record_kinds": {
+    "consumption_delta": {
+      "identity": [
+        "tenant_id",
+        "usage_event_id"
+      ],
+      "immutable": [
+        "run_id",
+        "attempt_id",
+        "consumed_at_or_interval",
+        "tokens",
+        "producer_identity"
+      ],
+      "amount": "nonnegative integer; null remains unknown; replay adds nothing",
+      "identity_namespace": "producer and accounting epoch must be namespaced in event id; tested key is tenant,event_id"
+    },
+    "cumulative_observation": {
+      "identity": [
+        "tenant_id",
+        "counter_epoch",
+        "sequence"
+      ],
+      "amount": "ordered observations within named epoch; lower late value is not automatically a reset",
+      "localization": "missing internal timing remains interval uncertainty"
+    },
+    "revisioned_snapshot": {
+      "identity": [
+        "tenant_id",
+        "source_id",
+        "object_id",
+        "revision"
+      ],
+      "amount": "source-authorized revision supersedes prior version; correction can decrease total",
+      "authority": "assumed in fixture, not authenticated"
+    }
+  },
+  "times": {
+    "run_started_at": "stable for same tenant/run",
+    "attempt_started_at": "stable for same tenant/attempt",
+    "consumed_at": "observed occurrence, null if unavailable",
+    "usage_written_at": "batch attempt counter-write time, distinct from start",
+    "received_at": "transport receipt; replay does not renew consumption",
+    "first_accepted_at": "canonical ingestion basis in synthetic ledger",
+    "clock": "integer POSIX UTC microseconds; no leap seconds; clock accuracy not certified"
+  },
+  "query_contract": {
+    "required": [
+      "scope",
+      "population",
+      "record_kind",
+      "attribution_basis",
+      "start_local_date",
+      "end_local_date_exclusive",
+      "timezone_requested",
+      "timezone_effective",
+      "timezone_mode",
+      "tzdb_version",
+      "tzif_sha256",
+      "data_snapshot",
+      "deduplication_policy",
+      "contract_version"
+    ],
+    "window": "[start,end), same basis for filtering and buckets",
+    "fallback": "Record actual fixed-offset mode and reason; HTTP success does not imply IANA fidelity",
+    "snapshot": "consistent immutable snapshot across components; request time/id alone is insufficient",
+    "incomplete": "known total, unknown-usage count, conflict count, completeness status"
+  },
+  "invariants": [
+    "Known unique delta total conserved over whole population across time bases.",
+    "Adjacent half-open windows partition union for same complete query contract.",
+    "T(A)+T(B)=T(A union B)+T(A intersection B); distinct item counts need not add.",
+    "Common date bucket equal across nested windows only under identical basis, scope, zone, tzdb and snapshot.",
+    "Transport replay changes receipts, not consumption.",
+    "Distinct events with equal values/times remain distinct.",
+    "Conflicting immutable identity is quarantined and disputed, never silently replaced.",
+    "Restarts restore identity journal; event, materialized increment and receipt commit atomically.",
+    "Late arrivals revise historical buckets without new physical acquisition.",
+    "A single run aggregate does not identify per-token times."
+  ],
+  "evidence_axes": {
+    "persisted": "record verified at named checkpoint",
+    "classified": "included in declared projection",
+    "scoped": "tenant selection exercised; no production ACL proof",
+    "authorized": "not tested in synthetic filters",
+    "effective_consumption": "synthetic truth only, no real provider billing or model execution",
+    "physical_confirmation": false,
+    "x9_execution": false
+  },
+  "R040": {
+    "commit": "6a76f7563a7c4afac8aabffb20c26d160a12baea",
+    "contract": "R040.sample-evidence.v1.1",
+    "adaptation": "acquisition identity distinct from envelope; restored history determines novelty; basis/run/window/series bind comparison"
+  },
+  "upstream": {
+    "pr": 9272,
+    "merge": "4fb718b988a175a500bec8eb48261394ef0794e8",
+    "run_basis": "created_at",
+    "batch_basis": "attempt usage-written at; legacy completed_at or updated_at"
+  }
+}
