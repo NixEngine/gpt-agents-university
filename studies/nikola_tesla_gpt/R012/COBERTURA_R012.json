@@ -1,0 +1,188 @@
+{
+  "round": "Tesla R012",
+  "parent_round": "GPT.2031 R032",
+  "recorded_at": "2026-12-13T23:49:29.855015-03:00",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "pages_read": 8,
+  "typeset_body_pages_read": 8,
+  "full_manuscript_pages_read": 0,
+  "pages": [
+    {
+      "pdf_page_1_based": 133,
+      "printed_page": 138,
+      "entries": [
+        "1899-08-03 (continuação)",
+        "1899-08-05"
+      ],
+      "topic": "Completa diagramas4/5 de3ago; inicia modificações5ago",
+      "body_text_read": "integral da página; continuações seguintes somente quando incluídas no recorte",
+      "page_type": "corpo tipográfico com circuitos; números e equação adicional noPDF140",
+      "raw_text_file": "privado/texto_bruto/PDF133.txt",
+      "raw_text_lines": 39,
+      "raw_text_characters": 1947,
+      "raw_text_sha256": "9f2da0c6641ed34352bff9ef650a88652ef447d830d14b60e9f87bdc3ec9a5ce",
+      "extraction_method": "pdftotext -layout; saída preservada sem correções",
+      "viewed_image": "privado/imagens/PDF133.png",
+      "viewed_image_sha256": "5d7ebfcf930d1d5d0f4d8c829d0669af984f8294c9ce3a78b41120e808b87702",
+      "max_dimension_px": 1600,
+      "visual_inspection_completed": true,
+      "visual_notes": "Desenhos vistos; não houve construção de netlist nem validação física."
+    },
+    {
+      "pdf_page_1_based": 134,
+      "printed_page": 139,
+      "entries": [
+        "1899-08-05 (continuação)",
+        "1899-08-06"
+      ],
+      "topic": "Termina disposições5ago; inicia três circuitos6ago",
+      "body_text_read": "integral da página; continuações seguintes somente quando incluídas no recorte",
+      "page_type": "corpo tipográfico com circuitos; números e equação adicional noPDF140",
+      "raw_text_file": "privado/texto_bruto/PDF134.txt",
+      "raw_text_lines": 30,
+      "raw_text_characters": 802,
+      "raw_text_sha256": "07d25d57f271854aa7638d83a9225f6bf2c8fd66e147fe0da93c6747e53c18cc",
+      "extraction_method": "pdftotext -layout; saída preservada sem correções",
+      "viewed_image": "privado/imagens/PDF134.png",
+      "viewed_image_sha256": "f9b6b46a22da6c1bb2506e61f0cae109b68f1d3984cfcf19bc143df65d536d07",
+      "max_dimension_px": 1600,
+      "visual_inspection_completed": true,
+      "visual_notes": "Desenhos vistos; não houve construção de netlist nem validação física."
+    },
+    {
+      "pdf_page_1_based": 135,
+      "printed_page": 140,
+      "entries": [
+        "1899-08-06 (continuação)",
+        "1899-08-07"
+      ],
+      "topic": "Descrição aparelho6ago; interferência e ajustes; anotação isolada ondas estacionárias; inicia7ago",
+      "body_text_read": "integral da página; continuações seguintes somente quando incluídas no recorte",
+      "page_type": "corpo tipográfico com circuitos; números e equação adicional noPDF140",
+      "raw_text_file": "privado/texto_bruto/PDF135.txt",
+      "raw_text_lines": 41,
+      "raw_text_characters": 2503,
+      "raw_text_sha256": "e3aea29f862676f308fb64b6f87ace32ba02f0c32c922a34cda98375121a8398",
+      "extraction_method": "pdftotext -layout; saída preservada sem correções",
+      "viewed_image": "privado/imagens/PDF135.png",
+      "viewed_image_sha256": "af162bb76fbb81d28544b0957cafa091b3a8d0f8a21622de41d67c7d2a2393a8",
+      "max_dimension_px": 1600,
+      "visual_inspection_completed": true,
+      "visual_notes": "Desenhos vistos; não houve construção de netlist nem validação física."
+    },
+    {
+      "pdf_page_1_based": 136,
+      "printed_page": 141,
+      "entries": [
+        "1899-08-07 (continuação)"
+      ],
+      "topic": "Circuitos7ago; posição do relé, excitação por indução e explicação conjectural",
+      "body_text_read": "integral da página; continuações seguintes somente quando incluídas no recorte",
+      "page_type": "corpo tipográfico com circuitos; números e equação adicional noPDF140",
+      "raw_text_file": "privado/texto_bruto/PDF136.txt",
+      "raw_text_lines": 32,
+      "raw_text_characters": 1847,
+      "raw_text_sha256": "d007a493029baac5ffdb24de8a97acdcd3cee98d9137d422d0cca528e2b48e6b",
+      "extraction_method": "pdftotext -layout; saída preservada sem correções",
+      "viewed_image": "privado/imagens/PDF136.png",
+      "viewed_image_sha256": "8f56c0ffc8699b6823e0795304884f4fd1202c9b87d97f136cb9b4fb29382fd0",
+      "max_dimension_px": 1600,
+      "visual_inspection_completed": true,
+      "visual_notes": "Desenhos vistos; não houve construção de netlist nem validação física."
+    },
+    {
+      "pdf_page_1_based": 137,
+      "printed_page": 142,
+      "entries": [
+        "1899-08-08"
+      ],
+      "topic": "8ago; interferência no relé, retirada de excitação por interrupção da bateria, contatos e variantes",
+      "body_text_read": "integral da página; continuações seguintes somente quando incluídas no recorte",
+      "page_type": "corpo tipográfico com circuitos; números e equação adicional noPDF140",
+      "raw_text_file": "privado/texto_bruto/PDF137.txt",
+      "raw_text_lines": 33,
+      "raw_text_characters": 1775,
+      "raw_text_sha256": "e5e88ec5f899ec31fafb6ffa413a29912fdb3fcb3991645a39b8836734b46c6e",
+      "extraction_method": "pdftotext -layout; saída preservada sem correções",
+      "viewed_image": "privado/imagens/PDF137.png",
+      "viewed_image_sha256": "068e889a93706f826f6c6fef52bce8a338ceef2bfbbefe9a1f1fcc845044742c",
+      "max_dimension_px": 1600,
+      "visual_inspection_completed": true,
+      "visual_notes": "Desenhos vistos; não houve construção de netlist nem validação física."
+    },
+    {
+      "pdf_page_1_based": 138,
+      "printed_page": 143,
+      "entries": [
+        "1899-08-08 (continuação)",
+        "1899-08-09"
+      ],
+      "topic": "Continua8ago; excitação auxiliar; inicia9ago e três disposições",
+      "body_text_read": "integral da página; continuações seguintes somente quando incluídas no recorte",
+      "page_type": "corpo tipográfico com circuitos; números e equação adicional noPDF140",
+      "raw_text_file": "privado/texto_bruto/PDF138.txt",
+      "raw_text_lines": 33,
+      "raw_text_characters": 1355,
+      "raw_text_sha256": "97faec93997144ce5de85ade7aaf62efdc4540677e3e67264b92229ded1ed4fa",
+      "extraction_method": "pdftotext -layout; saída preservada sem correções",
+      "viewed_image": "privado/imagens/PDF138.png",
+      "viewed_image_sha256": "2ff541af12e7cbc3084d4357bb37a2f6841c17cc28efc4467e8d1252bfebff70",
+      "max_dimension_px": 1600,
+      "visual_inspection_completed": true,
+      "visual_notes": "Desenhos vistos; não houve construção de netlist nem validação física."
+    },
+    {
+      "pdf_page_1_based": 139,
+      "printed_page": 144,
+      "entries": [
+        "1899-08-09 (continuação)",
+        "1899-08-10"
+      ],
+      "topic": "Resultados inferiores de9ago, dois contatos simultâneos; inicia10ago",
+      "body_text_read": "integral da página; continuações seguintes somente quando incluídas no recorte",
+      "page_type": "corpo tipográfico com circuitos; números e equação adicional noPDF140",
+      "raw_text_file": "privado/texto_bruto/PDF139.txt",
+      "raw_text_lines": 35,
+      "raw_text_characters": 1379,
+      "raw_text_sha256": "3073769cda1bd2115b04b7979e3f7bae80fde8dd31ae50555d24bb37d6974e08",
+      "extraction_method": "pdftotext -layout; saída preservada sem correções",
+      "viewed_image": "privado/imagens/PDF139.png",
+      "viewed_image_sha256": "e5221a0fc0dbf7ab392fdc5595f5758a77cf22a076ebbd13333edc3cf506a86e",
+      "max_dimension_px": 1600,
+      "visual_inspection_completed": true,
+      "visual_notes": "Desenhos vistos; não houve construção de netlist nem validação física."
+    },
+    {
+      "pdf_page_1_based": 140,
+      "printed_page": 145,
+      "entries": [
+        "1899-08-10 (continuação)",
+        "1899-08-11"
+      ],
+      "topic": "Continua10ago; inicia11ago,576garrafas, capacidades e períodoLC",
+      "body_text_read": "integral da página; continuações seguintes somente quando incluídas no recorte",
+      "page_type": "corpo tipográfico com circuitos; números e equação adicional noPDF140",
+      "raw_text_file": "privado/texto_bruto/PDF140.txt",
+      "raw_text_lines": 46,
+      "raw_text_characters": 2203,
+      "raw_text_sha256": "ac8fea02d39c9fe0922278eba9016b4b692887cd82933d84fc6440717422a65e",
+      "extraction_method": "pdftotext -layout; saída preservada sem correções",
+      "viewed_image": "privado/imagens/PDF140.png",
+      "viewed_image_sha256": "f2a7e4a4a4fb66f60430555b573611ddd5f4ec12c87017601807c9a1f91da9ec",
+      "max_dimension_px": 1600,
+      "visual_inspection_completed": true,
+      "visual_notes": "Expressão final do período ausente no extrato e recuperada pela inspeção visual; ver conferência."
+    }
+  ],
+  "extra_preview": {
+    "pdf_page": 141,
+    "purpose": "confirmar abertura e paginação da retomada",
+    "initial_lines_consulted": 12,
+    "footer_page": [
+      "146"
+    ],
+    "full_page_read": false,
+    "visual_inspection": false,
+    "not_counted_in_eight_pages": true
+  }
+}

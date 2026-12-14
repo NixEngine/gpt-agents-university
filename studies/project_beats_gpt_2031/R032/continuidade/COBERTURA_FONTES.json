@@ -1,0 +1,159 @@
+{
+  "scope": "Integração documental da revisão histórica R010/R011 com R021/R027 e estado VC21; sem alteração de resultados, nova execução ou publicação.",
+  "base_directory": "/workspace/scratch/55d54173ee99/gpt2031/R032",
+  "archive": {
+    "sha256": "d8eba9566fedc61d66ded0a3699854fdc5d4426a51483c8a4e91a4489dc40428",
+    "inventoried_members": 325,
+    "inventory_status": "contagem da aquisição pela bancada principal, também indicada no recibo; não equivale a leitura semântica",
+    "archive_rehashed_by_this_integration": false
+  },
+  "historical_extracted_subset": {
+    "directory": "fontes/udp_r010_recebido",
+    "file_count": 12,
+    "files": [
+      "admissoes_replay.jsonl",
+      "comparacao_por_fase.csv",
+      "configuracao.json",
+      "emitter.jsonl",
+      "eventos_locais_planejados.json",
+      "intervalos_controle.jsonl",
+      "planta_replay_causal.jsonl",
+      "processos.json",
+      "proxy.jsonl",
+      "receiver.jsonl",
+      "resumo_replay_causal.json",
+      "resumo_transporte.json"
+    ],
+    "semantically_examined_structured_files": [
+      "emitter.jsonl",
+      "receiver.jsonl",
+      "proxy.jsonl",
+      "configuracao.json",
+      "resumo_transporte.json",
+      "processos.json"
+    ],
+    "semantically_examined_count": 6,
+    "jsonl_examined_count": 3,
+    "json_examined_count": 3,
+    "other_extracted_files_semantically_read_in_this_integration": false,
+    "unexamined_extracted_files": [
+      "admissoes_replay.jsonl",
+      "comparacao_por_fase.csv",
+      "eventos_locais_planejados.json",
+      "intervalos_controle.jsonl",
+      "planta_replay_causal.jsonl",
+      "resumo_replay_causal.json"
+    ]
+  },
+  "sources": [
+    {
+      "id": "F1",
+      "path": "fontes/udp_r010_recebido/emitter.jsonl",
+      "bytes": 1486778,
+      "sha256": "b0b5f10418b625e9d6e4b8c7e6eb7a5ec5df0d7e41a1146d1b890acc8f187ac3",
+      "coverage": "leitura programática completa dos registros selecionados"
+    },
+    {
+      "id": "F2",
+      "path": "fontes/udp_r010_recebido/receiver.jsonl",
+      "bytes": 2258833,
+      "sha256": "3d734ac754ddb0fad225f1123d8c05e99b20ffc3dff72853e11bfb1467ed8be5",
+      "coverage": "leitura programática completa dos registros selecionados"
+    },
+    {
+      "id": "F3",
+      "path": "fontes/udp_r010_recebido/proxy.jsonl",
+      "bytes": 604085,
+      "sha256": "9a6ac6ebb4ff0df323ade0105279357ad7799477fb60930ab3392af237bbfadb",
+      "coverage": "leitura programática completa dos registros selecionados"
+    },
+    {
+      "id": "F4",
+      "path": "fontes/udp_r010_recebido/configuracao.json",
+      "bytes": 1860,
+      "sha256": "258a11a9bbbe722be8203cace077544352d1a92f9995afbdff50d6e01c68ff77",
+      "coverage": "leitura programática completa dos registros selecionados"
+    },
+    {
+      "id": "F5",
+      "path": "fontes/udp_r010_recebido/resumo_transporte.json",
+      "bytes": 1663,
+      "sha256": "42f65a177d6fe11ae5d800948d65d7440a223744a4de44712de5a4aea68f1d6f",
+      "coverage": "leitura programática completa dos registros selecionados"
+    },
+    {
+      "id": "F6",
+      "path": "fontes/udp_r010_recebido/processos.json",
+      "bytes": 393,
+      "sha256": "a051b749d466e5ad06812b74dd89f84325b812a1314501df932e705b7d5e1814",
+      "coverage": "leitura programática completa dos registros selecionados"
+    },
+    {
+      "id": "F7",
+      "path": "fontes/RECIBO_GEMINI_R010_R011.md",
+      "bytes": 5700,
+      "sha256": "9e275fc0d4070ede54960926d2bafe55b043bf1c4caba570592c9876ee6163ad",
+      "coverage": "leitura integral do recibo como alegação de origem e execução"
+    },
+    {
+      "id": "F8",
+      "path": "fontes/RELATORIO_R021.md",
+      "bytes": 10579,
+      "sha256": "0cd190a22be2302fef17d6e3d589cb35664fd33bd22d7f9bdab5235e11c12cae",
+      "coverage": "leitura integral do documento; código e ensaios referenciados não executados nesta integração"
+    },
+    {
+      "id": "F9",
+      "path": "fontes/R027_CLOCK_README.md",
+      "bytes": 11333,
+      "sha256": "d057f4ef9251658f77faf66e78e6f62ddb2203c32ec61bac28108cb82514501a",
+      "coverage": "leitura integral do documento; código e ensaios referenciados não executados nesta integração"
+    },
+    {
+      "id": "F10",
+      "path": "fontes/PROTOCOLO_RENDERIZACAO_VC21.md",
+      "bytes": 5471,
+      "sha256": "3c0e0e176c86a44c008134eeacf6c051b06d6bc95a06af2a087c047fbb4601bf",
+      "coverage": "leitura integral do documento; código e ensaios referenciados não executados nesta integração"
+    }
+  ],
+  "recount_reference": {
+    "path": "continuidade/revisao_historica/RECONTAGEM_INDEPENDENTE.json",
+    "status": "resultado independente já produzido; não reexecutado nem alterado nesta integração",
+    "counts": {
+      "emitter_sent": 800,
+      "emitter_unique_sequence": 800,
+      "receiver_records": 745,
+      "receiver_unique_sequence": 725,
+      "receiver_duplicates_beyond_first": 20,
+      "proxy_drop_records": 75,
+      "proxy_drop_unique_sequence": 75,
+      "proxy_forwarded": 745,
+      "proxy_duplicate_forwards": 20,
+      "first_received_compatible_on_time": 624,
+      "first_received_compatible_late": 100,
+      "first_received_incompatible": 1,
+      "sent_without_receipt": 75
+    },
+    "denominator": "800 emissões efetivamente registradas; não se conhece o total de tarefas iniciadas antes do envio"
+  },
+  "limits": {
+    "pre_send_started_cancel_events_identified": false,
+    "independent_binary_valid_state_reference_identified": false,
+    "R030_state_S_identified_in_historical_fields": false,
+    "R030_contract_reopened_in_this_integration": false,
+    "provenance_conflict_resolved": false,
+    "X9_receipt_claim": "atribui execução à X9",
+    "internal_machine": "executor_not_X9",
+    "internal_X9_measured": false,
+    "clock_incompatibility_sequence": 715,
+    "clock_incompatibility_value": "unrelated_clock_domain",
+    "VC21_status": "PREPARED_NOT_RUN",
+    "new_models_tests_or_network_experiments_executed": false
+  },
+  "links_to_contracts": {
+    "R021": "Primeira recepção e identidade preservadas; duplicação não renova aquisição; qualificação temporal não substitui revalidação no uso. Recontagem histórica é temporal na recepção, não uso autorizado.",
+    "R027": "Domínios distintos exigem tradução explícita, calibração versionada, disponibilidade e corte de conhecimento; nenhum mapeamento foi inferido para sequência715.",
+    "R030": "Estado S não identificado no schema histórico; não se equiparou geração de corpo/autoridade ou avaliação interna a S."
+  }
+}

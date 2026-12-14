@@ -1,0 +1,98 @@
+{
+  "scope": "same finite run_001, raw reread only; no UDP rerun",
+  "ledger_sha256": "8ae4a44c78d87c2c1108756bbbefe9d0bd2de19973b29b94230932e28ffd8ede",
+  "event_kinds": {
+    "config": 1,
+    "started": 12,
+    "generated": 12,
+    "send_suppressed": 2,
+    "send_intent": 9,
+    "sent": 9,
+    "received": 9,
+    "cancelled": 1,
+    "producer_error": 1,
+    "decision": 12,
+    "review_state": 1,
+    "horizon": 12
+  },
+  "recount": {
+    "attempts_started": 12,
+    "decisions": 12,
+    "horizons": 12,
+    "udp_datagrams_read": 9,
+    "unique_attempts_with_receipt": 8,
+    "duplicates": 1,
+    "late_unique_packets": 2,
+    "no_delivery_by_horizon": 4,
+    "denominators_state_known_by_deadline": {
+      "0": {
+        "N": 5,
+        "K_timely": 2
+      },
+      "1": {
+        "N": 5,
+        "K_timely": 2
+      },
+      "None": {
+        "N": 2,
+        "K_timely": 2
+      }
+    },
+    "event_count": 81,
+    "hash_chain_head": "a893f3c60abd037d622bed6afc104bd50133f844ec33b752c1a6ad8f6f3e72f8"
+  },
+  "checks": [
+    {
+      "name": "all 12 starts are unique",
+      "passed": true
+    },
+    {
+      "name": "all envelopes chain and sequence intact",
+      "passed": true
+    },
+    {
+      "name": "recorded monotonic order and one epoch",
+      "passed": true
+    },
+    {
+      "name": "attempt registered before generation and transport events",
+      "passed": true
+    },
+    {
+      "name": "declared scalar deadlines and followup match starts",
+      "passed": true
+    },
+    {
+      "name": "all original and received payload bytes preserved",
+      "passed": true
+    },
+    {
+      "name": "one immutable decision and horizon per attempt",
+      "passed": true
+    },
+    {
+      "name": "all 24 frozen snapshots agree with independent raw oracle",
+      "passed": true
+    },
+    {
+      "name": "actual use at or after policy boundary",
+      "passed": true
+    },
+    {
+      "name": "summary matches complete raw recount",
+      "passed": true
+    },
+    {
+      "name": "cancel error and suppression kept distinct",
+      "passed": true
+    },
+    {
+      "name": "A12 unknown at decision and disclosed only in later review",
+      "passed": true
+    }
+  ],
+  "snapshot_disagreements": [],
+  "groups_passed": 12,
+  "groups_total": 12,
+  "all_passed": true
+}

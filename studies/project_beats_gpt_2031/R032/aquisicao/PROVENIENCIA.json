@@ -1,0 +1,42 @@
+{
+  "round": "R032",
+  "run": "run_001",
+  "real_transport": "UDP loopback, same process, actual userspace timestamps",
+  "synthetic": [
+    "payloads",
+    "states",
+    "artificial delays and suppressions",
+    "controlled cancellation and producer error"
+  ],
+  "executed_driver": {
+    "path": "historico/ensaio_udp_v1.py",
+    "sha256": "64eedcd61843101f4f80cc6c6c339794cb38240618a220eb3c85bae681389234",
+    "matches_run_CONFIG": true
+  },
+  "executed_library": {
+    "path": "historico/ledger_v1_ensaio.py",
+    "sha256": "3d3cf302245f007a7f694fb12d80fc54d37ccc40a211663d10c49155ead16e16",
+    "not_sealed_in_original_CONFIG": true,
+    "association": "source preserved from executed working state before corrections"
+  },
+  "current_driver_sha256": "4ed78aa5e1485722a1e22e2de99f409fd9fed06b9b1778430745f2944def5ac0",
+  "current_library_sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+  "raw_ledger_sha256": "8ae4a44c78d87c2c1108756bbbefe9d0bd2de19973b29b94230932e28ffd8ede",
+  "chain_head": "a893f3c60abd037d622bed6afc104bd50133f844ec33b752c1a6ad8f6f3e72f8",
+  "udp_reruns_after_correction": 0,
+  "physical_or_X9_execution": false,
+  "publication_performed": false,
+  "review_directory": "../revisao",
+  "created_utc": "2026-12-14T02:52:40.988985+00:00",
+  "pre_aliasing_library": {
+    "path": "historico/ledger_v2_pre_aliasing.py",
+    "sha256": "8739e594146ad8454403418c5390cf98fd4d891290b6d096ae0f09830c177332"
+  },
+  "final_aliasing_review": {
+    "boundaries_passed": 3,
+    "boundaries_tested": 3,
+    "same_raw_events_replayed": 81,
+    "same_snapshots": 24
+  },
+  "updated_utc": "2026-12-14T02:53:45.991299+00:00"
+}

@@ -1,0 +1,36 @@
+{
+  "bench": "Tesla",
+  "round_completed": "R012",
+  "parent_round": "GPT.2031 R032",
+  "recorded_at": "2026-12-13T23:49:29.855015-03:00",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_drive_id": "1wqP2SqtoLBHogg-NghtPKkeT8UoPx_MY",
+  "source_local_preserved": "/workspace/scratch/55d54173ee99/gpt2031/R031/tesla_R011/originais/Colorado_Springs_Notes_1978.pdf",
+  "tesla_parent_drive_folder_id": "1dwU9BlROSQsgOZivQtBqZcx1_YGwsDtL",
+  "completed_pdf_pages": [
+    133,
+    140
+  ],
+  "completed_printed_pages": [
+    138,
+    145
+  ],
+  "pages_read_and_visually_inspected": 8,
+  "next_pdf_page_1_based": 141,
+  "next_printed_page": 146,
+  "next_entry_context": "1899-08-11; trecho inicial sem novo cabeçalho de data, confirmar no prosseguimento integral",
+  "next_topic": "Novas modificações do aparelho de sinalização e de sua excitação inicial",
+  "important_findings": [
+    "PDF137: retirada de excitação por interrupção de bateria comparada qualitativamente à rotação insuficientemente rápida; sem tempo medido.",
+    "PDF135/137: ação do interruptor afetava relé; ajustes para reduzir interferência interna.",
+    "PDF139/140: resultados inferiores e intermediários preservados.",
+    "PDF140: cálculos de576garrafas usam caminhos diferentes de arredondamento; período final omitido pelo extrato recuperado visualmente."
+  ],
+  "open_issues": [
+    "Não há quantificação de recuperação, estabilidade, atraso entre contatos ou disparos sem estímulo nesta passagem.",
+    "Diferença de caminhos:0.30528/2=0.15264mfd versus0.611/4=0.15275mfd.",
+    "Produto literal0.00106×900000=954cm, valor impresso955cm; valor não arredondado explica955cm mas não estabelece precisão efetivamente usada.",
+    "Divergências da bobina emR011 e reconhecimento parcial do manuscritoR010 permanecem sem alteração."
+  ],
+  "publication": "Não realizada por este agente. Somente publicacao/ contém elaboração própria destinada à integração pública; conjunto privado separado."
+}

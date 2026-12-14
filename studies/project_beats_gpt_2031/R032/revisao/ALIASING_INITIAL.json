@@ -1,0 +1,240 @@
+{
+  "scope": "controlled mutation of ordinary Python references, not a UDP replay",
+  "module": "/workspace/scratch/55d54173ee99/gpt2031/R032/aquisicao/ledger.py",
+  "module_sha256": "8739e594146ad8454403418c5390cf98fd4d891290b6d096ae0f09830c177332",
+  "probes": [
+    {
+      "boundary": "input_data",
+      "state_before_mutation": 0,
+      "state_memory_after_mutation": 1,
+      "state_replayed_from_fsynced_file": 0,
+      "history_preserved": false,
+      "file_sha256": "61e556a0a0f4e05206ec5a44581a8218797f566961c625da095243a20af53e06",
+      "raw_events": [
+        {
+          "attempt_id": null,
+          "data": {
+            "configuration_id": "alias-fixture",
+            "deadline_policy": "inclusive_scalar"
+          },
+          "hash": "6aa5f293f73a54fe25bcf98a01f9e75ba051c168b4bfb699df5e2ae7222528a5",
+          "kind": "config",
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "recorded_time": {
+            "clock_id": "alias-review",
+            "epoch_id": "alias-review-epoch",
+            "ns": 0
+          },
+          "seq": 0
+        },
+        {
+          "attempt_id": "A",
+          "data": {
+            "configuration_id": "alias-fixture",
+            "deadline": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 100
+            },
+            "horizon": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 200
+            },
+            "request_time": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 10
+            },
+            "state_reference": {
+              "confidence": "fixture",
+              "missing_reason": null,
+              "origin": "synthetic_fixture",
+              "reference_time": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 10
+              },
+              "valid_from": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 10
+              },
+              "valid_to": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 200
+              },
+              "value": 0
+            }
+          },
+          "hash": "a7a77280379a7693c82d763af779057797d3090c9e24ffbe2d0a9db5d14d5084",
+          "kind": "started",
+          "prev_hash": "6aa5f293f73a54fe25bcf98a01f9e75ba051c168b4bfb699df5e2ae7222528a5",
+          "recorded_time": {
+            "clock_id": "alias-review",
+            "epoch_id": "alias-review-epoch",
+            "ns": 10
+          },
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "boundary": "returned_event",
+      "state_before_mutation": 0,
+      "state_memory_after_mutation": 1,
+      "state_replayed_from_fsynced_file": 0,
+      "history_preserved": false,
+      "file_sha256": "61e556a0a0f4e05206ec5a44581a8218797f566961c625da095243a20af53e06",
+      "raw_events": [
+        {
+          "attempt_id": null,
+          "data": {
+            "configuration_id": "alias-fixture",
+            "deadline_policy": "inclusive_scalar"
+          },
+          "hash": "6aa5f293f73a54fe25bcf98a01f9e75ba051c168b4bfb699df5e2ae7222528a5",
+          "kind": "config",
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "recorded_time": {
+            "clock_id": "alias-review",
+            "epoch_id": "alias-review-epoch",
+            "ns": 0
+          },
+          "seq": 0
+        },
+        {
+          "attempt_id": "A",
+          "data": {
+            "configuration_id": "alias-fixture",
+            "deadline": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 100
+            },
+            "horizon": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 200
+            },
+            "request_time": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 10
+            },
+            "state_reference": {
+              "confidence": "fixture",
+              "missing_reason": null,
+              "origin": "synthetic_fixture",
+              "reference_time": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 10
+              },
+              "valid_from": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 10
+              },
+              "valid_to": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 200
+              },
+              "value": 0
+            }
+          },
+          "hash": "a7a77280379a7693c82d763af779057797d3090c9e24ffbe2d0a9db5d14d5084",
+          "kind": "started",
+          "prev_hash": "6aa5f293f73a54fe25bcf98a01f9e75ba051c168b4bfb699df5e2ae7222528a5",
+          "recorded_time": {
+            "clock_id": "alias-review",
+            "epoch_id": "alias-review-epoch",
+            "ns": 10
+          },
+          "seq": 1
+        }
+      ]
+    },
+    {
+      "boundary": "public_events",
+      "state_before_mutation": 0,
+      "state_memory_after_mutation": 1,
+      "state_replayed_from_fsynced_file": 0,
+      "history_preserved": false,
+      "file_sha256": "61e556a0a0f4e05206ec5a44581a8218797f566961c625da095243a20af53e06",
+      "raw_events": [
+        {
+          "attempt_id": null,
+          "data": {
+            "configuration_id": "alias-fixture",
+            "deadline_policy": "inclusive_scalar"
+          },
+          "hash": "6aa5f293f73a54fe25bcf98a01f9e75ba051c168b4bfb699df5e2ae7222528a5",
+          "kind": "config",
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "recorded_time": {
+            "clock_id": "alias-review",
+            "epoch_id": "alias-review-epoch",
+            "ns": 0
+          },
+          "seq": 0
+        },
+        {
+          "attempt_id": "A",
+          "data": {
+            "configuration_id": "alias-fixture",
+            "deadline": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 100
+            },
+            "horizon": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 200
+            },
+            "request_time": {
+              "clock_id": "alias-review",
+              "epoch_id": "alias-review-epoch",
+              "ns": 10
+            },
+            "state_reference": {
+              "confidence": "fixture",
+              "missing_reason": null,
+              "origin": "synthetic_fixture",
+              "reference_time": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 10
+              },
+              "valid_from": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 10
+              },
+              "valid_to": {
+                "clock_id": "alias-review",
+                "epoch_id": "alias-review-epoch",
+                "ns": 200
+              },
+              "value": 0
+            }
+          },
+          "hash": "a7a77280379a7693c82d763af779057797d3090c9e24ffbe2d0a9db5d14d5084",
+          "kind": "started",
+          "prev_hash": "6aa5f293f73a54fe25bcf98a01f9e75ba051c168b4bfb699df5e2ae7222528a5",
+          "recorded_time": {
+            "clock_id": "alias-review",
+            "epoch_id": "alias-review-epoch",
+            "ns": 10
+          },
+          "seq": 1
+        }
+      ]
+    }
+  ],
+  "passed": 0,
+  "total": 3
+}

@@ -1,0 +1,133 @@
+{
+  "escopo": "Recálculos próprios de Tesla R012; edição1978 PDF133–140; números aproximados da fonte não adquirem precisão experimental.",
+  "dimensoes_PDF135": {
+    "intervalo_tampoes_polegadas": "1/8",
+    "intervalo_mm": {
+      "fracao": "127/40",
+      "decimal": 3.175
+    },
+    "diametro_tubo_polegadas": "1/4",
+    "diametro_mm": {
+      "fracao": "127/20",
+      "decimal": 6.35
+    }
+  },
+  "entradas_PDF140": {
+    "padrao_mfd": 0.5,
+    "deflexao_padrao_graus": 36,
+    "deflexao_garrafas_graus": 44,
+    "garrafas": 576,
+    "garrafas_por_tanque": 36,
+    "tanques_por_lado": 8,
+    "lados": 2,
+    "fator_cm_por_mfd_usado_pela_fonte": 900000,
+    "leituras_individuais_tanques": null,
+    "incerteza_medida": null
+  },
+  "sem_arredondamentos_intermediarios": {
+    "total_mfd": {
+      "fracao": "11/18",
+      "decimal": 0.6111111111111112
+    },
+    "garrafa_mfd": {
+      "fracao": "11/10368",
+      "decimal": 0.0010609567901234567
+    },
+    "garrafa_cm": {
+      "fracao": "34375/36",
+      "decimal": 954.8611111111111
+    },
+    "tanque_mfd": {
+      "fracao": "11/288",
+      "decimal": 0.03819444444444445
+    },
+    "lado_mfd": {
+      "fracao": "11/36",
+      "decimal": 0.3055555555555556
+    },
+    "serie_mfd": {
+      "fracao": "11/72",
+      "decimal": 0.1527777777777778
+    },
+    "serie_cm": {
+      "fracao": "137500",
+      "decimal": 137500.0
+    }
+  },
+  "contagem": {
+    "tanques": {
+      "fracao": "16",
+      "decimal": 16.0
+    },
+    "compatibilidade_agrupamento": true
+  },
+  "caminhos_impressos": {
+    "tanque_por_garrafa_arredondada": {
+      "fracao": "477/12500",
+      "decimal": 0.03816
+    },
+    "lado_por_tanque_arredondado": {
+      "fracao": "954/3125",
+      "decimal": 0.30528
+    },
+    "serie_por_lado_arredondado": {
+      "fracao": "477/3125",
+      "decimal": 0.15264
+    },
+    "serie_por_total_arredondado": {
+      "fracao": "611/4000",
+      "decimal": 0.15275
+    },
+    "diferenca_entre_caminhos_serie_mfd": {
+      "fracao": "11/100000",
+      "decimal": 0.00011
+    },
+    "garrafa_cm_por_decimal_exibido": {
+      "fracao": "954",
+      "decimal": 954.0
+    },
+    "garrafa_cm_impresso": 955,
+    "igualdade_literal_garrafa_cm": false,
+    "tanque_cm_por_mfd_exibido": {
+      "fracao": "34344",
+      "decimal": 34344.0
+    },
+    "tanque_cm_por_955": 34380,
+    "lado_cm_por_mfd_exibido": {
+      "fracao": "274752",
+      "decimal": 274752.0
+    },
+    "lado_cm_por_955": 275040,
+    "serie_cm_por_mfd_final": {
+      "fracao": "137475",
+      "decimal": 137475.0
+    },
+    "serie_cm_impresso": 137475,
+    "igualdade_literal_serie_cm": true,
+    "interpretacao": "Caminhos diferentes de arredondamento podem explicar as diferenças; não foi atribuída correção autoral nem incerteza experimental."
+  },
+  "periodo_ideal": {
+    "equacao": "T=2*pi*sqrt(L*C); f=1/T",
+    "L_H": 7e-05,
+    "C_F": 1.5275e-07,
+    "convencao": "mfd interpretado como microfarad para reproduzir expressão impressa com fator10^-3; não é nova calibração.",
+    "T_recalculado_s": 2.0545631658203933e-05,
+    "T_recalculado_us": 20.545631658203934,
+    "f_recalculada_Hz": 48672.14679188006,
+    "T_impresso_s": 2.054e-05,
+    "f_impressa_Hz": 48700,
+    "diferenca_T_s": 5.631658203933198e-09,
+    "diferenca_f_Hz": -27.853208119937335,
+    "f_recalculada_arredondada_centena": 48700,
+    "freq_3_algarismos_compativel": true,
+    "e_medicao_fisica": false,
+    "e_latencia": false
+  },
+  "nao_calculados": [
+    "Tempo de retirada da excitação",
+    "Tempo de detecção",
+    "Atraso entre contatos",
+    "Taxa de disparos sem sinal",
+    "Incerteza experimental das capacidades"
+  ]
+}

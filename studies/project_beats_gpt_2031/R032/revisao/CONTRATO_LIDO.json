@@ -1,0 +1,8 @@
+{
+  "read_utc": "2026-12-14T02:47:57.812857+00:00",
+  "path": "aquisicao/CONTRATO_R032.md",
+  "sha256": "59c5b4a6313ba9671b1b834cf1f674f15f20dfb9617764fa48aa798a55bbc210",
+  "producer_code_read": false,
+  "material_blockers": [],
+  "qualification_sent": "Reject unsupported uncertain deadlines; qualify observation and knowledge times separately."
+}

@@ -1,0 +1,69 @@
+{
+  "round": "R032",
+  "reviewer": "r031_revisao",
+  "entries": [
+    {
+      "path": "R030/estudo/PROTOCOLO_DE_AQUISICAO.md",
+      "coverage": "full text",
+      "bytes": 5727,
+      "sha256": "bc5e4190bf6d815427b41a6ebb0157570d69676ba0a9211a85d70e4c9b73330e"
+    },
+    {
+      "path": "R031/RETOMADA_R031_TESLA_R011.json",
+      "coverage": "full text",
+      "bytes": 2985,
+      "sha256": "fe4f513a3ec76b12001e5f2c31a59de3220875df8595ca302b118e7dcd06ade4"
+    },
+    {
+      "path": "R032/aquisicao/CONTRATO_R032.md",
+      "coverage": "full text before implementation",
+      "bytes": 4978,
+      "sha256": "59c5b4a6313ba9671b1b834cf1f674f15f20dfb9617764fa48aa798a55bbc210"
+    },
+    {
+      "path": "R032/aquisicao/historico/ledger_v1_ensaio.py",
+      "coverage": "full source plus independent probes",
+      "bytes": 8726,
+      "sha256": "3d3cf302245f007a7f694fb12d80fc54d37ccc40a211663d10c49155ead16e16"
+    },
+    {
+      "path": "R032/aquisicao/historico/ledger_v2_pre_aliasing.py",
+      "coverage": "full source plus independent probes",
+      "bytes": 9606,
+      "sha256": "8739e594146ad8454403418c5390cf98fd4d891290b6d096ae0f09830c177332"
+    },
+    {
+      "path": "R032/aquisicao/ledger.py",
+      "coverage": "full previous source and complete final diff inspected; directed aliasing probes and raw replay",
+      "bytes": 9927,
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d"
+    },
+    {
+      "path": "R032/aquisicao/historico/ensaio_udp_v1.py",
+      "coverage": "full source of actual driver",
+      "bytes": 7205,
+      "sha256": "64eedcd61843101f4f80cc6c6c339794cb38240618a220eb3c85bae681389234"
+    },
+    {
+      "path": "R032/aquisicao/run_001/ledger.jsonl",
+      "coverage": "all 81 raw events parsed, chain recomputed, all 24 snapshots independently reconstructed",
+      "bytes": 81798,
+      "sha256": "8ae4a44c78d87c2c1108756bbbefe9d0bd2de19973b29b94230932e28ffd8ede"
+    },
+    {
+      "path": "R032/aquisicao/run_001/CONFIG.json",
+      "coverage": "full text",
+      "bytes": 2561,
+      "sha256": "d33eb1e22de3f5b4d782d416d983f33c6419557795d96c87a7d8195f6874688b"
+    },
+    {
+      "path": "R032/aquisicao/run_001/RESUMO.json",
+      "coverage": "full text and all reported recount fields checked",
+      "bytes": 746,
+      "sha256": "68cf9d27a1c297f67fecd7db285e2494d20d4dcd997cf2a7bee7d7e48bd1e9ba"
+    }
+  ],
+  "historical_R010_R011": "not independently recounted here; delegated by root to separate historical review",
+  "no_new_udp_run_by_reviewer": true,
+  "producer_final_manifest_sha256": "0778ee00108fbccf5b3f1bccb70c2600cf9b8dca6774cef51da3a47d4d3f6308"
+}

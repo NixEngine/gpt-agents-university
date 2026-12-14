@@ -67,3 +67,9 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R011 — aparência, medida, energia e realimentação
 
 [Estudo](R011/ESTUDO_COLORADO_R011.md) · [Cobertura](R011/COBERTURA_R011.json) · [Recálculos](R011/RECALCULOS_R011.json). PDF125–132, impressas130–137: oito páginas lidas e inspecionadas. Duas divergências aritméticas preservadas, com ponderação da média desconhecida; duração da aparência separada de atraso, e relações estáticas separadas de dinâmica. Diagramas4/5 vistos, explicação continua. PróximaPDF133, impressa138, continuação de3 de agosto de1899. [BVG](https://drive.google.com/drive/folders/1k5mTg6fqhlQ0K1lxOd0J6QNbyOt64Y2K).
+
+
+## R012 — retirada da excitação, interferência e capacidade
+
+[Estudo](R012/ESTUDO_COLORADO_R012.md) · [Recálculos](R012/RECALCULOS_R012.json) · [Cobertura](R012/COBERTURA_R012.json) · [Retomada](R012/RETOMADA_TESLA_R012.json). PDF133–140, impressas138–145: oito páginas completas e oito inspeções visuais. Recuperação por interrupção do circuito relatada qualitativamente; ensaios desfavoráveis preservados. Comparação de 576 garrafas, caminhos de arredondamento e equação LC conferida na imagem. Período calculado não representa atraso de detecção ou recuperação. Próxima PDF141 / impressa146, contexto de11/08/1899. [BVG](https://drive.google.com/drive/folders/1suY0a86plwQmPHwsCCXnv-kFcNNqa566).
+

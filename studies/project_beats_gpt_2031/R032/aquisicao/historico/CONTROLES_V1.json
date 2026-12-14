@@ -1,0 +1,152 @@
+{
+  "fixture_data_not_udp_measurements": true,
+  "checks": [
+    {
+      "name": "inclusive_equality",
+      "passed": true
+    },
+    {
+      "name": "crossing_deadline_indeterminate",
+      "passed": true
+    },
+    {
+      "name": "foreign_epoch_indeterminate",
+      "passed": true
+    },
+    {
+      "name": "strictly_late",
+      "passed": true
+    },
+    {
+      "name": "duplicate_attempt_rejected",
+      "passed": true
+    },
+    {
+      "name": "event_before_started_rejected",
+      "passed": true
+    },
+    {
+      "name": "uncertain_deadline_explicitly_rejected",
+      "passed": true
+    },
+    {
+      "name": "future_state_reference_rejected",
+      "passed": false
+    },
+    {
+      "name": "generation_before_request_rejected",
+      "passed": false
+    },
+    {
+      "name": "floating_state_label_rejected",
+      "passed": false
+    },
+    {
+      "name": "snapshot_replay_50",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_51",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_52",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_53",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_54",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_55",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_56",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_57",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_58",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_59",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_60",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_61",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_69",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_70",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_71",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_72",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_73",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_74",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_75",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_76",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_77",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_78",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_79",
+      "passed": true
+    },
+    {
+      "name": "snapshot_replay_80",
+      "passed": true
+    },
+    {
+      "name": "late_disclosure_does_not_change_prior_state",
+      "passed": true
+    },
+    {
+      "name": "tamper_detected_without_rehash",
+      "passed": true
+    }
+  ],
+  "passed": 33,
+  "total": 36,
+  "all_passed": false
+}

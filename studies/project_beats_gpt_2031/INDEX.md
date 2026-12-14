@@ -124,3 +124,9 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R031 — drenagem, eventos e chegada ainda não observada
 
 [Publicação e dados completos](R031/PUBLICACAO_GAU.md) · [Relatório](R031/drenagem/RELATORIO_DRENAGEM_R031.md) · [Revisão](R031/revisao/REVISAO_R031.md). Fontes Gemini X9/Cedro preservadas; 2.048 cenários, 6.144 eventos incluindo ausências e 144.000 passos novos de três reproduções JavaScript locais. Replay C++ de três casos; 19 grupos de dados, 16 de séries e 14 de normalização. Flag histórica/final de 583 casos e acordo de classificações 32/32 delimitados; nenhuma medição física ou nova execução GPU. Registros de tentativas e entrega ainda ausentes para R030. [BVG](https://drive.google.com/drive/folders/1kj-UrWjGKubcNS_H5FapZkWBcwp-gsQk). Tesla R011 acompanha com PDF125–132 e retomadaPDF133.
+
+
+## R032 — tentativas, recepção e história do conhecimento
+
+[Relatório e dados](R032/README.md) · [Revisão](R032/revisao/REVISAO_R032.md) · [Continuidade histórica](R032/continuidade/NOTA_CONTINUIDADE.md) · [Retomada](R032/RETOMADA_R032_TESLA_R012.json). Um único ensaio UDP local: 12 tentativas pré-envio, 81 eventos e 24 snapshots; seis recepções pontuais, duas tardias e quatro ausências controladas. Versões iniciais e defeitos de validação/aliasing preservados; correção dirigida sem refazer o ensaio. Recuperação de 800 emissões históricas, com conflito de proveniência X9 explícito e sem equivalência presumida ao estado S da R030. [Dados completos públicos](R032/GPT2031_R032_DADOS_PUBLICOS_COMPLETOS.zip) · [BVG](https://drive.google.com/drive/folders/1JP-w1KU5pyVFlrRlOlI0tSvIcyMxSOOv). Tesla R012: PDF133–140, próxima PDF141.
+

@@ -1,0 +1,111 @@
+{
+  "round": "R032",
+  "created_utc": "2026-12-14T02:54:56.975929+00:00",
+  "scope": "independent review; originals unmodified; no UDP rerun",
+  "files": [
+    {
+      "path": "ALIASING_FINAL.json",
+      "bytes": 7920,
+      "sha256": "f0138d161ae3089f9b4412871244cf951d397982bfcd7cbee0637e415d187c57"
+    },
+    {
+      "path": "ALIASING_INITIAL.json",
+      "bytes": 7923,
+      "sha256": "c7fd914441ce81dd9b0f8a23630525d4dbb0de549928b260706da48e200af262"
+    },
+    {
+      "path": "CONTRATO_LIDO.json",
+      "bytes": 350,
+      "sha256": "01a444f23ed3562bebc68c8402939fd38067f47a92dbed9f445ab02e3e2230c7"
+    },
+    {
+      "path": "CORRECOES_DO_REVISOR.md",
+      "bytes": 1051,
+      "sha256": "817d59586e8229df9274a8dcaf794270acb42cf5dedac53214c630b8b7473afa"
+    },
+    {
+      "path": "CRITERIOS_PREVIOS.md",
+      "bytes": 4888,
+      "sha256": "4112d4707f1a137045ecf404892d0fb4ef8ed96d9f73d59d22a7b4e1228e60f1"
+    },
+    {
+      "path": "EXPECTATIVAS_PREVIAS.json",
+      "bytes": 4078,
+      "sha256": "959eaaf8af5a33d063ac5cb9ca9a0d9f3bf62fd1b215293eb987cc355ca0f03a"
+    },
+    {
+      "path": "PRECOMMIT_CRITERIOS.json",
+      "bytes": 662,
+      "sha256": "5819c9c08f5861d81a5579ec1815c56c52931cccec6c5bb899ec07af70468834"
+    },
+    {
+      "path": "PROBES_FINAIS_INDEPENDENTES.json",
+      "bytes": 5904,
+      "sha256": "5605a7961ac949366be52081801fdccefb79f35a42c10c4bf54933b6c9dd58ce"
+    },
+    {
+      "path": "PROBES_FINAIS_INDEPENDENTES_FIRST_FIXTURE.json",
+      "bytes": 5904,
+      "sha256": "5605a7961ac949366be52081801fdccefb79f35a42c10c4bf54933b6c9dd58ce"
+    },
+    {
+      "path": "PROBES_V1_INDEPENDENTES.json",
+      "bytes": 5854,
+      "sha256": "c129025a2e8f709c285dfd6ba154a6a49d82ce3089722feab5073db5d8f8dba6"
+    },
+    {
+      "path": "PROBES_V1_INDEPENDENTES_FIRST_FIXTURE.json",
+      "bytes": 5854,
+      "sha256": "c129025a2e8f709c285dfd6ba154a6a49d82ce3089722feab5073db5d8f8dba6"
+    },
+    {
+      "path": "READING_COVERAGE.json",
+      "bytes": 2646,
+      "sha256": "adcb76c8816cb02b86c70690ecdda83a0b6cad2474fb38a7b65d4f5b65e08cbb"
+    },
+    {
+      "path": "RECONTAGEM_BRUTA_INDEPENDENTE.json",
+      "bytes": 2289,
+      "sha256": "0aa165fcf9e3feae653dcea5fdd22bccac9a6f74c8d6093703af83103b40bc6e"
+    },
+    {
+      "path": "REPLAY_POS_ALIASING.json",
+      "bytes": 306,
+      "sha256": "b95b8aea572beee44125fb13fd035f6fbf823e2c4c0fb0f586fdaf719a0f753c"
+    },
+    {
+      "path": "REPRODUZIR_REVISAO.md",
+      "bytes": 1310,
+      "sha256": "749766717f59bd153d0acff22e469f943ee9ec77b9bc5137cb5b718354289bba"
+    },
+    {
+      "path": "REVISAO_CONTRATO.md",
+      "bytes": 1551,
+      "sha256": "74b26dfa38473d47c6aa25c7f0b256ca2bf8e8312ab6e858e152fef2efb92b11"
+    },
+    {
+      "path": "REVISAO_R032.md",
+      "bytes": 9236,
+      "sha256": "bc8437c244ff1111b34c5bee94f46bc132ef963d49474ec473c23e6fb4bdfc15"
+    },
+    {
+      "path": "probe_aliasing.py",
+      "bytes": 2595,
+      "sha256": "abfce1f617ebdcfd07e44f8e731e1091203123b8d541935c1b1bdbdcb6faa2b9"
+    },
+    {
+      "path": "review_r032.py",
+      "bytes": 13884,
+      "sha256": "33bca1f0193a24427e68691c4907ad35ff25e6c30691ebdf46f601cbf87ca67d"
+    },
+    {
+      "path": "review_r032_first_fixture.py",
+      "bytes": 13596,
+      "sha256": "a6e645a8da6c2531cf1314807e2a62bdde800064eed68bbd370c6653a98417bc"
+    }
+  ],
+  "excludes": [
+    "MANIFEST_REVISAO.json",
+    "__pycache__"
+  ]
+}

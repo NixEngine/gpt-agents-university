@@ -1,0 +1,11 @@
+{
+  "producer": [
+    "127.0.0.1",
+    38928
+  ],
+  "consumer": [
+    "127.0.0.1",
+    60227
+  ],
+  "same_process_single_monotonic_domain": true
+}

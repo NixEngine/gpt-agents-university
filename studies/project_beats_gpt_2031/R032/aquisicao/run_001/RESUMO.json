@@ -1,0 +1,31 @@
+{
+  "attempts_started": 12,
+  "decisions": 12,
+  "horizons": 12,
+  "udp_datagrams_read": 9,
+  "unique_attempts_with_receipt": 8,
+  "duplicates": 1,
+  "late_unique_packets": 2,
+  "no_delivery_by_horizon": 4,
+  "denominators_state_known_by_deadline": {
+    "0": {
+      "N": 5,
+      "K_timely": 2
+    },
+    "1": {
+      "N": 5,
+      "K_timely": 2
+    },
+    "None": {
+      "N": 2,
+      "K_timely": 2
+    }
+  },
+  "hash_chain_head": "a893f3c60abd037d622bed6afc104bd50133f844ec33b752c1a6ad8f6f3e72f8",
+  "event_count": 81,
+  "clock_id": "python.monotonic_ns.local_process",
+  "epoch_id": "0b7a1fe5-88dd-4e21-8f2d-195c1d677d64",
+  "physical_measurements": false,
+  "population_parameters_estimated": false,
+  "integrity_not_authenticity": true
+}

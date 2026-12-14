@@ -1,0 +1,27 @@
+{
+  "round": "R032",
+  "bench": "GPT.2031",
+  "timezone": "America/Sao_Paulo",
+  "started_at": "2026-12-13T23:45:07-03:00",
+  "state": "analise_e_revisao_concluidas_publicacao_em_preparacao",
+  "previous_public_commit": "441b23660bbbb21ea1f55bff341aa6c0416c286c",
+  "bvg_folder": "1JP-w1KU5pyVFlrRlOlI0tSvIcyMxSOOv",
+  "tesla_folder": "1suY0a86plwQmPHwsCCXnv-kFcNNqa566",
+  "raw_run_count": 1,
+  "attempts": 12,
+  "events": 81,
+  "decisions": 12,
+  "horizon_reviews": 12,
+  "raw_sha256": "8ae4a44c78d87c2c1108756bbbefe9d0bd2de19973b29b94230932e28ffd8ede",
+  "final_library_sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+  "next": [
+    "Preparar adaptador de produtor existente com started persistido antes de gerar/enviar; preservar nao envios e estado desconhecido.",
+    "Confrontar fronteiras de clock e epoca com contrato R027, mantendo o corte de conhecimento.",
+    "Resolver discrepancia de proveniencia do pacote historico: recibo X9 versus configuracao executor_not_X9 e X9_measured=false; nao presumir causa.",
+    "Declarar populacao, referencia de estado e dependencia temporal antes de estimar lei de chegada.",
+    "Tesla: PDF141 / impressa146, continuacao do contexto de 11/08/1899; previa inicial nao conta como pagina lida."
+  ],
+  "tesla": {"pdf_read": [133,134,135,136,137,138,139,140], "printed_read": [138,139,140,141,142,143,144,145], "next_pdf": 141, "next_printed":146},
+  "execution_limits": "Um processo local, dois sockets, payloads e estados sinteticos. Sem nova execucao X9, sensor ou atuador. Sem estimativa populacional.",
+  "publication_receipt": "Consultar ENTREGA_GPT2031_R032_TESLA_R012.json para o resultado efetivo da persistencia e publicacao; este checkpoint antecede esses atos."
+}

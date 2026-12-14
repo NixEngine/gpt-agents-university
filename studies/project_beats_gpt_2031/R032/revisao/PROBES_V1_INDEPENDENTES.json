@@ -1,0 +1,251 @@
+{
+  "target": "aquisicao/historico/ledger_v1_ensaio.py",
+  "target_sha256": "3d3cf302245f007a7f694fb12d80fc54d37ccc40a211663d10c49155ead16e16",
+  "probes": [
+    {
+      "name": "P01 interval qualification",
+      "expected": "on_time",
+      "actual": "on_time",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P02 interval qualification",
+      "expected": "on_time",
+      "actual": "on_time",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P03 interval qualification",
+      "expected": "late",
+      "actual": "late",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P04 interval qualification",
+      "expected": "indeterminate_interval",
+      "actual": "indeterminate_interval",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P05 interval qualification",
+      "expected": "on_time",
+      "actual": "on_time",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P06 interval qualification",
+      "expected": "indeterminate_interval",
+      "actual": "indeterminate_interval",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P07 interval qualification",
+      "expected": "indeterminate_clock_or_epoch",
+      "actual": "on_time",
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "P08 interval qualification",
+      "expected": "indeterminate_clock_or_epoch",
+      "actual": "late",
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "P09 interval qualification",
+      "expected": "indeterminate_clock_or_epoch",
+      "actual": "on_time",
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "P10 interval qualification",
+      "expected": "indeterminate_clock_or_epoch",
+      "actual": "indeterminate_clock_or_epoch",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P11 interval qualification",
+      "expected": "indeterminate_clock_or_epoch",
+      "actual": "indeterminate_clock_or_epoch",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P12 interval qualification",
+      "expected": "indeterminate_clock_or_epoch",
+      "actual": "indeterminate_clock_or_epoch",
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "P13 empty clock is unqualified",
+      "expected": "indeterminate_clock_or_epoch",
+      "actual": "on_time",
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "H01 receipt known after cutoff excluded",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "H02 exact inclusive deadline admitted",
+      "expected": 1,
+      "actual": 1,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "H03 duplicate preserved without another packet",
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "H04 reference outside validity is unknown",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "H05 later state disclosure does not rewrite deadline",
+      "expected": [
+        null,
+        1
+      ],
+      "actual": [
+        null,
+        1
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "H06 cancelled and received events both preserved",
+      "expected": [
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "H07 error and late reception both preserved",
+      "expected": [
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "H08 finite absence remains absence",
+      "expected": [
+        true,
+        "absent_by_deadline"
+      ],
+      "actual": [
+        true,
+        "absent_by_deadline"
+      ],
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "V policy boundary decision cut=200 use=200",
+      "expected": true,
+      "actual": false,
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "V policy boundary horizon cut=100 use=200",
+      "expected": true,
+      "actual": false,
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "V policy boundary decision cut=100 use=90",
+      "expected": true,
+      "actual": false,
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "V future reference rejected",
+      "expected": true,
+      "actual": false,
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "V floating binary state rejected",
+      "expected": true,
+      "actual": false,
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "V controlled generation before request rejected",
+      "expected": true,
+      "actual": false,
+      "passed": false,
+      "unexpected_error": null
+    },
+    {
+      "name": "V altered envelope hash rejected",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "V duplicate started rejected",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "unexpected_error": null
+    },
+    {
+      "name": "V packet before started rejected",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "unexpected_error": null
+    }
+  ],
+  "passed": 20,
+  "total": 30,
+  "all_passed": false
+}

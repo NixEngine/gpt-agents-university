@@ -1,0 +1,19 @@
+{
+  "written_utc": "2026-12-14T02:46:33.136305+00:00",
+  "criteria_sha256": "4112d4707f1a137045ecf404892d0fb4ef8ed96d9f73d59d22a7b4e1228e60f1",
+  "before_producer_contract_code_or_results": true,
+  "sources_read": [
+    {
+      "path": "R030/estudo/PROTOCOLO_DE_AQUISICAO.md",
+      "sha256": "bc5e4190bf6d815427b41a6ebb0157570d69676ba0a9211a85d70e4c9b73330e"
+    },
+    {
+      "path": "R031/RETOMADA_R031_TESLA_R011.json",
+      "sha256": "fe4f513a3ec76b12001e5f2c31a59de3220875df8595ca302b118e7dcd06ade4"
+    },
+    {
+      "path": "R031/revisao/REVISAO_R031.md",
+      "sha256": "fc13a61d43b66162f932ad13447c1383f6a67c3b003dfd44de8bd7ccba89102f"
+    }
+  ]
+}

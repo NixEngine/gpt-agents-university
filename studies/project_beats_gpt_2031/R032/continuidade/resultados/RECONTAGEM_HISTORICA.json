@@ -1,0 +1,142 @@
+{
+  "scope": "Leitura programática integral de três JSONL e três JSON selecionados do pacote recebido; sem executar fontes.",
+  "source_counts": {
+    "emitter": {
+      "rows": 1546,
+      "events": {
+        "sent": 800,
+        "ack_received": 745,
+        "finished": 1
+      },
+      "top_level_keys": {
+        "event": 1546,
+        "record": 1546,
+        "mono_ns": 1545,
+        "due_ns": 800,
+        "phase": 800,
+        "message": 800,
+        "raw_base64": 1545,
+        "ack": 745,
+        "cpu_time_s": 1
+      }
+    },
+    "proxy": {
+      "rows": 1621,
+      "events": {
+        "ingress": 800,
+        "forwarded": 745,
+        "drop_injected": 75,
+        "finished": 1
+      },
+      "top_level_keys": {
+        "event": 1621,
+        "record": 1621,
+        "mono_ns": 1620,
+        "sequence": 1620,
+        "phase": 800,
+        "raw_base64": 800,
+        "due_ns": 745,
+        "injected_delay_ns": 745,
+        "duplicate": 745,
+        "reason": 75,
+        "cpu_time_s": 1,
+        "pending_not_forwarded": 1
+      }
+    },
+    "receiver": {
+      "rows": 746,
+      "events": {
+        "received_and_evaluated": 745,
+        "finished": 1
+      },
+      "top_level_keys": {
+        "event": 746,
+        "record": 746,
+        "mono_ns": 745,
+        "elapsed_ns": 745,
+        "phase": 745,
+        "message": 745,
+        "raw_base64": 745,
+        "observed_age_ns": 745,
+        "conditions": 745,
+        "semantic_violations": 745,
+        "decisions": 745,
+        "physical_confirmation": 745,
+        "plant_executed_online": 745,
+        "model_inference_executed": 745,
+        "cpu_time_s": 1
+      }
+    }
+  },
+  "sent_events": 800,
+  "sent_sequence_complete_0_through_799": true,
+  "receiver_events": 745,
+  "unique_received_sequences": 725,
+  "duplicate_receptions_beyond_first": 20,
+  "first_receipt_counts": {
+    "within_declared_deadline": 624,
+    "late": 100,
+    "no_reception_observed": 75,
+    "clock_or_session_mismatch": 1
+  },
+  "missing_receptions_match_deliberate_drop_ids": true,
+  "raw_consistency": {
+    "emitter": {
+      "rows_with_message": 800,
+      "raw_payload_matches_parsed_message": true,
+      "scope": "Somente linhas que têm campo message; n=0 é não aplicável, não um teste de bytes do proxy."
+    },
+    "proxy": {
+      "rows_with_message": 0,
+      "raw_payload_matches_parsed_message": null,
+      "scope": "Somente linhas que têm campo message; n=0 é não aplicável, não um teste de bytes do proxy."
+    },
+    "receiver": {
+      "rows_with_message": 745,
+      "raw_payload_matches_parsed_message": true,
+      "scope": "Somente linhas que têm campo message; n=0 é não aplicável, não um teste de bytes do proxy."
+    }
+  },
+  "declared_machine": "executor_not_X9",
+  "received_summary_X9_measured": false,
+  "declared_process_exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "interpretation": "Classificação condicional ao relógio/sessão declarados; não é autenticação retrospectiva do host nem estimativa física/populacional.",
+  "denominator_limitation": "Eventos sent, sem started durável pré-envio neste log. Não reclassificados como todas as solicitações iniciadas.",
+  "state_limitation": "Sem estado de referência binário R030 válido por solicitação; todos permanecem desconhecidos para esse protocolo.",
+  "files": [
+    {
+      "name": "emitter.jsonl",
+      "bytes": 1486778,
+      "sha256": "b0b5f10418b625e9d6e4b8c7e6eb7a5ec5df0d7e41a1146d1b890acc8f187ac3"
+    },
+    {
+      "name": "proxy.jsonl",
+      "bytes": 604085,
+      "sha256": "9a6ac6ebb4ff0df323ade0105279357ad7799477fb60930ab3392af237bbfadb"
+    },
+    {
+      "name": "receiver.jsonl",
+      "bytes": 2258833,
+      "sha256": "3d734ac754ddb0fad225f1123d8c05e99b20ffc3dff72853e11bfb1467ed8be5"
+    },
+    {
+      "name": "configuracao.json",
+      "bytes": 1860,
+      "sha256": "258a11a9bbbe722be8203cace077544352d1a92f9995afbdff50d6e01c68ff77"
+    },
+    {
+      "name": "resumo_transporte.json",
+      "bytes": 1663,
+      "sha256": "42f65a177d6fe11ae5d800948d65d7440a223744a4de44712de5a4aea68f1d6f"
+    },
+    {
+      "name": "processos.json",
+      "bytes": 393,
+      "sha256": "a051b749d466e5ad06812b74dd89f84325b812a1314501df932e705b7d5e1814"
+    }
+  ]
+}

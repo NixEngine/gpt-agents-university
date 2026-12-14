@@ -1,0 +1,301 @@
+{
+  "count": 59,
+  "bytes": 1160414,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8138,
+      "sha256": "8379df62f2bb89e718381d6d80bb57712adf29a37e65411fb17ce6803dbc4ac1"
+    },
+    {
+      "path": "RETOMADA_R032_TESLA_R012.json",
+      "bytes": 1753,
+      "sha256": "78df4f89085a8b8dc0d95375cab798b17c7c1336b526227bc4cb5947c8f96fdb"
+    },
+    {
+      "path": "aquisicao/CONTRATO_ADENDO_R032.md",
+      "bytes": 3861,
+      "sha256": "6280389927ce6763c606a8351d59f2894469d76f9bc6fe4481693c7b3fee617e"
+    },
+    {
+      "path": "aquisicao/CONTRATO_R032.md",
+      "bytes": 4978,
+      "sha256": "59c5b4a6313ba9671b1b834cf1f674f15f20dfb9617764fa48aa798a55bbc210"
+    },
+    {
+      "path": "aquisicao/CONTROLES_FINAIS.json",
+      "bytes": 3087,
+      "sha256": "0d85ed004b3829fcbcc173ff5d5f0780a1499d13c5876cc9d457b26c2d4d3e49"
+    },
+    {
+      "path": "aquisicao/MANIFESTO_SHA256.json",
+      "bytes": 4193,
+      "sha256": "0778ee00108fbccf5b3f1bccb70c2600cf9b8dca6774cef51da3a47d4d3f6308"
+    },
+    {
+      "path": "aquisicao/PROVENIENCIA.json",
+      "bytes": 1662,
+      "sha256": "c0ef25bb534b279318aa5211b21bbce032bea6aa925de2c139472ed0970e7bac"
+    },
+    {
+      "path": "aquisicao/README.md",
+      "bytes": 2314,
+      "sha256": "b49b7920fac4a1524aed99adf850ae0668b1e23375677e4daadc7f027971f602"
+    },
+    {
+      "path": "aquisicao/RELATORIO_R032.md",
+      "bytes": 10238,
+      "sha256": "a514b73e2004baebd46a7b11800653481920ed50206c26a32e364491e6edbd56"
+    },
+    {
+      "path": "aquisicao/analisar_run.py",
+      "bytes": 3446,
+      "sha256": "b4df0f980637333f3a9b30a109e3299cb6875fed2e70fdb17ad60f17654c8435"
+    },
+    {
+      "path": "aquisicao/controles.py",
+      "bytes": 3653,
+      "sha256": "7d5c1034485c57ff672464ae1d51aa749c9241a2bc3831cfc3ec0b7f6ade0ad2"
+    },
+    {
+      "path": "aquisicao/ensaio_udp.py",
+      "bytes": 7477,
+      "sha256": "4ed78aa5e1485722a1e22e2de99f409fd9fed06b9b1778430745f2944def5ac0"
+    },
+    {
+      "path": "aquisicao/historico/CONTROLES_V1.json",
+      "bytes": 2776,
+      "sha256": "6e578973ad9ed059803e6c21f677e3424a9bd4d5c6c9b68af9f532500ef98de7"
+    },
+    {
+      "path": "aquisicao/historico/CONTROLES_V2.json",
+      "bytes": 3087,
+      "sha256": "0d85ed004b3829fcbcc173ff5d5f0780a1499d13c5876cc9d457b26c2d4d3e49"
+    },
+    {
+      "path": "aquisicao/historico/MANIFESTO_PRE_ALIASING.json",
+      "bytes": 3688,
+      "sha256": "df8866c681b97b7db41c13a5198780b592d856e23ccb615c5e3ac103bfafde7a"
+    },
+    {
+      "path": "aquisicao/historico/ensaio_udp_v1.py",
+      "bytes": 7205,
+      "sha256": "64eedcd61843101f4f80cc6c6c339794cb38240618a220eb3c85bae681389234"
+    },
+    {
+      "path": "aquisicao/historico/ledger_v1_ensaio.py",
+      "bytes": 8726,
+      "sha256": "3d3cf302245f007a7f694fb12d80fc54d37ccc40a211663d10c49155ead16e16"
+    },
+    {
+      "path": "aquisicao/historico/ledger_v2_pre_aliasing.py",
+      "bytes": 9606,
+      "sha256": "8739e594146ad8454403418c5390cf98fd4d891290b6d096ae0f09830c177332"
+    },
+    {
+      "path": "aquisicao/ledger.py",
+      "bytes": 9927,
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d"
+    },
+    {
+      "path": "aquisicao/run_001/CONFIG.json",
+      "bytes": 2561,
+      "sha256": "d33eb1e22de3f5b4d782d416d983f33c6419557795d96c87a7d8195f6874688b"
+    },
+    {
+      "path": "aquisicao/run_001/DERIVACAO.json",
+      "bytes": 295,
+      "sha256": "9ac44531decf3079c240fa5f84f2f407c7f80c483c56325da51f311b1a169532"
+    },
+    {
+      "path": "aquisicao/run_001/ENVIO.jsonl",
+      "bytes": 9594,
+      "sha256": "fc1ebadee5d063b42047ba2361ba9f89e5c4e8aef47ecf5cec7f4e8225dffe54"
+    },
+    {
+      "path": "aquisicao/run_001/GERACAO.jsonl",
+      "bytes": 11420,
+      "sha256": "f46a92cdc0e56b828f66a188065cc60f3b541fb52d62a8feb6bdfa253bae6ec3"
+    },
+    {
+      "path": "aquisicao/run_001/RECEBIMENTO.jsonl",
+      "bytes": 9693,
+      "sha256": "8d342889682363c37df577ff1f7eb7bbfc359ba9edb098867ee89cd269705ad0"
+    },
+    {
+      "path": "aquisicao/run_001/RESUMO.json",
+      "bytes": 746,
+      "sha256": "68cf9d27a1c297f67fecd7db285e2494d20d4dcd997cf2a7bee7d7e48bd1e9ba"
+    },
+    {
+      "path": "aquisicao/run_001/SNAPSHOTS.jsonl",
+      "bytes": 30156,
+      "sha256": "f99c4798852d2e7863cc0e9c74ca3145d783fcf7d8af52ba0c0b40cdb322bb9b"
+    },
+    {
+      "path": "aquisicao/run_001/SOCKETS.json",
+      "bytes": 147,
+      "sha256": "5f5135efec18ae39b183c446e3fceca9f567a86755095053a1790c3928ff69e2"
+    },
+    {
+      "path": "aquisicao/run_001/TENTATIVAS_COMPLETAS.csv",
+      "bytes": 4240,
+      "sha256": "ef7991dccccd83c5868165148d00111f4ac62ccd6bf5d390526f6e9c17c4362f"
+    },
+    {
+      "path": "aquisicao/run_001/ledger.jsonl",
+      "bytes": 81798,
+      "sha256": "8ae4a44c78d87c2c1108756bbbefe9d0bd2de19973b29b94230932e28ffd8ede"
+    },
+    {
+      "path": "continuidade/COBERTURA_FONTES.json",
+      "bytes": 6573,
+      "sha256": "31f2d1be2f6e15bea0a7f196e87c90445e69665db40b706d76f50fdc59b713ba"
+    },
+    {
+      "path": "continuidade/NOTA_CONTINUIDADE.md",
+      "bytes": 4774,
+      "sha256": "34dceb8fd2e8423f46c19b3e0dad0648cc98ec49babc0cc98464dfc1b2b5fbca"
+    },
+    {
+      "path": "continuidade/recontar_udp_anterior.py",
+      "bytes": 6316,
+      "sha256": "b8733dd15a67f8ddd170f38613b6573c5b57d2446a88ad3373ce12c317b4b2cb"
+    },
+    {
+      "path": "continuidade/resultados/EMISSOES_E_PRIMEIRA_RECEPCAO.csv",
+      "bytes": 220749,
+      "sha256": "e7bb7e7a7ed9104a279f3b704b584c5020c41c3f3ae4012987b4999dabc2c6b1"
+    },
+    {
+      "path": "continuidade/resultados/EMISSOES_E_PRIMEIRA_RECEPCAO.json",
+      "bytes": 543970,
+      "sha256": "d1be8409d91e00ff84d2f4a5096bb8a35f66284c94d043d93d20d3b5858c1f3e"
+    },
+    {
+      "path": "continuidade/resultados/RECONTAGEM_HISTORICA.json",
+      "bytes": 4250,
+      "sha256": "5c8799b26f8e04598029b98a77916396bd804b16adfafc29240112e6d68dd27d"
+    },
+    {
+      "path": "continuidade/revisao_historica/NOTA_REVISAO.md",
+      "bytes": 2751,
+      "sha256": "8c114871f71cd67b290e0926826d0523c7fff2ef9a1506c623832f045c6e8b4d"
+    },
+    {
+      "path": "continuidade/revisao_historica/RECONTAGEM_INDEPENDENTE.json",
+      "bytes": 13351,
+      "sha256": "888f82251d08a13c2ef089bdf1e189506d1f3aa94fcee3c625b10d487a2da266"
+    },
+    {
+      "path": "continuidade/revisao_historica/recontar_historico.py",
+      "bytes": 5995,
+      "sha256": "81989b625bde1f9f7fb0458fb3c5995d64cf50a212c80aa13e0dab763548ab8b"
+    },
+    {
+      "path": "revisao/ALIASING_FINAL.json",
+      "bytes": 7920,
+      "sha256": "f0138d161ae3089f9b4412871244cf951d397982bfcd7cbee0637e415d187c57"
+    },
+    {
+      "path": "revisao/ALIASING_INITIAL.json",
+      "bytes": 7923,
+      "sha256": "c7fd914441ce81dd9b0f8a23630525d4dbb0de549928b260706da48e200af262"
+    },
+    {
+      "path": "revisao/CONTRATO_LIDO.json",
+      "bytes": 350,
+      "sha256": "01a444f23ed3562bebc68c8402939fd38067f47a92dbed9f445ab02e3e2230c7"
+    },
+    {
+      "path": "revisao/CORRECOES_DO_REVISOR.md",
+      "bytes": 1051,
+      "sha256": "817d59586e8229df9274a8dcaf794270acb42cf5dedac53214c630b8b7473afa"
+    },
+    {
+      "path": "revisao/CRITERIOS_PREVIOS.md",
+      "bytes": 4888,
+      "sha256": "4112d4707f1a137045ecf404892d0fb4ef8ed96d9f73d59d22a7b4e1228e60f1"
+    },
+    {
+      "path": "revisao/EXPECTATIVAS_PREVIAS.json",
+      "bytes": 4078,
+      "sha256": "959eaaf8af5a33d063ac5cb9ca9a0d9f3bf62fd1b215293eb987cc355ca0f03a"
+    },
+    {
+      "path": "revisao/MANIFEST_REVISAO.json",
+      "bytes": 3419,
+      "sha256": "3d4b5da0ffd24374d4c266bcaa5ab77a49bb713020056c9edb68638f57e3a4b6"
+    },
+    {
+      "path": "revisao/PRECOMMIT_CRITERIOS.json",
+      "bytes": 662,
+      "sha256": "5819c9c08f5861d81a5579ec1815c56c52931cccec6c5bb899ec07af70468834"
+    },
+    {
+      "path": "revisao/PROBES_FINAIS_INDEPENDENTES.json",
+      "bytes": 5904,
+      "sha256": "5605a7961ac949366be52081801fdccefb79f35a42c10c4bf54933b6c9dd58ce"
+    },
+    {
+      "path": "revisao/PROBES_FINAIS_INDEPENDENTES_FIRST_FIXTURE.json",
+      "bytes": 5904,
+      "sha256": "5605a7961ac949366be52081801fdccefb79f35a42c10c4bf54933b6c9dd58ce"
+    },
+    {
+      "path": "revisao/PROBES_V1_INDEPENDENTES.json",
+      "bytes": 5854,
+      "sha256": "c129025a2e8f709c285dfd6ba154a6a49d82ce3089722feab5073db5d8f8dba6"
+    },
+    {
+      "path": "revisao/PROBES_V1_INDEPENDENTES_FIRST_FIXTURE.json",
+      "bytes": 5854,
+      "sha256": "c129025a2e8f709c285dfd6ba154a6a49d82ce3089722feab5073db5d8f8dba6"
+    },
+    {
+      "path": "revisao/READING_COVERAGE.json",
+      "bytes": 2646,
+      "sha256": "adcb76c8816cb02b86c70690ecdda83a0b6cad2474fb38a7b65d4f5b65e08cbb"
+    },
+    {
+      "path": "revisao/RECONTAGEM_BRUTA_INDEPENDENTE.json",
+      "bytes": 2289,
+      "sha256": "0aa165fcf9e3feae653dcea5fdd22bccac9a6f74c8d6093703af83103b40bc6e"
+    },
+    {
+      "path": "revisao/REPLAY_POS_ALIASING.json",
+      "bytes": 306,
+      "sha256": "b95b8aea572beee44125fb13fd035f6fbf823e2c4c0fb0f586fdaf719a0f753c"
+    },
+    {
+      "path": "revisao/REPRODUZIR_REVISAO.md",
+      "bytes": 1310,
+      "sha256": "749766717f59bd153d0acff22e469f943ee9ec77b9bc5137cb5b718354289bba"
+    },
+    {
+      "path": "revisao/REVISAO_CONTRATO.md",
+      "bytes": 1551,
+      "sha256": "74b26dfa38473d47c6aa25c7f0b256ca2bf8e8312ab6e858e152fef2efb92b11"
+    },
+    {
+      "path": "revisao/REVISAO_R032.md",
+      "bytes": 9236,
+      "sha256": "bc8437c244ff1111b34c5bee94f46bc132ef963d49474ec473c23e6fb4bdfc15"
+    },
+    {
+      "path": "revisao/probe_aliasing.py",
+      "bytes": 2595,
+      "sha256": "abfce1f617ebdcfd07e44f8e731e1091203123b8d541935c1b1bdbdcb6faa2b9"
+    },
+    {
+      "path": "revisao/review_r032.py",
+      "bytes": 13884,
+      "sha256": "33bca1f0193a24427e68691c4907ad35ff25e6c30691ebdf46f601cbf87ca67d"
+    },
+    {
+      "path": "revisao/review_r032_first_fixture.py",
+      "bytes": 13596,
+      "sha256": "a6e645a8da6c2531cf1314807e2a62bdde800064eed68bbd370c6653a98417bc"
+    }
+  ]
+}

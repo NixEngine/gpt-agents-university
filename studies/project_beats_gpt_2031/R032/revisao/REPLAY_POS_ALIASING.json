@@ -1,0 +1,8 @@
+{
+  "scope": "same raw run replayed after aliasing fix; no new UDP run",
+  "library_sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+  "raw_ledger_sha256": "8ae4a44c78d87c2c1108756bbbefe9d0bd2de19973b29b94230932e28ffd8ede",
+  "events": 81,
+  "snapshots": 24,
+  "passed": true
+}

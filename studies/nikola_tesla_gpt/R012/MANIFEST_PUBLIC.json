@@ -1,0 +1,36 @@
+{
+  "count": 6,
+  "bytes": 31465,
+  "files": [
+    {
+      "path": "COBERTURA_R012.json",
+      "bytes": 9192,
+      "sha256": "3c511e14b27c619c8246b5313f801c3e0b9485bf62c533ae2dc38dc2dfdaeb00"
+    },
+    {
+      "path": "ESTUDO_COLORADO_R012.md",
+      "bytes": 12822,
+      "sha256": "8f9f00dd9a2c829fdd07bff154d61562ebcc993a2c04bd1d5260ad9b5954d2ff"
+    },
+    {
+      "path": "README.md",
+      "bytes": 530,
+      "sha256": "a60d394e0f627b6d26ef7800238cbe8da5a1dc5eb82fe53a50f108d6c865349d"
+    },
+    {
+      "path": "RECALCULOS_R012.json",
+      "bytes": 3666,
+      "sha256": "d9d75fa1487df5cbfdc5e51e6b9bef8df7296ca46a1e21e886047792c366446b"
+    },
+    {
+      "path": "RETOMADA_TESLA_R012.json",
+      "bytes": 2060,
+      "sha256": "a4c15a941bca64450c7196880df571aa788f7c5b2e520f2ae00587c9bb89bf35"
+    },
+    {
+      "path": "recalculos_r012.py",
+      "bytes": 3195,
+      "sha256": "6394759ecd684aa3311facbd2b66970b0a074103e8a2d3f964d88bc3b5bce65f"
+    }
+  ]
+}

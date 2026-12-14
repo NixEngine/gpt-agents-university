@@ -1,0 +1,193 @@
+{
+  "scope": "analytic boundary expectations, fixed before producer implementation is read; this is not an observed transport run",
+  "written_utc": "2026-12-14T02:47:15.444967+00:00",
+  "default_clock_id": "clock-A",
+  "default_epoch_id": "epoch-A",
+  "unit": "ns",
+  "probes": [
+    {
+      "id": "P01",
+      "receipt_interval_ns": [
+        99,
+        99
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "expected": "certainly_on_time"
+    },
+    {
+      "id": "P02",
+      "receipt_interval_ns": [
+        100,
+        100
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "expected": "certainly_on_time"
+    },
+    {
+      "id": "P03",
+      "receipt_interval_ns": [
+        101,
+        101
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "expected": "certainly_late"
+    },
+    {
+      "id": "P04",
+      "receipt_interval_ns": [
+        99,
+        101
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "expected": "indeterminate"
+    },
+    {
+      "id": "P05",
+      "receipt_interval_ns": [
+        99,
+        100
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "expected": "certainly_on_time"
+    },
+    {
+      "id": "P06",
+      "receipt_interval_ns": [
+        100,
+        101
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "expected": "indeterminate"
+    },
+    {
+      "id": "P07",
+      "receipt_interval_ns": [
+        98,
+        99
+      ],
+      "deadline_interval_ns": [
+        99,
+        101
+      ],
+      "expected": "certainly_on_time"
+    },
+    {
+      "id": "P08",
+      "receipt_interval_ns": [
+        102,
+        103
+      ],
+      "deadline_interval_ns": [
+        99,
+        101
+      ],
+      "expected": "certainly_late"
+    },
+    {
+      "id": "P09",
+      "receipt_interval_ns": [
+        100,
+        100
+      ],
+      "deadline_interval_ns": [
+        99,
+        101
+      ],
+      "expected": "indeterminate"
+    },
+    {
+      "id": "P10",
+      "receipt_interval_ns": [
+        90,
+        90
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "receipt_clock_id": "other",
+      "expected": "incomparable"
+    },
+    {
+      "id": "P11",
+      "receipt_interval_ns": [
+        90,
+        90
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "receipt_epoch_id": "other",
+      "expected": "incomparable"
+    },
+    {
+      "id": "P12",
+      "receipt_interval_ns": [
+        90,
+        90
+      ],
+      "deadline_interval_ns": [
+        100,
+        100
+      ],
+      "receipt_clock_id": null,
+      "expected": "incomparable"
+    }
+  ],
+  "additional_history_conditions": [
+    {
+      "id": "H01",
+      "condition": "Source event time 90, observed by consumer 110, decision 100",
+      "expected": "not available at decision"
+    },
+    {
+      "id": "H02",
+      "condition": "Receipt observed exactly at inclusive deadline/decision 100",
+      "expected": "available if all other qualifications hold"
+    },
+    {
+      "id": "H03",
+      "condition": "Duplicate receipts for same attempt before and after deadline",
+      "expected": "two raw events; one attempt; later duplicate does not rewrite decision"
+    },
+    {
+      "id": "H04",
+      "condition": "State reference valid only through 90, request or declared reference point 100",
+      "expected": "unknown reference state at 100"
+    },
+    {
+      "id": "H05",
+      "condition": "State revised after decision",
+      "expected": "decision retains state/reference version originally available"
+    },
+    {
+      "id": "H06",
+      "condition": "Cancel or declared error followed by receipt",
+      "expected": "preserve both distinct event types and times; policy-specific admission must be explicit"
+    },
+    {
+      "id": "H07",
+      "condition": "No receipt observed at followup horizon",
+      "expected": "censored absence, not permanent loss; attempt remains in denominator"
+    }
+  ]
+}

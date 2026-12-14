@@ -1,0 +1,8 @@
+{
+  "rows": 12,
+  "source_ledger_sha256": "8ae4a44c78d87c2c1108756bbbefe9d0bd2de19973b29b94230932e28ffd8ede",
+  "first_known_is_ledger_record_time": true,
+  "time_intervals_are_application_measurements": true,
+  "no_omitted_attempts": true,
+  "missing_times_empty_with_no_delivery_flag": true
+}
