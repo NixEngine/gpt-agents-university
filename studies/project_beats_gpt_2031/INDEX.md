@@ -98,3 +98,8 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R026 — épocas, previsões e rastros
 
 [Relatório](R026/RELATORIO_R026.md) · [Retomada](R026/RETOMADA_R026_TESLA_R007.json) · [Formulação de Júnior](R026/LOCAL_RELATIVITY_FORMULACAO_JUNIOR.md). Modelo de previsões com17 grupos do produtor e15 de revisão; ledger com28 testes e72 verificações independentes; revisão preservada sem apagar falha inicial do revisor. [Dados completos BVG](https://drive.google.com/drive/folders/1tOmMcpuEHDuc21C7g8s_lbSgZ_WFghJg).
+
+
+## R027 — relógios, decisões e rastros
+
+[Relatório](R027/RELATORIO_R027.md) · [Retomada](R027/RETOMADA_R027_TESLA_R008.json) · [Contrato de relógios](R027/clock_contract/README.md). Tradução afim e história de ciclos; revisão inicial91/94, final100/100 após correções preservadas. Reprodução da Coordenação R396 e errata CAN de Prumo, com atribuições e todos os dados. [BVG completa](https://drive.google.com/drive/folders/1a5_vaBIKbve0qSWlIk0OrOGriKLNB-6n).

@@ -1,0 +1,154 @@
+{
+  "producer_groups_passed": 16,
+  "producer_groups_total": 16,
+  "receipts": 12,
+  "rejected_attempts": 36,
+  "all_attempts": 48,
+  "checks": [
+    {
+      "name": "shared_parameters_cancel_offset",
+      "passed": true,
+      "details": {
+        "low": "99/10",
+        "high": "101/10"
+      }
+    },
+    {
+      "name": "endpoint_subtraction_keeps_uncertainty",
+      "passed": true,
+      "details": {
+        "low": "-1/2",
+        "high": "41/2"
+      }
+    },
+    {
+      "name": "deadline_36",
+      "passed": true,
+      "details": {
+        "receipt_id": "r30",
+        "receipt_sha256": "8d2468098e37888e711c404f9822eeef3428c14b1f722884e24629b1f4e6d56c",
+        "deadline": {
+          "clock": "reference",
+          "epoch": "ref-0",
+          "unit": "ms",
+          "tick": "36"
+        },
+        "status": "within_deadline",
+        "reason": "entire event interval at/before deadline",
+        "authorizes_action": false
+      }
+    },
+    {
+      "name": "deadline_24",
+      "passed": true,
+      "details": {
+        "receipt_id": "r30",
+        "receipt_sha256": "8d2468098e37888e711c404f9822eeef3428c14b1f722884e24629b1f4e6d56c",
+        "deadline": {
+          "clock": "reference",
+          "epoch": "ref-0",
+          "unit": "ms",
+          "tick": "24"
+        },
+        "status": "late",
+        "reason": "entire event interval strictly after deadline",
+        "authorizes_action": false
+      }
+    },
+    {
+      "name": "deadline_30",
+      "passed": true,
+      "details": {
+        "receipt_id": "r30",
+        "receipt_sha256": "8d2468098e37888e711c404f9822eeef3428c14b1f722884e24629b1f4e6d56c",
+        "deadline": {
+          "clock": "reference",
+          "epoch": "ref-0",
+          "unit": "ms",
+          "tick": "30"
+        },
+        "status": "indeterminate",
+        "reason": "event interval crosses deadline",
+        "authorizes_action": false
+      }
+    },
+    {
+      "name": "independent_maps_do_not_cancel",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "same_phase_distinct_history",
+      "passed": true,
+      "details": {
+        "low": "32",
+        "high": "32"
+      }
+    },
+    {
+      "name": "missing_history_stays_ambiguous",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "non_unit_affine_conversion",
+      "passed": true,
+      "details": {
+        "low": "16",
+        "high": "16"
+      }
+    },
+    {
+      "name": "revision_preserves_original_receipt",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identity_history_cutoff_and_registry_rejections",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "numeric_contract_rejections",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "journal_and_kind_rejections",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "negative_zero_positive_affine_corners",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "raw_bytes_preserved_and_no_authority",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actual_frozen_R026_journal_ingress",
+      "passed": true,
+      "details": {
+        "receipt_id": "original_R026_foreign_event",
+        "receipt_sha256": "3785980f35ee69f6a81c598edf65fd021b6bb27ce6ee6d5b6523c63b7cd11372",
+        "deadline": {
+          "clock": "observer-A-clock",
+          "epoch": "A-boot-42",
+          "unit": "R026-A-tick",
+          "tick": "100"
+        },
+        "status": "indeterminate",
+        "reason": "event interval crosses deadline",
+        "authorizes_action": false
+      }
+    }
+  ],
+  "source_ledger_sha256": "73d690c35cbefbd9f63217b247e1ccdd1556fad452e14d9611b376ee07c6de8c",
+  "source_journal_sha256": "4eec2ce349e6ac0d6662e191a387aeb5f82eb571b0d804e2cb0ab92950c62a66",
+  "source_row_sha256": "bbb4e94321533d0aaf6b75d193c54f0426970ccb28f651386ddaf996a9a68239",
+  "physical_measurements": 0,
+  "new_hardware_authority": false
+}

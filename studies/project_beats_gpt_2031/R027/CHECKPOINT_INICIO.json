@@ -1,0 +1,16 @@
+{
+  "round": "R027",
+  "tesla_round": "R008",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "previous_main": "842cf66a73de9adbbe279894133a6d33dc09201c",
+  "authorized_by": "Júnior: prossiga com seus fios; preserve GAU/BVG",
+  "status": "in_progress",
+  "planned": [
+    "Tesla PDF101–108",
+    "R396 independent reproduction",
+    "Prumo R25 CAN delay correction",
+    "clock translation with retained epochs, cycles, uncertainty and calibration versions"
+  ],
+  "no_results_claimed_yet": true
+}

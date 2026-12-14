@@ -1,0 +1,248 @@
+{
+  "round": "Tesla R008",
+  "source_pdf_pages": [
+    101,
+    108
+  ],
+  "groups": 8,
+  "physical_experiment": false,
+  "apparatus_simulation": false,
+  "arithmetic_rows": [
+    {
+      "id": "A01",
+      "pdf_pages": [
+        101
+      ],
+      "kind": "conditional_arithmetic",
+      "old_jar_uF": {
+        "fraction": "167/50000",
+        "decimal": 0.00334
+      },
+      "new_jar_uF": {
+        "fraction": "9/2500",
+        "decimal": 0.0036
+      },
+      "primary_uF_exact": {
+        "fraction": "1729/12500",
+        "decimal": 0.13832
+      },
+      "primary_uF_rounded_in_edition": {
+        "fraction": "1383/10000",
+        "decimal": 0.1383
+      },
+      "primary_L_H": {
+        "fraction": "17/200000",
+        "decimal": 8.5e-05
+      },
+      "resonance_rounded_C": {
+        "period_s": 2.1542714270676847e-05,
+        "frequency_Hz": 46419.405996632624
+      },
+      "resonance_exact_jar_sum": {
+        "period_s": 2.1544271894356306e-05,
+        "frequency_Hz": 46416.04993213802
+      },
+      "inferred_secondary_L_H": {
+        "fraction": "23511/8000000",
+        "decimal": 0.002938875
+      },
+      "inferred_secondary_L_historical_cm": {
+        "fraction": "2938875",
+        "decimal": 2938875.0
+      },
+      "printed_secondary_L_historical_cm": 2939000,
+      "qualification": "Inductance inferred by matching LC periods; not independently measured. Tesla explicitly qualifies the principle."
+    },
+    {
+      "id": "A02",
+      "pdf_pages": [
+        102
+      ],
+      "kind": "printed_multiplication_check",
+      "printed_expression": "4 × 2,939,000 = 11,765,000 cm",
+      "product_of_printed_operand": 11756000,
+      "printed_result": 11765000,
+      "difference_printed_minus_product": 9000,
+      "product_from_unrounded_A01": {
+        "fraction": "11755500",
+        "decimal": 11755500.0
+      },
+      "qualification": "Edition-level arithmetic discrepancy; manuscript not inspected, historical cause unknown."
+    },
+    {
+      "id": "A03",
+      "pdf_pages": [
+        104,
+        105
+      ],
+      "kind": "timing_and_counts",
+      "secondary_turns": 5120,
+      "detector_rotations_per_min": 24,
+      "detector_rotation_period_s": {
+        "fraction": "5/2",
+        "decimal": 2.5
+      },
+      "breaks_per_s": 72,
+      "break_interval_s": {
+        "fraction": "1/72",
+        "decimal": 0.013888888888888888
+      },
+      "wheel_teeth": 180,
+      "implied_wheel_rpm_if_one_event_per_tooth": {
+        "fraction": "24",
+        "decimal": 24.0
+      },
+      "breaks_per_detector_rotation_if_rates_exact": {
+        "fraction": "180",
+        "decimal": 180.0
+      },
+      "qualification": "Rate reconciliation assuming one break event per tooth. The source rates are approximate; no phase or synchronization uncertainty is supplied."
+    },
+    {
+      "id": "A04",
+      "pdf_pages": [
+        105,
+        106
+      ],
+      "kind": "nominal_resonance",
+      "turn_square_ratio_500_vs_260": {
+        "fraction": "625/169",
+        "decimal": 3.698224852071006
+      },
+      "rough_ratio_reported": 4,
+      "primary_L_H": {
+        "fraction": "7/25000",
+        "decimal": 0.00028
+      },
+      "primary_C_F": {
+        "fraction": "167/12500000000",
+        "decimal": 1.336e-08
+      },
+      "initial": {
+        "period_s": 1.2152401596984042e-05,
+        "frequency_Hz": 82288.26146168326
+      },
+      "printed_frequency_Hz": 82300,
+      "corrected_16_jar_C_uF": {
+        "fraction": "167/3125",
+        "decimal": 0.05344
+      },
+      "printed_16_jar_C_uF": 0.05284,
+      "difference_uF_printed_minus_correct": {
+        "fraction": "-3/5000",
+        "decimal": -0.0006
+      },
+      "same_L_corrected_fourfold_C": {
+        "period_s": 2.4304803193968085e-05,
+        "frequency_Hz": 41144.13073084163
+      },
+      "same_L_printed_C": {
+        "period_s": 2.4167976417979e-05,
+        "frequency_Hz": 41377.06784818284
+      },
+      "qualification": "The turn-square ratio is conditional on similar geometry. Nominal LC formula omits coupling, losses and spark-gap dynamics."
+    },
+    {
+      "id": "A05",
+      "pdf_pages": [
+        106
+      ],
+      "kind": "normalized_LC_counterexample",
+      "initial": {
+        "period_s": 1.2152401596984042e-05,
+        "frequency_Hz": 82288.26146168326
+      },
+      "after_C_times_4_L_divided_4": {
+        "period_s": 1.2152401596984042e-05,
+        "frequency_Hz": 82288.26146168326
+      },
+      "period_ratio": {
+        "fraction": "1",
+        "decimal": 1.0
+      },
+      "impedance_sqrt_L_over_C_ratio": {
+        "fraction": "1/4",
+        "decimal": 0.25
+      },
+      "stored_energy_ratio_if_same_voltage": {
+        "fraction": "4",
+        "decimal": 4.0
+      },
+      "qualification": "Equal nominal period does not identify configuration, impedance or stored energy. The energy ratio assumes equal voltage; it is not a reproduced measurement of Tesla's input power."
+    },
+    {
+      "id": "A06",
+      "pdf_pages": [
+        107
+      ],
+      "kind": "dielectric_inference_condition",
+      "reported_capacitance_ratio": {
+        "fraction": "13/18",
+        "decimal": 0.7222222222222222
+      },
+      "thickness_ratio_reported": 2,
+      "permittivity_ratio_if_equal_effective_area": {
+        "fraction": "13/9",
+        "decimal": 1.4444444444444444
+      },
+      "general_relation": "epsilon_new/epsilon_old = (C_new/C_old)*(d_new/d_old)*(A_old/A_new)",
+      "fill_heights_inch": {
+        "new": 10,
+        "old": 9
+      },
+      "qualification": "Effective areas and field geometry are not established by this excerpt. The 44.4% material inference requires additional assumptions; fill heights already differ. Thin planar relation is an illustrative approximation, not a model fitted to bottles."
+    },
+    {
+      "id": "A07",
+      "pdf_pages": [
+        107
+      ],
+      "kind": "tank_capacity_ratios",
+      "old_count": 16,
+      "new_counts": [
+        18,
+        20,
+        25
+      ],
+      "ratios": [
+        {
+          "count": 18,
+          "capacity_ratio": {
+            "fraction": "13/16",
+            "decimal": 0.8125
+          }
+        },
+        {
+          "count": 20,
+          "capacity_ratio": {
+            "fraction": "65/72",
+            "decimal": 0.9027777777777778
+          }
+        },
+        {
+          "count": 25,
+          "capacity_ratio": {
+            "fraction": "325/288",
+            "decimal": 1.1284722222222223
+          }
+        }
+      ],
+      "printed_future_energy_claims": [
+        "at least 60% more",
+        "best case 2.22 times"
+      ],
+      "qualification": "Capacitance-count arithmetic is reproduced. Energy delivery also depends on operating voltage, topology, frequency and losses; the paragraph does not provide a complete comparison establishing the energy claims."
+    },
+    {
+      "id": "A08",
+      "pdf_pages": [
+        108
+      ],
+      "kind": "terminology_ambiguity",
+      "phrase": "ball had reduced the period of the coil considerably",
+      "nearby_phrase": "vibration ... still too fast for the primary",
+      "conditional_LC_relation": "If L is fixed and C increases, period 2*pi*sqrt(L*C) increases.",
+      "qualification": "Preserve literal period/frequency terminology. Adding a ball and wire can also change geometry; neither the text nor this calculation isolates all parameters."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{"case":"r20","receipt_sha256":"c05af8cdb09203d964e3d43c0296ffdb209117907e7b5f01caa9fc161c9663ab","status":"translated"}
+{"case":"r30","receipt_sha256":"d7d196a5a195729f75e9f89a46a262bdea23ccfee729d646ad599ed63ebeb22d","status":"translated"}
+{"case":"r30_independent","receipt_sha256":"75a8d1c9653a0a027e7f927886610a0f214eb1fe1fb33032c0aec89abf76c863","status":"translated"}
+{"case":"cancel_between_versions_or_maps","error":"shared-map cancellation requires identical calibration","receipts_after":3,"receipts_before":3,"status":"rejected"}
+{"case":"phase_without_cycles","receipt_sha256":"e00c93d39ea4bb39532fd4008e8b539d114aa7a3a16eecb38b6a29ce73a231a8","status":"ambiguous_counter"}
+{"case":"phase_cycle_0","receipt_sha256":"8137ee66967a8f9c4617344e912b1abd0b06a9f0b55fce69b4dc1ffddfc739d5","status":"translated"}
+{"case":"phase_cycle_1","receipt_sha256":"3d63001bd611305989980b8d996fc286f5d5b8cc76bcc53e6a72518ec469f4b5","status":"translated"}
+{"case":"duration_with_missing_cycles","error":"counter history ambiguous; duration unresolved","receipts_after":6,"receipts_before":6,"status":"rejected"}
+{"case":"cycles_context_reused_on_other_event","error":"source context is bound to another observation ID/hash","receipts_after":6,"receipts_before":6,"status":"rejected"}
+{"case":"cycles_without_binding","error":"context observation ID: nonempty exact string required","receipts_after":6,"receipts_before":6,"status":"rejected"}
+{"case":"partial_binding","error":"context observation SHA256: nonempty exact string required","receipts_after":6,"receipts_before":6,"status":"rejected"}
+{"case":"affine_3","receipt_sha256":"ceaeec72edd086233dab555dd218cc49499344c76e9fb830aeb1096c5f7d9274","status":"translated"}
+{"case":"future_calibration_at_cutoff_100","error":"calibration unavailable at query cutoff","receipts_after":7,"receipts_before":7,"status":"rejected"}
+{"case":"available_but_not_received_calibration","error":"calibration unavailable at query cutoff","receipts_after":7,"receipts_before":7,"status":"rejected"}
+{"case":"r30_retranslated_v2","receipt_sha256":"da9471df9304f153b807e56db50b0016314f51a0461ac2170a419658c04bec3f","status":"translated"}
+{"case":"same_epoch_label_new_generation","error":"source clock/epoch/generation/unit mismatch","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"source_unit_mismatch","error":"source clock/epoch/generation/unit mismatch","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"source_clock_mismatch","error":"source clock/epoch/generation/unit mismatch","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"source_epoch_mismatch","error":"source clock/epoch/generation/unit mismatch","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"cycle_history_arrives_after_cutoff","error":"source context reference mismatch or unavailable at cutoff","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"generation_context_available_after_cutoff","error":"source context reference mismatch or unavailable at cutoff","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"context_reference_mismatch","error":"source context reference mismatch or unavailable at cutoff","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"cutoff_reference_mismatch","error":"cutoff and calibration reference differ","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"deadline_unit_mismatch","error":"deadline reference mismatch","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"counter_outside_modulus","error":"raw counter outside modulus","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"cycles_on_linear_counter","error":"cycle count supplied for nonperiodic source","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"validity_range","error":"source tick outside calibration validity range","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"reversed_duration","error":"duration endpoints are reversed in source order","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"arrival_after_cutoff","error":"observation received_at exceeds query cutoff","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"availability_after_cutoff","error":"observation available_at exceeds query cutoff","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"duplicate_receipt","error":"receipt ID already registered","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"observation_ID_different_raw_bytes","error":"observation ID reused with different raw bytes","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"duplicate_calibration","error":"calibration identity/version already registered","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"foreign_instance_receipt","error":"receipt does not belong to this sidecar instance","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"boolean_rate","error":"interval lower bound: exact int/Fraction required; floats/bools rejected","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"float_rate","error":"interval lower bound: exact int/Fraction required; floats/bools rejected","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"nan","error":"interval lower bound: exact int/Fraction required; floats/bools rejected","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"infinity","error":"reference tick: exact int/Fraction required; floats/bools rejected","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"nonpositive_rate","error":"rate must be strictly positive over whole interval","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"negative_rate","error":"rate must be strictly positive over whole interval","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"boolean_modulus","error":"modulus: exact integer required","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"boolean_cycle","error":"cycle count: exact integer required","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"negative_cycle","error":"negative cycle count","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"reversed_interval","error":"reversed interval","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"boolean_observation_tick","error":"event_time tick: exact integer required","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"non_observation","error":"R026 Observation journal row required","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"duplicate_json_key","error":"duplicate JSON key","receipts_after":8,"receipts_before":8,"status":"rejected"}
+{"case":"corner-0","receipt_sha256":"ceacb57d8ff91360404d19558dfe391ff83d92ad3d047a82bef7f89f8584d01d","status":"translated"}
+{"case":"corner-1","receipt_sha256":"11c37a269c583b59cc3a46a8a22ea0dd7e549b23a96658dfc506762d0aa0ebf7","status":"translated"}
+{"case":"corner-2","receipt_sha256":"01198581a30bee2ec708b376f93e448938a9202d3e52d3764744c0c8fff6b54a","status":"translated"}
+{"case":"causal_crossing_retained","receipt_sha256":"361bc41dd65abcea962d39bb0f579f2bfe5909d63572a249200efcc23056c28a","status":"translated"}
+{"case":"event_wholly_after_availability","error":"translated physical event entirely after availability/arrival; causal inconsistency","receipts_after":12,"receipts_before":12,"status":"rejected"}
+{"case":"original_R026_foreign_event","receipt_sha256":"c4c287f81e35f496b71ec0458cf96b6da896e301c45df508229712c7b61e6276","status":"translated"}

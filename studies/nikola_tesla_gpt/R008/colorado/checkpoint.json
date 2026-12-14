@@ -1,0 +1,23 @@
+{
+  "round": "Tesla R008",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "completed_pdf_pages": [
+    101,
+    108
+  ],
+  "completed_printed_pages": [
+    106,
+    113
+  ],
+  "first_entry": "1899-07-25",
+  "last_entry_in_progress": "1899-07-30",
+  "next_pdf_page": 109,
+  "next_printed_page": 114,
+  "text_lines_read": 390,
+  "full_page_images_inspected": 8,
+  "extra_detail_images_inspected": 4,
+  "arithmetic_reconstructions": 8,
+  "last_context": "Curved sparks between extra coil and secondary; page ends before completion of description.",
+  "remote_publication_by_this_agent": false,
+  "read_next_page": false
+}

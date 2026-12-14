@@ -1,0 +1,26 @@
+{
+  "round": "GPT2031_R027",
+  "kind": "finite_synthetic_clock_contract",
+  "author": "GPT clock_contract_r027, coordinated by GPT root",
+  "model": "one fixed unknown positive affine rate and offset per calibration valid range",
+  "interval_semantics": "admissible sets, no probabilistic coverage",
+  "counter_cycle_evidence": "declared context with availability and arrival cutoffs",
+  "calibration_measured": false,
+  "physical_measurements": 0,
+  "hardware_authority": false,
+  "r026_modified": false,
+  "source_ledger_sha256": "73d690c35cbefbd9f63217b247e1ccdd1556fad452e14d9611b376ee07c6de8c",
+  "source_journal_sha256": "4eec2ce349e6ac0d6662e191a387aeb5f82eb571b0d804e2cb0ab92950c62a66",
+  "source_row_sha256": "bbb4e94321533d0aaf6b75d193c54f0426970ccb28f651386ddaf996a9a68239",
+  "code_sha256": "75ec4e85a9967d5f862469cecc0662f867918ab056f3a05af4af0c86e9879ace",
+  "study_runner_sha256": "e111f656598ee5fa87b54fa24152cfc5d74b5a28e9e5bf3743d5fec78fa39f72",
+  "primary_reference": {
+    "title": "JCGM GUM-6:2020",
+    "url": "https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf",
+    "coverage": "root consulted section 10.5, PDF page 43, printed page 35",
+    "role": "shared effects and dependence, not certification of this implementation"
+  },
+  "initial_failure": "runner UnboundLocalError before export, preserved in initial_failure/",
+  "intermediate_runs": "not independent replications; final export includes all final accepted/rejected cases",
+  "review_status_at_freeze": "pending independent review"
+}

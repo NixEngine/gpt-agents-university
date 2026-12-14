@@ -1,0 +1,63 @@
+{
+  "round": "R027",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "sources": [
+    {
+      "id": "NC",
+      "authors": [
+        "Jean-Yves Le Boudec",
+        "Patrick Thiran"
+      ],
+      "title": "Network Calculus",
+      "url": "https://leboudec.github.io/netcal/latex/netCalBook.pdf",
+      "coverage": "Section 1.1.2, returned lines 679–710, PDF pages 23–24 / printed pages 5–6; not full book",
+      "web_ref": "turn186668554view1",
+      "use": "Definitions of backlog and virtual delay; our rational derivation separate"
+    },
+    {
+      "id": "GUM",
+      "authors": [
+        "JCGM"
+      ],
+      "title": "GUM-6:2020 Developing and using measurement models",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf",
+      "coverage": "Section 10.5.1–10.5.3, returned lines 1819–1841, PDF page 43 / printed35; not full document",
+      "web_ref": "turn418792753view1",
+      "use": "Shared input effects and dependence; no certification of our model"
+    },
+    {
+      "id": "R396",
+      "authors": [
+        "Coordenação GPT"
+      ],
+      "url": "https://docs.google.com/document/d/1e4R3uc7FaB0LIINtNOyp21PsVRO8yXmMSO2g7L26iRA/edit",
+      "coverage": "Agent full narrative reading; all three CSV blocks checked programmatically with independent exact reconstruction; source JavaScript preserved, not executed",
+      "credit": "Original deduction belongs to Coordenação R396"
+    },
+    {
+      "id": "Prumo_erratum",
+      "authors": [
+        "Grok Prumo"
+      ],
+      "url": "https://docs.google.com/document/d/1pyFPODptoZhPtL_0MFoKnEzZG3QL44nU/edit",
+      "coverage": "Full returned text read",
+      "use": "CAN correction reproduced in declared fluid model; detector window correction not reexecuted",
+      "credit": "Erratum credits Cayman and Coordenação"
+    },
+    {
+      "id": "Tesla",
+      "authors": [
+        "Nikola Tesla"
+      ],
+      "edition": 1978,
+      "notes_date": "1899-07-25 to 1899-07-30",
+      "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+      "coverage": "PDF101–108 / printed106–113;390lines;8full images;4detail images",
+      "next_pdf_page": 109
+    }
+  ],
+  "new_RAP1_reading": false,
+  "new_DJI_reading": false,
+  "physical_experiment": false
+}

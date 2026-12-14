@@ -1,0 +1,121 @@
+{
+  "round": "Tesla R008",
+  "source_file": "work/Tesla_R001/originais/13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer.pdf",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_edition_year": 1978,
+  "historical_dates": [
+    "1899-07-25",
+    "1899-07-26",
+    "1899-07-27",
+    "1899-07-28",
+    "1899-07-29",
+    "1899-07-30"
+  ],
+  "coverage": [
+    {
+      "pdf_page": 101,
+      "printed_page": 106,
+      "text_file": "pdf_101.txt",
+      "line_start": 1,
+      "line_end": 60,
+      "full_text_read": true,
+      "full_image_inspected": true,
+      "detail_image_inspected": true,
+      "text_sha256": "f4b8222c35f6853b42ab4fea86df771f667ab52b63bd303ed7f1f465267263f6",
+      "image_file": "pdf_101.png"
+    },
+    {
+      "pdf_page": 102,
+      "printed_page": 107,
+      "text_file": "pdf_102.txt",
+      "line_start": 1,
+      "line_end": 51,
+      "full_text_read": true,
+      "full_image_inspected": true,
+      "detail_image_inspected": false,
+      "text_sha256": "07bf191d9341c368afe77b27ffff3e3aff46028fa0be0d29ec35324430548b17",
+      "image_file": "pdf_102.png"
+    },
+    {
+      "pdf_page": 103,
+      "printed_page": 108,
+      "text_file": "pdf_103.txt",
+      "line_start": 1,
+      "line_end": 45,
+      "full_text_read": true,
+      "full_image_inspected": true,
+      "detail_image_inspected": false,
+      "text_sha256": "ebf871394d7a6b73683423f7228333c3b176cebb913ae77ce4731e3749d00b42",
+      "image_file": "pdf_103.png"
+    },
+    {
+      "pdf_page": 104,
+      "printed_page": 109,
+      "text_file": "pdf_104.txt",
+      "line_start": 1,
+      "line_end": 42,
+      "full_text_read": true,
+      "full_image_inspected": true,
+      "detail_image_inspected": false,
+      "text_sha256": "63da3273b1202785268cf8ff0a0d21dc28e0f26da93ebabdb785570d920a5380",
+      "image_file": "pdf_104.png"
+    },
+    {
+      "pdf_page": 105,
+      "printed_page": 110,
+      "text_file": "pdf_105.txt",
+      "line_start": 1,
+      "line_end": 51,
+      "full_text_read": true,
+      "full_image_inspected": true,
+      "detail_image_inspected": true,
+      "text_sha256": "4a7fccb22ff1693b9dc170dcf2c07408154d926fa5c79a64a1d9759adeadea0a",
+      "image_file": "pdf_105.png"
+    },
+    {
+      "pdf_page": 106,
+      "printed_page": 111,
+      "text_file": "pdf_106.txt",
+      "line_start": 1,
+      "line_end": 49,
+      "full_text_read": true,
+      "full_image_inspected": true,
+      "detail_image_inspected": true,
+      "text_sha256": "3cdc38d576e835e1b073bfdfe0d9c6c354820075fbea6f55ecbdeac8c2d85195",
+      "image_file": "pdf_106.png"
+    },
+    {
+      "pdf_page": 107,
+      "printed_page": 112,
+      "text_file": "pdf_107.txt",
+      "line_start": 1,
+      "line_end": 51,
+      "full_text_read": true,
+      "full_image_inspected": true,
+      "detail_image_inspected": true,
+      "text_sha256": "9816c4e34b2d570a9629ae3510719a66744e730d006d433913f2308775740f70",
+      "image_file": "pdf_107.png"
+    },
+    {
+      "pdf_page": 108,
+      "printed_page": 113,
+      "text_file": "pdf_108.txt",
+      "line_start": 1,
+      "line_end": 41,
+      "full_text_read": true,
+      "full_image_inspected": true,
+      "detail_image_inspected": false,
+      "text_sha256": "dffacd3be3e2477e96931b079bdba580d90d2fdb1487913c10d9f4ac03355594",
+      "image_file": "pdf_108.png"
+    }
+  ],
+  "total_text_lines_read": 390,
+  "full_page_images_inspected": 8,
+  "detail_images_inspected": 4,
+  "next_pdf_page": 109,
+  "next_printed_page": 114,
+  "source_manuscript_inspected": false,
+  "physical_experiment": false,
+  "apparatus_simulation": false,
+  "arithmetic_reconstruction_groups": 8
+}

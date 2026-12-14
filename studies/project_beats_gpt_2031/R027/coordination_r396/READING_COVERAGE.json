@@ -1,0 +1,11 @@
+{
+  "source_file": "received_R396.txt",
+  "source_file_bytes": 48165,
+  "source_file_sha256": "5b2c158c0b2c49900ce00f97a879331dcf8f06e3456f4fd8b8b6091df747d025",
+  "returned_text_preservation": "Readable text copied into local file; connector is not a raw binary download. A terminal LF may be added by local patch writer.",
+  "narrative_read": "Full narrative preceding REPRODUZIDOR JS, including attribution, question, proof, execution, limits and resumption.",
+  "tables": "All three CSV blocks checked cell by cell via exact reconstruction and normalized bytes/hash equality. Not counted as manual sequential reading.",
+  "source_code": "Displayed and preserved; not imported or run.",
+  "linked_studies": "R024 local study and requirements read; other studies named by source not newly read.",
+  "source_crlf_normalization": "CRLF to LF, strip outer newline characters, append terminal LF for each CSV."
+}

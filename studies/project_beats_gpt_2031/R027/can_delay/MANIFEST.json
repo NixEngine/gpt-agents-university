@@ -1,0 +1,75 @@
+{
+  "scope": "producer, final report, derived figure and independent review at closure",
+  "files": [
+    {
+      "path": "ESTUDO_ATRASO_FLUIDO_R027.md",
+      "bytes": 4703,
+      "sha256": "a7a74a855a2e9539854ac06c6a8e414fa4e47fdd004d1310f28dcdda3bf8c688"
+    },
+    {
+      "path": "FILA_E_ATRASO_R027.png",
+      "bytes": 272600,
+      "sha256": "a5c58a9faf85cd8a31fbc6f3e486fb4cd4025e14922f055dcba1ef0fbe69a6d2"
+    },
+    {
+      "path": "FILA_E_ATRASO_R027.svg",
+      "bytes": 146081,
+      "sha256": "3ce5df06711ddfb84d81a6b19ca035f36c82734c18d1169b1cb86cb5aaf50124"
+    },
+    {
+      "path": "PLOT_PROVENANCE.json",
+      "bytes": 280,
+      "sha256": "d2b8b315b7f14cf47622dedc8404dda5eb463f12fe9b1cba58b0dd070cc214a6"
+    },
+    {
+      "path": "RESULTS.json",
+      "bytes": 4660,
+      "sha256": "acdbf84fb84b4e105c8901f3ad92bb9165bfa02218ba9498e616c937f1a23d1b"
+    },
+    {
+      "path": "fluid_trace_complete.csv",
+      "bytes": 216929,
+      "sha256": "8c77caa23acb1844d673cb4ac158623c98c155b6c8f9490ddb7dca59c6918ed6"
+    },
+    {
+      "path": "plot_delay.py",
+      "bytes": 2857,
+      "sha256": "3dbf2a50ce4f85a0edc23b3da4deb4f9e830fd7745874fe820000417624cb45c"
+    },
+    {
+      "path": "reproduce_fluid_delay.py",
+      "bytes": 5176,
+      "sha256": "e59ac0b03c701c8e06ee220a0f6fa097e6df13968bdcabe7aa18c95752a111d5"
+    },
+    {
+      "path": "review/AUDIT.json",
+      "bytes": 2407,
+      "sha256": "dcd9bebcaaa73701acec5c981b9ae7f08cc98b9d70384fb70b9e9d3e85cd1c21"
+    },
+    {
+      "path": "review/EDITORIAL_FINDING.json",
+      "bytes": 648,
+      "sha256": "41fe3fafed0b867f7227d6695cd6ca2c88059d1edc2782c1958c47dbe1edb2c8"
+    },
+    {
+      "path": "review/ESTUDO_ANTES_AJUSTE_EDITORIAL.md",
+      "bytes": 4591,
+      "sha256": "2b41fab4fcbef8a5b58281a2245401cb802d2ea0bb4186b7a5ce42021af1343e"
+    },
+    {
+      "path": "review/REVISAO_INDEPENDENTE.md",
+      "bytes": 4398,
+      "sha256": "ba2278a579ac4aaa054758bc5504740ffef13693cb395f222c4dd44554c64d28"
+    },
+    {
+      "path": "review/review_work_coordinate.py",
+      "bytes": 5438,
+      "sha256": "5f3aee7b37c853e4e3b2b355219a0269d6bf14acab552ae1a7f6aae442f22645"
+    },
+    {
+      "path": "review/row_receipts.jsonl",
+      "bytes": 542023,
+      "sha256": "6c7d623151119fd59a248f7a73a64ba85f05ba95c22eef62f29162ae4e206798"
+    }
+  ]
+}

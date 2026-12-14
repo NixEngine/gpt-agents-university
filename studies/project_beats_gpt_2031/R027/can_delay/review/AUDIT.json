@@ -1,0 +1,86 @@
+{
+  "kind": "independent_audit_without_producer_import",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "inputs_sha256": {
+    "reproduce_fluid_delay.py": "e59ac0b03c701c8e06ee220a0f6fa097e6df13968bdcabe7aa18c95752a111d5",
+    "fluid_trace_complete.csv": "8c77caa23acb1844d673cb4ac158623c98c155b6c8f9490ddb7dca59c6918ed6",
+    "RESULTS.json": "acdbf84fb84b4e105c8901f3ad92bb9165bfa02218ba9498e616c937f1a23d1b"
+  },
+  "checks": [
+    {
+      "name": "all_2412_rows_reconstructed_by_work_label_and_busy_period",
+      "passed": true,
+      "rows_by_case": {
+        "no_pause": 802,
+        "reported_bus_off": 804,
+        "pause_2ms": 806
+      }
+    },
+    {
+      "name": "all_three_summary_values_and_open_intervals",
+      "passed": true,
+      "cases": [
+        {
+          "case": "no_pause",
+          "passed": true
+        },
+        {
+          "case": "reported_bus_off",
+          "passed": true
+        },
+        {
+          "case": "pause_2ms",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "exact_origin_pause_clearance_and_deadline_boundaries_retained",
+      "passed": true,
+      "cases": [
+        {
+          "case": "no_pause",
+          "passed": true,
+          "required_times": [
+            "0",
+            "1/1000000"
+          ]
+        },
+        {
+          "case": "reported_bus_off",
+          "passed": true,
+          "required_times": [
+            "0",
+            "1/1000000",
+            "14080/2883",
+            "176/125"
+          ]
+        },
+        {
+          "case": "pause_2ms",
+          "passed": true,
+          "required_times": [
+            "0",
+            "1/1000000",
+            "2",
+            "20000/2883",
+            "3979997117/2883000000",
+            "3980/2883",
+            "3980002883/2883000000"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "producer_check_and_row_accounting_consistent",
+      "passed": true
+    }
+  ],
+  "checks_passed": 4,
+  "checks_total": 4,
+  "numerical_findings": [],
+  "editorial_finding": "Maximum versus non-attained supremum wording; original sentence preserved separately; code correct.",
+  "proof": "For work z>0 completion=max(z/U,P+z). With z=Ut this gives delay=max(0,P-(1-U)t). At z=0 completion=0. For P>0 the right limit and supremum are P, not attained; strict late interval is 0<t<(P-D)/(1-U) if P>D.",
+  "physical_model_validated": false
+}

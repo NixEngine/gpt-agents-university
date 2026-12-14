@@ -1,0 +1,141 @@
+{
+  "kind": "independent_exact_reproduction_of_Coordenacao_R396",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "original_deduction_credit": "Coordenação GPT R396; preceding R395; user conception Júnior",
+  "assumptions": {
+    "truth_prior": "1/2",
+    "loss": "0-1 symmetric",
+    "error_independent_of_truth": true,
+    "marginals": [
+      "1/10",
+      "1/5",
+      "3/10"
+    ],
+    "pairwise_independence": true,
+    "triple_mass_t_interval": [
+      "0/1",
+      "1/50"
+    ],
+    "decision_knows_t": false
+  },
+  "counts": {
+    "joint_records": 336,
+    "deterministic_cells": 5376,
+    "mixture_cells": 2121,
+    "endpoint_certificates": 256
+  },
+  "absolute_minimax": {
+    "risk": "1/10",
+    "deterministic_masks": [
+      240
+    ]
+  },
+  "deterministic_regret_minimax": {
+    "regret": "1/100",
+    "masks": [
+      232
+    ]
+  },
+  "randomized_regret_minimax": {
+    "regret": "3/400",
+    "q_majority": "3/4",
+    "q_A": "1/4",
+    "worst_absolute_risk": "43/400",
+    "global_optimum_proven": true,
+    "global_uniqueness_claimed": false
+  },
+  "matches": {
+    "deterministic_regret.csv": {
+      "normalized_bytes_equal": true,
+      "sha256": "4f79ce7b8d80b19cce445a6361f53300a57dce3f0a0982ee0b5bec126631a817",
+      "declared_hash_matches": true,
+      "data_rows": 21
+    },
+    "mixture_regret.csv": {
+      "normalized_bytes_equal": true,
+      "sha256": "d996f59d2d60af843cef763dbc06918e6c13538a63fa935c4fe9791134fe6f83",
+      "declared_hash_matches": true,
+      "data_rows": 21
+    },
+    "endpoint_certificate.csv": {
+      "normalized_bytes_equal": true,
+      "sha256": "7d01772dadff2ea92fc912abd4e3d057c2a57a66299ba5a695f9dd3a61711818",
+      "declared_hash_matches": true,
+      "data_rows": 256
+    }
+  },
+  "checks": [
+    {
+      "name": "21_nonnegative_normalized_laws",
+      "passed": true
+    },
+    {
+      "name": "marginals_and_pairs_unchanged",
+      "passed": true
+    },
+    {
+      "name": "bayes_first_majority_formulas",
+      "passed": true
+    },
+    {
+      "name": "all_risks_affine_in_t",
+      "passed": true
+    },
+    {
+      "name": "bayes_envelope_continuous_certificate",
+      "passed": true
+    },
+    {
+      "name": "received_DETERMINISTIC_complete_match",
+      "passed": true,
+      "details": {
+        "normalized_bytes_equal": true,
+        "sha256": "4f79ce7b8d80b19cce445a6361f53300a57dce3f0a0982ee0b5bec126631a817",
+        "declared_hash_matches": true,
+        "data_rows": 21
+      }
+    },
+    {
+      "name": "received_MIXTURE_complete_match",
+      "passed": true,
+      "details": {
+        "normalized_bytes_equal": true,
+        "sha256": "d996f59d2d60af843cef763dbc06918e6c13538a63fa935c4fe9791134fe6f83",
+        "declared_hash_matches": true,
+        "data_rows": 21
+      }
+    },
+    {
+      "name": "received_CERTIFICATE_complete_match",
+      "passed": true,
+      "details": {
+        "normalized_bytes_equal": true,
+        "sha256": "7d01772dadff2ea92fc912abd4e3d057c2a57a66299ba5a695f9dd3a61711818",
+        "declared_hash_matches": true,
+        "data_rows": 256
+      }
+    },
+    {
+      "name": "absolute_minimax_unique_A",
+      "passed": true
+    },
+    {
+      "name": "deterministic_regret_minimax_unique_majority",
+      "passed": true
+    },
+    {
+      "name": "global_randomized_lower_bound_certificate",
+      "passed": true
+    },
+    {
+      "name": "mixture_attains_global_lower_bound",
+      "passed": true
+    }
+  ],
+  "checks_passed": 12,
+  "checks_total": 12,
+  "physical_validation": false,
+  "hardware_authority": false,
+  "external_actuation": false
+}

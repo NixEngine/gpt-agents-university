@@ -1,0 +1,170 @@
+{
+  "kind": "historical_reconstruction",
+  "source_edition": 1978,
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "event_timestamps_authenticated": false,
+  "date_precision": "day from printed entry heading",
+  "records": [
+    {
+      "id": "T008-01",
+      "pdf_pages": [
+        101,
+        102
+      ],
+      "historical_entry_date": "1899-07-25",
+      "kind": "conditional_inference",
+      "content": "Capacitance measured at rest differs from the effective value inferred in an oscillatory model.",
+      "qualification": "Author considers octave response and spark-gap/induction effects; no unique cause independently identified.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-02",
+      "pdf_pages": [
+        102
+      ],
+      "historical_entry_date": "1899-07-25",
+      "kind": "expectation_then_report",
+      "content": "Adding a sphere to earth wire was expected to increase arrester response; intensification is reported.",
+      "qualification": "Acquisition time, calibrated amplitude and independent mechanism controls absent in excerpt.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-03",
+      "pdf_pages": [
+        102,
+        103
+      ],
+      "historical_entry_date": "1899-07-26",
+      "kind": "mechanistic_proposal",
+      "content": "Looser connection, including intermediate coil, is proposed to favor free oscillation of extra coil.",
+      "qualification": "Mechanical analogy and electrical proposal preserved as author reasoning.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-04",
+      "pdf_pages": [
+        103,
+        104
+      ],
+      "historical_entry_date": "1899-07-27",
+      "kind": "comparison_and_revision",
+      "content": "Extra gaps reduce transformer short-circuiting but also primary oscillation time; economy judgment changes.",
+      "qualification": "No numerical energy balance supplied in excerpt.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-05",
+      "pdf_pages": [
+        104,
+        105
+      ],
+      "historical_entry_date": "1899-07-28",
+      "kind": "apparatus_configuration",
+      "content": "Detector and break wheel driven by clockwork; approximately24rpm,72breaks/s,180teeth.",
+      "qualification": "Only rates reported; phase and timing uncertainty unspecified.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-06",
+      "pdf_pages": [
+        105
+      ],
+      "historical_entry_date": "1899-07-28",
+      "kind": "historical_distance_estimate",
+      "content": "Lightning effects attributed to distance500miles from periodic behavior as storm receded.",
+      "qualification": "No independent strike locations or event-time table supplied.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-07",
+      "pdf_pages": [
+        105,
+        106
+      ],
+      "historical_entry_date": "1899-07-29",
+      "kind": "expectation_and_comparison",
+      "content": "500-turn coil expected to favor free vibration; larger streamers reported but below expectation.",
+      "qualification": "Same nominal geometry, approximate turn count; no calibrated comparison of amplitudes.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-08",
+      "pdf_pages": [
+        106
+      ],
+      "historical_entry_date": "1899-07-29",
+      "kind": "configuration_intervention",
+      "content": "Increasing C fourfold reduces nominal frequency and worsens result; reducing L to quarter restores nominal frequency and improves reported result.",
+      "qualification": "Normalized LC arithmetic retains period but changes impedance and stored energy under equal-voltage assumption; not input-power measurement.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-09",
+      "pdf_pages": [
+        106
+      ],
+      "historical_entry_date": "1899-07-29",
+      "kind": "alternative_explanations",
+      "content": "Lamp brightening: author considers resonant rise and electrostatic influence.",
+      "qualification": "Alternative causes retained; no selection imposed by this reading.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-10",
+      "pdf_pages": [
+        106
+      ],
+      "historical_entry_date": "1899-07-29",
+      "kind": "qualified_visual_observation",
+      "content": "Appearance of ball above coil may be optical effect of streamers.",
+      "qualification": "Preserve author qualification; no ball-lightning identification.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-11",
+      "pdf_pages": [
+        107
+      ],
+      "historical_entry_date": "1899-07-29",
+      "kind": "material_and_energy_inference",
+      "content": "Jar comparison leads to estimated44.4% higher specific inductive capacity and prospective energy increase.",
+      "qualification": "Capacitance/area/thickness and operating-condition assumptions remain explicit; not independent material test.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-12",
+      "pdf_pages": [
+        108
+      ],
+      "historical_entry_date": "1899-07-30",
+      "kind": "threshold_interpretation",
+      "content": "Strong coil streamers coexist with no arrester sparks; author infers insufficient ground gradient for those gaps.",
+      "qualification": "Absence of this response does not estimate all possible signals.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    },
+    {
+      "id": "T008-13",
+      "pdf_pages": [
+        108
+      ],
+      "historical_entry_date": "1899-07-30",
+      "kind": "terminology_ambiguity",
+      "content": "After adding sphere, source says period reduced while vibration remained too fast.",
+      "qualification": "Literal terminology preserved; simple fixed-L model predicts period increase with increased C.",
+      "known_event_time": null,
+      "known_original_recording_time": null
+    }
+  ]
+}

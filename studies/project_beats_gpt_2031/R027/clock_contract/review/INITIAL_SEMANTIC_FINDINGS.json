@@ -1,0 +1,34 @@
+{
+  "causal_conflict": {
+    "accepted": true,
+    "translated_event": [
+      "25",
+      "25"
+    ],
+    "observation_received_at": 9,
+    "cutoff": 30,
+    "future_vs_receipt": true,
+    "deadline_result": {
+      "receipt_id": "receipt1",
+      "receipt_sha256": "e099b24ec771a44de0f4d3a88f602c566dd4906af2051295b23228f992136b22",
+      "deadline": {
+        "clock": "R",
+        "epoch": "E",
+        "unit": "s",
+        "tick": "26"
+      },
+      "status": "within_deadline",
+      "reason": "entire event interval at/before deadline",
+      "authorizes_action": false
+    }
+  },
+  "context_reuse": {
+    "accepted": true,
+    "same_context_object": true,
+    "observation_ids": [
+      "o1",
+      "o2"
+    ],
+    "note": "SourceContext has no observation ID/hash, source clock or source epoch. Reuse may be intentional for generation/unit declarations but cycle count is observation-dependent."
+  }
+}

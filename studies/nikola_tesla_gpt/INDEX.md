@@ -45,3 +45,8 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R007 — recuperação do detector, expectativas e revisão
 
 [Colorado Springs PDF93–100](R007/colorado/ESTUDO_COLORADO_R007.md) · [Rastro histórico](R007/colorado/EXPECTATION_OUTCOME_LEDGER.json). Oito páginas,400 linhas,8 imagens completas e1 ampliação,7 recálculos condicionais. PróximaPDF101, impressa106, entrada24/07/1899. [BVG](https://drive.google.com/drive/folders/111FOLXWspWUpOzIfx_ZTOCB0MmNVCGp_).
+
+
+## R008 — frequência, configuração e mecanismo de relógio
+
+[Colorado Springs PDF101–108](R008/colorado/ESTUDO_COLORADO_R008.md) · [Cobertura](R008/colorado/coverage.json). Entradas25–30/07/1899;390linhas,8páginas e4ampliações inspecionadas;8grupos de recálculos. Mesma frequência nominal com C×4 e L÷4; taxas do mecanismo de relógio; calibração estática/dinâmica. PróximaPDF109, impressa114. A PDF101 inicia25/07, agora confirmado no impresso. [BVG](https://drive.google.com/drive/folders/1mg3FSUdV4ji7EwuabS6zSUEmR8NjZcxX).

@@ -1,0 +1,19 @@
+{
+  "repository": "NixEngine/gpt-agents-university",
+  "commit": "6db2f3bdfb282c8c5f8214e16a9f560cda8b4797",
+  "purpose": "Standalone reproduction of R027 with frozen R026 producer dependency",
+  "files": [
+    {
+      "name": "temporal_ledger.py",
+      "original_path": "studies/project_beats_gpt_2031/R026/temporal_ledger/temporal_ledger.py",
+      "sha256": "73d690c35cbefbd9f63217b247e1ccdd1556fad452e14d9611b376ee07c6de8c",
+      "bytes": 12106
+    },
+    {
+      "name": "JOURNAL_DEMO.jsonl",
+      "original_path": "studies/project_beats_gpt_2031/R026/temporal_ledger/JOURNAL_DEMO.jsonl",
+      "sha256": "4eec2ce349e6ac0d6662e191a387aeb5f82eb571b0d804e2cb0ab92950c62a66",
+      "bytes": 8265
+    }
+  ]
+}

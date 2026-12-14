@@ -1,0 +1,9 @@
+{
+  "kind": "editorial_finding",
+  "text_original": "isso não torna iguais seus máximos, alcançados em momentos diferentes",
+  "location": "Paragraph explaining t=P; sentence starts Isso",
+  "issue": "For positive pauses the delay supremum P is not attained under d(0)=0; backlog maximum is attained. Code/results and preceding derivation already distinguish this correctly.",
+  "severity": "wording; not numerical",
+  "snapshot_sha256": "2b41fab4fcbef8a5b58281a2245401cb802d2ea0bb4186b7a5ce42021af1343e",
+  "recommended": "A fila atinge seu máximo no fim da pausa; o atraso se aproxima do supremo nas chegadas imediatamente após a origem."
+}

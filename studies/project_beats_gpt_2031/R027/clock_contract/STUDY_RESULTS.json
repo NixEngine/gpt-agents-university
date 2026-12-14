@@ -1,0 +1,82 @@
+[
+  {
+    "case": "deadline_36",
+    "receipt_id": "r30",
+    "receipt_sha256": "d7d196a5a195729f75e9f89a46a262bdea23ccfee729d646ad599ed63ebeb22d",
+    "deadline": {
+      "clock": "reference",
+      "epoch": "ref-0",
+      "unit": "ms",
+      "tick": "36"
+    },
+    "status": "within_deadline",
+    "reason": "entire event interval at/before deadline",
+    "authorizes_action": false
+  },
+  {
+    "case": "deadline_24",
+    "receipt_id": "r30",
+    "receipt_sha256": "d7d196a5a195729f75e9f89a46a262bdea23ccfee729d646ad599ed63ebeb22d",
+    "deadline": {
+      "clock": "reference",
+      "epoch": "ref-0",
+      "unit": "ms",
+      "tick": "24"
+    },
+    "status": "late",
+    "reason": "entire event interval strictly after deadline",
+    "authorizes_action": false
+  },
+  {
+    "case": "deadline_30",
+    "receipt_id": "r30",
+    "receipt_sha256": "d7d196a5a195729f75e9f89a46a262bdea23ccfee729d646ad599ed63ebeb22d",
+    "deadline": {
+      "clock": "reference",
+      "epoch": "ref-0",
+      "unit": "ms",
+      "tick": "30"
+    },
+    "status": "indeterminate",
+    "reason": "event interval crosses deadline",
+    "authorizes_action": false
+  },
+  {
+    "case": "shared_mapping_duration",
+    "interval": {
+      "low": "99/10",
+      "high": "101/10"
+    },
+    "unit": "ms"
+  },
+  {
+    "case": "independent_endpoint_bounds",
+    "interval": {
+      "low": "-1/2",
+      "high": "41/2"
+    },
+    "unit": "ms"
+  },
+  {
+    "case": "periodic_return_duration",
+    "interval": {
+      "low": "32",
+      "high": "32"
+    },
+    "unit": "ms"
+  },
+  {
+    "case": "R026_bridge_deadline_100",
+    "receipt_id": "original_R026_foreign_event",
+    "receipt_sha256": "c4c287f81e35f496b71ec0458cf96b6da896e301c45df508229712c7b61e6276",
+    "deadline": {
+      "clock": "observer-A-clock",
+      "epoch": "A-boot-42",
+      "unit": "R026-A-tick",
+      "tick": "100"
+    },
+    "status": "indeterminate",
+    "reason": "event interval crosses deadline",
+    "authorizes_action": false
+  }
+]

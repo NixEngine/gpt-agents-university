@@ -1,0 +1,48 @@
+{
+  "target_path": "/workspace/scratch/6cf1ec619e6f/work/R027/clock_contract/review/initial_clock_contract.py",
+  "target_sha256": "75ec4e85a9967d5f862469cecc0662f867918ab056f3a05af4af0c86e9879ace",
+  "reviewer_sha256": "d2e5d79442e894a757cff1c4e8d9145cc4ee65f71c58830c6f14ee50fadfebbc",
+  "producer_runner_imported_or_executed": false,
+  "groups": 13,
+  "group_names": [
+    "affine_corners",
+    "asof",
+    "causality",
+    "cycle_binding",
+    "cycles",
+    "deadline",
+    "immutable_receipts",
+    "independent_parameters",
+    "numeric_domain",
+    "reference_identity",
+    "schema",
+    "shared_parameters",
+    "source_identity"
+  ],
+  "probes": 94,
+  "passed": 91,
+  "failed": 3,
+  "failures": [
+    {
+      "group": "causality",
+      "name": "mapped event wholly after arrival",
+      "expected": "ContractError",
+      "actual": "(<independent_clock_target.ClockSidecar object at 0x7f66a9748050>, Receipt(receipt_id='receipt-61', raw_observation='{\"record\": {\"available_at\": {\"clock\": \"ref\", \"epoch\": \"R\", \"tick\": 8}, \"event_time\": {\"clock\": \"sensor\", \"epoch\": \"S\", \"tick\": 5}, \"observer_id\": \"observer\", \"received_at\": {\"clock\": \"ref\", \"epoch\": \"R\", \"tick\": 9}, \"recipient_id\": \"recipient\", \"record_id\": \"event\", \"source_kind\": \"physical_measurement\", \"source_trace\": \"synthetic reviewer source\", \"value\": \"measurement\"}, \"record_type\": \"Observation\"}', observation_id='event', observation_sha256='a8c92942fc88dcfe65a649d086f3a542ba98cd02ecbe002e3a568bddb448927d', source_context=SourceContext(generation='G', unit='ticks', available_at=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(0, 1)), received_at=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(0, 1)), source_trace='reviewer context', cycles=None), calibration_snapshot='{\"available_at\":{\"clock\":\"ref\",\"epoch\":\"R\",\"tick\":\"0\",\"unit\":\"s\"},\"calibration_id\":\"map\",\"modulus\":null,\"offset\":{\"high\":\"20\",\"low\":\"20\"},\"rate\":{\"high\":\"1\",\"low\":\"1\"},\"received_at\":{\"clock\":\"ref\",\"epoch\":\"R\",\"tick\":\"0\",\"unit\":\"s\"},\"reference_clock\":\"ref\",\"reference_epoch\":\"R\",\"reference_unit\":\"s\",\"source_clock\":\"sensor\",\"source_epoch\":\"S\",\"source_generation\":\"G\",\"source_max\":10000,\"source_min\":-100,\"source_trace\":\"reviewer calibration\",\"source_unit\":\"ticks\",\"version\":\"1\"}', calibration_sha256='8ae74edc8011cc6b78a2f99e0474cab161813a33d495e57502c20dc300aa5cf7', query_cutoff=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(30, 1)), unwrapped_tick=5, reference_interval=Interval(low=Fraction(25, 1), high=Fraction(25, 1)), status='translated', authorizes_action=False))",
+      "passed": false
+    },
+    {
+      "group": "causality",
+      "name": "mapped event wholly after availability",
+      "expected": "ContractError",
+      "actual": "(<independent_clock_target.ClockSidecar object at 0x7f66a97487d0>, Receipt(receipt_id='receipt-62', raw_observation='{\"record\": {\"available_at\": {\"clock\": \"ref\", \"epoch\": \"R\", \"tick\": 8}, \"event_time\": {\"clock\": \"sensor\", \"epoch\": \"S\", \"tick\": 5}, \"observer_id\": \"observer\", \"received_at\": {\"clock\": \"ref\", \"epoch\": \"R\", \"tick\": 29}, \"recipient_id\": \"recipient\", \"record_id\": \"event\", \"source_kind\": \"physical_measurement\", \"source_trace\": \"synthetic reviewer source\", \"value\": \"measurement\"}, \"record_type\": \"Observation\"}', observation_id='event', observation_sha256='738dd1907a9918339f026b875cd6cca5142c28f2d42286e4b3293aa1096df922', source_context=SourceContext(generation='G', unit='ticks', available_at=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(0, 1)), received_at=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(0, 1)), source_trace='reviewer context', cycles=None), calibration_snapshot='{\"available_at\":{\"clock\":\"ref\",\"epoch\":\"R\",\"tick\":\"0\",\"unit\":\"s\"},\"calibration_id\":\"map\",\"modulus\":null,\"offset\":{\"high\":\"20\",\"low\":\"20\"},\"rate\":{\"high\":\"1\",\"low\":\"1\"},\"received_at\":{\"clock\":\"ref\",\"epoch\":\"R\",\"tick\":\"0\",\"unit\":\"s\"},\"reference_clock\":\"ref\",\"reference_epoch\":\"R\",\"reference_unit\":\"s\",\"source_clock\":\"sensor\",\"source_epoch\":\"S\",\"source_generation\":\"G\",\"source_max\":10000,\"source_min\":-100,\"source_trace\":\"reviewer calibration\",\"source_unit\":\"ticks\",\"version\":\"1\"}', calibration_sha256='8ae74edc8011cc6b78a2f99e0474cab161813a33d495e57502c20dc300aa5cf7', query_cutoff=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(30, 1)), unwrapped_tick=5, reference_interval=Interval(low=Fraction(25, 1), high=Fraction(25, 1)), status='translated', authorizes_action=False))",
+      "passed": false
+    },
+    {
+      "group": "cycle_binding",
+      "name": "cycle context from first observation cannot be reused for another",
+      "expected": "ContractError",
+      "actual": "(<independent_clock_target.ClockSidecar object at 0x7f66a9748cb0>, Receipt(receipt_id='receipt-65', raw_observation='{\"record\": {\"available_at\": {\"clock\": \"ref\", \"epoch\": \"R\", \"tick\": 5000}, \"event_time\": {\"clock\": \"sensor\", \"epoch\": \"S\", \"tick\": 4}, \"observer_id\": \"observer\", \"received_at\": {\"clock\": \"ref\", \"epoch\": \"R\", \"tick\": 5001}, \"recipient_id\": \"recipient\", \"record_id\": \"cycle-event-2\", \"source_kind\": \"physical_measurement\", \"source_trace\": \"synthetic reviewer source\", \"value\": \"measurement\"}, \"record_type\": \"Observation\"}', observation_id='cycle-event-2', observation_sha256='7bd4ed01526e5ba4f7362f1852756bbd438b2cd972033f6c7d101d5f1a496cef', source_context=SourceContext(generation='G', unit='ticks', available_at=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(0, 1)), received_at=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(0, 1)), source_trace='reviewer context', cycles=1), calibration_snapshot='{\"available_at\":{\"clock\":\"ref\",\"epoch\":\"R\",\"tick\":\"0\",\"unit\":\"s\"},\"calibration_id\":\"map\",\"modulus\":10,\"offset\":{\"high\":\"0\",\"low\":\"0\"},\"rate\":{\"high\":\"1\",\"low\":\"1\"},\"received_at\":{\"clock\":\"ref\",\"epoch\":\"R\",\"tick\":\"0\",\"unit\":\"s\"},\"reference_clock\":\"ref\",\"reference_epoch\":\"R\",\"reference_unit\":\"s\",\"source_clock\":\"sensor\",\"source_epoch\":\"S\",\"source_generation\":\"G\",\"source_max\":100,\"source_min\":0,\"source_trace\":\"reviewer calibration\",\"source_unit\":\"ticks\",\"version\":\"1\"}', calibration_sha256='0495efa7c03bd6d2e0c493efa3787364657d6ec03cd95b12ffe825969c876f8c', query_cutoff=RefInstant(clock='ref', epoch='R', unit='s', tick=Fraction(10000, 1)), unwrapped_tick=14, reference_interval=Interval(low=Fraction(14, 1), high=Fraction(14, 1)), status='translated', authorizes_action=False))",
+      "passed": false
+    }
+  ]
+}

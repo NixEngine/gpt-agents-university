@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "path": "ATTEMPTS.jsonl",
+      "bytes": 6878,
+      "sha256": "50670cbbbc0d603101680433365a0b9df305b0aefe6cf269ac8bd4612e7fd2ad"
+    },
+    {
+      "path": "PRODUCER_CHECKS.json",
+      "bytes": 3979,
+      "sha256": "88086ee75dac43999d54579cea5cd1ec4d7b7299fae7bec3229803cce733d02e"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 1534,
+      "sha256": "d4c392a7deebf55fc890b0987638e998b9b1d3322e77daf73c01575781ccac47"
+    },
+    {
+      "path": "R026_SOURCE_ROW.jsonl",
+      "bytes": 559,
+      "sha256": "bbb4e94321533d0aaf6b75d193c54f0426970ccb28f651386ddaf996a9a68239"
+    },
+    {
+      "path": "RAW_SYNTHETIC_R026_JOURNAL.jsonl",
+      "bytes": 6324,
+      "sha256": "bfc5f02e6f9aed201f6106d61e1ee765a66cb26b8e8226e35d213e0eefa9d714"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9839,
+      "sha256": "7c87944ff3b83655e08e4fc6f1b1714646333035a7754a005473ff6b7d179c55"
+    },
+    {
+      "path": "RECEIPTS.csv",
+      "bytes": 3110,
+      "sha256": "d2e294a0ddc499343cce5df46f6436901231cfc14f9365cb5558a292bc17f331"
+    },
+    {
+      "path": "RECEIPTS.jsonl",
+      "bytes": 25591,
+      "sha256": "f1548fcbb303348b56e2c18a441cd5ab4447e48321eb420b747f2c40f51af5ff"
+    },
+    {
+      "path": "STUDY_RESULTS.json",
+      "bytes": 1989,
+      "sha256": "003e483b059af564318216557832c2c8e53c2a0680f1149e0d4c622a464f8f63"
+    },
+    {
+      "path": "clock_contract.py",
+      "bytes": 13460,
+      "sha256": "75ec4e85a9967d5f862469cecc0662f867918ab056f3a05af4af0c86e9879ace"
+    },
+    {
+      "path": "initial_failure/FAILURE.txt",
+      "bytes": 354,
+      "sha256": "9a53cc9796b7e051811c0609846eca0d4da3ab2c9ee892778a575a4e500a7d33"
+    },
+    {
+      "path": "initial_failure/run_study_v0.py",
+      "bytes": 12651,
+      "sha256": "d5d1d1e1ab0a1d246906c079bfbacf520dbbea061ec21801bf8ca70f0c240c00"
+    },
+    {
+      "path": "run_study.py",
+      "bytes": 13241,
+      "sha256": "e111f656598ee5fa87b54fa24152cfc5d74b5a28e9e5bf3743d5fec78fa39f72"
+    }
+  ],
+  "count": 13
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "derived_visualization_no_model_execution",
+  "sources": [
+    {
+      "path": "clock_contract/STUDY_RESULTS.json",
+      "sha256": "6c0891d38a6ad5be6fd16530f07788d848bb12f16a165e7a7e509c73cde3733a",
+      "bytes": 1989
+    },
+    {
+      "path": "clock_contract/RECEIPTS.jsonl",
+      "sha256": "4b88263649db32eb03c2af6fa0793c92fc327af714b3ced4a864f09a4000a999",
+      "bytes": 28536
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "CLOCK_FIGURE_DATA.csv",
+      "sha256": "05fcab966112503a1bc4f74e55c387034bca79f942e295cd6e5ace19a183b681",
+      "bytes": 304
+    },
+    {
+      "path": "CLOCK_FIGURE_DATA.json",
+      "sha256": "dde9e3f803086ced2bd659525f4a4869a9dbe4aca91abf7b14ef2e13f029c6c3",
+      "bytes": 1996
+    },
+    {
+      "path": "CLOCK_RASTROS_R027.png",
+      "sha256": "bb288801793e3611deb07d2199aa0721aafce85eaf26b600ce9a7e3a8a73b474",
+      "bytes": 279394
+    },
+    {
+      "path": "CLOCK_RASTROS_R027.svg",
+      "sha256": "6a088dfacda3605a813ac44bb0f26c6f909d0429c305eb78a060e86497aeca92",
+      "bytes": 21991
+    },
+    {
+      "path": "plot_clock_contract.py",
+      "sha256": "6bc8c23b9554d5fd7d9098a6cbe9f05272b0f70c82db2ec6dbf5d047227c179f",
+      "bytes": 7986
+    }
+  ],
+  "matplotlib_version": "3.10.8",
+  "transformations": "Read exact rational strings; float conversion for drawing coordinates only. Labels and classes are read from frozen exports."
+}

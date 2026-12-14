@@ -1,0 +1,145 @@
+{
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "files": [
+    {
+      "path": "ESTUDO_COLORADO_R008.md",
+      "bytes": 10615,
+      "sha256": "91494c40c9a3ff6da9902d92167626d44fc0b54aa2201328a9b432b2d6d2b13d"
+    },
+    {
+      "path": "EXPECTATION_OUTCOME_LEDGER.json",
+      "bytes": 6427,
+      "sha256": "9cfca6cf53a3b39e16816e63452896e5b931139734d2c64a88519ae7fee080dd"
+    },
+    {
+      "path": "VISUAL_NOTES.md",
+      "bytes": 2638,
+      "sha256": "03c2817ddc5b7e4b8ed3c2762a461b5651aad4522d6ac0207904c2ded8cdf726"
+    },
+    {
+      "path": "audit_quantities.py",
+      "bytes": 5858,
+      "sha256": "0f0db42052ce4cbfb0d09eb58f87332ce18e216910f44a757537046020b87029"
+    },
+    {
+      "path": "checkpoint.json",
+      "bytes": 661,
+      "sha256": "49c9dff7d14894d716262834231ddec43c381dcde4ee02ebee8a5bd1bb7946d7"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 1083,
+      "sha256": "ae04b8940afcaa04da19d227c8cbb19a26af76ac3645e78e34212e528ff57a74"
+    },
+    {
+      "path": "coverage.json",
+      "bytes": 3639,
+      "sha256": "b55fa8046c6e4ec750e0deeadea19f4cae18605bd8a41ba5dc7a9ba9046c6970"
+    },
+    {
+      "path": "pdf_101.png",
+      "bytes": 107839,
+      "sha256": "3bef09068a732d0e0d0ab0a523cb33826fc70db321a68fb7e6f23e7c9bb79b98"
+    },
+    {
+      "path": "pdf_101.txt",
+      "bytes": 2914,
+      "sha256": "f4b8222c35f6853b42ab4fea86df771f667ab52b63bd303ed7f1f465267263f6"
+    },
+    {
+      "path": "pdf_101_detail.png",
+      "bytes": 272267,
+      "sha256": "31ffe29f2b7f42fe9946a77c34f9ee51a9a3a56909fbe7f5e20b7bb537ea8248"
+    },
+    {
+      "path": "pdf_102.png",
+      "bytes": 144964,
+      "sha256": "07d934ce1961f367826088e09f1b45307b7164137ecf2f19f9eb5b70c8149f95"
+    },
+    {
+      "path": "pdf_102.txt",
+      "bytes": 3293,
+      "sha256": "07bf191d9341c368afe77b27ffff3e3aff46028fa0be0d29ec35324430548b17"
+    },
+    {
+      "path": "pdf_103.png",
+      "bytes": 113305,
+      "sha256": "1ceec208e9ccfbc7bfd1b2048123989b009f10e34e7a59a370fa67315540ab49"
+    },
+    {
+      "path": "pdf_103.txt",
+      "bytes": 2366,
+      "sha256": "ebf871394d7a6b73683423f7228333c3b176cebb913ae77ce4731e3749d00b42"
+    },
+    {
+      "path": "pdf_104.png",
+      "bytes": 127292,
+      "sha256": "1f99f34d0c845c2d177109eb008d82592ebffb0921dc5bd0da7597a07d322663"
+    },
+    {
+      "path": "pdf_104.txt",
+      "bytes": 2553,
+      "sha256": "63da3273b1202785268cf8ff0a0d21dc28e0f26da93ebabdb785570d920a5380"
+    },
+    {
+      "path": "pdf_105.png",
+      "bytes": 139214,
+      "sha256": "f9ffc447d2cdea15ecfc46115ed556fe9ff37cf1a5467f09785e3dea9502e8c5"
+    },
+    {
+      "path": "pdf_105.txt",
+      "bytes": 3229,
+      "sha256": "4a7fccb22ff1693b9dc170dcf2c07408154d926fa5c79a64a1d9759adeadea0a"
+    },
+    {
+      "path": "pdf_105_detail.png",
+      "bytes": 359914,
+      "sha256": "c792fdc74616f79b028ae7843a212c03034df43e4ae9986e9566f103ec8b7031"
+    },
+    {
+      "path": "pdf_106.png",
+      "bytes": 181724,
+      "sha256": "cb2133724ffc219348dc1ec1c96d973c0571c192f443c0f1aab0db5d8934128c"
+    },
+    {
+      "path": "pdf_106.txt",
+      "bytes": 4085,
+      "sha256": "3cdc38d576e835e1b073bfdfe0d9c6c354820075fbea6f55ecbdeac8c2d85195"
+    },
+    {
+      "path": "pdf_106_detail.png",
+      "bytes": 479244,
+      "sha256": "bd13d0090a1ef36efe9949a4ac61baccc2adcb70887586d97e593099fbd60a5d"
+    },
+    {
+      "path": "pdf_107.png",
+      "bytes": 105365,
+      "sha256": "6facb4e37eaa6ff2209cc279229e446866a49a07ae144785b30379b21b2cca56"
+    },
+    {
+      "path": "pdf_107.txt",
+      "bytes": 2681,
+      "sha256": "9816c4e34b2d570a9629ae3510719a66744e730d006d433913f2308775740f70"
+    },
+    {
+      "path": "pdf_107_detail.png",
+      "bytes": 270874,
+      "sha256": "05019f5cadf86d8883f4df40210996c0faf3727c089dc015ccf102ba3ce7b0a2"
+    },
+    {
+      "path": "pdf_108.png",
+      "bytes": 141004,
+      "sha256": "6bb4c08a2a12f1682724a22e7001bbb202d0a801f608c74732b91ed369b07a68"
+    },
+    {
+      "path": "pdf_108.txt",
+      "bytes": 2852,
+      "sha256": "dffacd3be3e2477e96931b079bdba580d90d2fdb1487913c10d9f4ac03355594"
+    },
+    {
+      "path": "quantities_audit.json",
+      "bytes": 7385,
+      "sha256": "53856b0f5c14ca52ac01ef74b42ab3f9734e840c5cfe04fd88a4b50c5717e9de"
+    }
+  ]
+}

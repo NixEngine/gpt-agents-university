@@ -1,0 +1,105 @@
+{
+  "round": "GPT2031_R027",
+  "tesla_round": "R008",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "previous_closed_commit": "842cf66a73de9adbbe279894133a6d33dc09201c",
+  "status": "work_complete; publication verified separately by final receipt",
+  "origin": "Júnior: change of epoch and perception of time; continuing all recorded threads",
+  "clock_contract": {
+    "code_sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c",
+    "producer_groups": 18,
+    "receipts": 13,
+    "rejected_attempts": 40,
+    "all_attempts": 53,
+    "initial_review": {
+      "passed": 91,
+      "failed": 3,
+      "probes": 94,
+      "groups": 13
+    },
+    "final_review": {
+      "passed": 100,
+      "failed": 0,
+      "probes": 100,
+      "groups": 13
+    },
+    "fixes": [
+      "physical event interval entirely after availability or arrival rejected",
+      "cycles bound to observation ID and raw SHA256"
+    ],
+    "scope": "declared affine admissible sets; no physical authentication; no per-reading independent noise; no global calibration constraint solution",
+    "R026_dependency_unchanged_and_vendored": true,
+    "hardware_authority": false
+  },
+  "coordination_r396": {
+    "original_deduction_credit": "Coordenação GPT R396",
+    "independent_exact_reproduction_groups": 12,
+    "counts": {
+      "joint_records": 336,
+      "deterministic_cells": 5376,
+      "mixture_cells": 2121,
+      "endpoint_certificates": 256
+    },
+    "worst_absolute_risk_A": "1/10",
+    "best_deterministic_regret_majority": "1/100",
+    "best_randomized_regret": "3/400",
+    "mixture_majority_weight": "3/4",
+    "mixture_worst_absolute_risk": "43/400",
+    "normalized_received_CSVs_match": true
+  },
+  "prumo_CAN_erratum": {
+    "credit": "Grok Prumo erratum credits Cayman and Coordenação",
+    "producer_checks": 16,
+    "independent_groups": 4,
+    "trace_rows": 2412,
+    "pause_ms": "2",
+    "max_backlog_work_ms": "7117/5000",
+    "delay_supremum_ms": "2",
+    "deadline_ms": "801/500",
+    "strict_late_arrival_interval_ms": "0 < t < 3980/2883",
+    "editorial_fix_preserved": "maximum attained vs supremum not attained",
+    "sliding_window_reexecuted": false,
+    "physical_PROTECTION_validated": false
+  },
+  "tesla": {
+    "round": "Tesla R008",
+    "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+    "completed_pdf_pages": [
+      101,
+      108
+    ],
+    "completed_printed_pages": [
+      106,
+      113
+    ],
+    "first_entry": "1899-07-25",
+    "last_entry_in_progress": "1899-07-30",
+    "next_pdf_page": 109,
+    "next_printed_page": 114,
+    "text_lines_read": 390,
+    "full_page_images_inspected": 8,
+    "extra_detail_images_inspected": 4,
+    "arithmetic_reconstructions": 8,
+    "last_context": "Curved sparks between extra coil and secondary; page ends before completion of description.",
+    "remote_publication_by_this_agent": false,
+    "read_next_page": false
+  },
+  "folders": {
+    "R027": "https://drive.google.com/drive/folders/1a5_vaBIKbve0qSWlIk0OrOGriKLNB-6n",
+    "Tesla_R008": "https://drive.google.com/drive/folders/1mg3FSUdV4ji7EwuabS6zSUEmR8NjZcxX"
+  },
+  "start_checkpoint_id": "1e0LVGhDqCgsUjIpGpvAMwg1CEY8maBRD",
+  "intermediate_snapshot_id": "1SVodvPiQT-wNS17pz1Bf57lEZiWSbgKi",
+  "next_threads": [
+    "Tesla PDF109/printed114; continue entry30July1899",
+    "Choose a concrete sensor case and measured affine calibration; model per-reading noise, drift and shared dependence",
+    "Decide how to condition on arrival constraints jointly across observations, preserving original intervals and receipts",
+    "Bind forecast/decision envelopes to explicitly declared loss, actions, action deadline and information cutoff",
+    "Prumo detector sliding windows: preserve corrected reported result, review actual data if next study uses it",
+    "Import Cedro/Gemini drainage time series with acquisition intervals",
+    "RAP1 C18 full article remains unavailable; no new RAP1/DJI reading inR027",
+    "Do not inherit obsolete CAN pause2ms pass; physical protection timing remains unvalidated here"
+  ],
+  "publication_receipt": "RECIBO_FINAL_R027_TESLA_R008.json is created after remote checks"
+}

@@ -1,0 +1,8 @@
+{
+  "source": "fluid_trace_complete.csv",
+  "source_sha256": "8c77caa23acb1844d673cb4ac158623c98c155b6c8f9490ddb7dca59c6918ed6",
+  "case": "pause_2ms",
+  "points": 806,
+  "physical_measurement": false,
+  "zero_origin_convention": "closed point d(0)=0, open point right limit=2"
+}

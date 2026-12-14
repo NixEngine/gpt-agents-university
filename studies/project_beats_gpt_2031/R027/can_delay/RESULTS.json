@@ -1,0 +1,176 @@
+{
+  "model": "continuous fluid FIFO, one service pause, initially empty",
+  "origin_convention": "d(0)=0 by zero cumulative workload; right-hand limit and supremum equal pause",
+  "units": "time in ms; workload in service-ms normalized to unit service rate",
+  "deadline_inclusive": true,
+  "trace_rows": 2412,
+  "cases": [
+    {
+      "case": "no_pause",
+      "pause_ms": {
+        "rational": "0",
+        "decimal": 0.0
+      },
+      "arrival_load": {
+        "rational": "7117/10000",
+        "decimal": 0.7117
+      },
+      "max_backlog_work_ms": {
+        "rational": "0",
+        "decimal": 0.0
+      },
+      "virtual_delay_supremum_ms": {
+        "rational": "0",
+        "decimal": 0.0
+      },
+      "backlog_clears_at_ms": {
+        "rational": "0",
+        "decimal": 0.0
+      },
+      "late_arrival_interval": null,
+      "within_declared_deadline": true
+    },
+    {
+      "case": "reported_bus_off",
+      "pause_ms": {
+        "rational": "176/125",
+        "decimal": 1.408
+      },
+      "arrival_load": {
+        "rational": "7117/10000",
+        "decimal": 0.7117
+      },
+      "max_backlog_work_ms": {
+        "rational": "78287/78125",
+        "decimal": 1.0020736
+      },
+      "virtual_delay_supremum_ms": {
+        "rational": "176/125",
+        "decimal": 1.408
+      },
+      "backlog_clears_at_ms": {
+        "rational": "14080/2883",
+        "decimal": 4.883801595560181
+      },
+      "late_arrival_interval": null,
+      "within_declared_deadline": true
+    },
+    {
+      "case": "pause_2ms",
+      "pause_ms": {
+        "rational": "2",
+        "decimal": 2.0
+      },
+      "arrival_load": {
+        "rational": "7117/10000",
+        "decimal": 0.7117
+      },
+      "max_backlog_work_ms": {
+        "rational": "7117/5000",
+        "decimal": 1.4234
+      },
+      "virtual_delay_supremum_ms": {
+        "rational": "2",
+        "decimal": 2.0
+      },
+      "backlog_clears_at_ms": {
+        "rational": "20000/2883",
+        "decimal": 6.93721817551162
+      },
+      "late_arrival_interval": {
+        "lower_ms": "0",
+        "lower_inclusive": false,
+        "upper_ms": "3980/2883",
+        "upper_inclusive": false
+      },
+      "within_declared_deadline": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "no_pause: inverse cumulative definition",
+      "passed": true,
+      "detail": "Every exported time, including exact boundaries"
+    },
+    {
+      "name": "no_pause: max backlog",
+      "passed": true,
+      "detail": "Grid includes the analytic maximum at pause end"
+    },
+    {
+      "name": "no_pause: clears exactly",
+      "passed": true,
+      "detail": "Exact rational clearing boundary"
+    },
+    {
+      "name": "no_pause: arrival window",
+      "passed": true,
+      "detail": "Deadline inclusive; late means strictly greater"
+    },
+    {
+      "name": "reported_bus_off: inverse cumulative definition",
+      "passed": true,
+      "detail": "Every exported time, including exact boundaries"
+    },
+    {
+      "name": "reported_bus_off: max backlog",
+      "passed": true,
+      "detail": "Grid includes the analytic maximum at pause end"
+    },
+    {
+      "name": "reported_bus_off: clears exactly",
+      "passed": true,
+      "detail": "Exact rational clearing boundary"
+    },
+    {
+      "name": "reported_bus_off: arrival window",
+      "passed": true,
+      "detail": "Deadline inclusive; late means strictly greater"
+    },
+    {
+      "name": "pause_2ms: inverse cumulative definition",
+      "passed": true,
+      "detail": "Every exported time, including exact boundaries"
+    },
+    {
+      "name": "pause_2ms: max backlog",
+      "passed": true,
+      "detail": "Grid includes the analytic maximum at pause end"
+    },
+    {
+      "name": "pause_2ms: clears exactly",
+      "passed": true,
+      "detail": "Exact rational clearing boundary"
+    },
+    {
+      "name": "pause_2ms: arrival window",
+      "passed": true,
+      "detail": "Deadline inclusive; late means strictly greater"
+    },
+    {
+      "name": "erratum backlog value",
+      "passed": true,
+      "detail": "1.4234 work-ms"
+    },
+    {
+      "name": "erratum strict late window",
+      "passed": true,
+      "detail": "0 < t < 3980/2883 ms"
+    },
+    {
+      "name": "backlog max is not delay supremum",
+      "passed": true,
+      "detail": "Backlog/service would pass, actual delay supremum fails"
+    },
+    {
+      "name": "empty-origin convention",
+      "passed": true,
+      "detail": "Zero cumulative input at origin; right limit is 2 ms"
+    }
+  ],
+  "checks_passed": 16,
+  "checks_total": 16,
+  "physical_measurements": false,
+  "packet_model": false,
+  "protection_path_validated": false
+}

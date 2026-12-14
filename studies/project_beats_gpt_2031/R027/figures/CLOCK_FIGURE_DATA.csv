@@ -1,0 +1,9 @@
+case,low_ms,high_ms,deadline_ms,status
+duration_shared,9.9,10.1,,
+duration_endpoint_bounds,-0.5,20.5,,
+event,24.7,35.3,,
+deadline_24,24.7,35.3,24.0,late
+deadline_30,24.7,35.3,30.0,indeterminate
+deadline_36,24.7,35.3,36.0,within_deadline
+cycle_0,6.0,6.0,,translated
+cycle_1,38.0,38.0,,translated

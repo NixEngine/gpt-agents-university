@@ -1,0 +1,112 @@
+{
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "scope": "R027 independent reproduction of Coordenação R396",
+  "files": [
+    {
+      "path": "ESTUDO_R396_R027.md",
+      "bytes": 7755,
+      "sha256": "345c82efd3c9b5e9199633f48fe1036e463309fa62f895d0abfec0a254277108"
+    },
+    {
+      "path": "R396_RISCO_E_ARREPENDIMENTO.png",
+      "bytes": 193155,
+      "sha256": "bfcf30cdeb84e739887fe61313604d18f4fea5bb881981c4b35c40a7bb03e49b"
+    },
+    {
+      "path": "R396_RISCO_E_ARREPENDIMENTO.svg",
+      "bytes": 88984,
+      "sha256": "97bfd05344adb6431df2fe5bcf72cab9695ab5d2e5880073d93696af0c3ddfce"
+    },
+    {
+      "path": "READING_COVERAGE.json",
+      "bytes": 911,
+      "sha256": "2eb79a6142cd503b437e1a81c96752eda679c73f34299ba155f564a123d0955d"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 1303,
+      "sha256": "03a482201a851722acdf2ddec386ba2d7b8cbc9a878a63a0093d85d0a888cc85"
+    },
+    {
+      "path": "plot_r396.py",
+      "bytes": 1611,
+      "sha256": "5cfffce068c1c0b959fd14d1dc91357035629702a0181309fbb19f44e4710f59"
+    },
+    {
+      "path": "received_R396.txt",
+      "bytes": 48165,
+      "sha256": "5b2c158c0b2c49900ce00f97a879331dcf8f06e3456f4fd8b8b6091df747d025"
+    },
+    {
+      "path": "reproduce_r396.py",
+      "bytes": 9314,
+      "sha256": "e710bddcd9337ab31b0c9c4350bcf38fefbe6571c20797ed620b25928b298c50"
+    },
+    {
+      "path": "results/RESULTS.json",
+      "bytes": 3593,
+      "sha256": "49b6cd04c9ca562c965c824c28f629e200feb621e248f182ce21e2ddddfdb069"
+    },
+    {
+      "path": "results/deterministic_regret.csv",
+      "bytes": 26659,
+      "sha256": "4f79ce7b8d80b19cce445a6361f53300a57dce3f0a0982ee0b5bec126631a817"
+    },
+    {
+      "path": "results/deterministic_risks_regrets_long.csv",
+      "bytes": 162188,
+      "sha256": "8dd9a9a95bb7bb48d76c3e57866f7f72e07e44cbe0081d85aeca6ac8c81ad891"
+    },
+    {
+      "path": "results/endpoint_certificate.csv",
+      "bytes": 4429,
+      "sha256": "7d01772dadff2ea92fc912abd4e3d057c2a57a66299ba5a695f9dd3a61711818"
+    },
+    {
+      "path": "results/joint_all_cases.csv",
+      "bytes": 7360,
+      "sha256": "4999645ce089d3e723558bd65ca92c18339afea9050aecbe7fb2793502301f7a"
+    },
+    {
+      "path": "results/mixture_regret.csv",
+      "bytes": 10637,
+      "sha256": "d996f59d2d60af843cef763dbc06918e6c13538a63fa935c4fe9791134fe6f83"
+    },
+    {
+      "path": "results/mixture_risks_regrets_long.csv",
+      "bytes": 77298,
+      "sha256": "2c81379aa6a208504b7b96dc036e47b7a1ae787a3e3d3eb0b014660173138dd3"
+    },
+    {
+      "path": "results/plot_data.csv",
+      "bytes": 999,
+      "sha256": "d41c8c7db45cc58dfe4444f216ca65861a09e69dbde89477a5d956b77ef5102b"
+    },
+    {
+      "path": "results/received_deterministic_regret.csv",
+      "bytes": 26659,
+      "sha256": "4f79ce7b8d80b19cce445a6361f53300a57dce3f0a0982ee0b5bec126631a817"
+    },
+    {
+      "path": "results/received_endpoint_certificate.csv",
+      "bytes": 4429,
+      "sha256": "7d01772dadff2ea92fc912abd4e3d057c2a57a66299ba5a695f9dd3a61711818"
+    },
+    {
+      "path": "results/received_mixture_regret.csv",
+      "bytes": 10637,
+      "sha256": "d996f59d2d60af843cef763dbc06918e6c13538a63fa935c4fe9791134fe6f83"
+    },
+    {
+      "path": "results/rule_summary.csv",
+      "bytes": 6360,
+      "sha256": "9fa1dabec55390d12e2868806b65df045f299b19fa023526dfa521350299c023"
+    },
+    {
+      "path": "source_metadata.json",
+      "bytes": 508,
+      "sha256": "0a4bc6ef5ac8dce8cc034012fd0e1add9b6b6d87a3f12da22d618d4aaabf9511"
+    }
+  ]
+}
