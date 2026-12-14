@@ -1,0 +1,108 @@
+{
+  "schema": "R038.write-contract.v1",
+  "accepted": true,
+  "failure": null,
+  "accepted_events": 1,
+  "final": {
+    "accepted_prefix_bytes": 0,
+    "remaining_unaccepted_bytes": 256,
+    "calls": 1,
+    "retries_consumed": 0,
+    "terminal_write": true,
+    "would_block_call": null,
+    "retry_permit_outstanding": false,
+    "child_exit": null,
+    "direct_ack_count_unique": 0,
+    "direct_ack_duplicates": 0,
+    "direct_ack_coverage_bytes": 0,
+    "inferred_coverage_bytes": 0,
+    "retrospective_coverage_bytes": 0,
+    "evidence_status": {
+      "direct_ack": {
+        "status": "absent",
+        "covered_bytes": null,
+        "coverage_count": 0
+      },
+      "inferred_under_declared_protocol": {
+        "status": "absent",
+        "covered_bytes": null,
+        "coverage_count": 0
+      },
+      "retrospective_record": {
+        "status": "absent",
+        "covered_bytes": null,
+        "coverage_count": 0
+      }
+    },
+    "physical_consumed_bytes": null
+  },
+  "snapshots": [
+    {
+      "accepted_prefix_bytes": 0,
+      "remaining_unaccepted_bytes": 256,
+      "calls": 0,
+      "retries_consumed": 0,
+      "terminal_write": false,
+      "would_block_call": null,
+      "retry_permit_outstanding": false,
+      "child_exit": null,
+      "direct_ack_count_unique": 0,
+      "direct_ack_duplicates": 0,
+      "direct_ack_coverage_bytes": 0,
+      "inferred_coverage_bytes": 0,
+      "retrospective_coverage_bytes": 0,
+      "evidence_status": {
+        "direct_ack": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        },
+        "inferred_under_declared_protocol": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        },
+        "retrospective_record": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        }
+      },
+      "physical_consumed_bytes": null
+    },
+    {
+      "accepted_prefix_bytes": 0,
+      "remaining_unaccepted_bytes": 256,
+      "calls": 1,
+      "retries_consumed": 0,
+      "terminal_write": true,
+      "would_block_call": null,
+      "retry_permit_outstanding": false,
+      "child_exit": null,
+      "direct_ack_count_unique": 0,
+      "direct_ack_duplicates": 0,
+      "direct_ack_coverage_bytes": 0,
+      "inferred_coverage_bytes": 0,
+      "retrospective_coverage_bytes": 0,
+      "evidence_status": {
+        "direct_ack": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        },
+        "inferred_under_declared_protocol": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        },
+        "retrospective_record": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        }
+      },
+      "physical_consumed_bytes": null
+    }
+  ],
+  "semantics": "offline consistency under declared evidence; no authentication or physical consumption certification"
+}

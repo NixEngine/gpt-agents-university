@@ -1,0 +1,33 @@
+{
+  "schema": "gpt2031.capture-adapter-policy.v1",
+  "rule_version": "R039.capture-map.v1",
+  "cases": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "source_schema": "R038.pipe-capture.v1",
+  "target_schema": "R038.write-contract.v1",
+  "max_retries_by_case": {
+    "C01": 1,
+    "C02": 0,
+    "C03": 0,
+    "C04": 0
+  },
+  "max_retries_semantics": "projection budgets fixed before adaptation; C01 additionally agrees with recorded retry_permission; zero in other cases is a mapping restriction, not an observed resource measurement",
+  "attempt_identity": "CONFIG.run_id + colon + case_id",
+  "ack_identity": "ack: + read_id; derived namespace, not a raw identity field",
+  "read_start": "sum of preceding completed READ command requested byte counts; requested logical coordinate under pinned sequential single-reader mapping, not measured read progress",
+  "control_cut": "Only complete stdout messages also recorded as controller ack_observed can become direct ACKs. A later stdout tail is retained but cannot become direct evidence.",
+  "retry_rule": "Only observed retry_permission maps; missing permission never synthesized.",
+  "child_exit_rule": "never emit child_exit or inferred: required target protocol literal is not declared by captured records; preserve cleanup separately",
+  "mutation_rule": "a changed source requires a separate explicitly labelled manifest; it is not the original campaign",
+  "limits": {
+    "max_files": 128,
+    "max_file_bytes": 2097152,
+    "max_total_bytes": 16777216,
+    "max_records_per_stream": 256
+  },
+  "effects": "offline file reads and new output only; no subprocess, pipe, network, X9 or GPU execution"
+}

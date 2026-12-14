@@ -1,0 +1,420 @@
+{
+  "schema": "GPT2031.R039.independent-judgment.v1",
+  "created_utc": "2026-12-14T06:37:54.616526+00:00",
+  "checks": [
+    {
+      "name": "original_source_not_changed",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "adapter_inventory_complete",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_event_sequence",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_envelope_source_bytes",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_accepted_prefix_judgment",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_absence_preserved",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_completion_independent",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_event_ref_count",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_provenance_0",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_exact_mapping_0",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_provenance_1",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_exact_mapping_1",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_provenance_2",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_exact_mapping_2",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_provenance_3",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_exact_mapping_3",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_provenance_4",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_exact_mapping_4",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_provenance_5",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_exact_mapping_5",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_provenance_6",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_exact_mapping_6",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_provenance_7",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_exact_mapping_7",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_raw_accounting_complete",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_raw_accounting_indices",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C01_envelope_refs",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_event_sequence",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_envelope_source_bytes",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_accepted_prefix_judgment",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_absence_preserved",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_completion_independent",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_event_ref_count",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_provenance_0",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_exact_mapping_0",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_raw_accounting_complete",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_raw_accounting_indices",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C02_envelope_refs",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_event_sequence",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_envelope_source_bytes",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_accepted_prefix_judgment",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_absence_preserved",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_completion_independent",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_event_ref_count",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_raw_accounting_complete",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_raw_accounting_indices",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_envelope_refs",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_event_sequence",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_envelope_source_bytes",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_accepted_prefix_judgment",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_absence_preserved",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_completion_independent",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_event_ref_count",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_provenance_0",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_exact_mapping_0",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_provenance_1",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_exact_mapping_1",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_provenance_2",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_exact_mapping_2",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_raw_accounting_complete",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_raw_accounting_indices",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C04_envelope_refs",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "C03_failure_not_erased",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "M01_pin_detects_changed_bytes",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "M02_no_fabrication",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "M03_no_fabrication",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "M04_no_fabrication",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "M05_no_fabrication",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "M06_no_fabrication",
+      "matched": true,
+      "detail": null
+    },
+    {
+      "name": "M07_no_fabrication",
+      "matched": true,
+      "detail": null
+    }
+  ],
+  "matched": 70,
+  "total": 70,
+  "source_reference_occurrences_checked": 160,
+  "raw_records_accounted": 106,
+  "candidate_events_checked": 12,
+  "mutation_outcomes": [
+    {
+      "id": "M01",
+      "matched": true,
+      "code": "source_hash_mismatch",
+      "candidate_events": null
+    },
+    {
+      "id": "M02",
+      "matched": true,
+      "code": "started_outcome_unknown",
+      "candidate_events": 0,
+      "supported_prefix_accepted": true
+    },
+    {
+      "id": "M03",
+      "matched": true,
+      "code": "missing_observed_retry_permission",
+      "candidate_events": 4,
+      "supported_prefix_accepted": true
+    },
+    {
+      "id": "M04",
+      "matched": true,
+      "code": "observer_snapshot_mismatch",
+      "candidate_events": 2,
+      "supported_prefix_accepted": true
+    },
+    {
+      "id": "M05",
+      "matched": true,
+      "code": "incomplete_control_record",
+      "candidate_events": 0,
+      "supported_prefix_accepted": true
+    },
+    {
+      "id": "M06",
+      "matched": true,
+      "code": "accepted_binary_mismatch",
+      "candidate_events": 0,
+      "supported_prefix_accepted": true
+    },
+    {
+      "id": "M07",
+      "matched": true,
+      "code": "orphan_write_result",
+      "candidate_events": 0,
+      "supported_prefix_accepted": true
+    }
+  ],
+  "verdict": "accepted_with_explicit_scope",
+  "new_capture_campaigns": 0,
+  "method": "Independent byte reconstruction and saved-output judgment; no adapter helper imported.",
+  "limits": [
+    "One original local campaign only.",
+    "Seven directed synthetic mutations, not exhaustive input fuzzing.",
+    "Content equality to supplied pin does not authenticate origin.",
+    "Cleanup sidecar retained as separate reported evidence; no physical consumed-byte certificate."
+  ]
+}

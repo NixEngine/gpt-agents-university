@@ -1,0 +1,1 @@
+{"matched": 70, "total": 70, "source_reference_occurrences_checked": 160, "raw_records_accounted": 106, "candidate_events_checked": 12, "verdict": "accepted_with_explicit_scope"}

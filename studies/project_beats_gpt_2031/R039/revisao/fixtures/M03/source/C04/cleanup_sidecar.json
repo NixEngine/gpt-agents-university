@@ -1,0 +1,47 @@
+{
+  "case_id": "C04",
+  "run_id": "R038-9fa28aec-2b5b-4271-94af-75390904b6e2",
+  "independent_of_main_journal": true,
+  "actions": [
+    {
+      "kind": "fd_closed",
+      "monotonic_ns": 46100996944136,
+      "label": "write_fd"
+    },
+    {
+      "kind": "stdin_closed",
+      "monotonic_ns": 46100996948572
+    },
+    {
+      "kind": "wait_returned",
+      "monotonic_ns": 46101004214831,
+      "returncode": 0
+    },
+    {
+      "kind": "file_closed",
+      "monotonic_ns": 46101004328930,
+      "label": "capture"
+    },
+    {
+      "kind": "file_closed",
+      "monotonic_ns": 46101004374979,
+      "label": "commands"
+    },
+    {
+      "kind": "file_closed",
+      "monotonic_ns": 46101004419374,
+      "label": "stderr"
+    },
+    {
+      "kind": "journal_closed_without_append",
+      "monotonic_ns": 46101004421918
+    }
+  ],
+  "errors": [],
+  "child_reaped": true,
+  "started_monotonic_ns": 46100996939198,
+  "child_pid": 21,
+  "returncode": 0,
+  "stdout_eof_observed": true,
+  "finished_monotonic_ns": 46101004422219
+}

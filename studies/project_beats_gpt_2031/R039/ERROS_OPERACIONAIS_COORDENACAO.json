@@ -1,0 +1,18 @@
+{
+  "round": "R039",
+  "errors": [
+    {
+      "operation": "build recovery closure script tool dispatch",
+      "error": "JavaScript SyntaxError from unescaped Markdown backtick in template literal",
+      "effects": "Parsing stopped before filesystem writes or subprocess launch; no experiment run",
+      "correction": "Recreated tool payload with no conflicting template delimiters."
+    },
+    {
+      "operation": "bounded read of large verification report",
+      "error": "cat received Broken pipe when head terminated after requested50lines",
+      "effects": "Source unchanged; verification result read from JSON directly elsewhere",
+      "correction": "Use structured JSON summary or bounded file reader."
+    }
+  ],
+  "scientific_failures_preserved_elsewhere": true
+}

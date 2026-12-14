@@ -1,0 +1,20 @@
+{
+  "round": "R038",
+  "verification_round": "R039_recovery",
+  "retrieved_at_utc": "2026-12-14T06:30:21.876771+00:00",
+  "repository": "NixEngine/gpt-agents-university",
+  "branch": "main",
+  "commit": "e1c608bf90ea629115185d199cfbe4b7ab9cc1c7",
+  "parent_commit": "5f96f5fcf7437174e7c339888bd76bb8f5ae2584",
+  "method": "Compare every prepublication expected path, exact byte length and Git blob SHA against non-truncated remote subtree and separately fetched INDEX. Recompute local SHA-256 and Git blob SHA. Original remote blobs were not individually downloaded. Selected textual files including INDEX were fetched.",
+  "expected_objects": 295,
+  "remote_blobs_in_subtree": 294,
+  "index_objects": 1,
+  "remote_subtree_truncated": false,
+  "matched": 295,
+  "missing": [],
+  "unexpected": [],
+  "mismatches": [],
+  "full_evidence_location": "R038 recovered closing archive in BVG; immutable source preserved",
+  "full_evidence_sha256": "f674e5d5780414bd6c8b7476ba87b732925135d716ecc6d014e0ead9a82d6198"
+}

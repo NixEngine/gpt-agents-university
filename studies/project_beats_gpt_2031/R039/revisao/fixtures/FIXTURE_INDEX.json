@@ -1,0 +1,98 @@
+{
+  "created_utc": "2026-12-14T06:34:03.912891+00:00",
+  "schema": "GPT2031.R039.independent-fixtures.v1",
+  "fixtures": [
+    {
+      "fixture_id": "M01",
+      "target_case": "C04",
+      "description": "byte100 xor1 without updating pin",
+      "changed_path": "C04/intended.bin",
+      "before_bytes": 256,
+      "before_sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431",
+      "after_bytes": 256,
+      "after_sha256": "dad11847ee593cd45cfaac449eb8fc8f0f5c6eb3b5b2e0d657545f99ec0cf734",
+      "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+      "derived_manifest": false,
+      "synthetic_not_a_new_capture": true
+    },
+    {
+      "fixture_id": "M02",
+      "target_case": "C04",
+      "description": "cut after write_intent; other channels retained",
+      "changed_path": "C04/observer.jsonl",
+      "before_bytes": 4568,
+      "before_sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2",
+      "after_bytes": 2167,
+      "after_sha256": "296dd4530820c302c6016ae30908958cd951a0e749b29ec49dd71ff92f553dd2",
+      "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+      "derived_manifest": true,
+      "synthetic_not_a_new_capture": true
+    },
+    {
+      "fixture_id": "M03",
+      "target_case": "C01",
+      "description": "remove retry_permission; renumber surviving seq",
+      "changed_path": "C01/observer.jsonl",
+      "before_bytes": 23255,
+      "before_sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59",
+      "after_bytes": 22879,
+      "after_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+      "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+      "derived_manifest": true,
+      "synthetic_not_a_new_capture": true
+    },
+    {
+      "fixture_id": "M04",
+      "target_case": "C04",
+      "description": "remove controller data ACK observation; keep child/stdout",
+      "changed_path": "C04/observer.jsonl",
+      "before_bytes": 4568,
+      "before_sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2",
+      "after_bytes": 3632,
+      "after_sha256": "e3dd4da2e0db313b7d53542a3278e11ff494f0cb3d3b452c681431216bb03212",
+      "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+      "derived_manifest": true,
+      "synthetic_not_a_new_capture": true
+    },
+    {
+      "fixture_id": "M05",
+      "target_case": "C04",
+      "description": "remove final newline from stdout ACK",
+      "changed_path": "C04/stdout.bin",
+      "before_bytes": 826,
+      "before_sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d",
+      "after_bytes": 825,
+      "after_sha256": "035ab8947d60d8568089399ba65b6767b013e93b64d9685f53658633e884bcc6",
+      "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+      "derived_manifest": true,
+      "synthetic_not_a_new_capture": true
+    },
+    {
+      "fixture_id": "M06",
+      "target_case": "C04",
+      "description": "byte100 xor1; new synthetic pin",
+      "changed_path": "C04/writes/C04-W01.accepted.bin",
+      "before_bytes": 256,
+      "before_sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431",
+      "after_bytes": 256,
+      "after_sha256": "dad11847ee593cd45cfaac449eb8fc8f0f5c6eb3b5b2e0d657545f99ec0cf734",
+      "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+      "derived_manifest": true,
+      "synthetic_not_a_new_capture": true
+    },
+    {
+      "fixture_id": "M07",
+      "target_case": "C04",
+      "description": "remove write_intent; renumber surviving seq",
+      "changed_path": "C04/observer.jsonl",
+      "before_bytes": 4568,
+      "before_sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2",
+      "after_bytes": 4246,
+      "after_sha256": "0116cdde7ee229de93cc2927c387fc898a20e88ecc19af3ea9e4acb8be06a930",
+      "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+      "derived_manifest": true,
+      "synthetic_not_a_new_capture": true
+    }
+  ],
+  "new_capture_campaigns": 0
+}

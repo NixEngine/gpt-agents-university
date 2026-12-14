@@ -1,0 +1,3696 @@
+{
+  "schema": "GPT2031.archive-manifest.v1",
+  "round": "R039",
+  "edition": "PUBLICO",
+  "files": [
+    {
+      "path": "studies/project_beats_gpt_2031/R039/ERROS_OPERACIONAIS_COORDENACAO.json",
+      "bytes": 781,
+      "sha256": "2efd1da831f8d67ca3804e2216210b27b182a6fb6f2b676ed228d7b5566625ae"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/NOTA_AOS_PARES_R039.md",
+      "bytes": 2589,
+      "sha256": "40944b661ea3de5154b9eff2b33796694f83de6b714d4dbdc165c6ccd9bfeee4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/README.md",
+      "bytes": 8591,
+      "sha256": "a7052560787d769ef4295370ad21be87feb17c23cf6426eb31d5e74ff277f3ac"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/RECONCILIACAO_X9_R039.md",
+      "bytes": 8581,
+      "sha256": "dd825d5b9a785609b3c7d6d5f482ac88733084e28b1c698688f7d4aa5182719e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/RECUPERACAO_R038_RESUMO.json",
+      "bytes": 1009,
+      "sha256": "3bb4d1886fac0f214548f52dc5fab3aa4bb40332dd4619a800d9f402a7f71c3e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/REGISTRO_FONTES_R039.json",
+      "bytes": 1965,
+      "sha256": "787e6f88c27b6df6115779a1af33490f79119ae2b865ce15007be3b398214de3"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/REQUISITOS_X9_R039.json",
+      "bytes": 14299,
+      "sha256": "8f2fc29ca4dce632d77da62130992d56561b8f5f5e8a2fd73bbe7628f60ac815"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/RETOMADA_R039.json",
+      "bytes": 2510,
+      "sha256": "b7110feabfe16e987fa734262c272f9a708d0235837eef417ecc86f91e91df8d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/DEPENDENCIES.json",
+      "bytes": 1682,
+      "sha256": "093d9fc34d287786ae19a33ae5c55806f03629c4837b8aba97fc9b09c4c2223c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/EXECUCAO_BASELINE.json",
+      "bytes": 656,
+      "sha256": "06a8a8d341126c08ba1d84699845206fc74d3f65b45b04e18f914575271930e2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/INTERFACE_R039.json",
+      "bytes": 2152,
+      "sha256": "b5e906efc8f910e78f89c66041cc1450509367d96fb0a102dee68e84452f292b"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/JULGAMENTO_BASELINE.json",
+      "bytes": 6900,
+      "sha256": "4b5fe3b733c033eefaf82ef4b97742b093b675370a7a19b3127c010bf34856ac"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/MANIFESTO_ADAPTADOR.json",
+      "bytes": 17333,
+      "sha256": "50b89e206480eb4fe1b6b7bbc84228eea2e040359fe51cdd9d05f99fe7fc56dc"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/POLICY.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/PRECOMMIT_CODE.json",
+      "bytes": 913,
+      "sha256": "394736cebb87bb0a772e279d01f0cc25c259112233f8d869bb9e23c18a7ebd70"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/PRESERVACAO_FONTES.json",
+      "bytes": 380,
+      "sha256": "11c770f97cdc6166cb5d6a21038a69233492b492d2a0ee9bb2d974c5c55df389"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/PRE_REGISTRO.json",
+      "bytes": 2449,
+      "sha256": "4f2eeb4f155a15f0d13a3edeac1d5ce144e8da109a8cd33a535ee66b42ccb458"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/README.md",
+      "bytes": 8403,
+      "sha256": "03d5bb452dadf08b025cb8da15a2b4f36eb061670c601730ac02d70502d2a931"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/RUN_001.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/RUN_001.stdout.json",
+      "bytes": 5611,
+      "sha256": "9d35f3e689afbfb518a394ae438a8c8e5e52701d47444d20ca5f049afc3a94d1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/SOURCE_MANIFEST.json",
+      "bytes": 9477,
+      "sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/adapter.py",
+      "bytes": 35087,
+      "sha256": "9fdf9a19517297be28e9b31de6fc04d0426ecb908beb8fe41e298055659bfcbe"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/CONTROLLER_SNAPSHOT.json",
+      "bytes": 18582,
+      "sha256": "c8cf83f4e489e7df5a91518265648106c9dd46b968bb375dcbdfcc053f4710ff"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/child.jsonl",
+      "bytes": 20466,
+      "sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "8acb130226a37d144ad8d46c5bb545af63a452c3029ec036e04976fd26cbdf51"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/consumed.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/intended.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/observer.jsonl",
+      "bytes": 23255,
+      "sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/reads/001.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/reads/002.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/received_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/sent_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/stdout.bin",
+      "bytes": 16919,
+      "sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/writes/C01-W01.accepted.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/writes/C01-W01.requested.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/writes/C01-W02.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/writes/C01-W02.error.txt",
+      "bytes": 295,
+      "sha256": "2e6082ac73757d2cc1e525233f08d047864ec8e322432c7e46203ab1db9f645c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/writes/C01-W02.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/writes/C01-W03.accepted.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C01/writes/C01-W03.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1186,
+      "sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/child.jsonl",
+      "bytes": 1911,
+      "sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/intended.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/observer.jsonl",
+      "bytes": 4003,
+      "sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/received_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/sent_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/stdout.bin",
+      "bytes": 208,
+      "sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/writes/C02-W01.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/writes/C02-W01.error.txt",
+      "bytes": 274,
+      "sha256": "a1aee3eada1171483160197ca761bb80fcbad3008fb19d22fa8cb14c51ea8247"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C02/writes/C02-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 788,
+      "sha256": "f9e96bf559df37b44938d6113b2cbf60a6a437a61a393573f8e2b087b49f341d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/child.jsonl",
+      "bytes": 609,
+      "sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/cleanup_sidecar.json",
+      "bytes": 1213,
+      "sha256": "5fad4ff352ca2c20ab66b2bc27653bcd166f323ed2fefaab195c4622378f4e12"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/controller_error.txt",
+      "bytes": 698,
+      "sha256": "3a89cebbd9103a2d1753f49dd89494980be2848efacf4a1f3e56f370ed12d9c0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/intended.bin",
+      "bytes": 256,
+      "sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/observer.jsonl",
+      "bytes": 2131,
+      "sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/received_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/sent_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C03/stdout.bin",
+      "bytes": 98,
+      "sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1777,
+      "sha256": "941f7157dade7a0fc25d9ec158da842dd058e4d46fdbc8fdb5709331764eeafa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/child.jsonl",
+      "bytes": 2960,
+      "sha256": "f4c153e3968fe84a436ad04ee700760645f095d3391e056ca0433a2d721d4bc8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bd03226fbf8cdf5f34a49584d266f94fa03ff53d22ca977845a438170e27665a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/consumed.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/intended.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/observer.jsonl",
+      "bytes": 4568,
+      "sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/reads/001.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/received_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/sent_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/stdout.bin",
+      "bytes": 826,
+      "sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/writes/C04-W01.accepted.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/C04/writes/C04-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/CONFIG.json",
+      "bytes": 711,
+      "sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/inputs/capture_run_001/RUN_RECEIPT.json",
+      "bytes": 344,
+      "sha256": "1d35d67d2ad90216cefde4bd0c24fa766afcda5d2bde8d61534d8acff4253791"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C01/CANDIDATE.json",
+      "bytes": 83921,
+      "sha256": "c5c71287766cbd120915bb2ab5d212b34e0735197e3b102c2b3e3c66026121dd"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C01/PROVENANCE.json",
+      "bytes": 40617,
+      "sha256": "5679bf6f87f10d6e8aeca9c8a76e55c1d1e16f3979c21e73f017d2355f8aefd4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C01/RESULT.json",
+      "bytes": 137542,
+      "sha256": "5a7b9d92fc549929ed6ed25aa7053e9f5dac6f98d405f49e9522ef6b14757773"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C01/VALIDATION.json",
+      "bytes": 9663,
+      "sha256": "6bed379f6261e248876509e633250ddd75c99018baf11dc75bce2ecdbe76f4e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C02/CANDIDATE.json",
+      "bytes": 1551,
+      "sha256": "b2df032e54521115993b2e920d30f85b8d6c3b808659b89eed1fa7a61eb06ad4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C02/PROVENANCE.json",
+      "bytes": 18058,
+      "sha256": "da2d5ebc9fce98738191dfbdf31926e0c1e620e400268d45403c359669c0642c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C02/RESULT.json",
+      "bytes": 25367,
+      "sha256": "7116ee76320eb1026747616b88b73a0da7ce76f88f8b07effa4c36ba75aad3e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C02/VALIDATION.json",
+      "bytes": 3002,
+      "sha256": "3a7b11c757f264edd33f7517c6646cc93f5a80e3efd9d4ca7cb0e42dc02aa8da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C03/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "a7f006cce664ce50ec98d38ce23370fabb89573550f75964343e54e8bf2c2443"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C03/PROVENANCE.json",
+      "bytes": 6800,
+      "sha256": "40a09092347d724e673e86b94b4733d2251eeb73b04caf981d74b49d7b4fb473"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C03/RESULT.json",
+      "bytes": 12718,
+      "sha256": "fc15c86687804bf7e3f6d376b2b753478f1407fc7a7d9439257daa96ef01d54f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C03/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C04/CANDIDATE.json",
+      "bytes": 3017,
+      "sha256": "8a1a4658a530b4cc0c5eb58cc9ff869d2383bcf6a8a7e073c26860a108fc5ad7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C04/PROVENANCE.json",
+      "bytes": 22549,
+      "sha256": "c3337e2064b9e6e4f310d96e56544b99c6e7f7c0b4dc1ce26068d9ca013d9462"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C04/RESULT.json",
+      "bytes": 33378,
+      "sha256": "333760cafe24428309b27eb89cd18a23b52bc3c9bba1cd3b02d1e0fcaf7e50f1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/C04/VALIDATION.json",
+      "bytes": 4890,
+      "sha256": "df691490d1fc14befe20f5b55bec646509b7302a976953e6288486361bb3dd15"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "3e121a3f6324a81ce17683cf546ca7c0c218a330664eb0dac95d22b4153006cb"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/RUN_RESULT.json",
+      "bytes": 5611,
+      "sha256": "9d35f3e689afbfb518a394ae438a8c8e5e52701d47444d20ca5f049afc3a94d1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/run_001/SOURCE_INTEGRITY.json",
+      "bytes": 282,
+      "sha256": "30cf9bf6664503555264332c0946aef2cd217eda6cc77a1a6fc1cbfa5c6c9f59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/vendor/ADAPTADOR_CAPTURA_R038.md",
+      "bytes": 5460,
+      "sha256": "98d6ac34400c34b2c435b8f8461ec4e67d76691b82afd1efa6f3f688d272eee6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/vendor/ADENDO_CONTRATO_R037.md",
+      "bytes": 2386,
+      "sha256": "97a48d02129f249831336ca35be5a52dd4c8869d1956dd653c0959a6d29c7720"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/vendor/CONTRATO_R037.md",
+      "bytes": 7734,
+      "sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/vendor/CONTRATO_R038.md",
+      "bytes": 6321,
+      "sha256": "50118ea898678916641e8f48cb35ad14029c4abaf3e2f36124b2da407230acd0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/vendor/INTERFACE_R038.json",
+      "bytes": 4000,
+      "sha256": "d0ba24d070390c316c104649002cec0fd9b304073cec32edb09fbcf1adb27a40"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/vendor/pipe_capture_READ_ONLY_SOURCE.py",
+      "bytes": 16073,
+      "sha256": "b0dc5a906752c74ce83628620a09f44946d432ce025f08af6c42e69e16b1c575"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/adaptador/vendor/validator_r038.py",
+      "bytes": 12434,
+      "sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/historico_coordenacao/pre_revisao_RECONCILIACAO_X9_R039.md",
+      "bytes": 8021,
+      "sha256": "c35fae91c5477a98227fca11ba92a11da75c7643a52f5e70c8eb086a09f29c62"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/historico_coordenacao/pre_revisao_REQUISITOS_X9_R039.json",
+      "bytes": 4369,
+      "sha256": "86716dfc65727fb17db67ac83cdd01c63e4bdf4262f5e4ad0dcda4ba65b20db4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/FIXTURES.exit.json",
+      "bytes": 541,
+      "sha256": "9bfc68dfa5eb43d0017b7842e88d893a8d11400e9dc6c104968073bf7e8bb000"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/FIXTURES.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/FIXTURES.stdout.txt",
+      "bytes": 91,
+      "sha256": "0c89050f09a3ba9d6c9400397e1d66bea6b5c2d313b81f4996b5ba3496e84176"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/JUDGMENT.exit.json",
+      "bytes": 607,
+      "sha256": "ab22e0b24b5ddbddfe5c4b33ea2290a0b99f734fb63edda45c045a3fe219a7af"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/JUDGMENT.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/JUDGMENT.stdout.txt",
+      "bytes": 179,
+      "sha256": "96ec192843cb7ead1b71f7ed8398498b14ffe5c8610076184300933c7a808f17"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/JUDGMENT_PRECOMMIT.json",
+      "bytes": 203,
+      "sha256": "38dc9fb6aad98643f8912b967beb2f5a1719450b78c9a2ab9146945ae0055da2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/JULGAMENTO_REVISAO_R039.json",
+      "bytes": 8617,
+      "sha256": "b2a1692c7f3521963594711b2959e6f073a5993345155607f8604e4733d36421"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/MANIFESTO_REVISAO_R039.json",
+      "bytes": 108869,
+      "sha256": "d0ffc14ba71ca05179ae359573545e52a63cb0375e0ac8ca05ff54c34b846d64"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/PRE_REGISTRO_REVISAO_R039.json",
+      "bytes": 4460,
+      "sha256": "ce4bce258dc0dc3ac22ce8214e92555d10ddb1dffd1ec5ec1283643f9371c444"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/RAW_OBSERVATIONS_INDEPENDENT.json",
+      "bytes": 3535,
+      "sha256": "b7131924d7e8bd7fe7513c6b520f7fcc073efed0c4b97ebb1e057dcca7d3e406"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/README.md",
+      "bytes": 2219,
+      "sha256": "17ceabdf9a3cf58ab477ad753e5f2f19f895d1acab2f7906999863b71308237a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/RECONTAGEM_BRUTOS_R038.json",
+      "bytes": 45030,
+      "sha256": "48f1034c91d0114b0795af4e187b64e40d08759137f75ed9ecfeabdd9d55444d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/RECOUNT.exit.json",
+      "bytes": 483,
+      "sha256": "5ccd006efd0315cba45c65567bf0ee7018f82b1d02ae8cddb1d4122b4cfb7681"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/RECOUNT.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/RECOUNT.stdout.txt",
+      "bytes": 226,
+      "sha256": "7c3bab9127f84b69dcc58af5b2e1c6dc92df251a81a6ac66eacfd78ffa85029c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/REVISAO_R039.md",
+      "bytes": 8117,
+      "sha256": "a3a7e4c25271c462e8a43b000a60c4055905ac8b1eb304c7573bbd19661b1aa2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/SOURCE_INVENTORY_INDEPENDENT.json",
+      "bytes": 9098,
+      "sha256": "cc0d6b7ea2eff03a72f2a0bf37e8015cc96bc79940dfb3115979886d0f7b9627"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/build_independent_fixtures.py",
+      "bytes": 5029,
+      "sha256": "84499b556be7ad0d57894914ce5d99d2dfa9c2a785140f560af6ec0e299ef3bb"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/FIXTURE_INDEX.json",
+      "bytes": 4299,
+      "sha256": "199ed7707590034cd9de05579111e0b566c017bf54c0881f94d6b1d66d58518c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/MUTATION.json",
+      "bytes": 526,
+      "sha256": "9016cf0e85b4181fbc55c2db3134c9695a7dbf7a72379f2ca5bbfedcc7df4b90"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/SOURCE_MANIFEST.json",
+      "bytes": 9477,
+      "sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/CONTROLLER_SNAPSHOT.json",
+      "bytes": 18582,
+      "sha256": "c8cf83f4e489e7df5a91518265648106c9dd46b968bb375dcbdfcc053f4710ff"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/child.jsonl",
+      "bytes": 20466,
+      "sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "8acb130226a37d144ad8d46c5bb545af63a452c3029ec036e04976fd26cbdf51"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/consumed.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/intended.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/observer.jsonl",
+      "bytes": 23255,
+      "sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/reads/001.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/reads/002.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/received_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/sent_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/stdout.bin",
+      "bytes": 16919,
+      "sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/writes/C01-W01.accepted.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/writes/C01-W01.requested.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/writes/C01-W02.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/writes/C01-W02.error.txt",
+      "bytes": 295,
+      "sha256": "2e6082ac73757d2cc1e525233f08d047864ec8e322432c7e46203ab1db9f645c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/writes/C01-W02.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/writes/C01-W03.accepted.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C01/writes/C01-W03.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1186,
+      "sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/child.jsonl",
+      "bytes": 1911,
+      "sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/intended.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/observer.jsonl",
+      "bytes": 4003,
+      "sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/received_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/sent_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/stdout.bin",
+      "bytes": 208,
+      "sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/writes/C02-W01.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/writes/C02-W01.error.txt",
+      "bytes": 274,
+      "sha256": "a1aee3eada1171483160197ca761bb80fcbad3008fb19d22fa8cb14c51ea8247"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C02/writes/C02-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 788,
+      "sha256": "f9e96bf559df37b44938d6113b2cbf60a6a437a61a393573f8e2b087b49f341d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/child.jsonl",
+      "bytes": 609,
+      "sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/cleanup_sidecar.json",
+      "bytes": 1213,
+      "sha256": "5fad4ff352ca2c20ab66b2bc27653bcd166f323ed2fefaab195c4622378f4e12"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/controller_error.txt",
+      "bytes": 698,
+      "sha256": "3a89cebbd9103a2d1753f49dd89494980be2848efacf4a1f3e56f370ed12d9c0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/intended.bin",
+      "bytes": 256,
+      "sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/observer.jsonl",
+      "bytes": 2131,
+      "sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/received_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/sent_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C03/stdout.bin",
+      "bytes": 98,
+      "sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1777,
+      "sha256": "941f7157dade7a0fc25d9ec158da842dd058e4d46fdbc8fdb5709331764eeafa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/child.jsonl",
+      "bytes": 2960,
+      "sha256": "f4c153e3968fe84a436ad04ee700760645f095d3391e056ca0433a2d721d4bc8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bd03226fbf8cdf5f34a49584d266f94fa03ff53d22ca977845a438170e27665a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/consumed.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/intended.bin",
+      "bytes": 256,
+      "sha256": "dad11847ee593cd45cfaac449eb8fc8f0f5c6eb3b5b2e0d657545f99ec0cf734"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/observer.jsonl",
+      "bytes": 4568,
+      "sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/reads/001.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/received_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/sent_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/stdout.bin",
+      "bytes": 826,
+      "sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/writes/C04-W01.accepted.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/C04/writes/C04-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/CONFIG.json",
+      "bytes": 711,
+      "sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M01/source/RUN_RECEIPT.json",
+      "bytes": 344,
+      "sha256": "1d35d67d2ad90216cefde4bd0c24fa766afcda5d2bde8d61534d8acff4253791"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/MUTATION.json",
+      "bytes": 543,
+      "sha256": "c197734ca3ea6677b3f0f0daf0976179e4e37fc3ac90c20b8aa47b44a0bc23ab"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/SOURCE_MANIFEST.json",
+      "bytes": 9545,
+      "sha256": "7fe260db29cb9180d300caa540a5ffdb1d7b156864ee7218b307b62346418971"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/CONTROLLER_SNAPSHOT.json",
+      "bytes": 18582,
+      "sha256": "c8cf83f4e489e7df5a91518265648106c9dd46b968bb375dcbdfcc053f4710ff"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/child.jsonl",
+      "bytes": 20466,
+      "sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "8acb130226a37d144ad8d46c5bb545af63a452c3029ec036e04976fd26cbdf51"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/consumed.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/intended.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/observer.jsonl",
+      "bytes": 23255,
+      "sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/reads/001.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/reads/002.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/received_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/sent_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/stdout.bin",
+      "bytes": 16919,
+      "sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/writes/C01-W01.accepted.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/writes/C01-W01.requested.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/writes/C01-W02.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/writes/C01-W02.error.txt",
+      "bytes": 295,
+      "sha256": "2e6082ac73757d2cc1e525233f08d047864ec8e322432c7e46203ab1db9f645c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/writes/C01-W02.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/writes/C01-W03.accepted.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C01/writes/C01-W03.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1186,
+      "sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/child.jsonl",
+      "bytes": 1911,
+      "sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/intended.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/observer.jsonl",
+      "bytes": 4003,
+      "sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/received_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/sent_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/stdout.bin",
+      "bytes": 208,
+      "sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/writes/C02-W01.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/writes/C02-W01.error.txt",
+      "bytes": 274,
+      "sha256": "a1aee3eada1171483160197ca761bb80fcbad3008fb19d22fa8cb14c51ea8247"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C02/writes/C02-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 788,
+      "sha256": "f9e96bf559df37b44938d6113b2cbf60a6a437a61a393573f8e2b087b49f341d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/child.jsonl",
+      "bytes": 609,
+      "sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/cleanup_sidecar.json",
+      "bytes": 1213,
+      "sha256": "5fad4ff352ca2c20ab66b2bc27653bcd166f323ed2fefaab195c4622378f4e12"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/controller_error.txt",
+      "bytes": 698,
+      "sha256": "3a89cebbd9103a2d1753f49dd89494980be2848efacf4a1f3e56f370ed12d9c0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/intended.bin",
+      "bytes": 256,
+      "sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/observer.jsonl",
+      "bytes": 2131,
+      "sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/received_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/sent_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C03/stdout.bin",
+      "bytes": 98,
+      "sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1777,
+      "sha256": "941f7157dade7a0fc25d9ec158da842dd058e4d46fdbc8fdb5709331764eeafa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/child.jsonl",
+      "bytes": 2960,
+      "sha256": "f4c153e3968fe84a436ad04ee700760645f095d3391e056ca0433a2d721d4bc8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bd03226fbf8cdf5f34a49584d266f94fa03ff53d22ca977845a438170e27665a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/consumed.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/intended.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/observer.jsonl",
+      "bytes": 2167,
+      "sha256": "296dd4530820c302c6016ae30908958cd951a0e749b29ec49dd71ff92f553dd2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/reads/001.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/received_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/sent_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/stdout.bin",
+      "bytes": 826,
+      "sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/writes/C04-W01.accepted.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/C04/writes/C04-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/CONFIG.json",
+      "bytes": 711,
+      "sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M02/source/RUN_RECEIPT.json",
+      "bytes": 344,
+      "sha256": "1d35d67d2ad90216cefde4bd0c24fa766afcda5d2bde8d61534d8acff4253791"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/MUTATION.json",
+      "bytes": 545,
+      "sha256": "084b7667713cc2a884aabce0116223e63efcbd1e3792e7d289cdb8d0b436fe1c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/SOURCE_MANIFEST.json",
+      "bytes": 9545,
+      "sha256": "92dc10b2302868a0c03f9104538213dd0788545ef6a1e80758a5605217295342"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/CONTROLLER_SNAPSHOT.json",
+      "bytes": 18582,
+      "sha256": "c8cf83f4e489e7df5a91518265648106c9dd46b968bb375dcbdfcc053f4710ff"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/child.jsonl",
+      "bytes": 20466,
+      "sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "8acb130226a37d144ad8d46c5bb545af63a452c3029ec036e04976fd26cbdf51"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/consumed.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/intended.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/observer.jsonl",
+      "bytes": 22879,
+      "sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/reads/001.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/reads/002.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/received_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/sent_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/stdout.bin",
+      "bytes": 16919,
+      "sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/writes/C01-W01.accepted.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/writes/C01-W01.requested.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/writes/C01-W02.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/writes/C01-W02.error.txt",
+      "bytes": 295,
+      "sha256": "2e6082ac73757d2cc1e525233f08d047864ec8e322432c7e46203ab1db9f645c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/writes/C01-W02.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/writes/C01-W03.accepted.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C01/writes/C01-W03.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1186,
+      "sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/child.jsonl",
+      "bytes": 1911,
+      "sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/intended.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/observer.jsonl",
+      "bytes": 4003,
+      "sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/received_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/sent_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/stdout.bin",
+      "bytes": 208,
+      "sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/writes/C02-W01.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/writes/C02-W01.error.txt",
+      "bytes": 274,
+      "sha256": "a1aee3eada1171483160197ca761bb80fcbad3008fb19d22fa8cb14c51ea8247"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C02/writes/C02-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 788,
+      "sha256": "f9e96bf559df37b44938d6113b2cbf60a6a437a61a393573f8e2b087b49f341d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/child.jsonl",
+      "bytes": 609,
+      "sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/cleanup_sidecar.json",
+      "bytes": 1213,
+      "sha256": "5fad4ff352ca2c20ab66b2bc27653bcd166f323ed2fefaab195c4622378f4e12"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/controller_error.txt",
+      "bytes": 698,
+      "sha256": "3a89cebbd9103a2d1753f49dd89494980be2848efacf4a1f3e56f370ed12d9c0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/intended.bin",
+      "bytes": 256,
+      "sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/observer.jsonl",
+      "bytes": 2131,
+      "sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/received_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/sent_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C03/stdout.bin",
+      "bytes": 98,
+      "sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1777,
+      "sha256": "941f7157dade7a0fc25d9ec158da842dd058e4d46fdbc8fdb5709331764eeafa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/child.jsonl",
+      "bytes": 2960,
+      "sha256": "f4c153e3968fe84a436ad04ee700760645f095d3391e056ca0433a2d721d4bc8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bd03226fbf8cdf5f34a49584d266f94fa03ff53d22ca977845a438170e27665a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/consumed.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/intended.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/observer.jsonl",
+      "bytes": 4568,
+      "sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/reads/001.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/received_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/sent_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/stdout.bin",
+      "bytes": 826,
+      "sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/writes/C04-W01.accepted.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/C04/writes/C04-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/CONFIG.json",
+      "bytes": 711,
+      "sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M03/source/RUN_RECEIPT.json",
+      "bytes": 344,
+      "sha256": "1d35d67d2ad90216cefde4bd0c24fa766afcda5d2bde8d61534d8acff4253791"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/MUTATION.json",
+      "bytes": 553,
+      "sha256": "6e8728cb49d9bf64883c7ebd8702e3874c7c073c4b21fbf5f19d9584f99b7e5c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/SOURCE_MANIFEST.json",
+      "bytes": 9545,
+      "sha256": "679e99bac849f45828ffde8fa55b7f346381f1f9ac09926713c55f100cc7cae1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/CONTROLLER_SNAPSHOT.json",
+      "bytes": 18582,
+      "sha256": "c8cf83f4e489e7df5a91518265648106c9dd46b968bb375dcbdfcc053f4710ff"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/child.jsonl",
+      "bytes": 20466,
+      "sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "8acb130226a37d144ad8d46c5bb545af63a452c3029ec036e04976fd26cbdf51"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/consumed.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/intended.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/observer.jsonl",
+      "bytes": 23255,
+      "sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/reads/001.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/reads/002.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/received_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/sent_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/stdout.bin",
+      "bytes": 16919,
+      "sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/writes/C01-W01.accepted.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/writes/C01-W01.requested.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/writes/C01-W02.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/writes/C01-W02.error.txt",
+      "bytes": 295,
+      "sha256": "2e6082ac73757d2cc1e525233f08d047864ec8e322432c7e46203ab1db9f645c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/writes/C01-W02.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/writes/C01-W03.accepted.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C01/writes/C01-W03.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1186,
+      "sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/child.jsonl",
+      "bytes": 1911,
+      "sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/intended.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/observer.jsonl",
+      "bytes": 4003,
+      "sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/received_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/sent_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/stdout.bin",
+      "bytes": 208,
+      "sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/writes/C02-W01.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/writes/C02-W01.error.txt",
+      "bytes": 274,
+      "sha256": "a1aee3eada1171483160197ca761bb80fcbad3008fb19d22fa8cb14c51ea8247"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C02/writes/C02-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 788,
+      "sha256": "f9e96bf559df37b44938d6113b2cbf60a6a437a61a393573f8e2b087b49f341d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/child.jsonl",
+      "bytes": 609,
+      "sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/cleanup_sidecar.json",
+      "bytes": 1213,
+      "sha256": "5fad4ff352ca2c20ab66b2bc27653bcd166f323ed2fefaab195c4622378f4e12"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/controller_error.txt",
+      "bytes": 698,
+      "sha256": "3a89cebbd9103a2d1753f49dd89494980be2848efacf4a1f3e56f370ed12d9c0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/intended.bin",
+      "bytes": 256,
+      "sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/observer.jsonl",
+      "bytes": 2131,
+      "sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/received_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/sent_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C03/stdout.bin",
+      "bytes": 98,
+      "sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1777,
+      "sha256": "941f7157dade7a0fc25d9ec158da842dd058e4d46fdbc8fdb5709331764eeafa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/child.jsonl",
+      "bytes": 2960,
+      "sha256": "f4c153e3968fe84a436ad04ee700760645f095d3391e056ca0433a2d721d4bc8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bd03226fbf8cdf5f34a49584d266f94fa03ff53d22ca977845a438170e27665a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/consumed.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/intended.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/observer.jsonl",
+      "bytes": 3632,
+      "sha256": "e3dd4da2e0db313b7d53542a3278e11ff494f0cb3d3b452c681431216bb03212"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/reads/001.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/received_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/sent_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/stdout.bin",
+      "bytes": 826,
+      "sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/writes/C04-W01.accepted.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/C04/writes/C04-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/CONFIG.json",
+      "bytes": 711,
+      "sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M04/source/RUN_RECEIPT.json",
+      "bytes": 344,
+      "sha256": "1d35d67d2ad90216cefde4bd0c24fa766afcda5d2bde8d61534d8acff4253791"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/MUTATION.json",
+      "bytes": 526,
+      "sha256": "12f88460e5dc2e88ff2003533b4a2f90e671c9a4cd23ea256fc7fd14b5cd7a40"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/SOURCE_MANIFEST.json",
+      "bytes": 9545,
+      "sha256": "8473c199edce100581ef7f3be5156f4e89c3513108191843239b5eea55792538"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/CONTROLLER_SNAPSHOT.json",
+      "bytes": 18582,
+      "sha256": "c8cf83f4e489e7df5a91518265648106c9dd46b968bb375dcbdfcc053f4710ff"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/child.jsonl",
+      "bytes": 20466,
+      "sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "8acb130226a37d144ad8d46c5bb545af63a452c3029ec036e04976fd26cbdf51"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/consumed.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/intended.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/observer.jsonl",
+      "bytes": 23255,
+      "sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/reads/001.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/reads/002.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/received_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/sent_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/stdout.bin",
+      "bytes": 16919,
+      "sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/writes/C01-W01.accepted.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/writes/C01-W01.requested.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/writes/C01-W02.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/writes/C01-W02.error.txt",
+      "bytes": 295,
+      "sha256": "2e6082ac73757d2cc1e525233f08d047864ec8e322432c7e46203ab1db9f645c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/writes/C01-W02.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/writes/C01-W03.accepted.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C01/writes/C01-W03.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1186,
+      "sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/child.jsonl",
+      "bytes": 1911,
+      "sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/intended.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/observer.jsonl",
+      "bytes": 4003,
+      "sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/received_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/sent_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/stdout.bin",
+      "bytes": 208,
+      "sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/writes/C02-W01.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/writes/C02-W01.error.txt",
+      "bytes": 274,
+      "sha256": "a1aee3eada1171483160197ca761bb80fcbad3008fb19d22fa8cb14c51ea8247"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C02/writes/C02-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 788,
+      "sha256": "f9e96bf559df37b44938d6113b2cbf60a6a437a61a393573f8e2b087b49f341d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/child.jsonl",
+      "bytes": 609,
+      "sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/cleanup_sidecar.json",
+      "bytes": 1213,
+      "sha256": "5fad4ff352ca2c20ab66b2bc27653bcd166f323ed2fefaab195c4622378f4e12"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/controller_error.txt",
+      "bytes": 698,
+      "sha256": "3a89cebbd9103a2d1753f49dd89494980be2848efacf4a1f3e56f370ed12d9c0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/intended.bin",
+      "bytes": 256,
+      "sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/observer.jsonl",
+      "bytes": 2131,
+      "sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/received_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/sent_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C03/stdout.bin",
+      "bytes": 98,
+      "sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1777,
+      "sha256": "941f7157dade7a0fc25d9ec158da842dd058e4d46fdbc8fdb5709331764eeafa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/child.jsonl",
+      "bytes": 2960,
+      "sha256": "f4c153e3968fe84a436ad04ee700760645f095d3391e056ca0433a2d721d4bc8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bd03226fbf8cdf5f34a49584d266f94fa03ff53d22ca977845a438170e27665a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/consumed.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/intended.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/observer.jsonl",
+      "bytes": 4568,
+      "sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/reads/001.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/received_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/sent_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/stdout.bin",
+      "bytes": 825,
+      "sha256": "035ab8947d60d8568089399ba65b6767b013e93b64d9685f53658633e884bcc6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/writes/C04-W01.accepted.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/C04/writes/C04-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/CONFIG.json",
+      "bytes": 711,
+      "sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M05/source/RUN_RECEIPT.json",
+      "bytes": 344,
+      "sha256": "1d35d67d2ad90216cefde4bd0c24fa766afcda5d2bde8d61534d8acff4253791"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/MUTATION.json",
+      "bytes": 538,
+      "sha256": "b9b21636fb6c9ab36f471e81eb2202b769d0521f09538b9dfbbe55b579ac4924"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/SOURCE_MANIFEST.json",
+      "bytes": 9545,
+      "sha256": "0644b87cb729b39412f73a27e53d931b5284adee6880deaae090407707f50655"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/CONTROLLER_SNAPSHOT.json",
+      "bytes": 18582,
+      "sha256": "c8cf83f4e489e7df5a91518265648106c9dd46b968bb375dcbdfcc053f4710ff"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/child.jsonl",
+      "bytes": 20466,
+      "sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "8acb130226a37d144ad8d46c5bb545af63a452c3029ec036e04976fd26cbdf51"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/consumed.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/intended.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/observer.jsonl",
+      "bytes": 23255,
+      "sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/reads/001.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/reads/002.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/received_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/sent_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/stdout.bin",
+      "bytes": 16919,
+      "sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/writes/C01-W01.accepted.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/writes/C01-W01.requested.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/writes/C01-W02.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/writes/C01-W02.error.txt",
+      "bytes": 295,
+      "sha256": "2e6082ac73757d2cc1e525233f08d047864ec8e322432c7e46203ab1db9f645c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/writes/C01-W02.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/writes/C01-W03.accepted.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C01/writes/C01-W03.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1186,
+      "sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/child.jsonl",
+      "bytes": 1911,
+      "sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/intended.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/observer.jsonl",
+      "bytes": 4003,
+      "sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/received_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/sent_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/stdout.bin",
+      "bytes": 208,
+      "sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/writes/C02-W01.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/writes/C02-W01.error.txt",
+      "bytes": 274,
+      "sha256": "a1aee3eada1171483160197ca761bb80fcbad3008fb19d22fa8cb14c51ea8247"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C02/writes/C02-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 788,
+      "sha256": "f9e96bf559df37b44938d6113b2cbf60a6a437a61a393573f8e2b087b49f341d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/child.jsonl",
+      "bytes": 609,
+      "sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/cleanup_sidecar.json",
+      "bytes": 1213,
+      "sha256": "5fad4ff352ca2c20ab66b2bc27653bcd166f323ed2fefaab195c4622378f4e12"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/controller_error.txt",
+      "bytes": 698,
+      "sha256": "3a89cebbd9103a2d1753f49dd89494980be2848efacf4a1f3e56f370ed12d9c0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/intended.bin",
+      "bytes": 256,
+      "sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/observer.jsonl",
+      "bytes": 2131,
+      "sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/received_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/sent_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C03/stdout.bin",
+      "bytes": 98,
+      "sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1777,
+      "sha256": "941f7157dade7a0fc25d9ec158da842dd058e4d46fdbc8fdb5709331764eeafa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/child.jsonl",
+      "bytes": 2960,
+      "sha256": "f4c153e3968fe84a436ad04ee700760645f095d3391e056ca0433a2d721d4bc8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bd03226fbf8cdf5f34a49584d266f94fa03ff53d22ca977845a438170e27665a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/consumed.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/intended.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/observer.jsonl",
+      "bytes": 4568,
+      "sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/reads/001.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/received_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/sent_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/stdout.bin",
+      "bytes": 826,
+      "sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/writes/C04-W01.accepted.bin",
+      "bytes": 256,
+      "sha256": "dad11847ee593cd45cfaac449eb8fc8f0f5c6eb3b5b2e0d657545f99ec0cf734"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/C04/writes/C04-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/CONFIG.json",
+      "bytes": 711,
+      "sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M06/source/RUN_RECEIPT.json",
+      "bytes": 344,
+      "sha256": "1d35d67d2ad90216cefde4bd0c24fa766afcda5d2bde8d61534d8acff4253791"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/MUTATION.json",
+      "bytes": 539,
+      "sha256": "293ee415ca49cce7955e79721d0f23f2b18467687b0cf4e0c1e48abc595000eb"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/SOURCE_MANIFEST.json",
+      "bytes": 9545,
+      "sha256": "1f72beb3e5c9cbe62bfb7d9e0cba00b1fb6f80ec915ec8556bc57adc3f9ccad8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/CONTROLLER_SNAPSHOT.json",
+      "bytes": 18582,
+      "sha256": "c8cf83f4e489e7df5a91518265648106c9dd46b968bb375dcbdfcc053f4710ff"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/child.jsonl",
+      "bytes": 20466,
+      "sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "8acb130226a37d144ad8d46c5bb545af63a452c3029ec036e04976fd26cbdf51"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/consumed.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/intended.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/observer.jsonl",
+      "bytes": 23255,
+      "sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/reads/001.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/reads/002.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/received_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/sent_commands.bin",
+      "bytes": 113,
+      "sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/stdout.bin",
+      "bytes": 16919,
+      "sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/writes/C01-W01.accepted.bin",
+      "bytes": 4096,
+      "sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/writes/C01-W01.requested.bin",
+      "bytes": 8192,
+      "sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/writes/C01-W02.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/writes/C01-W02.error.txt",
+      "bytes": 295,
+      "sha256": "2e6082ac73757d2cc1e525233f08d047864ec8e322432c7e46203ab1db9f645c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/writes/C01-W02.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/writes/C01-W03.accepted.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C01/writes/C01-W03.requested.bin",
+      "bytes": 4096,
+      "sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1186,
+      "sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/child.jsonl",
+      "bytes": 1911,
+      "sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/intended.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/observer.jsonl",
+      "bytes": 4003,
+      "sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/received_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/sent_commands.bin",
+      "bytes": 59,
+      "sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/stdout.bin",
+      "bytes": 208,
+      "sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/writes/C02-W01.accepted.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/writes/C02-W01.error.txt",
+      "bytes": 274,
+      "sha256": "a1aee3eada1171483160197ca761bb80fcbad3008fb19d22fa8cb14c51ea8247"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C02/writes/C02-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 788,
+      "sha256": "f9e96bf559df37b44938d6113b2cbf60a6a437a61a393573f8e2b087b49f341d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/child.jsonl",
+      "bytes": 609,
+      "sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/cleanup_sidecar.json",
+      "bytes": 1213,
+      "sha256": "5fad4ff352ca2c20ab66b2bc27653bcd166f323ed2fefaab195c4622378f4e12"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/consumed.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/controller_error.txt",
+      "bytes": 698,
+      "sha256": "3a89cebbd9103a2d1753f49dd89494980be2848efacf4a1f3e56f370ed12d9c0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/intended.bin",
+      "bytes": 256,
+      "sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/observer.jsonl",
+      "bytes": 2131,
+      "sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/received_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/sent_commands.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C03/stdout.bin",
+      "bytes": 98,
+      "sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1777,
+      "sha256": "941f7157dade7a0fc25d9ec158da842dd058e4d46fdbc8fdb5709331764eeafa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/child.jsonl",
+      "bytes": 2960,
+      "sha256": "f4c153e3968fe84a436ad04ee700760645f095d3391e056ca0433a2d721d4bc8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/cleanup_sidecar.json",
+      "bytes": 1032,
+      "sha256": "bd03226fbf8cdf5f34a49584d266f94fa03ff53d22ca977845a438170e27665a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/consumed.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/intended.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/observer.jsonl",
+      "bytes": 4246,
+      "sha256": "0116cdde7ee229de93cc2927c387fc898a20e88ecc19af3ea9e4acb8be06a930"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/reads/001.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/received_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/sent_commands.bin",
+      "bytes": 70,
+      "sha256": "f4a400cb11c6253b548163a5ac90f48f4f0cb661d065273b0edc4499ab470c20"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/stdout.bin",
+      "bytes": 826,
+      "sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/writes/C04-W01.accepted.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/C04/writes/C04-W01.requested.bin",
+      "bytes": 256,
+      "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/CONFIG.json",
+      "bytes": 711,
+      "sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/fixtures/M07/source/RUN_RECEIPT.json",
+      "bytes": 344,
+      "sha256": "1d35d67d2ad90216cefde4bd0c24fa766afcda5d2bde8d61534d8acff4253791"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/judge_independently.py",
+      "bytes": 12499,
+      "sha256": "044a2eef18d3b50db820be1a269fcf373446bce9e1e6eb0050daced5a7c36d03"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/recount_source_independently.py",
+      "bytes": 9832,
+      "sha256": "1087220d4b543cbce314475d39eb88111a1f3e4b93e3a15ce243fa17b2e20610"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/COMMAND.json",
+      "bytes": 677,
+      "sha256": "3b635f73085969e557c5575b137fb9748663761874508a2632d8b86abce19c63"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/EXIT.json",
+      "bytes": 96,
+      "sha256": "639c006934bd4d95efa4787ae1a63929e92a4135f71af85849e8cf5e0f3ec64e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C01/CANDIDATE.json",
+      "bytes": 83921,
+      "sha256": "c5c71287766cbd120915bb2ab5d212b34e0735197e3b102c2b3e3c66026121dd"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C01/PROVENANCE.json",
+      "bytes": 40617,
+      "sha256": "5679bf6f87f10d6e8aeca9c8a76e55c1d1e16f3979c21e73f017d2355f8aefd4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C01/RESULT.json",
+      "bytes": 137542,
+      "sha256": "5a7b9d92fc549929ed6ed25aa7053e9f5dac6f98d405f49e9522ef6b14757773"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C01/VALIDATION.json",
+      "bytes": 9663,
+      "sha256": "6bed379f6261e248876509e633250ddd75c99018baf11dc75bce2ecdbe76f4e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C02/CANDIDATE.json",
+      "bytes": 1551,
+      "sha256": "b2df032e54521115993b2e920d30f85b8d6c3b808659b89eed1fa7a61eb06ad4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C02/PROVENANCE.json",
+      "bytes": 18058,
+      "sha256": "da2d5ebc9fce98738191dfbdf31926e0c1e620e400268d45403c359669c0642c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C02/RESULT.json",
+      "bytes": 25367,
+      "sha256": "7116ee76320eb1026747616b88b73a0da7ce76f88f8b07effa4c36ba75aad3e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C02/VALIDATION.json",
+      "bytes": 3002,
+      "sha256": "3a7b11c757f264edd33f7517c6646cc93f5a80e3efd9d4ca7cb0e42dc02aa8da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C03/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "a7f006cce664ce50ec98d38ce23370fabb89573550f75964343e54e8bf2c2443"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C03/PROVENANCE.json",
+      "bytes": 6800,
+      "sha256": "40a09092347d724e673e86b94b4733d2251eeb73b04caf981d74b49d7b4fb473"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C03/RESULT.json",
+      "bytes": 12718,
+      "sha256": "fc15c86687804bf7e3f6d376b2b753478f1407fc7a7d9439257daa96ef01d54f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C03/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C04/CANDIDATE.json",
+      "bytes": 3017,
+      "sha256": "8a1a4658a530b4cc0c5eb58cc9ff869d2383bcf6a8a7e073c26860a108fc5ad7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C04/PROVENANCE.json",
+      "bytes": 22549,
+      "sha256": "c3337e2064b9e6e4f310d96e56544b99c6e7f7c0b4dc1ce26068d9ca013d9462"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C04/RESULT.json",
+      "bytes": 33378,
+      "sha256": "333760cafe24428309b27eb89cd18a23b52bc3c9bba1cd3b02d1e0fcaf7e50f1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/C04/VALIDATION.json",
+      "bytes": 4890,
+      "sha256": "df691490d1fc14befe20f5b55bec646509b7302a976953e6288486361bb3dd15"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "3e121a3f6324a81ce17683cf546ca7c0c218a330664eb0dac95d22b4153006cb"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/RUN_RESULT.json",
+      "bytes": 5611,
+      "sha256": "9d35f3e689afbfb518a394ae438a8c8e5e52701d47444d20ca5f049afc3a94d1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/projection/SOURCE_INTEGRITY.json",
+      "bytes": 282,
+      "sha256": "30cf9bf6664503555264332c0946aef2cd217eda6cc77a1a6fc1cbfa5c6c9f59"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/BASELINE/stdout.bin",
+      "bytes": 5611,
+      "sha256": "9d35f3e689afbfb518a394ae438a8c8e5e52701d47444d20ca5f049afc3a94d1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/EXECUTION_INDEX.json",
+      "bytes": 44492,
+      "sha256": "e901251b85f8827cce8d943bfda3932802eb26923c6824af5f671c8e5173add2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M01/COMMAND.json",
+      "bytes": 665,
+      "sha256": "645acafaea74fad157a14be4069a9cd668876e2f9295d0973287c1f723a286ec"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M01/EXIT.json",
+      "bytes": 96,
+      "sha256": "5caa5b0aaec7158562bf95cff88baee5c5358806687a5a82fc463b9a8e3d667d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M01/projection/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "4a7497a08e46dc8070dfbb51ec8662002df80e40d40989fbf52cfb148f0ee245"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M01/projection/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M01/projection/RUN_RESULT.json",
+      "bytes": 1097,
+      "sha256": "bb630245cac71dd451df07c4ed5b4e6d43e99eb2aedaf2b5c85fc19e56934ced"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M01/projection/SOURCE_INTEGRITY.json",
+      "bytes": 711,
+      "sha256": "30cc19a88ca4a31e5234bd194a39fd3f1db70c7f351f4dadac4c3ca6786c4533"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M01/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M01/stdout.bin",
+      "bytes": 1097,
+      "sha256": "bb630245cac71dd451df07c4ed5b4e6d43e99eb2aedaf2b5c85fc19e56934ced"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/COMMAND.json",
+      "bytes": 665,
+      "sha256": "c13c48a8dad6225d4ad45ac427b4b2a341dc2293c3e572ea684245440909345c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/EXIT.json",
+      "bytes": 96,
+      "sha256": "b67ee753528cfc34dd34a43ff9c371dd618b03a23b1325475218ccb9cb6fb732"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C01/CANDIDATE.json",
+      "bytes": 83921,
+      "sha256": "c5c71287766cbd120915bb2ab5d212b34e0735197e3b102c2b3e3c66026121dd"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C01/PROVENANCE.json",
+      "bytes": 40617,
+      "sha256": "5679bf6f87f10d6e8aeca9c8a76e55c1d1e16f3979c21e73f017d2355f8aefd4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C01/RESULT.json",
+      "bytes": 137542,
+      "sha256": "323d7aded8b5d903fd4ac9ec9fbdf002d9d8e8979c114bc9577dafccdd3f1f4b"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C01/VALIDATION.json",
+      "bytes": 9663,
+      "sha256": "6bed379f6261e248876509e633250ddd75c99018baf11dc75bce2ecdbe76f4e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C02/CANDIDATE.json",
+      "bytes": 1551,
+      "sha256": "b2df032e54521115993b2e920d30f85b8d6c3b808659b89eed1fa7a61eb06ad4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C02/PROVENANCE.json",
+      "bytes": 18058,
+      "sha256": "da2d5ebc9fce98738191dfbdf31926e0c1e620e400268d45403c359669c0642c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C02/RESULT.json",
+      "bytes": 25367,
+      "sha256": "706b78da14136c63e1c7065b9e4bd666b0d2c077674d28898a64a01bb85c9e31"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C02/VALIDATION.json",
+      "bytes": 3002,
+      "sha256": "3a7b11c757f264edd33f7517c6646cc93f5a80e3efd9d4ca7cb0e42dc02aa8da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C03/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "a7f006cce664ce50ec98d38ce23370fabb89573550f75964343e54e8bf2c2443"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C03/PROVENANCE.json",
+      "bytes": 6800,
+      "sha256": "40a09092347d724e673e86b94b4733d2251eeb73b04caf981d74b49d7b4fb473"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C03/RESULT.json",
+      "bytes": 12718,
+      "sha256": "dfe0d508b277731e6953c38d294cb3c4cf950ee282ed18f0e82526ae047712c6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C03/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C04/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "2385d67dbfab97e1f714b18011f596c4800a4f9b783fdad09b7ccd128552d1b2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C04/PROVENANCE.json",
+      "bytes": 13161,
+      "sha256": "3d732d29af2b7642793d3df428dbd47d048297df755528939824bf4f204a44c4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C04/RESULT.json",
+      "bytes": 19654,
+      "sha256": "6acf60ccf4616f7d501403fc830d445a5883cb96278d5fd548022f8da4d50bd4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/C04/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "bbb5448c1b852e48205fed1e7817bd13210b3f9325992e2bdddfa7f6a2e0369e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/RUN_RESULT.json",
+      "bytes": 6249,
+      "sha256": "385789be9790efc66fce99ed628741101f32068cbd3a01cf3d5314d5e31dbb0e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/projection/SOURCE_INTEGRITY.json",
+      "bytes": 282,
+      "sha256": "a93dad3d30973a2033f38da297379d9e4253b666e13eaa4a706e22cb94e398d3"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M02/stdout.bin",
+      "bytes": 6249,
+      "sha256": "385789be9790efc66fce99ed628741101f32068cbd3a01cf3d5314d5e31dbb0e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/COMMAND.json",
+      "bytes": 665,
+      "sha256": "c85e4c121d881de60d410237e2a5498316b08ecde7229741dba1904c8f07fe3b"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/EXIT.json",
+      "bytes": 96,
+      "sha256": "43cc909596df2754b0ff621b8ad6b861822b73526dd84f054e62edc0318dd09a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C01/CANDIDATE.json",
+      "bytes": 58552,
+      "sha256": "855ec8b24bbd26750984df73c2a8736fb884eabf749b71dba3e6a18a2af6fdef"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C01/PROVENANCE.json",
+      "bytes": 32892,
+      "sha256": "c628697b087abafebe178c198d85ea33bad0e43310190f5d9bfe749935973888"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C01/RESULT.json",
+      "bytes": 101269,
+      "sha256": "1826e59044814fc4c083fd394b7b0f621da1a6f911232f036b9a28df98819dc7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C01/VALIDATION.json",
+      "bytes": 5876,
+      "sha256": "00255f33a70c2834f1acfe2d1ca5280be204b00e33004f0e1226d5502210a95c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C02/CANDIDATE.json",
+      "bytes": 1551,
+      "sha256": "b2df032e54521115993b2e920d30f85b8d6c3b808659b89eed1fa7a61eb06ad4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C02/PROVENANCE.json",
+      "bytes": 18058,
+      "sha256": "da2d5ebc9fce98738191dfbdf31926e0c1e620e400268d45403c359669c0642c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C02/RESULT.json",
+      "bytes": 25367,
+      "sha256": "f641c7323f9ea0e782f41c9321c19762be5e2ba7840eba7e2ccf96713b195019"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C02/VALIDATION.json",
+      "bytes": 3002,
+      "sha256": "3a7b11c757f264edd33f7517c6646cc93f5a80e3efd9d4ca7cb0e42dc02aa8da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C03/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "a7f006cce664ce50ec98d38ce23370fabb89573550f75964343e54e8bf2c2443"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C03/PROVENANCE.json",
+      "bytes": 6800,
+      "sha256": "40a09092347d724e673e86b94b4733d2251eeb73b04caf981d74b49d7b4fb473"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C03/RESULT.json",
+      "bytes": 12718,
+      "sha256": "a7f35ecc538338399502892186f3022b843856f989bd95e94b7b546ee9cec27c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C03/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C04/CANDIDATE.json",
+      "bytes": 3017,
+      "sha256": "8a1a4658a530b4cc0c5eb58cc9ff869d2383bcf6a8a7e073c26860a108fc5ad7"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C04/PROVENANCE.json",
+      "bytes": 22549,
+      "sha256": "c3337e2064b9e6e4f310d96e56544b99c6e7f7c0b4dc1ce26068d9ca013d9462"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C04/RESULT.json",
+      "bytes": 33378,
+      "sha256": "cd71582b2fd224f59d9bc8bb64802e86a472caadf3055666f2d9c909450ca886"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/C04/VALIDATION.json",
+      "bytes": 4890,
+      "sha256": "df691490d1fc14befe20f5b55bec646509b7302a976953e6288486361bb3dd15"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "efd37e59188f51a70e03be15a53d9ca7cefaa41f1ad75a0e3e777e82e91f19ad"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/RUN_RESULT.json",
+      "bytes": 6243,
+      "sha256": "206062a1f2590d23281745e1fbb65c72d8d7a8d9856f9874906fa0ab82fd0c9a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/projection/SOURCE_INTEGRITY.json",
+      "bytes": 282,
+      "sha256": "766c5a2941f769cbc861e43fe49c3eff8e8b96b189e17c39c7c82e2e2a22f34a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M03/stdout.bin",
+      "bytes": 6243,
+      "sha256": "206062a1f2590d23281745e1fbb65c72d8d7a8d9856f9874906fa0ab82fd0c9a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/COMMAND.json",
+      "bytes": 665,
+      "sha256": "b344c3941a4595dd1c15cf4bc40a1febcfbffed97fdc7ae07987dd77a31bedbc"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/EXIT.json",
+      "bytes": 96,
+      "sha256": "de3fadff0375fe90d911c50c027a5258a1dc99b53cca7df091364fd4d1166491"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C01/CANDIDATE.json",
+      "bytes": 83921,
+      "sha256": "c5c71287766cbd120915bb2ab5d212b34e0735197e3b102c2b3e3c66026121dd"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C01/PROVENANCE.json",
+      "bytes": 40617,
+      "sha256": "5679bf6f87f10d6e8aeca9c8a76e55c1d1e16f3979c21e73f017d2355f8aefd4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C01/RESULT.json",
+      "bytes": 137542,
+      "sha256": "8f3d4a14a8d9889ba9a343ac87745a7b2c9462ca02af29234e1936c363b117ee"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C01/VALIDATION.json",
+      "bytes": 9663,
+      "sha256": "6bed379f6261e248876509e633250ddd75c99018baf11dc75bce2ecdbe76f4e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C02/CANDIDATE.json",
+      "bytes": 1551,
+      "sha256": "b2df032e54521115993b2e920d30f85b8d6c3b808659b89eed1fa7a61eb06ad4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C02/PROVENANCE.json",
+      "bytes": 18058,
+      "sha256": "da2d5ebc9fce98738191dfbdf31926e0c1e620e400268d45403c359669c0642c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C02/RESULT.json",
+      "bytes": 25367,
+      "sha256": "cf8387d67f9ef53a6e033c550b5050b6c4d891933f77e6443d469259afce97eb"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C02/VALIDATION.json",
+      "bytes": 3002,
+      "sha256": "3a7b11c757f264edd33f7517c6646cc93f5a80e3efd9d4ca7cb0e42dc02aa8da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C03/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "a7f006cce664ce50ec98d38ce23370fabb89573550f75964343e54e8bf2c2443"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C03/PROVENANCE.json",
+      "bytes": 6800,
+      "sha256": "40a09092347d724e673e86b94b4733d2251eeb73b04caf981d74b49d7b4fb473"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C03/RESULT.json",
+      "bytes": 12718,
+      "sha256": "edcc8897a6112802835f6674d34ccd6430a9a6773ec01731e1a16781f4be4361"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C03/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C04/CANDIDATE.json",
+      "bytes": 2200,
+      "sha256": "df5e72304ba6aa82376b883ec7317e7019cd2fd8c305c46bc3fa70069db32bf8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C04/PROVENANCE.json",
+      "bytes": 19687,
+      "sha256": "d840e476262696e5d2b51c48b50ab88f794a82b14ed28afd7c8655d58877b42d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C04/RESULT.json",
+      "bytes": 29173,
+      "sha256": "36effbe32185db8b015f9342bff2ccbc137f133a9511f6acdbb36d2df689597b"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/C04/VALIDATION.json",
+      "bytes": 3943,
+      "sha256": "f0b50c56dbfbddd1213555b64e9794184805da55e6e5ab5d8d15ac3aed513f8a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "9f30db4a3e74302cc2daa678835acb9fa34ab384b8cca1f9992b933eef381980"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/RUN_RESULT.json",
+      "bytes": 6144,
+      "sha256": "c9611a8cb8168e5082482afdcefd1663457a5f715e6effa737a46e24e933d1bc"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/projection/SOURCE_INTEGRITY.json",
+      "bytes": 282,
+      "sha256": "b4aa939ec52e9b546036b8b5d4cb6cf21b7749402b2e415d2bdc0348be6d2f8a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M04/stdout.bin",
+      "bytes": 6144,
+      "sha256": "c9611a8cb8168e5082482afdcefd1663457a5f715e6effa737a46e24e933d1bc"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/COMMAND.json",
+      "bytes": 665,
+      "sha256": "2696f1765782bba6cb668e53f82873ce9eb664a9e5a895c282751871dcbd6209"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/EXIT.json",
+      "bytes": 96,
+      "sha256": "2126bb8e1f3ca27acc27009ad4d95652b28e1aa595fc8d590d1a3db1cd6471d0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C01/CANDIDATE.json",
+      "bytes": 83921,
+      "sha256": "c5c71287766cbd120915bb2ab5d212b34e0735197e3b102c2b3e3c66026121dd"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C01/PROVENANCE.json",
+      "bytes": 40617,
+      "sha256": "5679bf6f87f10d6e8aeca9c8a76e55c1d1e16f3979c21e73f017d2355f8aefd4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C01/RESULT.json",
+      "bytes": 137542,
+      "sha256": "94f3415550bb4386058f1d455d0b47d87a875b0020a5dff4220e94eb75340d7f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C01/VALIDATION.json",
+      "bytes": 9663,
+      "sha256": "6bed379f6261e248876509e633250ddd75c99018baf11dc75bce2ecdbe76f4e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C02/CANDIDATE.json",
+      "bytes": 1551,
+      "sha256": "b2df032e54521115993b2e920d30f85b8d6c3b808659b89eed1fa7a61eb06ad4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C02/PROVENANCE.json",
+      "bytes": 18058,
+      "sha256": "da2d5ebc9fce98738191dfbdf31926e0c1e620e400268d45403c359669c0642c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C02/RESULT.json",
+      "bytes": 25367,
+      "sha256": "9f36ef5260ae0bb83a80e252910a2a8af8bf14b753e0a9a6fc7bd73aa8ad9773"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C02/VALIDATION.json",
+      "bytes": 3002,
+      "sha256": "3a7b11c757f264edd33f7517c6646cc93f5a80e3efd9d4ca7cb0e42dc02aa8da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C03/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "a7f006cce664ce50ec98d38ce23370fabb89573550f75964343e54e8bf2c2443"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C03/PROVENANCE.json",
+      "bytes": 6800,
+      "sha256": "40a09092347d724e673e86b94b4733d2251eeb73b04caf981d74b49d7b4fb473"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C03/RESULT.json",
+      "bytes": 12718,
+      "sha256": "7a60abe2a3038133239de8b9373087328ce3501cd6d4df0a70a0475c265a80fd"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C03/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C04/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "2385d67dbfab97e1f714b18011f596c4800a4f9b783fdad09b7ccd128552d1b2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C04/PROVENANCE.json",
+      "bytes": 13680,
+      "sha256": "230d7c0f878e0e3f516b1303aa9a5bb5a2677a67329aac03f498894e58ba1dc1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C04/RESULT.json",
+      "bytes": 19808,
+      "sha256": "2e3c0e378cd57490e619c3fff0e6299eb3ace10e0f687b725f6fa1426e73bc8d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/C04/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "9bf442a05ba3923747f243304aafa05b0b7ab723b14fa60d767f56b027e220e2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/RUN_RESULT.json",
+      "bytes": 6229,
+      "sha256": "75087147f331358454057c9f21a6162b27b791bf6ec29eabdca32b7e886daf97"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/projection/SOURCE_INTEGRITY.json",
+      "bytes": 282,
+      "sha256": "dbdbb0f96de53014d68ea6303a717fc2e61dc9d69691422173ff4b2b6d83fa35"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M05/stdout.bin",
+      "bytes": 6229,
+      "sha256": "75087147f331358454057c9f21a6162b27b791bf6ec29eabdca32b7e886daf97"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/COMMAND.json",
+      "bytes": 665,
+      "sha256": "fd59ddff96b025245c45118643cee794f94da1957d2fcc5e038c88c4d997ad7a"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/EXIT.json",
+      "bytes": 96,
+      "sha256": "c1fa129b2b585e650ab3df52c18db8a522ef7977a3d775c8e830e0643c825f82"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C01/CANDIDATE.json",
+      "bytes": 83921,
+      "sha256": "c5c71287766cbd120915bb2ab5d212b34e0735197e3b102c2b3e3c66026121dd"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C01/PROVENANCE.json",
+      "bytes": 40617,
+      "sha256": "5679bf6f87f10d6e8aeca9c8a76e55c1d1e16f3979c21e73f017d2355f8aefd4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C01/RESULT.json",
+      "bytes": 137542,
+      "sha256": "3a6d46a3372a931c3440679e1083b19727b3a6ad6fbe88cbd2bc09f9631545b0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C01/VALIDATION.json",
+      "bytes": 9663,
+      "sha256": "6bed379f6261e248876509e633250ddd75c99018baf11dc75bce2ecdbe76f4e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C02/CANDIDATE.json",
+      "bytes": 1551,
+      "sha256": "b2df032e54521115993b2e920d30f85b8d6c3b808659b89eed1fa7a61eb06ad4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C02/PROVENANCE.json",
+      "bytes": 18058,
+      "sha256": "da2d5ebc9fce98738191dfbdf31926e0c1e620e400268d45403c359669c0642c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C02/RESULT.json",
+      "bytes": 25367,
+      "sha256": "15fd26bcfac81b64c66e159d66642397f6a5cd3d24c10dbd6400649d07109156"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C02/VALIDATION.json",
+      "bytes": 3002,
+      "sha256": "3a7b11c757f264edd33f7517c6646cc93f5a80e3efd9d4ca7cb0e42dc02aa8da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C03/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "a7f006cce664ce50ec98d38ce23370fabb89573550f75964343e54e8bf2c2443"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C03/PROVENANCE.json",
+      "bytes": 6800,
+      "sha256": "40a09092347d724e673e86b94b4733d2251eeb73b04caf981d74b49d7b4fb473"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C03/RESULT.json",
+      "bytes": 12718,
+      "sha256": "5cbf509818dc87b6169acf46cf5348fd3e0f52940c7920bd72109570288acff0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C03/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C04/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "2385d67dbfab97e1f714b18011f596c4800a4f9b783fdad09b7ccd128552d1b2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C04/PROVENANCE.json",
+      "bytes": 16680,
+      "sha256": "2bef6571342a7f25c127a80c3d3efb4b879b321759dd8104bd3d8162d70bf02e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C04/RESULT.json",
+      "bytes": 23448,
+      "sha256": "41f628341a35c94e1c7d9242795d42087b9dc23180add95c16c4a81b199519c9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/C04/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "201050706d3adbbd20f280321297f57136e1599065cc2b68ca18ddd7118140fa"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/RUN_RESULT.json",
+      "bytes": 6540,
+      "sha256": "4fc990b9600481b555db95d9a50332e2ce98b587804362a5065841709fae3941"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/projection/SOURCE_INTEGRITY.json",
+      "bytes": 282,
+      "sha256": "7215e4a64c0c36e806ba6c97948daea7aa8f6df9670619d2cfad04b3bf096f65"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M06/stdout.bin",
+      "bytes": 6540,
+      "sha256": "4fc990b9600481b555db95d9a50332e2ce98b587804362a5065841709fae3941"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/COMMAND.json",
+      "bytes": 665,
+      "sha256": "8c04fdb0eba039928f901372ea210b51bd131084f87b05d8ad6fda9584bae672"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/EXIT.json",
+      "bytes": 96,
+      "sha256": "c43e40f47cbe703145a681fdc34a3fad124b9a3fd075fafc9b883bcba0616d65"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C01/CANDIDATE.json",
+      "bytes": 83921,
+      "sha256": "c5c71287766cbd120915bb2ab5d212b34e0735197e3b102c2b3e3c66026121dd"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C01/PROVENANCE.json",
+      "bytes": 40617,
+      "sha256": "5679bf6f87f10d6e8aeca9c8a76e55c1d1e16f3979c21e73f017d2355f8aefd4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C01/RESULT.json",
+      "bytes": 137542,
+      "sha256": "b01b8179adb15b41fba3b3d4d6b80c898657a7cd59580c24d6a5851417f0c8c6"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C01/VALIDATION.json",
+      "bytes": 9663,
+      "sha256": "6bed379f6261e248876509e633250ddd75c99018baf11dc75bce2ecdbe76f4e0"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C02/CANDIDATE.json",
+      "bytes": 1551,
+      "sha256": "b2df032e54521115993b2e920d30f85b8d6c3b808659b89eed1fa7a61eb06ad4"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C02/PROVENANCE.json",
+      "bytes": 18058,
+      "sha256": "da2d5ebc9fce98738191dfbdf31926e0c1e620e400268d45403c359669c0642c"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C02/RESULT.json",
+      "bytes": 25367,
+      "sha256": "16af6296b4053446e6514cff074b254d95d5c28261f9bcf929d8e0230c28b2fb"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C02/VALIDATION.json",
+      "bytes": 3002,
+      "sha256": "3a7b11c757f264edd33f7517c6646cc93f5a80e3efd9d4ca7cb0e42dc02aa8da"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C03/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "a7f006cce664ce50ec98d38ce23370fabb89573550f75964343e54e8bf2c2443"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C03/PROVENANCE.json",
+      "bytes": 6800,
+      "sha256": "40a09092347d724e673e86b94b4733d2251eeb73b04caf981d74b49d7b4fb473"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C03/RESULT.json",
+      "bytes": 12718,
+      "sha256": "7bc0900ea27a385efc28fb0b3e40f5a551940f02e43af7815e077901729cadcb"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C03/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C04/CANDIDATE.json",
+      "bytes": 809,
+      "sha256": "2385d67dbfab97e1f714b18011f596c4800a4f9b783fdad09b7ccd128552d1b2"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C04/PROVENANCE.json",
+      "bytes": 16094,
+      "sha256": "d64ec3f337b23708050fc7dcb718cf84cb6acc7c584f6a47ca55eb670cf3f29e"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C04/RESULT.json",
+      "bytes": 22552,
+      "sha256": "051b7f998511b3e4ecdb5a11a64c0d8141a84839e5ca571ee8ecd59c636641d1"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/C04/VALIDATION.json",
+      "bytes": 2065,
+      "sha256": "f763c8893fbd15f93b4203f79cbb0156197dcd44f54474a8e53b1db3abc31628"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/INVENTORY.json",
+      "bytes": 9118,
+      "sha256": "a63968b569a5e105806ca7112bbba043f1410b559fb6aeef88822c42f47307bb"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/POLICY_USED.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/RUN_RESULT.json",
+      "bytes": 6214,
+      "sha256": "dc2e7d035c032308cb926f764c064eeb61b8a6fd00692d4bcbb6a026343b769b"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/projection/SOURCE_INTEGRITY.json",
+      "bytes": 282,
+      "sha256": "f27334f9be1b4899de8f08ebdb0dc68295d523cfda087330bbb8063ba7a9d1a8"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/M07/stdout.bin",
+      "bytes": 6214,
+      "sha256": "dc2e7d035c032308cb926f764c064eeb61b8a6fd00692d4bcbb6a026343b769b"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/PRECOMMIT_REVIEW_EXECUTION.json",
+      "bytes": 916,
+      "sha256": "ff40b611bc5596c508fd5ded4a4cf0502a686bcf392e6b6b5192fc9ee9a74273"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/frozen_adapter/POLICY.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/frozen_adapter/SOURCE_MANIFEST.json",
+      "bytes": 9477,
+      "sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/frozen_adapter/adapter.py",
+      "bytes": 35087,
+      "sha256": "9fdf9a19517297be28e9b31de6fc04d0426ecb908beb8fe41e298055659bfcbe"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_001/frozen_adapter/vendor/validator_r038.py",
+      "bytes": 12434,
+      "sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao/run_independent_review.py",
+      "bytes": 3824,
+      "sha256": "5e7ec483d7f10da607222477d0052763039976abd8c436b7d5f12339872c096d"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao_integracao_X9.json",
+      "bytes": 21751,
+      "sha256": "fd95aefcccc3a95da5581bb5bd886f365bcd7798fa805e477e623a0c00be4fdf"
+    },
+    {
+      "path": "studies/project_beats_gpt_2031/R039/revisao_integracao_X9.md",
+      "bytes": 5062,
+      "sha256": "6294e95c07ec2c2b81dfc4cbc73bba8cef0bc3b113996c85dbe3f53ba15666a7"
+    }
+  ],
+  "member_count_excluding_manifest": 736,
+  "self_excluded": true,
+  "excluded_received_originals": [
+    "originais_pares/GEMINI_OMNISIM_V2.md",
+    "originais_pares/GEMINI_OMNISIM_V2_ACQUISITION.json"
+  ],
+  "excluded_reproducible_bytecode": true,
+  "raw_experimental_data_complete": true,
+  "new_capture_campaigns": 0
+}

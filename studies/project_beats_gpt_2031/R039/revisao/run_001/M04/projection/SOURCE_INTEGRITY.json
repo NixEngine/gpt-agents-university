@@ -1,0 +1,9 @@
+{
+  "status": "matched",
+  "differences": [],
+  "file_count": 58,
+  "total_bytes": 157666,
+  "empty_files": 10,
+  "meaning": "Equality to supplied content pin only; no origin authentication",
+  "manifest_sha256": "679e99bac849f45828ffde8fa55b7f346381f1f9ac09926713c55f100cc7cae1"
+}

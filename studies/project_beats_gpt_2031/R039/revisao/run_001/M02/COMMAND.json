@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/scratch/25860805d756/gpt2031/R039/revisao/run_001/frozen_adapter/adapter.py",
+    "--source",
+    "/workspace/scratch/25860805d756/gpt2031/R039/revisao/fixtures/M02/source",
+    "--manifest",
+    "/workspace/scratch/25860805d756/gpt2031/R039/revisao/fixtures/M02/SOURCE_MANIFEST.json",
+    "--policy",
+    "/workspace/scratch/25860805d756/gpt2031/R039/revisao/run_001/frozen_adapter/POLICY.json",
+    "--output",
+    "/workspace/scratch/25860805d756/gpt2031/R039/revisao/run_001/M02/projection"
+  ],
+  "started_utc": "2026-12-14T06:36:06.654644+00:00"
+}

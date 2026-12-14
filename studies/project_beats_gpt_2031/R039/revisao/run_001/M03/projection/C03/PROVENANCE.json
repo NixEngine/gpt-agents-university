@@ -1,0 +1,188 @@
+{
+  "events": [],
+  "envelope": {
+    "source_refs": [
+      {
+        "source_path": "CONFIG.json",
+        "source_sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6",
+        "byte_offset": 0,
+        "byte_length": 711,
+        "raw_seq": null,
+        "json_pointer": null
+      },
+      {
+        "source_path": "C03/intended.bin",
+        "source_sha256": "e453ec01f4a5d9631bb5e31baed231754caa248525e339b96712a3947a3c00da",
+        "byte_offset": 0,
+        "byte_length": 256,
+        "raw_seq": null,
+        "json_pointer": null
+      }
+    ],
+    "attempt_id": "derived namespace CONFIG.run_id:case_id",
+    "max_write_calls": "CONFIG.max_data_writes",
+    "max_retries": "explicit POLICY mapping budget; C01 additionally matched to recorded permit"
+  },
+  "raw_event_accounting": [
+    {
+      "source_ref": {
+        "source_path": "C03/observer.jsonl",
+        "source_sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929",
+        "byte_offset": 0,
+        "byte_length": 215,
+        "record_sha256": "aa01cdc1f03e23530040b16ab12fccddd185a1622e5f3268281d32840eb71380",
+        "raw_seq": 0,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "case_started",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/observer.jsonl",
+        "source_sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929",
+        "byte_offset": 215,
+        "byte_length": 244,
+        "record_sha256": "32620fd16f9b3fcc266f2e436ab53c514354ba9e5386678572e008ddeb4c9fb2",
+        "raw_seq": 1,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "pipe_capacity_change_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/observer.jsonl",
+        "source_sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929",
+        "byte_offset": 459,
+        "byte_length": 333,
+        "record_sha256": "5bdbb559a5c05bab351ec662647a7ae5c1097ce87470b6037648d10565c5c0db",
+        "raw_seq": 2,
+        "line": 3,
+        "json_pointer": null
+      },
+      "raw_kind": "pipe_configured",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/observer.jsonl",
+        "source_sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929",
+        "byte_offset": 792,
+        "byte_length": 550,
+        "record_sha256": "bbf3e58f11be144ba5d88557c4ffe2ba121c0c04f517a54d970ac4f59d78cb2a",
+        "raw_seq": 3,
+        "line": 4,
+        "json_pointer": null
+      },
+      "raw_kind": "spawn_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/observer.jsonl",
+        "source_sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929",
+        "byte_offset": 1342,
+        "byte_length": 208,
+        "record_sha256": "831a5f8e9054dff583db0942266c2cffbe4b66b4251ba84858d923601edf5c02",
+        "raw_seq": 4,
+        "line": 5,
+        "json_pointer": null
+      },
+      "raw_kind": "spawn_returned",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/observer.jsonl",
+        "source_sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929",
+        "byte_offset": 1550,
+        "byte_length": 305,
+        "record_sha256": "41c58ea2fbc8c3ef55aaf0f95e780836012b71ec63b7f297f1c765b540a79114",
+        "raw_seq": 5,
+        "line": 6,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_observed",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "READY/CLOSED control message is not a byte ACK"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/observer.jsonl",
+        "source_sha256": "b95f445f8ec76ce48a55ee5ac08bae1e7f93f58a7a24bd4b46b1d433be281929",
+        "byte_offset": 1855,
+        "byte_length": 276,
+        "record_sha256": "2e2f18bd2cff1ab280f39cfd2844f27364d4facc5b904bf11a9abbf09f024b85",
+        "raw_seq": 6,
+        "line": 7,
+        "json_pointer": null
+      },
+      "raw_kind": "journal_failure_armed",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/child.jsonl",
+        "source_sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78",
+        "byte_offset": 0,
+        "byte_length": 319,
+        "record_sha256": "18daa154ea971985d21991148cf544c505e8ab87d984e2df9c29ecd3fbd0c15d",
+        "raw_seq": 0,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/child.jsonl",
+        "source_sha256": "eeb800671570ab689e352c3a1a2cd0b6c7a693d7cfd610ba8668e7e4d13cfa78",
+        "byte_offset": 319,
+        "byte_length": 290,
+        "record_sha256": "f3e1f92e1fa671ef070d30e3ba1ac47460f918d0a4a5472573b6f964da963550",
+        "raw_seq": 1,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C03/stdout.bin",
+        "source_sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367",
+        "byte_offset": 0,
+        "byte_length": 98,
+        "record_sha256": "51bde49ee4442e9ad8d0f8f4fdad33976a2be239e20da4b8f9b0db452dc95367",
+        "raw_seq": null,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "READY",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "READY/CLOSED control message is not a byte ACK"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "schema": "GPT2031.R039.adapter-baseline-judgment.v1",
+  "created_utc": "2026-12-14T06:36:55.562861+00:00",
+  "cases": [
+    {
+      "case_id": "C01",
+      "matched": true,
+      "fields": {
+        "events": {
+          "expected": 8,
+          "observed": 8,
+          "matched": true
+        },
+        "calls": {
+          "expected": 3,
+          "observed": 3,
+          "matched": true
+        },
+        "accepted_prefix_bytes": {
+          "expected": 8192,
+          "observed": 8192,
+          "matched": true
+        },
+        "direct_ack_coverage_bytes": {
+          "expected": 8192,
+          "observed": 8192,
+          "matched": true
+        },
+        "retries_consumed": {
+          "expected": 1,
+          "observed": 1,
+          "matched": true
+        },
+        "terminal_write": {
+          "expected": false,
+          "observed": false,
+          "matched": true
+        },
+        "capture_status": {
+          "expected": "completed_capture_projection",
+          "observed": "completed_capture_projection",
+          "matched": true
+        },
+        "child_exit": {
+          "expected": null,
+          "observed": null,
+          "matched": true
+        },
+        "inferred_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "retrospective_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "physical_consumed_bytes": {
+          "expected": null,
+          "observed": null,
+          "matched": true
+        },
+        "validator_accepted_prefix": {
+          "expected": true,
+          "observed": true,
+          "matched": true
+        }
+      }
+    },
+    {
+      "case_id": "C02",
+      "matched": true,
+      "fields": {
+        "events": {
+          "expected": 1,
+          "observed": 1,
+          "matched": true
+        },
+        "calls": {
+          "expected": 1,
+          "observed": 1,
+          "matched": true
+        },
+        "accepted_prefix_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "direct_ack_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "retries_consumed": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "terminal_write": {
+          "expected": true,
+          "observed": true,
+          "matched": true
+        },
+        "capture_status": {
+          "expected": "completed_capture_projection",
+          "observed": "completed_capture_projection",
+          "matched": true
+        },
+        "child_exit": {
+          "expected": null,
+          "observed": null,
+          "matched": true
+        },
+        "inferred_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "retrospective_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "physical_consumed_bytes": {
+          "expected": null,
+          "observed": null,
+          "matched": true
+        },
+        "validator_accepted_prefix": {
+          "expected": true,
+          "observed": true,
+          "matched": true
+        }
+      }
+    },
+    {
+      "case_id": "C03",
+      "matched": true,
+      "fields": {
+        "events": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "calls": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "accepted_prefix_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "direct_ack_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "retries_consumed": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "terminal_write": {
+          "expected": false,
+          "observed": false,
+          "matched": true
+        },
+        "capture_status": {
+          "expected": "interrupted_capture_projection",
+          "observed": "interrupted_capture_projection",
+          "matched": true
+        },
+        "child_exit": {
+          "expected": null,
+          "observed": null,
+          "matched": true
+        },
+        "inferred_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "retrospective_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "physical_consumed_bytes": {
+          "expected": null,
+          "observed": null,
+          "matched": true
+        },
+        "validator_accepted_prefix": {
+          "expected": true,
+          "observed": true,
+          "matched": true
+        }
+      }
+    },
+    {
+      "case_id": "C04",
+      "matched": true,
+      "fields": {
+        "events": {
+          "expected": 3,
+          "observed": 3,
+          "matched": true
+        },
+        "calls": {
+          "expected": 1,
+          "observed": 1,
+          "matched": true
+        },
+        "accepted_prefix_bytes": {
+          "expected": 256,
+          "observed": 256,
+          "matched": true
+        },
+        "direct_ack_coverage_bytes": {
+          "expected": 256,
+          "observed": 256,
+          "matched": true
+        },
+        "retries_consumed": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "terminal_write": {
+          "expected": false,
+          "observed": false,
+          "matched": true
+        },
+        "capture_status": {
+          "expected": "completed_capture_projection",
+          "observed": "completed_capture_projection",
+          "matched": true
+        },
+        "child_exit": {
+          "expected": null,
+          "observed": null,
+          "matched": true
+        },
+        "inferred_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "retrospective_coverage_bytes": {
+          "expected": 0,
+          "observed": 0,
+          "matched": true
+        },
+        "physical_consumed_bytes": {
+          "expected": null,
+          "observed": null,
+          "matched": true
+        },
+        "validator_accepted_prefix": {
+          "expected": true,
+          "observed": true,
+          "matched": true
+        }
+      }
+    }
+  ],
+  "cases_matched": 4,
+  "cases_total": 4,
+  "counting": "Four per-case assessments of an offline projection of one previously captured campaign; not new experiments or independent reliability trials",
+  "source_pin_matched": true,
+  "no_effect_execution": true,
+  "interrupted_case_preserved": true,
+  "expected_file_count": 58,
+  "observed_file_count": 58,
+  "command_exit_code": 0
+}

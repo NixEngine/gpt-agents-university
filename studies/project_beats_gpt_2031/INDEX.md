@@ -178,3 +178,10 @@ Reconciliação própria 36/36 grupos; independente 31/31, sem repetir o ensaio.
 
 R038 exige os dois orçamentos na permissão de retentativa; 8 casos novos do produtor e 16 independentes corresponderam às expectativas, com cinco comparações históricas adicionais. Uma campanha local de quatro casos preserva escrita parcial, EAGAIN, EPIPE e falha de diário, com quatro filhos recolhidos. SQLite: 23/23 casos; contraexemplo de INSERT OR REPLACE e limite de imutabilidade documentados. PostgreSQL/pgvector, embeddings de produção e X9/CUDA não executados aqui. Catálogo: 1.937 ocorrências de caminhos no prefixo público fixado na R037, apenas metadados; cobertura de todo o corpus ainda aberta. Dados brutos e histórico incluídos.
 
+
+## R039 — retomada e adaptação da captura preservada (14/12/2026)
+
+[Relatório](R039/README.md) · [adaptador](R039/adaptador/README.md) · [revisão independente](R039/revisao/REVISAO_R039.md) · [integração X9](R039/RECONCILIACAO_X9_R039.md) · [retomada](R039/RETOMADA_R039.json) · [dados computacionais completos](R039/GPT2031_R039_PUBLICO.zip).
+
+Recuperação da publicação R038: 295/295 objetos por identidade Git/tamanho e ZIP integral conferido por SHA-256 do provedor. Adaptador offline produz 12 eventos a partir dos 58 arquivos originais; quatro prefixos aceitos conservam três roteiros concluídos e C03 interrompido. Revisão: 60/60 grupos de recontagem e 70/70 de julgamento, 160 referências e 106 registros conferidos, sete mutantes dirigidos. Nenhuma captura repetida, X9 ou GPU executados. O pacote contém entradas, código, resultados, falhas, vazios e história de revisão. Requisitos transferem cinco casos R038 e um histórico R037 ao X9, com estados exatos e distinção float32/FP16/HNSW. Tesla mantida na R012, próxima PDF141/impressa146.
+

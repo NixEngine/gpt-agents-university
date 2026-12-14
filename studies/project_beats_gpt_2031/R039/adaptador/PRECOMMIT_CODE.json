@@ -1,0 +1,32 @@
+{
+  "schema": "GPT2031.preexecution-code.v1",
+  "created_utc": "2026-12-14T06:35:17.402879+00:00",
+  "source_files": [
+    {
+      "path": "adapter.py",
+      "bytes": 35087,
+      "sha256": "9fdf9a19517297be28e9b31de6fc04d0426ecb908beb8fe41e298055659bfcbe"
+    },
+    {
+      "path": "POLICY.json",
+      "bytes": 1664,
+      "sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 9477,
+      "sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f"
+    },
+    {
+      "path": "PRE_REGISTRO.json",
+      "bytes": 2449,
+      "sha256": "4f2eeb4f155a15f0d13a3edeac1d5ce144e8da109a8cd33a535ee66b42ccb458"
+    },
+    {
+      "path": "vendor/validator_r038.py",
+      "bytes": 12434,
+      "sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9"
+    }
+  ],
+  "execution_started": false
+}

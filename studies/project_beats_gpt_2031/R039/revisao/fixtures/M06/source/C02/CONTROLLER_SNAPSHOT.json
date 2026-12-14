@@ -1,0 +1,53 @@
+{
+  "case_id": "C02",
+  "script_steps_completed": true,
+  "failure": null,
+  "effective_pipe_capacity": 4096,
+  "intended_bytes": 256,
+  "accepted_bytes": 0,
+  "writes": [
+    {
+      "write_id": "C02-W01",
+      "offset": 0,
+      "requested": 256,
+      "returned": null,
+      "errno": 32,
+      "exception": "BrokenPipeError",
+      "message": "[Errno 32] Broken pipe",
+      "status": "terminal",
+      "begin_ns": 46100548046358,
+      "end_ns": 46100548058787
+    }
+  ],
+  "commands": [
+    {
+      "id": "C02-R01",
+      "op": "CLOSE"
+    },
+    {
+      "id": "C02-R02",
+      "op": "EXIT"
+    }
+  ],
+  "acks_observed_before_cleanup": [
+    {
+      "case_id": "C02",
+      "kind": "READY",
+      "read_fd": 4,
+      "run_id": "R038-9fa28aec-2b5b-4271-94af-75390904b6e2"
+    },
+    {
+      "case_id": "C02",
+      "command_id": "C02-R01",
+      "kind": "CLOSED",
+      "run_id": "R038-9fa28aec-2b5b-4271-94af-75390904b6e2"
+    }
+  ],
+  "child_alive_before_injection": null,
+  "child_reaped": true,
+  "child_returncode": 0,
+  "cleanup_errors": [],
+  "physical_external_state": null,
+  "consumed_file_examined_by_controller": false,
+  "main_journal_events_after_injection": null
+}

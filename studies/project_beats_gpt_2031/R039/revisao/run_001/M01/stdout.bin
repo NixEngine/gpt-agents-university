@@ -1,0 +1,35 @@
+{
+  "schema": "GPT2031.R039.adapter-run.v1",
+  "rule_version": "R039.capture-map.v1",
+  "source_integrity": {
+    "status": "mismatch",
+    "differences": [
+      {
+        "code": "source_hash_mismatch",
+        "path": "C04/intended.bin",
+        "expected": {
+          "path": "C04/intended.bin",
+          "bytes": 256,
+          "sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431"
+        },
+        "actual": {
+          "path": "C04/intended.bin",
+          "bytes": 256,
+          "sha256": "dad11847ee593cd45cfaac449eb8fc8f0f5c6eb3b5b2e0d657545f99ec0cf734"
+        }
+      }
+    ],
+    "file_count": 58,
+    "total_bytes": 158602,
+    "empty_files": 10,
+    "meaning": "Equality to supplied content pin only; no origin authentication",
+    "manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f"
+  },
+  "policy_sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781",
+  "new_capture_campaigns": 0,
+  "new_child_processes": 0,
+  "X9": false,
+  "GPU": false,
+  "cases": [],
+  "status": "source_integrity_failed"
+}

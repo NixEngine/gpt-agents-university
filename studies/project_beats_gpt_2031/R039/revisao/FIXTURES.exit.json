@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/scratch/25860805d756/gpt2031/R039/revisao/build_independent_fixtures.py",
+    "--source",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/capture_run_001",
+    "--manifest",
+    "/workspace/scratch/25860805d756/gpt2031/R039/adaptador/SOURCE_MANIFEST.json",
+    "--output",
+    "/workspace/scratch/25860805d756/gpt2031/R039/revisao/fixtures"
+  ],
+  "returncode": 0,
+  "created_utc": "2026-12-14T06:34:03.917422+00:00"
+}

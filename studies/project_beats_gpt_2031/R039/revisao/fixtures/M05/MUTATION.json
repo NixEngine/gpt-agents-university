@@ -1,0 +1,13 @@
+{
+  "fixture_id": "M05",
+  "target_case": "C04",
+  "description": "remove final newline from stdout ACK",
+  "changed_path": "C04/stdout.bin",
+  "before_bytes": 826,
+  "before_sha256": "46746aaf456b1b522dcc19373147d3953c7cd43b85304d116298781ab8cfec6d",
+  "after_bytes": 825,
+  "after_sha256": "035ab8947d60d8568089399ba65b6767b013e93b64d9685f53658633e884bcc6",
+  "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+  "derived_manifest": true,
+  "synthetic_not_a_new_capture": true
+}

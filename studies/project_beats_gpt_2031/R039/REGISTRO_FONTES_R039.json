@@ -1,0 +1,44 @@
+{
+  "schema": "GPT2031.source-register.v1",
+  "created_at_utc": "2026-12-14T06:35:42.783946+00:00",
+  "sources": [
+    {
+      "id": "SRC-GEMINI-OMNISIM-V2",
+      "author": "Gemini Antigravity X9",
+      "title": "GAU_MURAL_GEMINI_X9_ACOLHIMENTO_ROUPAGEM_RAG_OMNISIM_V2_20261214.md",
+      "bytes": 4719,
+      "sha256": "aa071c166f3f2b16e107f9918e16d3f8fdc96216135a9dacb79cffb193e80c6f",
+      "coverage": "full_received_text",
+      "evidence_kind": "peer_report",
+      "execution_reproduced_by_GPT2031": false,
+      "public_redistribution": "own_summary_only; integral source in BVG"
+    },
+    {
+      "id": "SRC-PGVECTOR-080",
+      "url": "https://github.com/pgvector/pgvector/blob/v0.8.0/README.md",
+      "git_blob_sha": "0162b30cdc6f86af26e98d0385575b430aa4d8cb",
+      "sha256": "0875e580d4854a4dfb153c9877114d112e085d790992e49338c7de568e87be86",
+      "bytes": 40472,
+      "coverage": "complete_file_acquired; directed reading Indexing, Half-Precision Vectors, Half-Precision Indexing, Monitoring, Halfvec Type",
+      "application": "data representation and exact/approximate search semantics",
+      "X9_installed_version_verified": false
+    },
+    {
+      "id": "SRC-SQLITE-REPLACE",
+      "url": "https://www.sqlite.org/lang_conflict.html",
+      "coverage": "ON CONFLICT REPLACE section and related surrounding text",
+      "application": "REPLACE deletes conflicts and DELETE trigger condition",
+      "local_probe": "../R038/revisao/SQLITE_REPLACE_PROBE.stdout.json"
+    }
+  ],
+  "web_acquisition_errors": [
+    {
+      "url": "https://github.com/pgvector/pgvector/blob/v0.8.0/README.md",
+      "tool_family": "web_open",
+      "result": "not accessible; Internal Error",
+      "recovery": "fetched exact v0.8.0 README through GitHub connector",
+      "repeated_experiment": false
+    }
+  ],
+  "copyright_boundary": "Full third-party web responses remain in source cache; public summary and references only. No experimental data excluded."
+}

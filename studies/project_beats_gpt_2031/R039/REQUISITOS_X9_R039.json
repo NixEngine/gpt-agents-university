@@ -1,0 +1,407 @@
+{
+  "schema": "GPT2031.X9.integration-requirements.R039.v1",
+  "kind": "requirements_not_deployment_receipt",
+  "reported_input_source": "SRC-GEMINI-OMNISIM-V2",
+  "reported_implemented_contract": "R037",
+  "target_write_contract": "R038.write-contract.v1",
+  "target_canonical_embedding_profile": "R038.embedding-profile.v1",
+  "required_canonical_dtype": "float32-le",
+  "halfvec_status": "derived representation requires explicit provenance; implementation not verified",
+  "x9_execution_by_this_round": false,
+  "contract_transfer_cases": [
+    {
+      "name": "H01_R037_pending_permit.json",
+      "path_relative_to_R039": "../R038/execucao/fixtures/H01_R037_pending_permit.json",
+      "sha256": "b2d824f603ad7bb26cf0b6d6256f4b1f4c882a8aab49d944c9e491aa7efc4ff8",
+      "bytes": 6323,
+      "validator_schema": "R037.write-contract.v1",
+      "expected_accepted": true,
+      "expected_failure": null,
+      "executed_this_round": false,
+      "X9_status": "pending_receipt",
+      "expected_state_checks": {
+        "calls": 2,
+        "retry_permit_outstanding": true
+      },
+      "expected_accepted_events": 5,
+      "expected_failure_event_index": null,
+      "reference_final_state": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": true,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "reference_result_source": {
+        "path_relative_to_R039": "../R038/execucao/offline_run_001/H01_R037_pending_permit.stdout.json",
+        "sha256": "5ea89f45d998c2494a1e329454d12c253ed966ba8767222ab89419a615ff7689",
+        "basis": "preserved R038 output, not a new execution"
+      },
+      "rejection_state_requirement": null
+    },
+    {
+      "name": "N01_no_call_budget.json",
+      "path_relative_to_R039": "../R038/execucao/fixtures/N01_no_call_budget.json",
+      "sha256": "bd664928b52f50e2fa6a424c7138e5ec5123c6c9a8308abe9b641ece202a8fe9",
+      "bytes": 6323,
+      "validator_schema": "R038.write-contract.v1",
+      "expected_accepted": false,
+      "expected_failure": "call_budget_at_permit",
+      "executed_this_round": false,
+      "X9_status": "pending_receipt",
+      "expected_state_checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      },
+      "expected_accepted_events": 4,
+      "expected_failure_event_index": 4,
+      "reference_final_state": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "reference_result_source": {
+        "path_relative_to_R039": "../R038/execucao/offline_run_001/N01_no_call_budget.stdout.json",
+        "sha256": "520434e6d33ddb38fbe9ab67169ef5a7354f227a3991ffffd4e66f171310f8ee",
+        "basis": "preserved R038 output, not a new execution"
+      },
+      "rejection_state_requirement": "Rejected event must not change last accepted snapshot"
+    },
+    {
+      "name": "N02_no_retry_budget.json",
+      "path_relative_to_R039": "../R038/execucao/fixtures/N02_no_retry_budget.json",
+      "sha256": "c3f2230bb215f56f2e1e22556a9fac3518e154dcaf7b09cdfe8da267a1f0fb42",
+      "bytes": 6323,
+      "validator_schema": "R038.write-contract.v1",
+      "expected_accepted": false,
+      "expected_failure": "retry_budget",
+      "executed_this_round": false,
+      "X9_status": "pending_receipt",
+      "expected_state_checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      },
+      "expected_accepted_events": 4,
+      "expected_failure_event_index": 4,
+      "reference_final_state": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "reference_result_source": {
+        "path_relative_to_R039": "../R038/execucao/offline_run_001/N02_no_retry_budget.stdout.json",
+        "sha256": "e9f8746cf511859661fb3c001d1fe3ff2127660ecd5056480b74e3c9426d685c",
+        "basis": "preserved R038 output, not a new execution"
+      },
+      "rejection_state_requirement": "Rejected event must not change last accepted snapshot"
+    },
+    {
+      "name": "N03_both_budgets_exhausted.json",
+      "path_relative_to_R039": "../R038/execucao/fixtures/N03_both_budgets_exhausted.json",
+      "sha256": "32bfd2594009f8842a8261593c38bd043d1372c732600a42ba134c8eda03bad2",
+      "bytes": 6323,
+      "validator_schema": "R038.write-contract.v1",
+      "expected_accepted": false,
+      "expected_failure": "retry_budget",
+      "executed_this_round": false,
+      "X9_status": "pending_receipt",
+      "expected_state_checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      },
+      "expected_accepted_events": 4,
+      "expected_failure_event_index": 4,
+      "reference_final_state": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "reference_result_source": {
+        "path_relative_to_R039": "../R038/execucao/offline_run_001/N03_both_budgets_exhausted.stdout.json",
+        "sha256": "e9f8746cf511859661fb3c001d1fe3ff2127660ecd5056480b74e3c9426d685c",
+        "basis": "preserved R038 output, not a new execution"
+      },
+      "rejection_state_requirement": "Rejected event must not change last accepted snapshot"
+    },
+    {
+      "name": "P01_permit_both_budgets.json",
+      "path_relative_to_R039": "../R038/execucao/fixtures/P01_permit_both_budgets.json",
+      "sha256": "c05f7bc64a94bfecbef135108c224bbb89be5a40f473ad74a1b6f0d649bff0ab",
+      "bytes": 6323,
+      "validator_schema": "R038.write-contract.v1",
+      "expected_accepted": true,
+      "expected_failure": null,
+      "executed_this_round": false,
+      "X9_status": "pending_receipt",
+      "expected_state_checks": {
+        "calls": 2,
+        "accepted_prefix_bytes": 256,
+        "retry_permit_outstanding": true
+      },
+      "expected_accepted_events": 5,
+      "expected_failure_event_index": null,
+      "reference_final_state": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": true,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "reference_result_source": {
+        "path_relative_to_R039": "../R038/execucao/offline_run_001/P01_permit_both_budgets.stdout.json",
+        "sha256": "2d682b56ca39531efd30b2e24068120177eaf90df3310cfb529af2e090dd022c",
+        "basis": "preserved R038 output, not a new execution"
+      },
+      "rejection_state_requirement": null
+    },
+    {
+      "name": "P02_retry_consumes_permit.json",
+      "path_relative_to_R039": "../R038/execucao/fixtures/P02_retry_consumes_permit.json",
+      "sha256": "c2b9dcb0a7b4756ab56bf8061b78fc148d1981b4de39f720b456aa154dd52d2a",
+      "bytes": 8085,
+      "validator_schema": "R038.write-contract.v1",
+      "expected_accepted": true,
+      "expected_failure": null,
+      "executed_this_round": false,
+      "X9_status": "pending_receipt",
+      "expected_state_checks": {
+        "calls": 3,
+        "accepted_prefix_bytes": 512,
+        "retries_consumed": 1,
+        "retry_permit_outstanding": false
+      },
+      "expected_accepted_events": 6,
+      "expected_failure_event_index": null,
+      "reference_final_state": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 256,
+        "retries_consumed": 1,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": null
+      },
+      "reference_result_source": {
+        "path_relative_to_R039": "../R038/execucao/offline_run_001/P02_retry_consumes_permit.stdout.json",
+        "sha256": "2222573dd136eb9ff2e3308ca01476be0279ed3682034d0101c6c82d8d157bb4",
+        "basis": "preserved R038 output, not a new execution"
+      },
+      "rejection_state_requirement": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "X39-01",
+      "status": "pending_X9_evidence"
+    },
+    {
+      "id": "X39-02",
+      "status": "pending_X9_evidence"
+    },
+    {
+      "id": "X39-03",
+      "status": "pending_X9_evidence"
+    },
+    {
+      "id": "X39-04",
+      "status": "pending_X9_evidence"
+    },
+    {
+      "id": "X39-05",
+      "status": "pending_X9_evidence"
+    },
+    {
+      "id": "X39-06",
+      "status": "pending_X9_evidence"
+    },
+    {
+      "id": "X39-07",
+      "status": "pending_X9_evidence"
+    }
+  ],
+  "comparison_design": [
+    "canonical exact vs reduced-representation exact",
+    "reduced-representation exact vs HNSW same representation"
+  ],
+  "specification": "RECONCILIACAO_X9_R039.md",
+  "expected_receipt_schema": "R038.x9-deployment-receipt.v1",
+  "mandatory_provenance": [
+    "implementation commit",
+    "specification manifest",
+    "model and tokenizer revision/hash",
+    "corpus snapshot",
+    "source revision and occurrence",
+    "raw results and errors",
+    "actual GPU UUID/resource measurements",
+    "BUS reservation and release evidence for hardware execution"
+  ],
+  "contract_transfer_case_counts": {
+    "R038_cases": 5,
+    "R037_historical_cases": 1,
+    "full_original_suite": false
+  },
+  "original_expectations_source": {
+    "path_relative_to_R039": "../R038/execucao/EXPECTED_OFFLINE.json",
+    "sha256": "5076d7ae7cc6a19735d6a7afc9c39226028ddc9e4d46aeba92e74c397c466ca3"
+  }
+}

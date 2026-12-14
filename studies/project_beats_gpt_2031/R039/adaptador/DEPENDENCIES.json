@@ -1,0 +1,48 @@
+{
+  "origin": "R038 frozen source copies, read-only references; only offline validator is imported",
+  "dependencies": [
+    {
+      "path": "vendor/ADAPTADOR_CAPTURA_R038.md",
+      "source_relative_path": "ADAPTADOR_CAPTURA_R038.md",
+      "bytes": 5460,
+      "sha256": "98d6ac34400c34b2c435b8f8461ec4e67d76691b82afd1efa6f3f688d272eee6"
+    },
+    {
+      "path": "vendor/ADENDO_CONTRATO_R037.md",
+      "source_relative_path": "vendor/ADENDO_CONTRATO_R037.md",
+      "bytes": 2386,
+      "sha256": "97a48d02129f249831336ca35be5a52dd4c8869d1956dd653c0959a6d29c7720"
+    },
+    {
+      "path": "vendor/CONTRATO_R037.md",
+      "source_relative_path": "vendor/CONTRATO_R037.md",
+      "bytes": 7734,
+      "sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9"
+    },
+    {
+      "path": "vendor/CONTRATO_R038.md",
+      "source_relative_path": "CONTRATO_R038.md",
+      "bytes": 6321,
+      "sha256": "50118ea898678916641e8f48cb35ad14029c4abaf3e2f36124b2da407230acd0"
+    },
+    {
+      "path": "vendor/INTERFACE_R038.json",
+      "source_relative_path": "INTERFACE_R038.json",
+      "bytes": 4000,
+      "sha256": "d0ba24d070390c316c104649002cec0fd9b304073cec32edb09fbcf1adb27a40"
+    },
+    {
+      "path": "vendor/pipe_capture_READ_ONLY_SOURCE.py",
+      "source_relative_path": "pipe_capture.py",
+      "bytes": 16073,
+      "sha256": "b0dc5a906752c74ce83628620a09f44946d432ce025f08af6c42e69e16b1c575"
+    },
+    {
+      "path": "vendor/validator_r038.py",
+      "source_relative_path": "validator.py",
+      "bytes": 12434,
+      "sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9"
+    }
+  ],
+  "source_base": "R038/execucao"
+}

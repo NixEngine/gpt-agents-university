@@ -1,0 +1,527 @@
+{
+  "schema": "GPT2031.R039.coordination-review.X9.v1",
+  "created_at_utc": "2026-12-14T06:38:16.182432+00:00",
+  "reviewer": "GPT.2031 independent recovery/review branch",
+  "scope": "Documentary review and byte/hash comparison only; no new validator run, X9 or pipe campaign",
+  "reviewed_files": [
+    {
+      "path": "/workspace/scratch/25860805d756/gpt2031/R039/historico_coordenacao/pre_revisao_RECONCILIACAO_X9_R039.md",
+      "bytes": 8021,
+      "sha256": "c35fae91c5477a98227fca11ba92a11da75c7643a52f5e70c8eb086a09f29c62"
+    },
+    {
+      "path": "/workspace/scratch/25860805d756/gpt2031/R039/historico_coordenacao/pre_revisao_REQUISITOS_X9_R039.json",
+      "bytes": 4369,
+      "sha256": "86716dfc65727fb17db67ac83cdd01c63e4bdf4262f5e4ad0dcda4ba65b20db4"
+    },
+    {
+      "path": "/workspace/scratch/25860805d756/gpt2031/R039/REGISTRO_FONTES_R039.json",
+      "bytes": 1965,
+      "sha256": "787e6f88c27b6df6115779a1af33490f79119ae2b865ce15007be3b398214de3"
+    }
+  ],
+  "assessment": "No factual conflict found in source attribution, versions, precision or recorded fixture outcomes. Add exact final-state machine expectations before treating the six-input transfer as an acceptance contract.",
+  "findings": [
+    {
+      "id": "X9-REVIEW-F01",
+      "severity": "medium",
+      "scope": "machine acceptance criteria",
+      "status": "recommend_correction_before_using_as_acceptance",
+      "file": "REQUISITOS_X9_R039.json",
+      "finding": "Transfer records preserve expected accepted/failure but omit the original expected final-state checks. Those two fields alone do not verify P02 consuming the single permit or negatives leaving the prior valid state unchanged. Markdown requests before/after states, but the machine transfer lacks their expected values.",
+      "recommended_change": "Include the exact original checks from EXPECTED_OFFLINE.json, and recorded accepted_events/failure.event_index with explicit provenance. Do not count these documentary checks as new tests or X9 results."
+    },
+    {
+      "id": "X9-REVIEW-F02",
+      "severity": "low",
+      "scope": "coverage wording",
+      "status": "recommend_clarification",
+      "file": "RECONCILIACAO_X9_R039.md and REQUISITOS_X9_R039.json",
+      "finding": "The six transfer inputs consist of five R038 cases plus one historical R037 comparison. They are a targeted subset of the prior eight R038 cases plus historical comparison, rather than the full R038 test suite. H01 is correctly labeled historical already.",
+      "recommended_change": "State five R038 plus one historical R037 and the targeted dual-budget scope explicitly; do not imply six new-profile or complete compatibility cases."
+    },
+    {
+      "id": "X9-REVIEW-F03",
+      "severity": "informational",
+      "scope": "comparison wording",
+      "status": "optional_precision",
+      "file": "RECONCILIACAO_X9_R039.md table X39-04",
+      "finding": "The phrase two independent comparisons can be read as statistical independence, though both comparisons intentionally share snapshot, profile, queries and the reduced representation. The methods isolate two error sources but independence was not established.",
+      "recommended_change": "Prefer two separate comparisons or comparisons with distinct controls; retain the described exact-canonical versus exact-reduced and exact-reduced versus ANN design."
+    }
+  ],
+  "checks": [
+    {
+      "id": "D01",
+      "description": "Gemini source byte count and SHA256 match source register",
+      "result": "matched"
+    },
+    {
+      "id": "D02",
+      "description": "R037, validity_contract_tests 6/6, 1824 documents, 431685 chunks, PostgreSQL17.12/pgvector0.8.0 and processing in progress faithfully attributed to peer report",
+      "result": "matched"
+    },
+    {
+      "id": "D03",
+      "description": "No X9 execution, database ingestion, CUDA or physical validation is attributed to this coordinating round",
+      "result": "matched"
+    },
+    {
+      "id": "D04",
+      "description": "All six fixture sizes, SHA256, schemas and expected accepted/failure match preserved R038 files/results",
+      "result": "matched"
+    },
+    {
+      "id": "D05",
+      "description": "Retry-budget then write-call-budget validation order matches R038 contract and source code",
+      "result": "matched"
+    },
+    {
+      "id": "D06",
+      "description": "R038.embedding-profile.v1 fixes dtype float32-le; FP16 calculation versus canonical bytes versus halfvec index distinction is preserved",
+      "result": "matched"
+    },
+    {
+      "id": "D07",
+      "description": "pgvector0.8.0 cached README blob/SHA256/size match register; exact and approximate search and halfvec sections support documentary claims",
+      "result": "matched"
+    },
+    {
+      "id": "D08",
+      "description": "SQLite REPLACE/delete-trigger statement matches primary source cache and preserved R038 specification; no stronger immutability claim is made",
+      "result": "matched"
+    },
+    {
+      "id": "D09",
+      "description": "R038.x9-deployment-receipt.v1 identifier and required fields cited align with actual schema",
+      "result": "matched"
+    },
+    {
+      "id": "D10",
+      "description": "Halfvec derivation is proposed and not represented as an already implemented field extension to the exact R038 profile schema",
+      "result": "matched_with_scope"
+    }
+  ],
+  "transfer_cases": [
+    {
+      "name": "H01_R037_pending_permit.json",
+      "source_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/fixtures/H01_R037_pending_permit.json",
+      "source_sha256": "b2d824f603ad7bb26cf0b6d6256f4b1f4c882a8aab49d944c9e491aa7efc4ff8",
+      "source_bytes": 6323,
+      "registered_hash_matches": true,
+      "registered_bytes_match": true,
+      "registered_schema_matches": true,
+      "registered_outcome_matches": true,
+      "original_preregistered_final_checks": {
+        "calls": 2,
+        "retry_permit_outstanding": true
+      },
+      "recorded_r038_result_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/offline_run_001/H01_R037_pending_permit.stdout.json",
+      "recorded_result_sha256": "5ea89f45d998c2494a1e329454d12c253ed966ba8767222ab89419a615ff7689",
+      "recorded_accepted_events": 5,
+      "recorded_failure_event_index": null,
+      "recorded_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": true,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "new_execution_performed": false
+    },
+    {
+      "name": "N01_no_call_budget.json",
+      "source_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/fixtures/N01_no_call_budget.json",
+      "source_sha256": "bd664928b52f50e2fa6a424c7138e5ec5123c6c9a8308abe9b641ece202a8fe9",
+      "source_bytes": 6323,
+      "registered_hash_matches": true,
+      "registered_bytes_match": true,
+      "registered_schema_matches": true,
+      "registered_outcome_matches": true,
+      "original_preregistered_final_checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      },
+      "recorded_r038_result_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/offline_run_001/N01_no_call_budget.stdout.json",
+      "recorded_result_sha256": "520434e6d33ddb38fbe9ab67169ef5a7354f227a3991ffffd4e66f171310f8ee",
+      "recorded_accepted_events": 4,
+      "recorded_failure_event_index": 4,
+      "recorded_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "new_execution_performed": false
+    },
+    {
+      "name": "N02_no_retry_budget.json",
+      "source_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/fixtures/N02_no_retry_budget.json",
+      "source_sha256": "c3f2230bb215f56f2e1e22556a9fac3518e154dcaf7b09cdfe8da267a1f0fb42",
+      "source_bytes": 6323,
+      "registered_hash_matches": true,
+      "registered_bytes_match": true,
+      "registered_schema_matches": true,
+      "registered_outcome_matches": true,
+      "original_preregistered_final_checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      },
+      "recorded_r038_result_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/offline_run_001/N02_no_retry_budget.stdout.json",
+      "recorded_result_sha256": "e9f8746cf511859661fb3c001d1fe3ff2127660ecd5056480b74e3c9426d685c",
+      "recorded_accepted_events": 4,
+      "recorded_failure_event_index": 4,
+      "recorded_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "new_execution_performed": false
+    },
+    {
+      "name": "N03_both_budgets_exhausted.json",
+      "source_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/fixtures/N03_both_budgets_exhausted.json",
+      "source_sha256": "32bfd2594009f8842a8261593c38bd043d1372c732600a42ba134c8eda03bad2",
+      "source_bytes": 6323,
+      "registered_hash_matches": true,
+      "registered_bytes_match": true,
+      "registered_schema_matches": true,
+      "registered_outcome_matches": true,
+      "original_preregistered_final_checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      },
+      "recorded_r038_result_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/offline_run_001/N03_both_budgets_exhausted.stdout.json",
+      "recorded_result_sha256": "e9f8746cf511859661fb3c001d1fe3ff2127660ecd5056480b74e3c9426d685c",
+      "recorded_accepted_events": 4,
+      "recorded_failure_event_index": 4,
+      "recorded_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "new_execution_performed": false
+    },
+    {
+      "name": "P01_permit_both_budgets.json",
+      "source_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/fixtures/P01_permit_both_budgets.json",
+      "source_sha256": "c05f7bc64a94bfecbef135108c224bbb89be5a40f473ad74a1b6f0d649bff0ab",
+      "source_bytes": 6323,
+      "registered_hash_matches": true,
+      "registered_bytes_match": true,
+      "registered_schema_matches": true,
+      "registered_outcome_matches": true,
+      "original_preregistered_final_checks": {
+        "calls": 2,
+        "accepted_prefix_bytes": 256,
+        "retry_permit_outstanding": true
+      },
+      "recorded_r038_result_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/offline_run_001/P01_permit_both_budgets.stdout.json",
+      "recorded_result_sha256": "2d682b56ca39531efd30b2e24068120177eaf90df3310cfb529af2e090dd022c",
+      "recorded_accepted_events": 5,
+      "recorded_failure_event_index": null,
+      "recorded_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": true,
+        "terminal_write": false,
+        "would_block_call": "w2"
+      },
+      "new_execution_performed": false
+    },
+    {
+      "name": "P02_retry_consumes_permit.json",
+      "source_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/fixtures/P02_retry_consumes_permit.json",
+      "source_sha256": "c2b9dcb0a7b4756ab56bf8061b78fc148d1981b4de39f720b456aa154dd52d2a",
+      "source_bytes": 8085,
+      "registered_hash_matches": true,
+      "registered_bytes_match": true,
+      "registered_schema_matches": true,
+      "registered_outcome_matches": true,
+      "original_preregistered_final_checks": {
+        "calls": 3,
+        "accepted_prefix_bytes": 512,
+        "retries_consumed": 1,
+        "retry_permit_outstanding": false
+      },
+      "recorded_r038_result_file": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/offline_run_001/P02_retry_consumes_permit.stdout.json",
+      "recorded_result_sha256": "2222573dd136eb9ff2e3308ca01476be0279ed3682034d0101c6c82d8d157bb4",
+      "recorded_accepted_events": 6,
+      "recorded_failure_event_index": null,
+      "recorded_final": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 256,
+        "retries_consumed": 1,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": null
+      },
+      "new_execution_performed": false
+    }
+  ],
+  "x9_execution": false,
+  "new_capture_campaigns": 0,
+  "new_validator_executions": 0,
+  "files_under_review_modified": false,
+  "initial_review_hash_correction_note": "The coordinator applied the announced corrections concurrently with initial report creation. Initial findings refer to the preserved pre_revisao files; their hashes are recorded here. Current versions were separately compared in the addendum.",
+  "addendum": {
+    "created_at_utc": "2026-12-14T06:38:53.477788+00:00",
+    "reviewed_files": [
+      {
+        "path": "/workspace/scratch/25860805d756/gpt2031/R039/RECONCILIACAO_X9_R039.md",
+        "bytes": 8585,
+        "sha256": "0e1e802e04011b0d833fed624346a8a08c30a5e5cf600c536221565cf9d57bb6"
+      },
+      {
+        "path": "/workspace/scratch/25860805d756/gpt2031/R039/REQUISITOS_X9_R039.json",
+        "bytes": 14299,
+        "sha256": "8f2fc29ca4dce632d77da62130992d56561b8f5f5e8a2fd73bbe7628f60ac815"
+      },
+      {
+        "path": "/workspace/scratch/25860805d756/gpt2031/R039/REGISTRO_FONTES_R039.json",
+        "bytes": 1965,
+        "sha256": "787e6f88c27b6df6115779a1af33490f79119ae2b865ce15007be3b398214de3"
+      }
+    ],
+    "scope": "Directed review of coordination deltas, no execution",
+    "result": "approved_documentary_with_optional_wording_note",
+    "case_checks": [
+      {
+        "name": "H01_R037_pending_permit.json",
+        "original_final_checks_match": true,
+        "accepted_events_match": true,
+        "failure_event_index_matches": true,
+        "full_reference_state_matches": true,
+        "reference_result_sha256_matches": true,
+        "rejected_state_rule_present": true
+      },
+      {
+        "name": "N01_no_call_budget.json",
+        "original_final_checks_match": true,
+        "accepted_events_match": true,
+        "failure_event_index_matches": true,
+        "full_reference_state_matches": true,
+        "reference_result_sha256_matches": true,
+        "rejected_state_rule_present": true
+      },
+      {
+        "name": "N02_no_retry_budget.json",
+        "original_final_checks_match": true,
+        "accepted_events_match": true,
+        "failure_event_index_matches": true,
+        "full_reference_state_matches": true,
+        "reference_result_sha256_matches": true,
+        "rejected_state_rule_present": true
+      },
+      {
+        "name": "N03_both_budgets_exhausted.json",
+        "original_final_checks_match": true,
+        "accepted_events_match": true,
+        "failure_event_index_matches": true,
+        "full_reference_state_matches": true,
+        "reference_result_sha256_matches": true,
+        "rejected_state_rule_present": true
+      },
+      {
+        "name": "P01_permit_both_budgets.json",
+        "original_final_checks_match": true,
+        "accepted_events_match": true,
+        "failure_event_index_matches": true,
+        "full_reference_state_matches": true,
+        "reference_result_sha256_matches": true,
+        "rejected_state_rule_present": true
+      },
+      {
+        "name": "P02_retry_consumes_permit.json",
+        "original_final_checks_match": true,
+        "accepted_events_match": true,
+        "failure_event_index_matches": true,
+        "full_reference_state_matches": true,
+        "reference_result_sha256_matches": true,
+        "rejected_state_rule_present": true
+      }
+    ],
+    "all_case_checks_matched": true,
+    "case_counts_reported": {
+      "R038_cases": 5,
+      "R037_historical_cases": 1,
+      "full_original_suite": false
+    },
+    "actual_counts": {
+      "R038_cases": 5,
+      "R037_historical_cases": 1
+    },
+    "original_expected_source": {
+      "path_relative_to_R039": "../R038/execucao/EXPECTED_OFFLINE.json",
+      "sha256": "5076d7ae7cc6a19735d6a7afc9c39226028ddc9e4d46aeba92e74c397c466ca3"
+    },
+    "findings_resolution": {
+      "X9-REVIEW-F01": "resolved: preregistered final checks, accepted event counts, failure indices, full recorded reference state and result hashes all match preserved sources",
+      "X9-REVIEW-F02": "resolved: Markdown explicitly says five R038 cases plus one historical R037 and targeted subset",
+      "X9-REVIEW-F03": "optional editorial note only; no material factual defect or execution requested"
+    },
+    "modified_files_under_review": false,
+    "original_expectations_hash_matches": true
+  },
+  "final_assessment": "Approved for documentary integration: findings F01 and F02 corrected and exact added values checked. F03 optional wording precision remains."
+}

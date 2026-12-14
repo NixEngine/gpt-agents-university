@@ -1,0 +1,13 @@
+{
+  "fixture_id": "M06",
+  "target_case": "C04",
+  "description": "byte100 xor1; new synthetic pin",
+  "changed_path": "C04/writes/C04-W01.accepted.bin",
+  "before_bytes": 256,
+  "before_sha256": "c98cbc5c26d6447693f5ccb2b6e767c8c952670118af13cf9bdbed54d211a431",
+  "after_bytes": 256,
+  "after_sha256": "dad11847ee593cd45cfaac449eb8fc8f0f5c6eb3b5b2e0d657545f99ec0cf734",
+  "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+  "derived_manifest": true,
+  "synthetic_not_a_new_capture": true
+}

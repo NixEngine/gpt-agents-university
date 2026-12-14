@@ -1,0 +1,201 @@
+{
+  "schema": "GPT2031.R039.adapter-run.v1",
+  "rule_version": "R039.capture-map.v1",
+  "source_integrity": {
+    "status": "matched",
+    "differences": [],
+    "file_count": 58,
+    "total_bytes": 158226,
+    "empty_files": 10,
+    "meaning": "Equality to supplied content pin only; no origin authentication",
+    "manifest_sha256": "92dc10b2302868a0c03f9104538213dd0788545ef6a1e80758a5605217295342"
+  },
+  "policy_sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781",
+  "new_capture_campaigns": 0,
+  "new_child_processes": 0,
+  "X9": false,
+  "GPU": false,
+  "cases": [
+    {
+      "case_id": "C01",
+      "capture_status": "unsupported_or_incomplete",
+      "candidate_events": 4,
+      "validator_accepted_prefix": true,
+      "validation_final": {
+        "accepted_prefix_bytes": 4096,
+        "remaining_unaccepted_bytes": 4096,
+        "calls": 2,
+        "retries_consumed": 0,
+        "terminal_write": false,
+        "would_block_call": "C01-W02",
+        "retry_permit_outstanding": false,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_duplicates": 0,
+        "direct_ack_coverage_bytes": 4096,
+        "inferred_coverage_bytes": 0,
+        "retrospective_coverage_bytes": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "status": "present",
+            "covered_bytes": 4096,
+            "coverage_count": 4096
+          },
+          "inferred_under_declared_protocol": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "retrospective_record": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          }
+        },
+        "physical_consumed_bytes": null
+      },
+      "issues": [
+        {
+          "code": "missing_observed_retry_permission",
+          "message": "No recorded permission exists for this retry",
+          "source_refs": [
+            {
+              "source_path": "C01/observer.jsonl",
+              "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+              "byte_offset": 12785,
+              "byte_length": 349,
+              "record_sha256": "0381418f6fe57ea04f7afb7abc408adf90ea6e6ac74b4995d8160ab0b7c2e7f6",
+              "raw_seq": 14,
+              "line": 15,
+              "json_pointer": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C02",
+      "capture_status": "completed_capture_projection",
+      "candidate_events": 1,
+      "validator_accepted_prefix": true,
+      "validation_final": {
+        "accepted_prefix_bytes": 0,
+        "remaining_unaccepted_bytes": 256,
+        "calls": 1,
+        "retries_consumed": 0,
+        "terminal_write": true,
+        "would_block_call": null,
+        "retry_permit_outstanding": false,
+        "child_exit": null,
+        "direct_ack_count_unique": 0,
+        "direct_ack_duplicates": 0,
+        "direct_ack_coverage_bytes": 0,
+        "inferred_coverage_bytes": 0,
+        "retrospective_coverage_bytes": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "inferred_under_declared_protocol": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "retrospective_record": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          }
+        },
+        "physical_consumed_bytes": null
+      },
+      "issues": []
+    },
+    {
+      "case_id": "C03",
+      "capture_status": "interrupted_capture_projection",
+      "candidate_events": 0,
+      "validator_accepted_prefix": true,
+      "validation_final": {
+        "accepted_prefix_bytes": 0,
+        "remaining_unaccepted_bytes": 256,
+        "calls": 0,
+        "retries_consumed": 0,
+        "terminal_write": false,
+        "would_block_call": null,
+        "retry_permit_outstanding": false,
+        "child_exit": null,
+        "direct_ack_count_unique": 0,
+        "direct_ack_duplicates": 0,
+        "direct_ack_coverage_bytes": 0,
+        "inferred_coverage_bytes": 0,
+        "retrospective_coverage_bytes": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "inferred_under_declared_protocol": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "retrospective_record": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          }
+        },
+        "physical_consumed_bytes": null
+      },
+      "issues": []
+    },
+    {
+      "case_id": "C04",
+      "capture_status": "completed_capture_projection",
+      "candidate_events": 3,
+      "validator_accepted_prefix": true,
+      "validation_final": {
+        "accepted_prefix_bytes": 256,
+        "remaining_unaccepted_bytes": 0,
+        "calls": 1,
+        "retries_consumed": 0,
+        "terminal_write": false,
+        "would_block_call": null,
+        "retry_permit_outstanding": false,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_duplicates": 0,
+        "direct_ack_coverage_bytes": 256,
+        "inferred_coverage_bytes": 0,
+        "retrospective_coverage_bytes": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "status": "present",
+            "covered_bytes": 256,
+            "coverage_count": 256
+          },
+          "inferred_under_declared_protocol": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "retrospective_record": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          }
+        },
+        "physical_consumed_bytes": null
+      },
+      "issues": []
+    }
+  ],
+  "status": "projected_with_explicit_completeness",
+  "complete_capture_projections": 2,
+  "interrupted_capture_projections": 1,
+  "unsupported_or_incomplete_cases": 1
+}

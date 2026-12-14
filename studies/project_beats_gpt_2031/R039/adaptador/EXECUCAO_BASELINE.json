@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "python3",
+    "-B",
+    "adapter.py",
+    "--source",
+    "inputs/capture_run_001",
+    "--manifest",
+    "SOURCE_MANIFEST.json",
+    "--policy",
+    "POLICY.json",
+    "--output",
+    "run_001"
+  ],
+  "working_directory": "adaptador",
+  "exit_code": 0,
+  "stdout_file": "RUN_001.stdout.json",
+  "stderr_file": "RUN_001.stderr.txt",
+  "stdout_bytes": 5611,
+  "stderr_bytes": 0,
+  "adapter_sha256": "9fdf9a19517297be28e9b31de6fc04d0426ecb908beb8fe41e298055659bfcbe",
+  "mode": "offline projection of original captured bytes; imports only frozen offline validator; no captured source executed",
+  "timestamp_utc": "2026-12-14T06:35:17Z"
+}

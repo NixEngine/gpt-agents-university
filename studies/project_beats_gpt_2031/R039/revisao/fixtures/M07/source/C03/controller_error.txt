@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/pipe_capture.py", line 142, in run_case
+    j.fail=True;j.append('journal_failure_probe',{'no_data_write_started':True})
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/pipe_capture.py", line 21, in append
+    if self.fail:raise InjectedJournalFailure('Injected permanent journal failure before event '+kind)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+InjectedJournalFailure: Injected permanent journal failure before event journal_failure_probe

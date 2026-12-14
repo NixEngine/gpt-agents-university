@@ -1,0 +1,76 @@
+{
+  "interface_id": "GPT2031.R039.capture-adapter.v1",
+  "rule_version": "R039.capture-map.v1",
+  "source_schema": "R038.pipe-capture.v1",
+  "target_schema": "R038.write-contract.v1",
+  "execution": "offline only",
+  "ingestion_must_execute_code": false,
+  "entrypoint": "adapter.py",
+  "CLI": [
+    "python3",
+    "-B",
+    "adapter.py",
+    "--source",
+    "inputs/capture_run_001",
+    "--manifest",
+    "SOURCE_MANIFEST.json",
+    "--policy",
+    "POLICY.json",
+    "--output",
+    "NEW_DIRECTORY"
+  ],
+  "dependencies": "Python3 standard library and pinned vendor/validator_r038.py",
+  "output_paths": [
+    "INVENTORY.json",
+    "SOURCE_INTEGRITY.json",
+    "POLICY_USED.json",
+    "RUN_RESULT.json",
+    "Cxx/RESULT.json",
+    "Cxx/CANDIDATE.json",
+    "Cxx/VALIDATION.json",
+    "Cxx/PROVENANCE.json"
+  ],
+  "statuses": {
+    "source_integrity": [
+      "matched",
+      "mismatch"
+    ],
+    "capture_completeness": [
+      "completed_capture_projection",
+      "interrupted_capture_projection",
+      "unsupported_or_incomplete"
+    ]
+  },
+  "acceptance_semantics": "validator accepted=true applies only to candidate prefix; never promote to whole capture or physical delivery certification",
+  "CLI_exit_semantics": {
+    "0": "no integrity or mapping refusal; interrupted source captures remain explicitly interrupted",
+    "2": "integrity/mapping/expected file-system refusal; inspect saved result/stdout",
+    "unexpected_runtime_failure": "normal Python exception retained on stderr, not an accepted/rejected contract result"
+  },
+  "required_consumer_fields": [
+    "source_integrity",
+    "capture_completeness",
+    "candidate_contract",
+    "validation",
+    "provenance",
+    "raw_event_accounting",
+    "cleanup_evidence"
+  ],
+  "derivations_must_remain_explicit": [
+    "attempt_id",
+    "ack_id",
+    "read_command.start",
+    "read_command.ack_expected",
+    "max_retries"
+  ],
+  "unsupported_extensions": [
+    "origin authentication",
+    "multi-writer",
+    "epoch restart",
+    "host/storage crash survival",
+    "physical consumption",
+    "X9 execution",
+    "GPU simulator",
+    "general arbitrary capture grammar"
+  ]
+}

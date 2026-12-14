@@ -1,0 +1,29 @@
+{
+  "case_id": "C03",
+  "script_steps_completed": false,
+  "failure": {
+    "type": "InjectedJournalFailure",
+    "message": "Injected permanent journal failure before event journal_failure_probe",
+    "observed_monotonic_ns": 46100601400599
+  },
+  "effective_pipe_capacity": 4096,
+  "intended_bytes": 256,
+  "accepted_bytes": 0,
+  "writes": [],
+  "commands": [],
+  "acks_observed_before_cleanup": [
+    {
+      "case_id": "C03",
+      "kind": "READY",
+      "read_fd": 4,
+      "run_id": "R038-9fa28aec-2b5b-4271-94af-75390904b6e2"
+    }
+  ],
+  "child_alive_before_injection": true,
+  "child_reaped": true,
+  "child_returncode": -15,
+  "cleanup_errors": [],
+  "physical_external_state": null,
+  "consumed_file_examined_by_controller": false,
+  "main_journal_events_after_injection": 0
+}

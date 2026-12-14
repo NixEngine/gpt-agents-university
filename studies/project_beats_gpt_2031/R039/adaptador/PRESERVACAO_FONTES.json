@@ -1,0 +1,9 @@
+{
+  "schema": "GPT2031.R039.source-preservation.v1",
+  "checked_utc": "2026-12-14T06:38:06.362288+00:00",
+  "original_R038_and_R039_copy_files_compared": 58,
+  "byte_or_hash_mismatches": [],
+  "original_capture_modified": false,
+  "method": "Read each original and copied file, compare length and SHA-256 with the preexecution source manifest",
+  "no_capture_reexecution": true
+}

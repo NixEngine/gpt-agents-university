@@ -1,0 +1,153 @@
+{
+  "C01": {
+    "observer_events": 21,
+    "child_events": 13,
+    "write_results": [
+      {
+        "seq": 7,
+        "begin_ns": 46100431702116,
+        "end_ns": 46100431708065,
+        "errno": null,
+        "offset": 0,
+        "requested": 8192,
+        "returned": 4096,
+        "status": "progress",
+        "write_id": "C01-W01"
+      },
+      {
+        "seq": 9,
+        "begin_ns": 46100435142846,
+        "end_ns": 46100435164598,
+        "errno": 11,
+        "exception": "BlockingIOError",
+        "message": "[Errno 11] Resource temporarily unavailable",
+        "offset": 4096,
+        "requested": 4096,
+        "returned": null,
+        "status": "would_block",
+        "write_id": "C01-W02"
+      },
+      {
+        "seq": 15,
+        "begin_ns": 46100461611585,
+        "end_ns": 46100461615490,
+        "errno": null,
+        "offset": 4096,
+        "requested": 4096,
+        "returned": 4096,
+        "status": "progress",
+        "write_id": "C01-W03"
+      }
+    ],
+    "read_commands": [
+      {
+        "seq": 10,
+        "command": {
+          "bytes": 4096,
+          "id": "C01-R01",
+          "op": "READ"
+        }
+      },
+      {
+        "seq": 16,
+        "command": {
+          "bytes": 4096,
+          "id": "C01-R02",
+          "op": "READ"
+        }
+      }
+    ],
+    "ack_observer_sequences": [
+      12,
+      18
+    ],
+    "retry_observer_sequences": [
+      13
+    ],
+    "snapshot_script_completed": true,
+    "snapshot_failure": null,
+    "cleanup_returncode": 0,
+    "cleanup_reaped": true,
+    "consumed_bytes": 8192
+  },
+  "C02": {
+    "observer_events": 13,
+    "child_events": 7,
+    "write_results": [
+      {
+        "seq": 10,
+        "begin_ns": 46100548046358,
+        "end_ns": 46100548058787,
+        "errno": 32,
+        "exception": "BrokenPipeError",
+        "message": "[Errno 32] Broken pipe",
+        "offset": 0,
+        "requested": 256,
+        "returned": null,
+        "status": "terminal",
+        "write_id": "C02-W01"
+      }
+    ],
+    "read_commands": [],
+    "ack_observer_sequences": [],
+    "retry_observer_sequences": [],
+    "snapshot_script_completed": true,
+    "snapshot_failure": null,
+    "cleanup_returncode": 0,
+    "cleanup_reaped": true,
+    "consumed_bytes": 0
+  },
+  "C03": {
+    "observer_events": 7,
+    "child_events": 2,
+    "write_results": [],
+    "read_commands": [],
+    "ack_observer_sequences": [],
+    "retry_observer_sequences": [],
+    "snapshot_script_completed": false,
+    "snapshot_failure": {
+      "type": "InjectedJournalFailure",
+      "message": "Injected permanent journal failure before event journal_failure_probe",
+      "observed_monotonic_ns": 46100601400599
+    },
+    "cleanup_returncode": -15,
+    "cleanup_reaped": true,
+    "consumed_bytes": 0
+  },
+  "C04": {
+    "observer_events": 13,
+    "child_events": 8,
+    "write_results": [
+      {
+        "seq": 7,
+        "begin_ns": 46100979017537,
+        "end_ns": 46100979034202,
+        "errno": null,
+        "offset": 0,
+        "requested": 256,
+        "returned": 256,
+        "status": "progress",
+        "write_id": "C04-W01"
+      }
+    ],
+    "read_commands": [
+      {
+        "seq": 8,
+        "command": {
+          "bytes": 256,
+          "id": "C04-R01",
+          "op": "READ"
+        }
+      }
+    ],
+    "ack_observer_sequences": [
+      10
+    ],
+    "retry_observer_sequences": [],
+    "snapshot_script_completed": true,
+    "snapshot_failure": null,
+    "cleanup_returncode": 0,
+    "cleanup_reaped": true,
+    "consumed_bytes": 256
+  }
+}

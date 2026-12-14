@@ -1,0 +1,3 @@
+{"bytes":4096,"id":"C01-R01","op":"READ"}
+{"bytes":4096,"id":"C01-R02","op":"READ"}
+{"id":"C01-R03","op":"EXIT"}

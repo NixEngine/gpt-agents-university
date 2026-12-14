@@ -1,0 +1,13 @@
+{
+  "fixture_id": "M07",
+  "target_case": "C04",
+  "description": "remove write_intent; renumber surviving seq",
+  "changed_path": "C04/observer.jsonl",
+  "before_bytes": 4568,
+  "before_sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2",
+  "after_bytes": 4246,
+  "after_sha256": "0116cdde7ee229de93cc2927c387fc898a20e88ecc19af3ea9e4acb8be06a930",
+  "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+  "derived_manifest": true,
+  "synthetic_not_a_new_capture": true
+}

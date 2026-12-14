@@ -1,0 +1,70 @@
+{
+  "schema": "GPT2031.R039.adapter-preregister.v1",
+  "created_utc": "2026-12-14T06:32:00.662115+00:00",
+  "registered_before_adapter_implementation_and_execution": true,
+  "task": "Implement preserved-capture to R038 contract projection with source integrity, distinct evidence channels, event provenance and interruption retention",
+  "source_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+  "policy_sha256": "7179f3eaf68dbdfe068a8332845f779ec7ac8e326828627a52630d8f7b562781",
+  "baseline_expectations": {
+    "C01": {
+      "events": 8,
+      "calls": 3,
+      "accepted_prefix_bytes": 8192,
+      "direct_ack_coverage_bytes": 8192,
+      "retries_consumed": 1,
+      "terminal_write": false,
+      "capture_status": "completed_capture_projection"
+    },
+    "C02": {
+      "events": 1,
+      "calls": 1,
+      "accepted_prefix_bytes": 0,
+      "direct_ack_coverage_bytes": 0,
+      "retries_consumed": 0,
+      "terminal_write": true,
+      "capture_status": "completed_capture_projection"
+    },
+    "C03": {
+      "events": 0,
+      "calls": 0,
+      "accepted_prefix_bytes": 0,
+      "direct_ack_coverage_bytes": 0,
+      "retries_consumed": 0,
+      "terminal_write": false,
+      "capture_status": "interrupted_capture_projection"
+    },
+    "C04": {
+      "events": 3,
+      "calls": 1,
+      "accepted_prefix_bytes": 256,
+      "direct_ack_coverage_bytes": 256,
+      "retries_consumed": 0,
+      "terminal_write": false,
+      "capture_status": "completed_capture_projection"
+    }
+  },
+  "shared_expectations": {
+    "validator_accepts_supported_prefix": true,
+    "child_exit": null,
+    "inferred_coverage_bytes": 0,
+    "retrospective_coverage_bytes": 0,
+    "physical_consumed_bytes": null,
+    "source_files": 58,
+    "source_bytes": 158602,
+    "source_empty_files": 10,
+    "new_capture_campaigns": 0
+  },
+  "review": "independent mutation and provenance audit delegated by parent; no repetition of captured physical effects",
+  "planned_refusals": [
+    "source_hash_mismatch",
+    "missing_or_extra_source_path",
+    "write_intent_without_result",
+    "orphan_write_result",
+    "partial_command",
+    "partial_stdout_control_record",
+    "unsupported_errno",
+    "missing_observed_retry_permission",
+    "wrong_payload_or_ack_content"
+  ],
+  "scope": "finite mapping of existing R038 profile only; not general process authentication, multi-writer, crash persistence or X9 deployment"
+}

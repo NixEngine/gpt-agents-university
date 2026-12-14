@@ -1,0 +1,706 @@
+{
+  "schema": "GPT2031.R039.capture-projection.v1",
+  "case_id": "C02",
+  "rule_version": "R039.capture-map.v1",
+  "source_integrity": {
+    "status": "matched",
+    "differences": [],
+    "file_count": 58,
+    "total_bytes": 157666,
+    "empty_files": 10,
+    "meaning": "Equality to supplied content pin only; no origin authentication",
+    "manifest_sha256": "679e99bac849f45828ffde8fa55b7f346381f1f9ac09926713c55f100cc7cae1"
+  },
+  "capture_completeness": {
+    "status": "completed_capture_projection",
+    "projection_stopped_at": null,
+    "issues": [],
+    "script_steps_completed_reported": true,
+    "failure_reported": null,
+    "snapshot_source_ref": {
+      "source_path": "C02/CONTROLLER_SNAPSHOT.json",
+      "source_sha256": "70a157013b5e3331d83612eb4240f7c89438d75601d73db0e56d6ea949af7935",
+      "byte_offset": 0,
+      "byte_length": 1186,
+      "raw_seq": null,
+      "json_pointer": null
+    },
+    "whole_capture_certified_by_contract": false,
+    "meaning": "Contract judgment covers only the projected byte-evidence prefix; C03 remains interrupted"
+  },
+  "candidate_contract": {
+    "schema": "R038.write-contract.v1",
+    "attempt_id": "R038-9fa28aec-2b5b-4271-94af-75390904b6e2:C02",
+    "payload_hex": "000000000000000087ee142094dff734094d0c9ff185f4849b77ea69276cf9980c728951a8b7bc3343855d37a4d8a83cc974e9efad94a65e1758170400570ce61521135cd340b75985abeae9c682d24498104de018c27b758ca9110bde875c3c8ac204d4448ac46c73c102a2f795c3614427e5190e12e33e17727ea3121336c6578fb1ad9d39a4daca026358878a21e7d08f5ea96f22c34a4a953206483dffa5ec6a449013f64b56b0ca83c0cbcf19b9d658b681af43a10bc0fea902cfdb9fa7fd6be9acf454075c00689d684e473c4ec9336a9343e1b1bb91a9d0de30de11af6ebfcd689d556575d504fc8da0b3714cc69fdce597e53646b1c114d3e7460d84",
+    "payload_sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f",
+    "block_bytes": 256,
+    "max_write_calls": 8,
+    "max_retries": 0,
+    "events": [
+      {
+        "kind": "write",
+        "call_id": "C02-W01",
+        "offset": 0,
+        "requested": 256,
+        "offered_hex": "000000000000000087ee142094dff734094d0c9ff185f4849b77ea69276cf9980c728951a8b7bc3343855d37a4d8a83cc974e9efad94a65e1758170400570ce61521135cd340b75985abeae9c682d24498104de018c27b758ca9110bde875c3c8ac204d4448ac46c73c102a2f795c3614427e5190e12e33e17727ea3121336c6578fb1ad9d39a4daca026358878a21e7d08f5ea96f22c34a4a953206483dffa5ec6a449013f64b56b0ca83c0cbcf19b9d658b681af43a10bc0fea902cfdb9fa7fd6be9acf454075c00689d684e473c4ec9336a9343e1b1bb91a9d0de30de11af6ebfcd689d556575d504fc8da0b3714cc69fdce597e53646b1c114d3e7460d84",
+        "status": "terminal",
+        "returned": null,
+        "errno": 32,
+        "accepted_hex": ""
+      }
+    ]
+  },
+  "validation": {
+    "schema": "R038.write-contract.v1",
+    "accepted": true,
+    "failure": null,
+    "accepted_events": 1,
+    "final": {
+      "accepted_prefix_bytes": 0,
+      "remaining_unaccepted_bytes": 256,
+      "calls": 1,
+      "retries_consumed": 0,
+      "terminal_write": true,
+      "would_block_call": null,
+      "retry_permit_outstanding": false,
+      "child_exit": null,
+      "direct_ack_count_unique": 0,
+      "direct_ack_duplicates": 0,
+      "direct_ack_coverage_bytes": 0,
+      "inferred_coverage_bytes": 0,
+      "retrospective_coverage_bytes": 0,
+      "evidence_status": {
+        "direct_ack": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        },
+        "inferred_under_declared_protocol": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        },
+        "retrospective_record": {
+          "status": "absent",
+          "covered_bytes": null,
+          "coverage_count": 0
+        }
+      },
+      "physical_consumed_bytes": null
+    },
+    "snapshots": [
+      {
+        "accepted_prefix_bytes": 0,
+        "remaining_unaccepted_bytes": 256,
+        "calls": 0,
+        "retries_consumed": 0,
+        "terminal_write": false,
+        "would_block_call": null,
+        "retry_permit_outstanding": false,
+        "child_exit": null,
+        "direct_ack_count_unique": 0,
+        "direct_ack_duplicates": 0,
+        "direct_ack_coverage_bytes": 0,
+        "inferred_coverage_bytes": 0,
+        "retrospective_coverage_bytes": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "inferred_under_declared_protocol": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "retrospective_record": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          }
+        },
+        "physical_consumed_bytes": null
+      },
+      {
+        "accepted_prefix_bytes": 0,
+        "remaining_unaccepted_bytes": 256,
+        "calls": 1,
+        "retries_consumed": 0,
+        "terminal_write": true,
+        "would_block_call": null,
+        "retry_permit_outstanding": false,
+        "child_exit": null,
+        "direct_ack_count_unique": 0,
+        "direct_ack_duplicates": 0,
+        "direct_ack_coverage_bytes": 0,
+        "inferred_coverage_bytes": 0,
+        "retrospective_coverage_bytes": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "inferred_under_declared_protocol": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          },
+          "retrospective_record": {
+            "status": "absent",
+            "covered_bytes": null,
+            "coverage_count": 0
+          }
+        },
+        "physical_consumed_bytes": null
+      }
+    ],
+    "semantics": "offline consistency under declared evidence; no authentication or physical consumption certification"
+  },
+  "envelope_provenance": {
+    "source_refs": [
+      {
+        "source_path": "CONFIG.json",
+        "source_sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6",
+        "byte_offset": 0,
+        "byte_length": 711,
+        "raw_seq": null,
+        "json_pointer": null
+      },
+      {
+        "source_path": "C02/intended.bin",
+        "source_sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f",
+        "byte_offset": 0,
+        "byte_length": 256,
+        "raw_seq": null,
+        "json_pointer": null
+      }
+    ],
+    "attempt_id": "derived namespace CONFIG.run_id:case_id",
+    "max_write_calls": "CONFIG.max_data_writes",
+    "max_retries": "explicit POLICY mapping budget; C01 additionally matched to recorded permit"
+  },
+  "provenance": [
+    {
+      "candidate_index": 0,
+      "candidate_kind": "write",
+      "candidate_event_sha256": "a086375c5bdc933b4f0a83e03d51a177565e2c4982bdf8f0423f69174929aacb",
+      "rule_version": "R039.capture-map.v1",
+      "rule": "recorded_complete_operation",
+      "source_refs": [
+        {
+          "source_path": "C02/observer.jsonl",
+          "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+          "byte_offset": 2718,
+          "byte_length": 321,
+          "record_sha256": "571cdba5ef9121748cfe3902b05655cc0f59ac62f7ed5c6e4de6d4cbc22d2e9c",
+          "raw_seq": 9,
+          "line": 10,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C02/observer.jsonl",
+          "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+          "byte_offset": 3039,
+          "byte_length": 408,
+          "record_sha256": "a87fadada8281a3b1d1e3f67051b5392ede3cb4c3198206021718c27ce1f2bef",
+          "raw_seq": 10,
+          "line": 11,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C02/writes/C02-W01.requested.bin",
+          "source_sha256": "00344635e93320833210cfa49bece91d57c0d75653db1499d9d0a2735f08780f",
+          "byte_offset": 0,
+          "byte_length": 256,
+          "raw_seq": null,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C02/writes/C02-W01.accepted.bin",
+          "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_offset": 0,
+          "byte_length": 0,
+          "raw_seq": null,
+          "json_pointer": null
+        }
+      ],
+      "derivations": {}
+    }
+  ],
+  "raw_event_accounting": [
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 0,
+        "byte_length": 215,
+        "record_sha256": "ff26f617f01eec0a683b8efcc44399b5b7a8e1df9e0c61d7cf75b029d6f1a3db",
+        "raw_seq": 0,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "case_started",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 215,
+        "byte_length": 244,
+        "record_sha256": "64ebe7426e99165017b63dda1f435f10b2284bc6ed591727085f05052fdabb56",
+        "raw_seq": 1,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "pipe_capacity_change_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 459,
+        "byte_length": 333,
+        "record_sha256": "a7d08a19112d32cbc2bc633e07eb41c567542c2fbd2c4140eff11feaec7c8214",
+        "raw_seq": 2,
+        "line": 3,
+        "json_pointer": null
+      },
+      "raw_kind": "pipe_configured",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 792,
+        "byte_length": 541,
+        "record_sha256": "a58354d7da827ed1cb97bd80b3cbf09fc4ee3dc028b2639d65da77ac6f6c506c",
+        "raw_seq": 3,
+        "line": 4,
+        "json_pointer": null
+      },
+      "raw_kind": "spawn_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 1333,
+        "byte_length": 208,
+        "record_sha256": "6d93a3ef2f55688af1b5dde71f8ccbe967d30bf796f99b8d7b56645eecd7a790",
+        "raw_seq": 4,
+        "line": 5,
+        "json_pointer": null
+      },
+      "raw_kind": "spawn_returned",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 1541,
+        "byte_length": 305,
+        "record_sha256": "96284baf4e56f969ce074b60080bea81d57ed84b62cbc5446323dd64c734447f",
+        "raw_seq": 5,
+        "line": 6,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_observed",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "READY/CLOSED control message is not a byte ACK"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 1846,
+        "byte_length": 254,
+        "record_sha256": "515cc40e76fec9d778c99833f77e8d0c2ddf391ece6373ffa43789a755c34a28",
+        "raw_seq": 6,
+        "line": 7,
+        "json_pointer": null
+      },
+      "raw_kind": "command_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "CLOSE/EXIT control retained; target has no equivalent without additional protocol assertions"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 2100,
+        "byte_length": 301,
+        "record_sha256": "b172b07d42eefc358f233de4bbdad886137b7dfbbda967ee056414faa4fd5d44",
+        "raw_seq": 7,
+        "line": 8,
+        "json_pointer": null
+      },
+      "raw_kind": "command_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "CLOSE/EXIT control retained; target has no equivalent without additional protocol assertions"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 2401,
+        "byte_length": 317,
+        "record_sha256": "e8aeef59dc734628cd55d71378f1e7a749c43b1bc159c6e9dda87038b564217e",
+        "raw_seq": 8,
+        "line": 9,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_observed",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "READY/CLOSED control message is not a byte ACK"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 2718,
+        "byte_length": 321,
+        "record_sha256": "571cdba5ef9121748cfe3902b05655cc0f59ac62f7ed5c6e4de6d4cbc22d2e9c",
+        "raw_seq": 9,
+        "line": 10,
+        "json_pointer": null
+      },
+      "raw_kind": "write_intent",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        0
+      ],
+      "reason": "recorded_complete_operation"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 3039,
+        "byte_length": 408,
+        "record_sha256": "a87fadada8281a3b1d1e3f67051b5392ede3cb4c3198206021718c27ce1f2bef",
+        "raw_seq": 10,
+        "line": 11,
+        "json_pointer": null
+      },
+      "raw_kind": "write_result",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        0
+      ],
+      "reason": "recorded_complete_operation"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 3447,
+        "byte_length": 254,
+        "record_sha256": "4083f1431ad966795b96cc0f434b7e0c604252463a0648c5bebb1cfd20c0aef2",
+        "raw_seq": 11,
+        "line": 12,
+        "json_pointer": null
+      },
+      "raw_kind": "command_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "CLOSE/EXIT control retained; target has no equivalent without additional protocol assertions"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/observer.jsonl",
+        "source_sha256": "835c9f652a2807829fea25210caf4babf9873080925437a839714b400535ebb9",
+        "byte_offset": 3701,
+        "byte_length": 302,
+        "record_sha256": "1db783bfc062970a4135126fcefee89ac9a673f659ce19032a3538ca93d8e228",
+        "raw_seq": 12,
+        "line": 13,
+        "json_pointer": null
+      },
+      "raw_kind": "command_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "CLOSE/EXIT control retained; target has no equivalent without additional protocol assertions"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/child.jsonl",
+        "source_sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e",
+        "byte_offset": 0,
+        "byte_length": 319,
+        "record_sha256": "a59adc1c4ec6de731082d8494552395b09f8d1d07b3ea1777685c3999070aeb7",
+        "raw_seq": 0,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/child.jsonl",
+        "source_sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e",
+        "byte_offset": 319,
+        "byte_length": 290,
+        "record_sha256": "ebfde298349f6a8fbaab27f427d81103180f200d7b4d9c94e6fa6e7737866796",
+        "raw_seq": 1,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/child.jsonl",
+        "source_sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e",
+        "byte_offset": 609,
+        "byte_length": 236,
+        "record_sha256": "b5d23e4379b79933e709058a0c898898cb5ec20fd0c3aa514ff86786db4b2079",
+        "raw_seq": 2,
+        "line": 3,
+        "json_pointer": null
+      },
+      "raw_kind": "command_received",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/child.jsonl",
+        "source_sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e",
+        "byte_offset": 845,
+        "byte_length": 206,
+        "record_sha256": "046fdb19cfa672ac7894d9fd2d8ac69bcc88341b8a31d8fe3333bcfd24d43da0",
+        "raw_seq": 3,
+        "line": 4,
+        "json_pointer": null
+      },
+      "raw_kind": "close_reader_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/child.jsonl",
+        "source_sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e",
+        "byte_offset": 1051,
+        "byte_length": 332,
+        "record_sha256": "277e8cb753fc6c0453100558f2de91a22c1325e18c18c5078a54de9a6003e3d6",
+        "raw_seq": 4,
+        "line": 5,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/child.jsonl",
+        "source_sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e",
+        "byte_offset": 1383,
+        "byte_length": 293,
+        "record_sha256": "417911f9d7b314a70322ccc47c25ae11bd59c05f872ebeb337dbf99ec11fb79d",
+        "raw_seq": 5,
+        "line": 6,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/child.jsonl",
+        "source_sha256": "26d78551d8be701688eb63303bfbe3630897c2fba1f3ce7dd8e1e144e843154e",
+        "byte_offset": 1676,
+        "byte_length": 235,
+        "record_sha256": "7144c826fed2dd2786c00ab1f51b9c95e8864f3bde445620e177c0ef6a81bdf3",
+        "raw_seq": 6,
+        "line": 7,
+        "json_pointer": null
+      },
+      "raw_kind": "command_received",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/stdout.bin",
+        "source_sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6",
+        "byte_offset": 0,
+        "byte_length": 98,
+        "record_sha256": "c6f44e5140254159cf81e1cfbd2dfb78017b8419e539d3c763fb7cb44b8e47ed",
+        "raw_seq": null,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "READY",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "READY/CLOSED control message is not a byte ACK"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/stdout.bin",
+        "source_sha256": "35377a8e01d15b9c10da97dcf2805179766cbb6c5571c7af922bcd0983591ae6",
+        "byte_offset": 98,
+        "byte_length": 110,
+        "record_sha256": "f9bdbb93e123a12f1ab4320e44ff6cf42ba3fc9b37c50cdc7ccff40f4f90392d",
+        "raw_seq": null,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "CLOSED",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "READY/CLOSED control message is not a byte ACK"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/sent_commands.bin",
+        "source_sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363",
+        "byte_offset": 0,
+        "byte_length": 30,
+        "record_sha256": "83672812d6e7e75c5eae82adb7cc8f3fa70dae00dcabcb5e3d71c645cecb47ec",
+        "raw_seq": null,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "CLOSE",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "CLOSE/EXIT control retained; target has no equivalent without additional protocol assertions"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/sent_commands.bin",
+        "source_sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363",
+        "byte_offset": 30,
+        "byte_length": 29,
+        "record_sha256": "b94eadeb0fc3d0db06b0ce4a4081611fc12b82b8f32f3265c8c22f95b36d0967",
+        "raw_seq": null,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "EXIT",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "CLOSE/EXIT control retained; target has no equivalent without additional protocol assertions"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/received_commands.bin",
+        "source_sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363",
+        "byte_offset": 0,
+        "byte_length": 30,
+        "record_sha256": "83672812d6e7e75c5eae82adb7cc8f3fa70dae00dcabcb5e3d71c645cecb47ec",
+        "raw_seq": null,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "CLOSE",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C02/received_commands.bin",
+        "source_sha256": "0924c5002ba42a96b97a49a569bf078cd59cbe0c8b6d67a02170c272d0db8363",
+        "byte_offset": 30,
+        "byte_length": 29,
+        "record_sha256": "b94eadeb0fc3d0db06b0ce4a4081611fc12b82b8f32f3265c8c22f95b36d0967",
+        "raw_seq": null,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "EXIT",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    }
+  ],
+  "cleanup_evidence": {
+    "source_ref": {
+      "source_path": "C02/cleanup_sidecar.json",
+      "source_sha256": "bc493dc0a93829ea4b0d5b34c0b9485a4cadfd173173dd4852d4dce645435eb8",
+      "byte_offset": 0,
+      "byte_length": 1032,
+      "raw_seq": null,
+      "json_pointer": null
+    },
+    "child_reaped": true,
+    "returncode": 0,
+    "actions": [
+      {
+        "kind": "fd_closed",
+        "monotonic_ns": 46100552937272,
+        "label": "write_fd"
+      },
+      {
+        "kind": "stdin_closed",
+        "monotonic_ns": 46100552941108
+      },
+      {
+        "kind": "wait_returned",
+        "monotonic_ns": 46100560198309,
+        "returncode": 0
+      },
+      {
+        "kind": "file_closed",
+        "monotonic_ns": 46100560337185,
+        "label": "capture"
+      },
+      {
+        "kind": "file_closed",
+        "monotonic_ns": 46100560403283,
+        "label": "commands"
+      },
+      {
+        "kind": "file_closed",
+        "monotonic_ns": 46100560466556,
+        "label": "stderr"
+      },
+      {
+        "kind": "journal_closed_without_append",
+        "monotonic_ns": 46100560470252
+      }
+    ],
+    "errors": [],
+    "emitted_as_child_exit": false,
+    "reason": "Target requires a protocol declaration absent from capture; preserved only as sidecar evidence"
+  },
+  "physical_consumed_bytes": null,
+  "new_effects_executed": false
+}

@@ -1,0 +1,13 @@
+{
+  "fixture_id": "M02",
+  "target_case": "C04",
+  "description": "cut after write_intent; other channels retained",
+  "changed_path": "C04/observer.jsonl",
+  "before_bytes": 4568,
+  "before_sha256": "0cc83e375be5bbb320a242f1f759ba3758d4390986108c4d2fbb4cc1b95ed5e2",
+  "after_bytes": 2167,
+  "after_sha256": "296dd4530820c302c6016ae30908958cd951a0e749b29ec49dd71ff92f553dd2",
+  "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+  "derived_manifest": true,
+  "synthetic_not_a_new_capture": true
+}

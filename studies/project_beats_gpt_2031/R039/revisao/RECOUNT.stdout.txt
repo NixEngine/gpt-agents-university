@@ -1,0 +1,1 @@
+{"matched": 60, "total": 60, "totals": {"observer_events": 54, "child_events": 30, "write_calls": 5, "data_ack_observations": 3, "bytes_in_consumed_files": 8448, "children_reaped_recorded": 4, "script_completed_recorded": 3}}

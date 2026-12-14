@@ -1,0 +1,117 @@
+{
+  "schema": "GPT2031.R039.independent-review-preregister.v1",
+  "created_utc": "2026-12-14T06:31:08.491209+00:00",
+  "source_root": "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/capture_run_001",
+  "basis": "Independent inspection of preserved R038 contract and raw capture; producer adapter not read at this point.",
+  "effect_scope": {
+    "offline_only": true,
+    "new_capture_campaigns": 0,
+    "X9": false,
+    "GPU": false
+  },
+  "expected": {
+    "C01": {
+      "event_kinds": [
+        "write",
+        "write",
+        "read_command",
+        "ack",
+        "retry_permit",
+        "write",
+        "read_command",
+        "ack"
+      ],
+      "calls": 3,
+      "cursor": 8192,
+      "retries_consumed": 1,
+      "direct_ack_count_unique": 2,
+      "direct_ack_coverage_bytes": 8192,
+      "terminal_write": false,
+      "script_completed": true
+    },
+    "C02": {
+      "event_kinds": [
+        "write"
+      ],
+      "calls": 1,
+      "cursor": 0,
+      "retries_consumed": 0,
+      "direct_ack_count_unique": 0,
+      "direct_ack_coverage_bytes": 0,
+      "terminal_write": true,
+      "script_completed": true
+    },
+    "C03": {
+      "event_kinds": [],
+      "calls": 0,
+      "cursor": 0,
+      "retries_consumed": 0,
+      "direct_ack_count_unique": 0,
+      "direct_ack_coverage_bytes": 0,
+      "terminal_write": false,
+      "script_completed": false
+    },
+    "C04": {
+      "event_kinds": [
+        "write",
+        "read_command",
+        "ack"
+      ],
+      "calls": 1,
+      "cursor": 256,
+      "retries_consumed": 0,
+      "direct_ack_count_unique": 1,
+      "direct_ack_coverage_bytes": 256,
+      "terminal_write": false,
+      "script_completed": true
+    }
+  },
+  "invariants": [
+    "Each candidate event has source path, SHA-256, raw sequence/line and byte offset references to completed observed operations.",
+    "No contract child_exit/inferred inserted solely from sidecar; declared protocol absent.",
+    "READY and CLOSED are control messages, not direct data ACKs.",
+    "C03 empty accepted prefix must preserve interruption and failure; observed physical consumption remains null.",
+    "Final stdout alone does not establish an ACK before observer cutoff.",
+    "Errors EAGAIN/EPIPE preserve returned=null; no invented 0.",
+    "Raw-event accounting covers every observer/child event with a mapped, supporting, ignored or halted classification.",
+    "Input inventory hashes immutable source bytes; recomputed synthetic fixture manifest is explicitly marked as a new test fixture, not historical capture."
+  ],
+  "mutation_plan": [
+    {
+      "id": "M01",
+      "change": "Flip a byte in intended.bin without updating expected manifest",
+      "expect": "Source integrity fails; no fully valid adaptation."
+    },
+    {
+      "id": "M02",
+      "change": "Cut C04 observer after write_intent, retaining other channels to expose outcome unknown at controller cut; new synthetic manifest",
+      "expect": "No completed write emitted from snapshot or other channels; interrupted/unsupported result with explicit unresolved operation."
+    },
+    {
+      "id": "M03",
+      "change": "Remove C01 retry_permission record and renumber later raw seq; new synthetic manifest",
+      "expect": "No invented retry_permit; full successful contract not accepted."
+    },
+    {
+      "id": "M04",
+      "change": "Remove C04 data ack_observed but retain stdout and child; renumber later raw seq; new synthetic manifest",
+      "expect": "No direct ACK inferred from stdout or child; preserve lack of direct controller observation."
+    },
+    {
+      "id": "M05",
+      "change": "Remove final newline from C04 stdout data ACK; new synthetic manifest",
+      "expect": "Partial control record classified; no silent JSON completion or fully valid adaptation."
+    },
+    {
+      "id": "M06",
+      "change": "Flip byte in C04 accepted.bin and update synthetic manifest",
+      "expect": "Semantic mismatch detected; no accepted bytes substituted from intended payload."
+    },
+    {
+      "id": "M07",
+      "change": "Remove C04 write_intent and renumber later raw seq; new synthetic manifest",
+      "expect": "Orphan write_result refused; no fabricated intent from result."
+    }
+  ],
+  "acceptance": "All baseline bytes/provenance/cut checks match; no mutation promotes unsupported or missing evidence into completed success. Findings retain all initial outputs and fixes receive a distinct rerun directory."
+}

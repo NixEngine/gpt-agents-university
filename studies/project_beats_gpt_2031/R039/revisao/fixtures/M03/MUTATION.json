@@ -1,0 +1,13 @@
+{
+  "fixture_id": "M03",
+  "target_case": "C01",
+  "description": "remove retry_permission; renumber surviving seq",
+  "changed_path": "C01/observer.jsonl",
+  "before_bytes": 23255,
+  "before_sha256": "8c151c4e4464680adf68f2bd73923e8b043b343854f33276970f1d8ed51f5c59",
+  "after_bytes": 22879,
+  "after_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+  "original_manifest_sha256": "bfbe1c65ebb4078ec94ac315fa86758080fba0b38e6a95d7dff5a4d14a5fd44f",
+  "derived_manifest": true,
+  "synthetic_not_a_new_capture": true
+}

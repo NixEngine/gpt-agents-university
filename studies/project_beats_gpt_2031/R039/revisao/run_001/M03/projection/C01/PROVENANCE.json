@@ -1,0 +1,919 @@
+{
+  "events": [
+    {
+      "candidate_index": 0,
+      "candidate_kind": "write",
+      "candidate_event_sha256": "c82e8970521ab543fff8858fc4226bb1214e002d4c3b571df2f7cae4753ed60c",
+      "rule_version": "R039.capture-map.v1",
+      "rule": "recorded_complete_operation",
+      "source_refs": [
+        {
+          "source_path": "C01/observer.jsonl",
+          "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+          "byte_offset": 1846,
+          "byte_length": 322,
+          "record_sha256": "f21b51a9b970e2cbabe2e80c0daeae17515db61a18d6aca80ce4ef907811ed1a",
+          "raw_seq": 6,
+          "line": 7,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/observer.jsonl",
+          "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+          "byte_offset": 2168,
+          "byte_length": 345,
+          "record_sha256": "219d86325705b41613bb06dbcc475956ff852c7427bbd3a23afba56290d628eb",
+          "raw_seq": 7,
+          "line": 8,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/writes/C01-W01.requested.bin",
+          "source_sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7",
+          "byte_offset": 0,
+          "byte_length": 8192,
+          "raw_seq": null,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/writes/C01-W01.accepted.bin",
+          "source_sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214",
+          "byte_offset": 0,
+          "byte_length": 4096,
+          "raw_seq": null,
+          "json_pointer": null
+        }
+      ],
+      "derivations": {}
+    },
+    {
+      "candidate_index": 1,
+      "candidate_kind": "write",
+      "candidate_event_sha256": "7db6566b00bf25eea43d4d282770158e9272686674fb6e56e0799af9e42514f9",
+      "rule_version": "R039.capture-map.v1",
+      "rule": "recorded_complete_operation",
+      "source_refs": [
+        {
+          "source_path": "C01/observer.jsonl",
+          "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+          "byte_offset": 2513,
+          "byte_length": 325,
+          "record_sha256": "af4c4c97afe56817f8d544d7f92fa283c71872196b42e2c7d79cac81e4cf1945",
+          "raw_seq": 8,
+          "line": 9,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/observer.jsonl",
+          "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+          "byte_offset": 2838,
+          "byte_length": 435,
+          "record_sha256": "908fe45f29f900dfffcccbad5a5c53c8af5b84935128683497b030d716875963",
+          "raw_seq": 9,
+          "line": 10,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/writes/C01-W02.requested.bin",
+          "source_sha256": "f2929833dd1bf23bd991919991e2a08a6f94ffc964f6d3ed054b7fe96d7b4f2e",
+          "byte_offset": 0,
+          "byte_length": 4096,
+          "raw_seq": null,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/writes/C01-W02.accepted.bin",
+          "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "byte_offset": 0,
+          "byte_length": 0,
+          "raw_seq": null,
+          "json_pointer": null
+        }
+      ],
+      "derivations": {}
+    },
+    {
+      "candidate_index": 2,
+      "candidate_kind": "read_command",
+      "candidate_event_sha256": "0d604dc57874cd79b6c88a76c57a246fb8aa8043962afe4f41b594e275fad169",
+      "rule_version": "R039.capture-map.v1",
+      "rule": "complete_READ_command_under_declared_mapping",
+      "source_refs": [
+        {
+          "source_path": "C01/observer.jsonl",
+          "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+          "byte_offset": 3273,
+          "byte_length": 267,
+          "record_sha256": "7f690ceebc206e28badd8de93e109fccf2730c2c18226a342f7707621c2df05b",
+          "raw_seq": 10,
+          "line": 11,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/observer.jsonl",
+          "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+          "byte_offset": 3540,
+          "byte_length": 302,
+          "record_sha256": "6edb87342a00b410011258555304986eafdc1124bd077fc60d4fb3aa299f7ebb",
+          "raw_seq": 11,
+          "line": 12,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/sent_commands.bin",
+          "source_sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87",
+          "byte_offset": 0,
+          "byte_length": 42,
+          "record_sha256": "b34cef3a9b6404ed8e49556a2f00c8b5096fc28142a43b2bd0fdf19a185fb738",
+          "raw_seq": null,
+          "line": 1,
+          "json_pointer": null
+        }
+      ],
+      "derivations": {
+        "start": "sum of preceding completed READ requested counts, a requested coordinate",
+        "ack_expected": "true under fixed sequential READ mapping; not proof of ACK"
+      }
+    },
+    {
+      "candidate_index": 3,
+      "candidate_kind": "ack",
+      "candidate_event_sha256": "9284d289783cd6db2f14222920b8fde870d556d811e14903802220f4a4d6ef9c",
+      "rule_version": "R039.capture-map.v1",
+      "rule": "ACK_observed_in_controller_cut",
+      "source_refs": [
+        {
+          "source_path": "C01/observer.jsonl",
+          "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+          "byte_offset": 3842,
+          "byte_length": 8617,
+          "record_sha256": "e20fad3657bf79711f91d22c49589b7d4d499987fe7f0350039cc68cc147dd71",
+          "raw_seq": 12,
+          "line": 13,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/stdout.bin",
+          "source_sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c",
+          "byte_offset": 98,
+          "byte_length": 8409,
+          "record_sha256": "a056fc446c7da75e8d101e80dea8788d05e4b5eae03d3fa70a2fc3034f848c13",
+          "raw_seq": null,
+          "line": 2,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/child.jsonl",
+          "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+          "byte_offset": 857,
+          "byte_length": 239,
+          "record_sha256": "f642e7218764200e857f0796c5899b8a64a218c461a77a76ac7345403888f45f",
+          "raw_seq": 3,
+          "line": 4,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/child.jsonl",
+          "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+          "byte_offset": 1096,
+          "byte_length": 394,
+          "record_sha256": "8424d4dab88745e9ae4c02b37b6d4ca182016080836ad7ade6297c0834ff40d6",
+          "raw_seq": 4,
+          "line": 5,
+          "json_pointer": null
+        },
+        {
+          "source_path": "C01/reads/001.bin",
+          "source_sha256": "30bb4c234023537e3f5e1007b1e5603fc05073164de7931e087ef3d8a5996214",
+          "byte_offset": 0,
+          "byte_length": 4096,
+          "raw_seq": null,
+          "json_pointer": null
+        }
+      ],
+      "derivations": {
+        "ack_id": "derived namespace ack:<read_id>, not a captured field",
+        "attempt_id": "derived CONFIG.run_id:case_id namespace"
+      }
+    }
+  ],
+  "envelope": {
+    "source_refs": [
+      {
+        "source_path": "CONFIG.json",
+        "source_sha256": "65335577ac6369d57b9d69e42d140e4d8539dd4f3f0239f9957b72501ddcd0e6",
+        "byte_offset": 0,
+        "byte_length": 711,
+        "raw_seq": null,
+        "json_pointer": null
+      },
+      {
+        "source_path": "C01/intended.bin",
+        "source_sha256": "72e33b29b3c465d9a5fb35605b2510c8f3c4de30578d240297adc5061e0d1fa7",
+        "byte_offset": 0,
+        "byte_length": 8192,
+        "raw_seq": null,
+        "json_pointer": null
+      }
+    ],
+    "attempt_id": "derived namespace CONFIG.run_id:case_id",
+    "max_write_calls": "CONFIG.max_data_writes",
+    "max_retries": "explicit POLICY mapping budget; C01 additionally matched to recorded permit"
+  },
+  "raw_event_accounting": [
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 0,
+        "byte_length": 215,
+        "record_sha256": "3d0cb86325369ea1bac8b42c66c2c8bb7d6ce8df5f3b219d75960fe316cbeac6",
+        "raw_seq": 0,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "case_started",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 215,
+        "byte_length": 244,
+        "record_sha256": "2d527b5693ce9e30ad7f3f18adf5063d8d53d62cba5f70136a3b4fe716b84006",
+        "raw_seq": 1,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "pipe_capacity_change_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 459,
+        "byte_length": 333,
+        "record_sha256": "c8dad8658102d17bbbbbca1066b1a52da624ba640850c965486117b290797507",
+        "raw_seq": 2,
+        "line": 3,
+        "json_pointer": null
+      },
+      "raw_kind": "pipe_configured",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 792,
+        "byte_length": 541,
+        "record_sha256": "22de43009b8dbf792d645a548c6393648bb5c7d881e7d645a9517561fd9cd7c7",
+        "raw_seq": 3,
+        "line": 4,
+        "json_pointer": null
+      },
+      "raw_kind": "spawn_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 1333,
+        "byte_length": 208,
+        "record_sha256": "1a7863e9ae226445a4a3692265b3eca4c10e47110c588ade3d918c5eb41e75b3",
+        "raw_seq": 4,
+        "line": 5,
+        "json_pointer": null
+      },
+      "raw_kind": "spawn_returned",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "setup/lifecycle/failure marker retained outside write-contract grammar"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 1541,
+        "byte_length": 305,
+        "record_sha256": "01a2ab4213850d378c52313b99790d0070ef3ed549eeb0bd0ed8099fda5fee57",
+        "raw_seq": 5,
+        "line": 6,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_observed",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "READY/CLOSED control message is not a byte ACK"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 1846,
+        "byte_length": 322,
+        "record_sha256": "f21b51a9b970e2cbabe2e80c0daeae17515db61a18d6aca80ce4ef907811ed1a",
+        "raw_seq": 6,
+        "line": 7,
+        "json_pointer": null
+      },
+      "raw_kind": "write_intent",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        0
+      ],
+      "reason": "recorded_complete_operation"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 2168,
+        "byte_length": 345,
+        "record_sha256": "219d86325705b41613bb06dbcc475956ff852c7427bbd3a23afba56290d628eb",
+        "raw_seq": 7,
+        "line": 8,
+        "json_pointer": null
+      },
+      "raw_kind": "write_result",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        0
+      ],
+      "reason": "recorded_complete_operation"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 2513,
+        "byte_length": 325,
+        "record_sha256": "af4c4c97afe56817f8d544d7f92fa283c71872196b42e2c7d79cac81e4cf1945",
+        "raw_seq": 8,
+        "line": 9,
+        "json_pointer": null
+      },
+      "raw_kind": "write_intent",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        1
+      ],
+      "reason": "recorded_complete_operation"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 2838,
+        "byte_length": 435,
+        "record_sha256": "908fe45f29f900dfffcccbad5a5c53c8af5b84935128683497b030d716875963",
+        "raw_seq": 9,
+        "line": 10,
+        "json_pointer": null
+      },
+      "raw_kind": "write_result",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        1
+      ],
+      "reason": "recorded_complete_operation"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 3273,
+        "byte_length": 267,
+        "record_sha256": "7f690ceebc206e28badd8de93e109fccf2730c2c18226a342f7707621c2df05b",
+        "raw_seq": 10,
+        "line": 11,
+        "json_pointer": null
+      },
+      "raw_kind": "command_intent",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        2
+      ],
+      "reason": "complete_READ_command_under_declared_mapping"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 3540,
+        "byte_length": 302,
+        "record_sha256": "6edb87342a00b410011258555304986eafdc1124bd077fc60d4fb3aa299f7ebb",
+        "raw_seq": 11,
+        "line": 12,
+        "json_pointer": null
+      },
+      "raw_kind": "command_result",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        2
+      ],
+      "reason": "complete_READ_command_under_declared_mapping"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 3842,
+        "byte_length": 8617,
+        "record_sha256": "e20fad3657bf79711f91d22c49589b7d4d499987fe7f0350039cc68cc147dd71",
+        "raw_seq": 12,
+        "line": 13,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_observed",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        3
+      ],
+      "reason": "ACK_observed_in_controller_cut"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 12459,
+        "byte_length": 326,
+        "record_sha256": "b5bc08008285f5652891638950a263e904fa14cd2a445d0dea3f9bd5ac90c4d6",
+        "raw_seq": 13,
+        "line": 14,
+        "json_pointer": null
+      },
+      "raw_kind": "write_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 12785,
+        "byte_length": 349,
+        "record_sha256": "0381418f6fe57ea04f7afb7abc408adf90ea6e6ac74b4995d8160ab0b7c2e7f6",
+        "raw_seq": 14,
+        "line": 15,
+        "json_pointer": null
+      },
+      "raw_kind": "write_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 13134,
+        "byte_length": 267,
+        "record_sha256": "36668709e6a48e1e360e2f1d9ed10a7424e00d721d6add4ef0d29c1923b34561",
+        "raw_seq": 15,
+        "line": 16,
+        "json_pointer": null
+      },
+      "raw_kind": "command_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 13401,
+        "byte_length": 302,
+        "record_sha256": "ed3d842a7c812cc9d5e63ac63f6c241790c44bb95b43588cd0ec8f2cefaa5dcb",
+        "raw_seq": 16,
+        "line": 17,
+        "json_pointer": null
+      },
+      "raw_kind": "command_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 13703,
+        "byte_length": 8620,
+        "record_sha256": "793bcc820da6e62540d5c0588b806d64c7c2a31c4e12b4e7308cee7dd6533c68",
+        "raw_seq": 17,
+        "line": 18,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_observed",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 22323,
+        "byte_length": 254,
+        "record_sha256": "e8961b4a7cc93b984a19f7366cca6a6fcc285ef34bdd3ba45d7af9d6b5e996e0",
+        "raw_seq": 18,
+        "line": 19,
+        "json_pointer": null
+      },
+      "raw_kind": "command_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/observer.jsonl",
+        "source_sha256": "5d49b4ecad95cd886da47fb2b1cde5594a969de0b796623c9e69ad4f9bec4099",
+        "byte_offset": 22577,
+        "byte_length": 302,
+        "record_sha256": "b13c64e2322913205c0b62226b10861f1fbe9e778d5da1879c71ae1fa8f88457",
+        "raw_seq": 19,
+        "line": 20,
+        "json_pointer": null
+      },
+      "raw_kind": "command_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 0,
+        "byte_length": 319,
+        "record_sha256": "d467f77dcd3403e35ceb78ce5a3cb9fef1d2318e3f5a4ee3ca28e188b00abb7b",
+        "raw_seq": 0,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 319,
+        "byte_length": 290,
+        "record_sha256": "8a81d5be9d975280e69d231749ed19a8e5f5069f92c92e20e66bd1fe5160416a",
+        "raw_seq": 1,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 609,
+        "byte_length": 248,
+        "record_sha256": "72fd1d6ae796b9b942c193ac46c607da800f86132bc29de4592e7ba64c77090a",
+        "raw_seq": 2,
+        "line": 3,
+        "json_pointer": null
+      },
+      "raw_kind": "command_received",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 857,
+        "byte_length": 239,
+        "record_sha256": "f642e7218764200e857f0796c5899b8a64a218c461a77a76ac7345403888f45f",
+        "raw_seq": 3,
+        "line": 4,
+        "json_pointer": null
+      },
+      "raw_kind": "read_intent",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        3
+      ],
+      "reason": "ACK_observed_in_controller_cut"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 1096,
+        "byte_length": 394,
+        "record_sha256": "8424d4dab88745e9ae4c02b37b6d4ca182016080836ad7ade6297c0834ff40d6",
+        "raw_seq": 4,
+        "line": 5,
+        "json_pointer": null
+      },
+      "raw_kind": "read_result",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        3
+      ],
+      "reason": "ACK_observed_in_controller_cut"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 1490,
+        "byte_length": 8632,
+        "record_sha256": "8fac497d38d3e484a3a1edee6d33ae96795e1ca79f37a12592200536e627a593",
+        "raw_seq": 5,
+        "line": 6,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 10122,
+        "byte_length": 292,
+        "record_sha256": "bff536cadb8a32d7154638a6d0311c6e3e91a55c8c8e41712c5432936e7c59f8",
+        "raw_seq": 6,
+        "line": 7,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 10414,
+        "byte_length": 248,
+        "record_sha256": "452d1448a7a248f40b3d884d7c1d2d48d69374e699452c9aff9ef7792c3f8c32",
+        "raw_seq": 7,
+        "line": 8,
+        "json_pointer": null
+      },
+      "raw_kind": "command_received",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 10662,
+        "byte_length": 242,
+        "record_sha256": "af4db2fe27b357554bdcb777620ebb19a887c3273e6a5196201454c15aec8d1a",
+        "raw_seq": 8,
+        "line": 9,
+        "json_pointer": null
+      },
+      "raw_kind": "read_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 10904,
+        "byte_length": 397,
+        "record_sha256": "b57090010c67c5d6516e3ebd5051ed0cdd5a2e8c2162c3b3b6648b7f5efa75e0",
+        "raw_seq": 9,
+        "line": 10,
+        "json_pointer": null
+      },
+      "raw_kind": "read_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 11301,
+        "byte_length": 8636,
+        "record_sha256": "b758fdc8263d92f787138c5ace33d944f876f9ee35f25e8e0902bda5d13350cd",
+        "raw_seq": 10,
+        "line": 11,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_intent",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 19937,
+        "byte_length": 293,
+        "record_sha256": "dbb908ab0226612c2fdb2a31cd2c060f8770a6c086aaeaea8118d9047a68684d",
+        "raw_seq": 11,
+        "line": 12,
+        "json_pointer": null
+      },
+      "raw_kind": "ack_write_result",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/child.jsonl",
+        "source_sha256": "5787bcd1d2bff96e2b3c7b20cb9a471edab5dfba410e083a216b0fe18ee2972f",
+        "byte_offset": 20230,
+        "byte_length": 236,
+        "record_sha256": "ecccef1126c118c632b5047d227360144a527a7f79ec079cdd8d42aa2680ae89",
+        "raw_seq": 12,
+        "line": 13,
+        "json_pointer": null
+      },
+      "raw_kind": "command_received",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/stdout.bin",
+        "source_sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c",
+        "byte_offset": 0,
+        "byte_length": 98,
+        "record_sha256": "c07a7af541464c32b4d1d5f841bbec14e0994271b3b9318f10b3ac21f4d4a1cf",
+        "raw_seq": null,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "READY",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "READY/CLOSED control message is not a byte ACK"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/stdout.bin",
+        "source_sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c",
+        "byte_offset": 98,
+        "byte_length": 8409,
+        "record_sha256": "a056fc446c7da75e8d101e80dea8788d05e4b5eae03d3fa70a2fc3034f848c13",
+        "raw_seq": null,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "ACK",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        3
+      ],
+      "reason": "ACK_observed_in_controller_cut"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/stdout.bin",
+        "source_sha256": "12b5e38d464c9e509a0d03e1fde02d87c84702c24f9c1d96bb40becaaf06972c",
+        "byte_offset": 8507,
+        "byte_length": 8412,
+        "record_sha256": "3728898bdb412e5d36611cf2c8a77cbd070a03b4419acb4c9cd1ce3259925638",
+        "raw_seq": null,
+        "line": 3,
+        "json_pointer": null
+      },
+      "raw_kind": "ACK",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/sent_commands.bin",
+        "source_sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87",
+        "byte_offset": 0,
+        "byte_length": 42,
+        "record_sha256": "b34cef3a9b6404ed8e49556a2f00c8b5096fc28142a43b2bd0fdf19a185fb738",
+        "raw_seq": null,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "READ",
+      "classification": "mapped_or_supporting",
+      "candidate_indices": [
+        2
+      ],
+      "reason": "complete_READ_command_under_declared_mapping"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/sent_commands.bin",
+        "source_sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87",
+        "byte_offset": 42,
+        "byte_length": 42,
+        "record_sha256": "4969a576b3eeb0fba284406070918a0b838fb2e97fb86b8c47d02de07ffbe9a1",
+        "raw_seq": null,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "READ",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/sent_commands.bin",
+        "source_sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87",
+        "byte_offset": 84,
+        "byte_length": 29,
+        "record_sha256": "828260c9cdefc542f68a5587aaa8a1b331bcf635468f9f6b5e3ac4feb94622a8",
+        "raw_seq": null,
+        "line": 3,
+        "json_pointer": null
+      },
+      "raw_kind": "EXIT",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/received_commands.bin",
+        "source_sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87",
+        "byte_offset": 0,
+        "byte_length": 42,
+        "record_sha256": "b34cef3a9b6404ed8e49556a2f00c8b5096fc28142a43b2bd0fdf19a185fb738",
+        "raw_seq": null,
+        "line": 1,
+        "json_pointer": null
+      },
+      "raw_kind": "READ",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/received_commands.bin",
+        "source_sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87",
+        "byte_offset": 42,
+        "byte_length": 42,
+        "record_sha256": "4969a576b3eeb0fba284406070918a0b838fb2e97fb86b8c47d02de07ffbe9a1",
+        "raw_seq": null,
+        "line": 2,
+        "json_pointer": null
+      },
+      "raw_kind": "READ",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    },
+    {
+      "source_ref": {
+        "source_path": "C01/received_commands.bin",
+        "source_sha256": "26075fcfcf2150c674ab0d2a6d08eb7df155233dd84ca9d089638a9168284d87",
+        "byte_offset": 84,
+        "byte_length": 29,
+        "record_sha256": "828260c9cdefc542f68a5587aaa8a1b331bcf635468f9f6b5e3ac4feb94622a8",
+        "raw_seq": null,
+        "line": 3,
+        "json_pointer": null
+      },
+      "raw_kind": "EXIT",
+      "classification": "retained_not_projected",
+      "candidate_indices": [],
+      "reason": "source evidence outside this contract projection"
+    }
+  ]
+}
