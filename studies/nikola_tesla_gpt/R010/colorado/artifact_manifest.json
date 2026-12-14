@@ -1,0 +1,171 @@
+{
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "round": "Tesla R010",
+  "files": [
+    {
+      "path": "ATTEMPTS.jsonl",
+      "bytes": 1485,
+      "sha256": "bb7f7ff8afedbc4f71e8802c328c85cd95f01ba0b2e4ea7fbe4943e7675a9641"
+    },
+    {
+      "path": "ESTUDO_COLORADO_R010.md",
+      "bytes": 11659,
+      "sha256": "df149bfe7456aa89d656d315a1c04d83671dc4f86f09650406d98a0fae57a4d2"
+    },
+    {
+      "path": "EXPECTATION_OUTCOME_LEDGER.json",
+      "bytes": 9624,
+      "sha256": "4188161847ea712069be207ba7f8d67c6e3e9f8c0040ee1fc317a2b51d46874c"
+    },
+    {
+      "path": "EXTERNAL_SOURCE_COVERAGE.json",
+      "bytes": 997,
+      "sha256": "fd2ea49efbda6d43f5076614b981e5bc0e4b2127165cdb3fe39ba85859b76c72"
+    },
+    {
+      "path": "MANUSCRIPT_PDF121_PARTIAL.md",
+      "bytes": 1854,
+      "sha256": "b465dd5b86138098d9a2462e3841c299c5f01ed031eecaeabb2d8a8ede4506c6"
+    },
+    {
+      "path": "REPRODUCAO.md",
+      "bytes": 1373,
+      "sha256": "d45fd0d4cffb0bd9078552daceaf86a9904800650a1de81a8fdce952418636da"
+    },
+    {
+      "path": "VISUAL_NOTES.md",
+      "bytes": 2975,
+      "sha256": "d58a0053a2eaa480b448828b870ea33b4303ccedf4d74d8a7290ef094e4494b8"
+    },
+    {
+      "path": "audit_quantities.py",
+      "bytes": 8631,
+      "sha256": "c7ae14b9b6770db41b74666bce87bc9ea2066315143281c87ae76686e95a4db2"
+    },
+    {
+      "path": "checkpoint.json",
+      "bytes": 1328,
+      "sha256": "4469a4aecfbc778403bd9d79da66fd0eeeb1c8e1023c3ca417279f98e926584b"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 657,
+      "sha256": "baea906a4acdb03ca6af3115b4f0e86b521cbb96dc83620fe6abb72fbc0f10b5"
+    },
+    {
+      "path": "coverage.json",
+      "bytes": 6468,
+      "sha256": "5a68685a17924a84f9e09bb826216a2692c1d3c657716c00e84e423cdcdab88d"
+    },
+    {
+      "path": "pdf_117.png",
+      "bytes": 138261,
+      "sha256": "5f25f5505b7ad3d8b0e0b490c24a3e4c0f4b98cd5dc78e37c9ae4c0fbffc3c1b"
+    },
+    {
+      "path": "pdf_117.txt",
+      "bytes": 3157,
+      "sha256": "097b3231f2e793c6eb08949278ef2cf734fc3d19aa9b375a6db357ee76347dad"
+    },
+    {
+      "path": "pdf_117_detail.png",
+      "bytes": 351969,
+      "sha256": "8f5caa768511aa15aea3bdae311fa2be4b98771da92326750e39fbefe94e4aef"
+    },
+    {
+      "path": "pdf_118.png",
+      "bytes": 140588,
+      "sha256": "8d8d52250d3ca4753e5542795a7695e8df570880dd2d32ddc8afea0e69e36cfc"
+    },
+    {
+      "path": "pdf_118.txt",
+      "bytes": 3400,
+      "sha256": "a11cb6d6f47a0d2aa3e354e4fd70a92ee01f613fcd48d614d1f954a5a557e2cb"
+    },
+    {
+      "path": "pdf_118_detail.png",
+      "bytes": 362411,
+      "sha256": "02eb96ebf2744aaa906f155b40d39cc5dde857e4a97717cc4a83a0c75dd57293"
+    },
+    {
+      "path": "pdf_118_equation.png",
+      "bytes": 67239,
+      "sha256": "0a8c171667f6950a8bd1ca65acf2fa9fc2375b242d3a6e763c01f2b345088876"
+    },
+    {
+      "path": "pdf_119.png",
+      "bytes": 66254,
+      "sha256": "3780505eedb30450ec8d0856f905bee0bc6244c3dad3b8b5c598f365095191c3"
+    },
+    {
+      "path": "pdf_119.txt",
+      "bytes": 1556,
+      "sha256": "daf284455d4e4eebfbd087fa75ddb8fc21eee32fd49d1b7edbef6d5ea603d972"
+    },
+    {
+      "path": "pdf_119_detail.png",
+      "bytes": 43683,
+      "sha256": "107f72c462f909612511f68df7b24b8fc5d19702ddf7c65b86e4aaed0234169d"
+    },
+    {
+      "path": "pdf_120.png",
+      "bytes": 37075,
+      "sha256": "7aa7464f2cca3fdc986f7736ff85ecdd6a9bab8fdb5ad4c803bbda3b4b6adabd"
+    },
+    {
+      "path": "pdf_120.txt",
+      "bytes": 640,
+      "sha256": "ae3766fefe01cb77353505395dddde2dfd3729fbc5e11307da2149d914aeaca4"
+    },
+    {
+      "path": "pdf_121.png",
+      "bytes": 46788,
+      "sha256": "2b6e698de54e3f66211a5c91c724d37e4895008b98399f2eec7562c799c5c151"
+    },
+    {
+      "path": "pdf_121.txt",
+      "bytes": 491,
+      "sha256": "50f755ad8d1fad5e159fdcfb64f93235ed30b7cbcb048fa31694ad0bff4ffee1"
+    },
+    {
+      "path": "pdf_121_detail.png",
+      "bytes": 125111,
+      "sha256": "2bcfca13260ac23220554e2b395091afd5988e4c1427b2014e33340dbf905ff9"
+    },
+    {
+      "path": "pdf_122.png",
+      "bytes": 168543,
+      "sha256": "c3767d1d7071386104d69da6375ba1903524dc8674046cd8682a9df65d479bbc"
+    },
+    {
+      "path": "pdf_122.txt",
+      "bytes": 3905,
+      "sha256": "8f9bba6f98cdebb2da81f8ac701b244e7260300862e987b302599c8773811c90"
+    },
+    {
+      "path": "pdf_123.png",
+      "bytes": 176606,
+      "sha256": "fe5b4031609fa472ac5cb855110401f3dfb08d0d8a35f4ebbe2ca5677b69d2a6"
+    },
+    {
+      "path": "pdf_123.txt",
+      "bytes": 4005,
+      "sha256": "7af61999d086f9b56c2247886f0e0842764de1b9b4967880f89f08ec280ff6db"
+    },
+    {
+      "path": "pdf_124.png",
+      "bytes": 186255,
+      "sha256": "ffce972dd32674d4c31e06f96cd7c8f16a185d828ba932d9968d2c395e3bd636"
+    },
+    {
+      "path": "pdf_124.txt",
+      "bytes": 4228,
+      "sha256": "f0c3434e3191fc3bb58c594ec90924fc806d97bf49e61ee40eb4435f50c1e67a"
+    },
+    {
+      "path": "quantities_audit.json",
+      "bytes": 7472,
+      "sha256": "c18e04c5d6e4bfc8dce8763593c68907732872824c481b2f8fefbfd29da212d3"
+    }
+  ]
+}

@@ -56,3 +56,9 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R009 — indicadores, inspeção e revisão
 
 [Colorado Springs PDF109–116](R009/colorado/ESTUDO_COLORADO_R009.md) · [Cobertura](R009/colorado/coverage.json). Entradas30–31/07/1899;378linhas,8páginas e5ampliações inspecionadas,10grupos de recálculos. Estimativa de espessura por peso/área revisada após inspeção; transitório e estabilização; rupturas possivelmente dependentes; discrepância LC preservada com conversão NBS/NIST. PróximaPDF117, impressa122. [BVG](https://drive.google.com/drive/folders/1Is1wY_s7tw-rygcxk97xbg8KRPbTV2CK).
+
+
+
+## R010 — geometria, capacidade e registros incompletos
+
+[Estudo](R010/colorado/ESTUDO_COLORADO_R010.md) · [Cobertura](R010/colorado/coverage.json). PDF117–124: sete páginas tipográficas, 293 linhas extraídas lidas; fac-símile PDF121 inspecionado com reconhecimento parcial. Oito grupos de recálculos, 16 registros, discrepâncias da equação e da prosa preservadas. Próxima PDF125, posição impressa130, 1º de agosto de1899. [BVG](https://drive.google.com/drive/folders/10vhYY1EnUoOeJM5Z-t6vvk5ySkNVc2U8).

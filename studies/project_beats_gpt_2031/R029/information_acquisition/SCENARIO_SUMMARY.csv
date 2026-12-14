@@ -1,0 +1,15 @@
+scenario_id,prior_p,alpha,rho_theta_low,rho_theta_high,cost,baseline,baseline_risk,best_buy,buy_raw_risk,buy_total_loss,selected,selected_total_loss,selected_gain,perfect_information_gross_bound,prior_fallback_buy,prior_fallback_total_loss
+central,1/2,9/10,1,1,1/1000,no_buy_M,9/100,buy_1,87/1000,11/125,buy_1,11/125,1/500,1/200,buy_5,11/125
+half_on_time,1/2,9/10,1/2,1/2,1/1000,no_buy_M,9/100,buy_5,177/2000,179/2000,buy_5,179/2000,1/2000,1/200,buy_5,179/2000
+none_on_time,1/2,9/10,0,0,1/1000,no_buy_M,9/100,buy_4,9/100,91/1000,no_buy_M,9/100,0,1/200,buy_4,91/1000
+perfect_signal,1/2,1,1,1,0,no_buy_M,9/100,buy_1,17/200,17/200,buy_1,17/200,1/200,1/200,buy_5,17/200
+uninformative_signal,1/2,1/2,1,1,1/1000,no_buy_M,9/100,buy_3,9/100,91/1000,no_buy_M,9/100,0,1/200,buy_7,91/1000
+cost_exceeds_benefit,1/2,9/10,1,1,1/250,no_buy_M,9/100,buy_1,87/1000,91/1000,no_buy_M,9/100,0,1/200,buy_5,91/1000
+prior_low,1/10,9/10,1,1,1/1000,no_buy_A,1/10,buy_1,491/5000,62/625,buy_1,62/625,1/1250,3/1000,buy_1,62/625
+prior_high,9/10,9/10,1,1,1/1000,no_buy_M,37/500,buy_3,37/500,3/40,no_buy_M,37/500,0,1/1000,buy_7,3/40
+prior_tie,1/4,1/2,1,1,0,no_buy_A,1/10,buy_0,1/10,1/10,no_buy_A,1/10,0,3/400,buy_0,1/10
+cost_tie,1/2,9/10,1,1,3/1000,no_buy_M,9/100,buy_1,87/1000,9/100,no_buy_M,9/100,0,1/200,buy_5,9/100
+dependent_arrival,1/2,9/10,1/5,9/10,1/1000,no_buy_M,9/100,buy_3,7/80,177/2000,buy_3,177/2000,3/2000,1/200,buy_7,91/1000
+dependent_arrival_extreme,1/2,9/10,0,1,1/1000,no_buy_M,9/100,buy_3,17/200,43/500,buy_3,43/500,1/250,1/200,buy_7,91/1000
+prior_zero,0,9/10,1,1,0,no_buy_A,1/10,buy_0,1/10,1/10,no_buy_A,1/10,0,0,buy_0,1/10
+prior_one,1,9/10,1,1,0,no_buy_M,7/100,buy_3,7/100,7/100,no_buy_M,7/100,0,0,buy_7,7/100

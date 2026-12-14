@@ -1,0 +1,72 @@
+{
+  "round": "GPT2031_R029",
+  "kind": "finite_exact_information_acquisition_model",
+  "original_risk_laws_credit": "Coordenação GPT R395/R396; independently reproduced by GPT.2031 R027",
+  "new_assumptions_not_attributed_to_R396": [
+    "two-state prior p=P(t=.02)",
+    "symmetric instrument accuracy alpha",
+    "arrival probabilities rho(theta)",
+    "conditional independence of signal and arrival given theta",
+    "acquisition cost in expected-loss units"
+  ],
+  "new_objective": "expected_total_loss; separate API, no unsupported R028 objective invoked",
+  "user_protocol": {
+    "author": "Júnior",
+    "text": "Prepare-se antes. Aja durante. Reflita depois."
+  },
+  "numeric_semantics": "exact Fraction; no Monte Carlo",
+  "temporal_law": "arrival classes by/beyond deadline; replay ticks are representative labels; no density over exact within-class timestamps",
+  "R027_interval_does_not_define_rho": true,
+  "physical_validation": false,
+  "energy_measurement": false,
+  "external_action": false,
+  "code_sha256": "3e92c7cf1afd11daa4f2154f0810f6cd22fd8ad3dba60bf3a748f56c4747cf6d",
+  "runner_sha256": "dedaf137f05eb8ce261af5c587f255e90dae05d630a3f7d7fd7bb57ccc6250ae",
+  "R028_reference": {
+    "path": "work/R028/decision_contract/decision_contract.py",
+    "sha256": "249b66f91c64cabee85318e6d43447c50c0ac49d52a86313c155826e1c151e95",
+    "relationship": "conceptual prepare/action/review protocol; not imported or modified"
+  },
+  "first_producer": {
+    "groups_passed": 17,
+    "groups_total": 17,
+    "rejections": 15,
+    "runtime_failure": false,
+    "preserved_at": "before_protocol_fix/"
+  },
+  "independent_findings": [
+    "changed policy accepted with old commitment payload",
+    "changed action accepted as original during late review"
+  ],
+  "correction": "validate complete commitment against preparation; reconstruct original action from commitment and admitted receipt/history",
+  "final_producer": {
+    "scenarios": 14,
+    "joint_cells": 112,
+    "posterior_histories": 42,
+    "policy_evaluations": 140,
+    "risk_terms": 1120,
+    "protocol_commitments": 22,
+    "protocol_trajectories": 176,
+    "groups_passed": 18,
+    "groups_total": 18,
+    "rejected_attempts": 19,
+    "failed": false
+  },
+  "independent_review_status": "final verification passed; independent artifacts remain separate",
+  "independent_review_reported": {
+    "reviewer": "coordination_r396",
+    "checks_passed": 31,
+    "checks_total": 31,
+    "groups_passed": 5,
+    "groups_total": 5,
+    "initial_snapshot_checks_passed": 29,
+    "initial_snapshot_checks_total": 31,
+    "final_code_sha256": "3e92c7cf1afd11daa4f2154f0810f6cd22fd8ad3dba60bf3a748f56c4747cf6d",
+    "independent_scenarios": 15,
+    "independent_policies": 150,
+    "independent_joint_cells": 120,
+    "independent_posteriors": 45,
+    "late_signal_exclusion_trajectories": 120,
+    "source": "reviewer completion message; detailed artifacts in sibling acquisition_review/"
+  }
+}

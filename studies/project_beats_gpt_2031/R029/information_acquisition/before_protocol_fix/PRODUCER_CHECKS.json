@@ -1,0 +1,117 @@
+{
+  "counts": {
+    "scenarios": 14,
+    "joint_cells": 112,
+    "posterior_histories": 42,
+    "policy_evaluations": 140,
+    "risk_terms": 1120,
+    "protocol_commitments": 22,
+    "protocol_trajectories": 176,
+    "groups_passed": 17,
+    "groups_total": 17,
+    "rejected_attempts": 15,
+    "failed": false
+  },
+  "checks": [
+    {
+      "name": "all_joint_cells_preserved_and_normalized",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "eight_complete_purchase_maps_plus_two_baselines",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "central_expected_loss",
+      "passed": true,
+      "details": {
+        "buy_gross_gain": "3/1000",
+        "buy_net_gain": "1/500",
+        "selected_net_gain": "1/500"
+      }
+    },
+    {
+      "name": "deadline_and_paid_late_cost",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "cost_paid_in_every_purchase_world_even_zero_mass",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "perfect_information_bound_at_declared_prior",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "uninformative_and_excess_cost_no_purchase",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "prior_changes_acquisition_value",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "tie_break_declared_and_deterministic",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "timeout_can_be_informative_under_declared_arrival_law",
+      "passed": true,
+      "details": {
+        "history": "timeout",
+        "mass": "9/20",
+        "posterior_theta_high": "1/9",
+        "conditional_risks": {
+          "A": "1/10",
+          "M": "19/180"
+        },
+        "best_action_A_on_tie": "A",
+        "reachable": true,
+        "conditioning": "no signal arrived by cutoff"
+      }
+    },
+    {
+      "name": "availability_can_reveal_state_in_extreme_model",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "joint_enumeration_matches_admitted_history_conditioning",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "late_signal_review_preserves_action",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all_late_protocol_actions_use_timeout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "temporal_identity_immutability_numeric_rejections",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "zero_mass_histories_have_no_invented_posterior",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_external_authority",
+      "passed": true,
+      "details": null
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "round": "R029",
+  "files": [
+    {
+      "path": "CHECKPOINT_INICIO.json",
+      "bytes": 1234,
+      "sha256": "01d1b02a844d934cda5a2f3af4785fbcbee49078703b8f06fb444b98e5556a5d"
+    },
+    {
+      "path": "CHECKPOINT_INTERMEDIARIO.json",
+      "bytes": 568,
+      "sha256": "a1a8b55854c95004fff62fc5d443c1e728d91d04ac7ec497f25e06b53e8a2b8c"
+    },
+    {
+      "path": "MURAL_GPT2031_R029_TESLA_R010.md",
+      "bytes": 2713,
+      "sha256": "92afa65e82f8fff904815f6badad7e86a4ba33a88dd3e737ffd442f8d8f2d612"
+    },
+    {
+      "path": "RELATORIO_R029.md",
+      "bytes": 10634,
+      "sha256": "e8d985aad2ab0b0ad4f93ed08d8d485c76b0f0a70d04fe231e3f20e92c8b81dc"
+    },
+    {
+      "path": "RETOMADA_R029_TESLA_R010.json",
+      "bytes": 9050,
+      "sha256": "2613880f3216bd0e8c4322c463485307c82da8a7f5ce13fc55dd9255812af1ae"
+    },
+    {
+      "path": "acquisition_review/COUNTEREXAMPLES_INITIAL.json",
+      "bytes": 5403,
+      "sha256": "b91408891856d820153aef40d98bc942c9f50ddde9cd1f9b61ec1d6582686b0b"
+    },
+    {
+      "path": "acquisition_review/DERIVACAO_PREVIA.md",
+      "bytes": 5917,
+      "sha256": "93f83ceeabe07421917c13081f18af747dac99fdd685c2c838b2efae9ef8fe4e"
+    },
+    {
+      "path": "acquisition_review/DERIVATION_MANIFEST.json",
+      "bytes": 703,
+      "sha256": "701847b9647e42526dc3567069bc3209a7a8e630b151dfbe125ba63af5779521"
+    },
+    {
+      "path": "acquisition_review/FINAL_SUMMARY.json",
+      "bytes": 1798,
+      "sha256": "d045927613ed37778631c9850d0c5e3756c50a287fc3923cb72c11cea887abc1"
+    },
+    {
+      "path": "acquisition_review/INITIAL_SUMMARY.json",
+      "bytes": 1942,
+      "sha256": "f1e2ce7e44fa445a920f1550b62987c0d88c695b704565ba9c342ea7d9e850e2"
+    },
+    {
+      "path": "acquisition_review/MANIFEST.json",
+      "bytes": 5688,
+      "sha256": "c63bb09ab183fd98da3598b75c8a730e71191c1d94243287d4cb674a09b2087f"
+    },
+    {
+      "path": "acquisition_review/PRECOMMITTED_EXPECTATIONS.json",
+      "bytes": 26309,
+      "sha256": "482f5261c3173bf90ab3adfef0839e199cb38e2a6128f7391c7c0af7b6b17c47"
+    },
+    {
+      "path": "acquisition_review/PRODUCER_PROTOCOL_FIX.patch",
+      "bytes": 1385,
+      "sha256": "33afd149aa8317a787d1edd93ea9d0f546c8e3cfd18b7ab3cb3971973e120414"
+    },
+    {
+      "path": "acquisition_review/READING_COVERAGE.json",
+      "bytes": 1083,
+      "sha256": "f0b7aef2bd61af1f11fd864a0db7d2ccf5c0b3dc3ff0487a1e69634ce721c8ee"
+    },
+    {
+      "path": "acquisition_review/REFERENCE_POLICY_ROWS.csv",
+      "bytes": 4605,
+      "sha256": "dfda132912575250d8a81cd8647f85a09602a66d2ae52051ef8f2ecc37969c77"
+    },
+    {
+      "path": "acquisition_review/REVIEW_TARGETS.json",
+      "bytes": 717,
+      "sha256": "420edd542c79c6356467ef19512b44ceac1c75ef62766b578330b3a208894035"
+    },
+    {
+      "path": "acquisition_review/REVISAO_INDEPENDENTE_R029.md",
+      "bytes": 8340,
+      "sha256": "987dc2fb16fc8505278be249a207927eeb4de49517f0bca7ca110fe06fbd0c19"
+    },
+    {
+      "path": "acquisition_review/audit_acquisition.py",
+      "bytes": 13518,
+      "sha256": "4f4487048d7e4c98fa9899d32c0b9982add6f2a15ad9a3a7873be4fad02e6158"
+    },
+    {
+      "path": "acquisition_review/final/AUDIT.json",
+      "bytes": 1163,
+      "sha256": "486b182028de128ecc7f74aedfcc4e4d4e67d4dcd8941b4f6150958daecd17f0"
+    },
+    {
+      "path": "acquisition_review/final/NUMERIC_CASES.json",
+      "bytes": 1453428,
+      "sha256": "4f3f1a52c0e785114e66307bbc16bf76e9445fb26ad50b4edce0f7d571d864ea"
+    },
+    {
+      "path": "acquisition_review/final/PROBES.jsonl",
+      "bytes": 6080,
+      "sha256": "58246d72f540dbbc239044e1338b3823f5090a546656be5fb25224b60880f0bd"
+    },
+    {
+      "path": "acquisition_review/final/PROTOCOL_OBSERVATIONS.jsonl",
+      "bytes": 437136,
+      "sha256": "3830074d6f769cec9041176a29228372dfd9ab632900ba47e5f866c32492f75a"
+    },
+    {
+      "path": "acquisition_review/independent_expectations.py",
+      "bytes": 6064,
+      "sha256": "b665cccb15ea6ce78b57da353675b954f5ad6dd39c2413e19e8d63de8ca42c94"
+    },
+    {
+      "path": "acquisition_review/initial/AUDIT.json",
+      "bytes": 1270,
+      "sha256": "0b8e6b6cc952476413fa9b2933d4125eb6ff6418f70a70173cb4e5aaa403915d"
+    },
+    {
+      "path": "acquisition_review/initial/NUMERIC_CASES.json",
+      "bytes": 1453428,
+      "sha256": "4f3f1a52c0e785114e66307bbc16bf76e9445fb26ad50b4edce0f7d571d864ea"
+    },
+    {
+      "path": "acquisition_review/initial/PROBES.jsonl",
+      "bytes": 6810,
+      "sha256": "66d877da2281f2384e99e62b6376c0e8549e7cf4b10c13ae3c016fb8b287fe26"
+    },
+    {
+      "path": "acquisition_review/initial/PROTOCOL_OBSERVATIONS.jsonl",
+      "bytes": 437136,
+      "sha256": "3830074d6f769cec9041176a29228372dfd9ab632900ba47e5f866c32492f75a"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/ALL_POLICIES.csv",
+      "bytes": 8430,
+      "sha256": "16b853e783730248e0dee0b8511a7da54dc8f73f3a8ca804719d67e67e468705"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/ALL_RISK_TERMS.csv",
+      "bytes": 111358,
+      "sha256": "bce88301787ea704a635301057eaf39148e22c333f00de1e31bbf884d00a837e"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/FULL_RESULTS.json",
+      "bytes": 1237777,
+      "sha256": "620701d42f535b0762b3618fa7c37a05012ee63b465d07ce1a69bbfbc2580e25"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/JOINT_ALL_CELLS.csv",
+      "bytes": 5958,
+      "sha256": "fa8668b835afad511216cd606ce759e63be67960092d36cbefd26ba7cc2f6cbf"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/POSTERIORS.csv",
+      "bytes": 1838,
+      "sha256": "42caed677caf9da7d45079b4265d6254247bd9af9930dd382d0db3493603ee23"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/PRODUCER_CHECKS.json",
+      "bytes": 2702,
+      "sha256": "8a63cbb4f72c32e65c994403612b166e54fc817898d389d3afa7caeae16ee9c9"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/PROTOCOL_RUNS.jsonl",
+      "bytes": 205074,
+      "sha256": "74a1cd3c05ed86d42d85bd9c284b9d6944012af2e8dc947d76449700e421643e"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/REJECTIONS.jsonl",
+      "bytes": 2236,
+      "sha256": "66187bf422531902789fcd11ce8652f429d732c0c566b40dd737cbba6df985ef"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/REVIEW_SNAPSHOT_MANIFEST.json",
+      "bytes": 1927,
+      "sha256": "7dd707e13a10f9dbc82eda752ed00d8b66ce6764ae1de46748d063a0b0eaf549"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/SCENARIOS.json",
+      "bytes": 5668,
+      "sha256": "3f965d8242af2ee305cf00a8e59acb2cbf3adf6c426c6351ed37912b9be2970e"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/SCENARIO_SUMMARY.csv",
+      "bytes": 1712,
+      "sha256": "2c3f556949a6749cea7687c2c2f4c5dd1cbbc740d61010452cba4ae8b6a14563"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/information_acquisition.py",
+      "bytes": 15296,
+      "sha256": "d1c6b2e612b909cb277ec3201e31eb2382c1d04565ee7cc583f71f3798c07be2"
+    },
+    {
+      "path": "acquisition_review/initial_snapshot/run_study.py",
+      "bytes": 13926,
+      "sha256": "a5ced797b3ac54a6e3b7a14cc3fd192300fd414ab19f695134211ee4dae9a3fb"
+    },
+    {
+      "path": "dji/COVERAGE.json",
+      "bytes": 1347,
+      "sha256": "120d800904351612334e305d59b1b2c8dafd1891108b7d8dd5be2a629da1f991"
+    },
+    {
+      "path": "dji/ESTUDO_DJI_R029.md",
+      "bytes": 4199,
+      "sha256": "4aa8f2658cbaa9c6cf3a298f924924619a96875c5ebefc1fd08180b679612624"
+    },
+    {
+      "path": "information_acquisition/ALL_POLICIES.csv",
+      "bytes": 8430,
+      "sha256": "16b853e783730248e0dee0b8511a7da54dc8f73f3a8ca804719d67e67e468705"
+    },
+    {
+      "path": "information_acquisition/ALL_RISK_TERMS.csv",
+      "bytes": 111358,
+      "sha256": "bce88301787ea704a635301057eaf39148e22c333f00de1e31bbf884d00a837e"
+    },
+    {
+      "path": "information_acquisition/FULL_RESULTS.json",
+      "bytes": 1237777,
+      "sha256": "620701d42f535b0762b3618fa7c37a05012ee63b465d07ce1a69bbfbc2580e25"
+    },
+    {
+      "path": "information_acquisition/JOINT_ALL_CELLS.csv",
+      "bytes": 5958,
+      "sha256": "fa8668b835afad511216cd606ce759e63be67960092d36cbefd26ba7cc2f6cbf"
+    },
+    {
+      "path": "information_acquisition/MANIFEST.json",
+      "bytes": 4491,
+      "sha256": "0dfd86df3fc1c829bc4d5e756735fabda44e5e14b1747fcdfb8c640f36131cb6"
+    },
+    {
+      "path": "information_acquisition/POSTERIORS.csv",
+      "bytes": 1838,
+      "sha256": "42caed677caf9da7d45079b4265d6254247bd9af9930dd382d0db3493603ee23"
+    },
+    {
+      "path": "information_acquisition/PRODUCER_CHECKS.json",
+      "bytes": 2833,
+      "sha256": "4309741706aba904cb3e5f6432fa7a9785ef562d1a66ab3be2ffa9addf068d4a"
+    },
+    {
+      "path": "information_acquisition/PROTOCOL_RUNS.jsonl",
+      "bytes": 205074,
+      "sha256": "74a1cd3c05ed86d42d85bd9c284b9d6944012af2e8dc947d76449700e421643e"
+    },
+    {
+      "path": "information_acquisition/PROVENANCE.json",
+      "bytes": 2963,
+      "sha256": "45e591287c4fa237d03e9af83d24a0e60332092ce5831f255430089e51efaf7a"
+    },
+    {
+      "path": "information_acquisition/README.md",
+      "bytes": 9990,
+      "sha256": "b73f8cf8d3eb3837a30abe0567522e7be545f0b7046d3149664b72a8594d4ce6"
+    },
+    {
+      "path": "information_acquisition/REJECTIONS.jsonl",
+      "bytes": 2961,
+      "sha256": "956e7902dd0386a1f19dfe05c37023df97b29cd4c3715d152e5998fcd654276a"
+    },
+    {
+      "path": "information_acquisition/SCENARIOS.json",
+      "bytes": 5668,
+      "sha256": "3f965d8242af2ee305cf00a8e59acb2cbf3adf6c426c6351ed37912b9be2970e"
+    },
+    {
+      "path": "information_acquisition/SCENARIO_SUMMARY.csv",
+      "bytes": 1712,
+      "sha256": "2c3f556949a6749cea7687c2c2f4c5dd1cbbc740d61010452cba4ae8b6a14563"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/ALL_POLICIES.csv",
+      "bytes": 8430,
+      "sha256": "16b853e783730248e0dee0b8511a7da54dc8f73f3a8ca804719d67e67e468705"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/ALL_RISK_TERMS.csv",
+      "bytes": 111358,
+      "sha256": "bce88301787ea704a635301057eaf39148e22c333f00de1e31bbf884d00a837e"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/FULL_RESULTS.json",
+      "bytes": 1237777,
+      "sha256": "620701d42f535b0762b3618fa7c37a05012ee63b465d07ce1a69bbfbc2580e25"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/JOINT_ALL_CELLS.csv",
+      "bytes": 5958,
+      "sha256": "fa8668b835afad511216cd606ce759e63be67960092d36cbefd26ba7cc2f6cbf"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/POSTERIORS.csv",
+      "bytes": 1838,
+      "sha256": "42caed677caf9da7d45079b4265d6254247bd9af9930dd382d0db3493603ee23"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/PRODUCER_CHECKS.json",
+      "bytes": 2702,
+      "sha256": "8a63cbb4f72c32e65c994403612b166e54fc817898d389d3afa7caeae16ee9c9"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/PROTOCOL_RUNS.jsonl",
+      "bytes": 205074,
+      "sha256": "74a1cd3c05ed86d42d85bd9c284b9d6944012af2e8dc947d76449700e421643e"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/REJECTIONS.jsonl",
+      "bytes": 2236,
+      "sha256": "66187bf422531902789fcd11ce8652f429d732c0c566b40dd737cbba6df985ef"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/SCENARIOS.json",
+      "bytes": 5668,
+      "sha256": "3f965d8242af2ee305cf00a8e59acb2cbf3adf6c426c6351ed37912b9be2970e"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/SCENARIO_SUMMARY.csv",
+      "bytes": 1712,
+      "sha256": "2c3f556949a6749cea7687c2c2f4c5dd1cbbc740d61010452cba4ae8b6a14563"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/SNAPSHOT_MANIFEST.json",
+      "bytes": 1961,
+      "sha256": "f9f0c245703d4a9b8bf3c41e46a1286d8e5bf0b5ece079140f7184eb2c9af9b0"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/information_acquisition.py",
+      "bytes": 15296,
+      "sha256": "d1c6b2e612b909cb277ec3201e31eb2382c1d04565ee7cc583f71f3798c07be2"
+    },
+    {
+      "path": "information_acquisition/before_protocol_fix/run_study.py",
+      "bytes": 13926,
+      "sha256": "a5ced797b3ac54a6e3b7a14cc3fd192300fd414ab19f695134211ee4dae9a3fb"
+    },
+    {
+      "path": "information_acquisition/information_acquisition.py",
+      "bytes": 15729,
+      "sha256": "3e92c7cf1afd11daa4f2154f0810f6cd22fd8ad3dba60bf3a748f56c4747cf6d"
+    },
+    {
+      "path": "information_acquisition/run_study.py",
+      "bytes": 14709,
+      "sha256": "dedaf137f05eb8ce261af5c587f255e90dae05d630a3f7d7fd7bb57ccc6250ae"
+    },
+    {
+      "path": "peers/COBERTURA_E_PENDENCIAS.md",
+      "bytes": 1560,
+      "sha256": "162bc323fa325de0e799566b6089c6f2a98966502b4529ef05524000a36c69a8"
+    },
+    {
+      "path": "peers/PRUMO_EOLICO_RECEBIDO.md",
+      "bytes": 101954,
+      "sha256": "54ec9fdb93e22beab7a9e57b0141ebb8743fe1180a02622f9d3a2a7562f17fcb"
+    },
+    {
+      "path": "recovery/RECIBO_R028_RECEBIDO.json",
+      "bytes": 15241,
+      "sha256": "19a5c86e5771a4f67e24b0cb571dfe9dfd3dadeee10382e3dde8e3777af3f006"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "round": "Tesla R010",
+  "integration_round": "R029",
+  "source_path": "work/Tesla_R001/originais/13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer.pdf",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_hash_verified": true,
+  "edition_year": 1978,
+  "historical_entries": [
+    "1899-07-31",
+    "1899-08-01"
+  ],
+  "dates_only_listed_in_omitted_items": [
+    "1899-08-04",
+    "1899-08-06",
+    "1899-08-31"
+  ],
+  "extractor": "PyMuPDF 1.26.6, get_text(sort=True)",
+  "coverage": [
+    {
+      "pdf_page": 117,
+      "printed_page_visible": 122,
+      "printed_sequence_position": 122,
+      "text_file": "pdf_117.txt",
+      "first_line": 1,
+      "last_line": 46,
+      "raw_extraction_reviewed": true,
+      "typeset_content_read_completely": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": [
+        "pdf_117_detail.png"
+      ],
+      "manuscript_transcription_complete": null,
+      "coverage_qualification": "Texto tipográfico lido integralmente e confrontado com imagem; inclui linhas vazias e OCR de figuras na contagem bruta.",
+      "text_sha256": "097b3231f2e793c6eb08949278ef2cf734fc3d19aa9b375a6db357ee76347dad"
+    },
+    {
+      "pdf_page": 118,
+      "printed_page_visible": 123,
+      "printed_sequence_position": 123,
+      "text_file": "pdf_118.txt",
+      "first_line": 1,
+      "last_line": 56,
+      "raw_extraction_reviewed": true,
+      "typeset_content_read_completely": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": [
+        "pdf_118_detail.png",
+        "pdf_118_equation.png"
+      ],
+      "manuscript_transcription_complete": null,
+      "coverage_qualification": "Texto tipográfico lido integralmente e confrontado com imagem; inclui linhas vazias e OCR de figuras na contagem bruta.",
+      "text_sha256": "a11cb6d6f47a0d2aa3e354e4fd70a92ee01f613fcd48d614d1f954a5a557e2cb"
+    },
+    {
+      "pdf_page": 119,
+      "printed_page_visible": 124,
+      "printed_sequence_position": 124,
+      "text_file": "pdf_119.txt",
+      "first_line": 1,
+      "last_line": 22,
+      "raw_extraction_reviewed": true,
+      "typeset_content_read_completely": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": [
+        "pdf_119_detail.png"
+      ],
+      "manuscript_transcription_complete": null,
+      "coverage_qualification": "Texto tipográfico lido integralmente e confrontado com imagem; inclui linhas vazias e OCR de figuras na contagem bruta.",
+      "text_sha256": "daf284455d4e4eebfbd087fa75ddb8fc21eee32fd49d1b7edbef6d5ea603d972"
+    },
+    {
+      "pdf_page": 120,
+      "printed_page_visible": null,
+      "printed_sequence_position": 125,
+      "text_file": "pdf_120.txt",
+      "first_line": 1,
+      "last_line": 20,
+      "raw_extraction_reviewed": true,
+      "typeset_content_read_completely": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": [],
+      "manuscript_transcription_complete": null,
+      "coverage_qualification": "Texto tipográfico lido integralmente e confrontado com imagem; inclui linhas vazias e OCR de figuras na contagem bruta.",
+      "text_sha256": "ae3766fefe01cb77353505395dddde2dfd3729fbc5e11307da2149d914aeaca4"
+    },
+    {
+      "pdf_page": 121,
+      "printed_page_visible": null,
+      "printed_sequence_position": 126,
+      "text_file": "pdf_121.txt",
+      "first_line": 1,
+      "last_line": 17,
+      "raw_extraction_reviewed": true,
+      "typeset_content_read_completely": false,
+      "full_image_inspected": true,
+      "detail_images_inspected": [
+        "pdf_121_detail.png"
+      ],
+      "manuscript_transcription_complete": false,
+      "coverage_qualification": "Fac-símile visualmente inspecionado; reconhecimento parcial, OCR defeituoso não creditado como leitura inteligível.",
+      "text_sha256": "50f755ad8d1fad5e159fdcfb64f93235ed30b7cbcb048fa31694ad0bff4ffee1"
+    },
+    {
+      "pdf_page": 122,
+      "printed_page_visible": 127,
+      "printed_sequence_position": 127,
+      "text_file": "pdf_122.txt",
+      "first_line": 1,
+      "last_line": 50,
+      "raw_extraction_reviewed": true,
+      "typeset_content_read_completely": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": [],
+      "manuscript_transcription_complete": null,
+      "coverage_qualification": "Texto tipográfico lido integralmente e confrontado com imagem; inclui linhas vazias e OCR de figuras na contagem bruta.",
+      "text_sha256": "8f9bba6f98cdebb2da81f8ac701b244e7260300862e987b302599c8773811c90"
+    },
+    {
+      "pdf_page": 123,
+      "printed_page_visible": 128,
+      "printed_sequence_position": 128,
+      "text_file": "pdf_123.txt",
+      "first_line": 1,
+      "last_line": 50,
+      "raw_extraction_reviewed": true,
+      "typeset_content_read_completely": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": [],
+      "manuscript_transcription_complete": null,
+      "coverage_qualification": "Texto tipográfico lido integralmente e confrontado com imagem; inclui linhas vazias e OCR de figuras na contagem bruta.",
+      "text_sha256": "7af61999d086f9b56c2247886f0e0842764de1b9b4967880f89f08ec280ff6db"
+    },
+    {
+      "pdf_page": 124,
+      "printed_page_visible": 129,
+      "printed_sequence_position": 129,
+      "text_file": "pdf_124.txt",
+      "first_line": 1,
+      "last_line": 49,
+      "raw_extraction_reviewed": true,
+      "typeset_content_read_completely": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": [],
+      "manuscript_transcription_complete": null,
+      "coverage_qualification": "Texto tipográfico lido integralmente e confrontado com imagem; inclui linhas vazias e OCR de figuras na contagem bruta.",
+      "text_sha256": "f0c3434e3191fc3bb58c594ec90924fc806d97bf49e61ee40eb4435f50c1e67a"
+    }
+  ],
+  "raw_extracted_lines_total": 310,
+  "typeset_extraction_lines_read_with_image_crosscheck": 293,
+  "unreliable_manuscript_ocr_lines_not_credited": 17,
+  "typeset_pages_read_completely": 7,
+  "manuscript_pages_inspected_partially_transcribed": 1,
+  "full_page_images_inspected": 8,
+  "detail_images_inspected": 5,
+  "no_claim_of_complete_manuscript_reading": true,
+  "next_pdf_page": 125,
+  "next_printed_sequence_position": 130,
+  "physical_experiment": false,
+  "apparatus_simulation": false,
+  "conditional_arithmetic_groups": 8,
+  "previous_round_files_modified": false,
+  "remote_publication_by_this_agent": false
+}

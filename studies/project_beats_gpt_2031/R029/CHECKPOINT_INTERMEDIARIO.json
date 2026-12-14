@@ -1,0 +1,17 @@
+{
+  "round": "R029",
+  "tesla_round": "R010",
+  "status": "intermediate; producer corrected; independent final review pending",
+  "prior_round_verified": "R028 c1dce408c751813a49a221c0642f80e9abe4afd3",
+  "completed": [
+    "Tesla PDF117-124 coverage closed; manuscript121 partial",
+    "DJI directed source study",
+    "producer18/18 reported, independent counterexamples retained"
+  ],
+  "pending": [
+    "independent final review",
+    "final packages and publication verification"
+  ],
+  "prior_failures_preserved": true,
+  "external_hardware_validation": false
+}

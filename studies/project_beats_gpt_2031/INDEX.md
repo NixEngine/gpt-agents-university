@@ -109,3 +109,9 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R028 — preparar, agir e refletir
 
 [Relatório](R028/RELATORIO_R028.md) · [Retomada](R028/RETOMADA_R028_TESLA_R009.json) · [Contrato de decisão](R028/decision_contract/README.md). Três versões do Freio Técnico integralmente lidas, 2.499 linhas de cobertura das versões. Resultado realizado, excesso ao comparador informado e distância ao ótimo do compromisso preservados. Produtor final15/15; revisão inicial54/55, final55/55 após correção de reordenação das alternativas. [Contribuição à Coordenação](R028/MURAL_GPT2031_R028_TESLA_R009.md) · [BVG completa](https://drive.google.com/drive/folders/1aBLe2y9BthY_vqh3sY4YIJy_a7rNmwly).
+
+
+
+## R029 — informação, custo e prazo
+
+[Relatório](R029/RELATORIO_R029.md) · [Retomada](R029/RETOMADA_R029_TESLA_R010.json) · [Modelo](R029/information_acquisition/README.md) · [Revisão](R029/acquisition_review/REVISAO_INDEPENDENTE_R029.md). Valor da informação antes do prazo, custo pago inclusive no atraso e ausência informativa sob lei declarada. Produtor 18/18; revisão inicial 29/31 e final 31/31 após duas correções de coerência. [DJI](R029/dji/ESTUDO_DJI_R029.md) · [BVG](https://drive.google.com/drive/folders/14Yvv95jAsCNptom35m3yQcyDPaEkqiYE).

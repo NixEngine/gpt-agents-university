@@ -1,0 +1,91 @@
+{
+  "initial_target_sha256": "d1c6b2e612b909cb277ec3201e31eb2382c1d04565ee7cc583f71f3798c07be2",
+  "commitment_inconsistency": {
+    "original_commitment": {
+      "scenario_sha256": "dc1aabcc40ce10a180db34606ba944c8d33080e40f89b930f4e9ddc7fae11632",
+      "policy": {
+        "policy_id": "buy_5",
+        "purchase": true,
+        "action_H": "M",
+        "action_L": "A",
+        "action_timeout": "M",
+        "tie_rank": 7
+      },
+      "payload_json": "{\"actual_arrival_present\":false,\"actual_signal_present\":false,\"actual_theta_present\":false,\"authorizes_external_action\":false,\"cost\":\"1/1000\",\"cost_unit\":\"same units as expected symmetric 0-1 loss\",\"deadline_tick\":100,\"declared_information\":{\"on_time_given_theta\":{\"0\":\"1/2\",\"1\":\"1/2\"},\"prior\":\"1/2\",\"scenario_parameters_declared_available_at\":0,\"signal_accuracy\":\"9/10\",\"signal_arrival_independence\":\"conditional on theta\"},\"expected_cost\":\"1/1000\",\"expected_error_risk\":\"177/2000\",\"expected_total_loss\":\"179/2000\",\"feasible_policies\":[{\"action_H\":\"A\",\"action_L\":\"A\",\"action_timeout\":\"A\",\"policy_id\":\"no_buy_A\",\"purchase\":false,\"tie_rank\":0},{\"action_H\":\"M\",\"action_L\":\"M\",\"action_timeout\":\"M\",\"policy_id\":\"no_buy_M\",\"purchase\":false,\"tie_rank\":1},{\"action_H\":\"A\",\"action_L\":\"A\",\"action_timeout\":\"A\",\"policy_id\":\"buy_0\",\"purchase\":true,\"tie_rank\":2},{\"action_H\":\"M\",\"action_L\":\"A\",\"action_timeout\":\"A\",\"policy_id\":\"buy_1\",\"purchase\":true,\"tie_rank\":3},{\"action_H\":\"A\",\"action_L\":\"M\",\"action_timeout\":\"A\",\"policy_id\":\"buy_2\",\"purchase\":true,\"tie_rank\":4},{\"action_H\":\"M\",\"action_L\":\"M\",\"action_timeout\":\"A\",\"policy_id\":\"buy_3\",\"purchase\":true,\"tie_rank\":5},{\"action_H\":\"A\",\"action_L\":\"A\",\"action_timeout\":\"M\",\"policy_id\":\"buy_4\",\"purchase\":true,\"tie_rank\":6},{\"action_H\":\"M\",\"action_L\":\"A\",\"action_timeout\":\"M\",\"policy_id\":\"buy_5\",\"purchase\":true,\"tie_rank\":7},{\"action_H\":\"A\",\"action_L\":\"M\",\"action_timeout\":\"M\",\"policy_id\":\"buy_6\",\"purchase\":true,\"tie_rank\":8},{\"action_H\":\"M\",\"action_L\":\"M\",\"action_timeout\":\"M\",\"policy_id\":\"buy_7\",\"purchase\":true,\"tie_rank\":9}],\"knowledge_cutoff\":0,\"loss\":\"symmetric 0-1\",\"objective\":\"expected_total_loss\",\"policy\":{\"action_H\":\"M\",\"action_L\":\"A\",\"action_timeout\":\"M\",\"policy_id\":\"buy_5\",\"purchase\":true,\"tie_rank\":7},\"reference\":{\"clock\":\"synthetic-reference\",\"epoch\":\"epoch-0\",\"unit\":\"declared-tick\"},\"scenario_id\":\"review-integrity\",\"scenario_sha256\":\"dc1aabcc40ce10a180db34606ba944c8d33080e40f89b930f4e9ddc7fae11632\",\"stage\":\"prepare\",\"tie_break\":\"minimum expected total loss; then no purchase; then A before M for baseline, purchase mask ascending\"}"
+    },
+    "modified_outer_policy": {
+      "policy_id": "buy_0",
+      "purchase": true,
+      "action_H": "A",
+      "action_L": "A",
+      "action_timeout": "A",
+      "tie_rank": 2
+    },
+    "payload_policy": {
+      "action_H": "M",
+      "action_L": "A",
+      "action_timeout": "M",
+      "policy_id": "buy_5",
+      "purchase": true,
+      "tie_rank": 7
+    },
+    "accepted_action": {
+      "commitment_sha256": "b1967be8ebe9cd622d9d5f667a6eb387057ae60a9ccbc9ee993c29832960cc0e",
+      "action_tick": 100,
+      "available_history": "timeout",
+      "posterior_theta_high": "1/2",
+      "selected_action": "A",
+      "paid_at_request": "1/1000",
+      "history_reachable_under_declared_law": true,
+      "admitted_receipt": null,
+      "external_action_performed": false
+    }
+  },
+  "action_inconsistency": {
+    "original_action": {
+      "commitment_sha256": "ed2a2ea942e806b4ae5f5988df5c09e0a8eca756dd12a219b70d951f4a92cd52",
+      "action_tick": 100,
+      "available_history": "timeout",
+      "posterior_theta_high": "1/2",
+      "selected_action": "M",
+      "paid_at_request": "1/1000",
+      "history_reachable_under_declared_law": true,
+      "admitted_receipt": null,
+      "external_action_performed": false
+    },
+    "modified_action": {
+      "commitment_sha256": "ed2a2ea942e806b4ae5f5988df5c09e0a8eca756dd12a219b70d951f4a92cd52",
+      "action_tick": 100,
+      "available_history": "timeout",
+      "posterior_theta_high": "1/2",
+      "selected_action": "A",
+      "paid_at_request": "1/1000",
+      "history_reachable_under_declared_law": true,
+      "admitted_receipt": null,
+      "external_action_performed": false
+    },
+    "accepted_review": {
+      "original_action_sha256": "a77a584db6cdcce11aa6ccbecc09abec95f76854408ced0070f3f5425cae0544",
+      "original_action_preserved": {
+        "commitment_sha256": "ed2a2ea942e806b4ae5f5988df5c09e0a8eca756dd12a219b70d951f4a92cd52",
+        "action_tick": 100,
+        "available_history": "timeout",
+        "posterior_theta_high": "1/2",
+        "selected_action": "A",
+        "paid_at_request": "1/1000",
+        "history_reachable_under_declared_law": true,
+        "admitted_receipt": null,
+        "external_action_performed": false
+      },
+      "review_tick": 110,
+      "late_receipt": {
+        "signal": "L",
+        "received_tick": 110
+      },
+      "posterior_theta_high": "1/10",
+      "suggested_action_only_for_new_preparation": "A",
+      "changes_original_action": false,
+      "authorizes_external_action": false
+    }
+  }
+}

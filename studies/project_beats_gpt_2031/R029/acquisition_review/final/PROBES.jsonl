@@ -1,0 +1,31 @@
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"arrival_complete","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"arrival_half_independent","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"arrival_never","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"arrival_only_high","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"arrival_only_low","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"arrival_correlated_interior","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"uninformative_signal","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"cost_at_value","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"signal_labels_reversed","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"perfect_signal","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"prior_zero","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"prior_one","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"prior_threshold","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"prior_low","passed":true}
+{"actual":[],"expected":[],"group":"finite_numeric_contract","name":"prior_high","passed":true}
+{"actual":["H","M"],"expected":["H","M"],"group":"cutoff_and_late_information","name":"inclusive_deadline_uses_available_signal","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"signal receipt outside request/deadline interval","type":"ContractError"},"expected":{"rejected":true},"group":"cutoff_and_late_information","name":"receipt_after_deadline_not_used","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"signal receipt outside request/deadline interval","type":"ContractError"},"expected":{"rejected":true},"group":"cutoff_and_late_information","name":"receipt_before_request_rejected","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"cannot receive unbought signal","type":"ContractError"},"expected":{"rejected":true},"group":"cutoff_and_late_information","name":"unbought_sensor_cannot_supply_signal","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"late receipt not yet available at review","type":"ContractError"},"expected":{"rejected":true},"group":"cutoff_and_late_information","name":"late_review_waits_for_receipt","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"late-signal review requires receipt after deadline","type":"ContractError"},"expected":{"rejected":true},"group":"cutoff_and_late_information","name":"on_time_receipt_not_reclassified_as_late","passed":true}
+{"actual":["M","a7be8cb84c3b19bc272be66bd086435fcc8508a61dc232655340bb2c1fad2bd7","a7be8cb84c3b19bc272be66bd086435fcc8508a61dc232655340bb2c1fad2bd7",{"action_tick":100,"admitted_receipt":null,"available_history":"timeout","commitment_sha256":"6213c7ecb3bdbc27abfab24dc3f15ebdcfdc02ca8fbf570ccfb320a3dad6b58a","external_action_performed":false,"history_reachable_under_declared_law":true,"paid_at_request":"1/1000","posterior_theta_high":"1/2","selected_action":"M"},"1/10","A",false],"expected":["M","a7be8cb84c3b19bc272be66bd086435fcc8508a61dc232655340bb2c1fad2bd7","a7be8cb84c3b19bc272be66bd086435fcc8508a61dc232655340bb2c1fad2bd7",{"action_tick":100,"admitted_receipt":null,"available_history":"timeout","commitment_sha256":"6213c7ecb3bdbc27abfab24dc3f15ebdcfdc02ca8fbf570ccfb320a3dad6b58a","external_action_performed":false,"history_reachable_under_declared_law":true,"paid_at_request":"1/1000","posterior_theta_high":"1/2","selected_action":"M"},"1/10","A",false],"group":"cutoff_and_late_information","name":"late_signal_updates_review_without_rewriting_action","passed":true}
+{"actual":[],"expected":[],"group":"cutoff_and_late_information","name":"all_replayed_late_worlds_use_timeout","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"commitment payload/scenario/objective/policy inconsistency","type":"ContractError"},"expected":{"rejected":true},"group":"commitment_and_action_consistency","name":"outer_policy_must_match_frozen_payload","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"original action inconsistent with commitment and admitted receipt/history","type":"ContractError"},"expected":{"rejected":true},"group":"commitment_and_action_consistency","name":"review_must_reject_action_contradicting_commitment","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"negative acquisition cost","type":"ContractError"},"expected":{"rejected":true},"group":"input_domain","name":"negative_cost_rejected","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"p_theta_high: exact int/Fraction required","type":"ContractError"},"expected":{"rejected":true},"group":"input_domain","name":"float_prior_not_silently_rationalized","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"on_time_theta_low: exact int/Fraction required","type":"ContractError"},"expected":{"rejected":true},"group":"input_domain","name":"clock_interval_not_a_probability","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"on_time_theta_high: outside [0,1]","type":"ContractError"},"expected":{"rejected":true},"group":"input_domain","name":"arrival_probability_above_one_rejected","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"commitment/scenario mismatch","type":"ContractError"},"expected":{"rejected":true},"group":"scenario_identity_and_record_integrity","name":"different_scenario_cannot_reuse_commitment","passed":true}
+{"actual":{"rejected":true},"exception":{"message":"cannot assign to field 'policy'","type":"FrozenInstanceError"},"expected":{"rejected":true},"group":"scenario_identity_and_record_integrity","name":"direct_commitment_mutation_rejected","passed":true}

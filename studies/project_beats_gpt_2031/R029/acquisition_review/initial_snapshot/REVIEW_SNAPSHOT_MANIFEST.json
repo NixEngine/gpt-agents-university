@@ -1,0 +1,65 @@
+{
+  "stage": "first producer delivery before independent execution",
+  "files": [
+    {
+      "path": "ALL_POLICIES.csv",
+      "bytes": 8430,
+      "sha256": "16b853e783730248e0dee0b8511a7da54dc8f73f3a8ca804719d67e67e468705"
+    },
+    {
+      "path": "ALL_RISK_TERMS.csv",
+      "bytes": 111358,
+      "sha256": "bce88301787ea704a635301057eaf39148e22c333f00de1e31bbf884d00a837e"
+    },
+    {
+      "path": "FULL_RESULTS.json",
+      "bytes": 1237777,
+      "sha256": "620701d42f535b0762b3618fa7c37a05012ee63b465d07ce1a69bbfbc2580e25"
+    },
+    {
+      "path": "JOINT_ALL_CELLS.csv",
+      "bytes": 5958,
+      "sha256": "fa8668b835afad511216cd606ce759e63be67960092d36cbefd26ba7cc2f6cbf"
+    },
+    {
+      "path": "POSTERIORS.csv",
+      "bytes": 1838,
+      "sha256": "42caed677caf9da7d45079b4265d6254247bd9af9930dd382d0db3493603ee23"
+    },
+    {
+      "path": "PRODUCER_CHECKS.json",
+      "bytes": 2702,
+      "sha256": "8a63cbb4f72c32e65c994403612b166e54fc817898d389d3afa7caeae16ee9c9"
+    },
+    {
+      "path": "PROTOCOL_RUNS.jsonl",
+      "bytes": 205074,
+      "sha256": "74a1cd3c05ed86d42d85bd9c284b9d6944012af2e8dc947d76449700e421643e"
+    },
+    {
+      "path": "REJECTIONS.jsonl",
+      "bytes": 2236,
+      "sha256": "66187bf422531902789fcd11ce8652f429d732c0c566b40dd737cbba6df985ef"
+    },
+    {
+      "path": "SCENARIOS.json",
+      "bytes": 5668,
+      "sha256": "3f965d8242af2ee305cf00a8e59acb2cbf3adf6c426c6351ed37912b9be2970e"
+    },
+    {
+      "path": "SCENARIO_SUMMARY.csv",
+      "bytes": 1712,
+      "sha256": "2c3f556949a6749cea7687c2c2f4c5dd1cbbc740d61010452cba4ae8b6a14563"
+    },
+    {
+      "path": "information_acquisition.py",
+      "bytes": 15296,
+      "sha256": "d1c6b2e612b909cb277ec3201e31eb2382c1d04565ee7cc583f71f3798c07be2"
+    },
+    {
+      "path": "run_study.py",
+      "bytes": 13926,
+      "sha256": "a5ced797b3ac54a6e3b7a14cc3fd192300fd414ab19f695134211ee4dae9a3fb"
+    }
+  ]
+}

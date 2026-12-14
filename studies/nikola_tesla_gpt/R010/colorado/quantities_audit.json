@@ -1,0 +1,179 @@
+{
+  "round": "Tesla R010",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "script_sha256": "c7ae14b9b6770db41b74666bce87bc9ea2066315143281c87ae76686e95a4db2",
+  "scope": "conditional_arithmetic_only",
+  "groups_count": 8,
+  "physical_experiment": false,
+  "apparatus_simulation": false,
+  "units_note": "Historical cm means different quantities for inductance and capacitance. The inductance conversion 1 cm = 1 nH was checked in selected NBS/NIST passages by the root agent in R009. Capacitance uses this source's rounded 9e11 cm/F factor.",
+  "groups": [
+    {
+      "group": "primary_capacitor_bank",
+      "pdf_pages": [
+        117
+      ],
+      "assumptions": {
+        "jars_per_parallel_bank": 80,
+        "series_banks": 2,
+        "one_jar_F": 3.6e-09
+      },
+      "calculated": {
+        "parallel_bank_F": 2.88e-07,
+        "series_equivalent_F": 1.44e-07,
+        "series_equivalent_uF": 0.144
+      },
+      "qualification": "Equal jars and ideal interconnections. The source presents this as available capacity used in a rough estimate."
+    },
+    {
+      "group": "geometry_and_induced_emf",
+      "pdf_pages": [
+        117
+      ],
+      "assumptions": {
+        "primary_V": 30000,
+        "turns_ratio": 35,
+        "source_estimated_induced_ratio": 18,
+        "source_rounded_secondary_V": 500000
+      },
+      "calculated": {
+        "ideal_turns_product_V": 1050000,
+        "source_estimated_ratio_product_V": 540000,
+        "ratio_18_over_35": 0.5142857142857142,
+        "rounding_500k_relative_to_540k": -0.07407407407407407
+      },
+      "qualification": "The 18-fold ratio is an estimate referred to prior measurements with similar geometry; no new measurement series is supplied here. The 500 kV figure is explicitly approximate."
+    },
+    {
+      "group": "energy_per_assumed_charging_event",
+      "pdf_pages": [
+        117
+      ],
+      "assumptions": {
+        "primary_F": 1.44e-07,
+        "charging_V": 18000,
+        "events_per_s": 1200,
+        "source_HP_to_W_factor": 750
+      },
+      "calculated": {
+        "energy_J": 23.328,
+        "energy_times_event_rate_W": 27993.6,
+        "source_38_HP_in_W": 28500,
+        "source_current_estimate_A": 0.95,
+        "current_if_same_real_power_and_30kV_A": 0.93312
+      },
+      "qualification": "Requires the assumed charge on every event and a specified accounting of delivered versus retained energy. Neither actual input power, real-power factor nor complete transfer efficiency is measured by this calculation."
+    },
+    {
+      "group": "primary_resistance_and_gain_estimates",
+      "pdf_pages": [
+        117,
+        118
+      ],
+      "assumptions": {
+        "length_ft": 160,
+        "ft_per_ohm_one_wire": 1265,
+        "parallel_wires": 74,
+        "source_rounded_R_ohm": 0.0017,
+        "L_H": 7e-05,
+        "source_omega_rad_per_s": 300000.0,
+        "assumed_arc_R_ohm": 18,
+        "assumed_charging_V": 18000
+      },
+      "calculated": {
+        "cable_R_ohm": 0.0017092191005234484,
+        "omegaL_over_rounded_cable_R": 12352.941176470587,
+        "omegaL_over_unrounded_cable_R": 12286.312499999998,
+        "source_voltage_divided_by_assumed_arc_R_A": 1000.0
+      },
+      "qualification": "The cable expression is not an RF resistance measurement. The source explicitly says the large cable-only gain cannot be realized in practice. V/R is only the source's arithmetic estimate; this script does not establish an RLC current waveform or initial condition."
+    },
+    {
+      "group": "secondary_capacitance_printed_chain",
+      "pdf_pages": [
+        118
+      ],
+      "assumptions": {
+        "source_rounded_current_A": 30,
+        "source_rounded_voltage_per_turn_V": 15000,
+        "source_omega_rad_per_s": 300000.0,
+        "source_historical_capacitance_cm_per_F": 900000000000.0,
+        "printed_prose_cm": 8000
+      },
+      "calculated": {
+        "first_expression_F": 6.666666666666667e-09,
+        "first_expression_nF": 6.666666666666667,
+        "middle_printed_expression_F": 6.666666666666667e-08,
+        "middle_divided_by_first": 10.0,
+        "first_expression_in_historical_cm": 6000.0,
+        "following_printed_cgs_expression_cm": 6000.0,
+        "printed_prose_minus_first_cm": 2000.0,
+        "consistently_unrounded_current_A": 28.571428571428573,
+        "consistently_unrounded_voltage_V": 14285.714285714286,
+        "C_using_both_unrounded_values_F": 6.666666666666667e-09,
+        "two_pi_times_50000_rad_per_s": 314159.2653589793,
+        "C_if_exact_two_pi_frequency_F": 6.366197723675814e-09
+      },
+      "qualification": "Visual confirmation finds 30/(45×10^7), not the arithmetically equivalent 30/(45×10^8). The next printed term switches numerator to 3 and gives 6000 cm. Prose then says 8000 cm. Origin of discrepancies is undetermined. The cm/F conversion is the rounded convention used by this page, not a newly measured conversion."
+    },
+    {
+      "group": "jar_choice_and_series_equivalent",
+      "pdf_pages": [
+        118
+      ],
+      "assumptions": {
+        "jar_historical_cm": 3240.0,
+        "jars_per_component": 2,
+        "source_series_divisor": 35,
+        "source_reported_measured_total_cm": 3600,
+        "candidate_requirements_cm": [
+          6000,
+          8000
+        ]
+      },
+      "calculated": {
+        "two_jars_cm": 6480.0,
+        "series_equivalent_cm": 185.14285714285714,
+        "series_equivalent_over_reported_measured": 0.05142857142857143,
+        "two_jars_margin_relative_to_6000": 0.08000000000000007,
+        "two_jars_margin_relative_to_8000": -0.18999999999999995,
+        "ideal_min_jars_if_6000_required": 2,
+        "ideal_min_jars_if_8000_required": 3,
+        "current_one_jar_under_rounded_conditions_A": 16.2,
+        "current_two_jars_under_rounded_conditions_A": 32.4
+      },
+      "qualification": "The two-versus-three jar count is an illustrative threshold under the hypothetical required capacitance, not a qualified hardware recommendation. A series-equivalent/previous-total ratio does not establish distributed modal behavior, loss or insulation margin."
+    },
+    {
+      "group": "surface_spark_length_allocation",
+      "pdf_pages": [
+        118
+      ],
+      "assumptions": {
+        "source_assumed_total_spark_ft": 12,
+        "source_assumed_components": 36
+      },
+      "calculated": {
+        "average_length_in": 4.0
+      },
+      "qualification": "Four inches is the arithmetic average proposed in the source. It is not a validated linear relation between spark length and voltage or a safe insulation specification. This paragraph uses 36 components; the preceding series-equivalent calculation uses 35."
+    },
+    {
+      "group": "energy_angular_rate_and_event_rate",
+      "pdf_pages": [
+        119,
+        117
+      ],
+      "assumptions": {
+        "source_relation": "W = c_s * E^2 * omega / 2",
+        "stored_energy_definition": "U = c_s * E^2 / 2",
+        "source_omega_rad_per_s": 300000.0,
+        "source_breaks_per_s": 1200
+      },
+      "calculated": {
+        "omega_over_break_rate": 250.0
+      },
+      "qualification": "U*omega and U*event_rate differ by 250 for these nominal rates, if the same U is inserted. This comparison does not identify a terminal capacitance or a real output power. Mean real power requires a voltage-current phase/time integral and an energy accounting; equality of units is insufficient."
+    }
+  ]
+}

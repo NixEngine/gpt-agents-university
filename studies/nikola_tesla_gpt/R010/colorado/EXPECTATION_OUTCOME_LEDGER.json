@@ -1,0 +1,219 @@
+{
+  "round": "Tesla R010",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "records_count": 16,
+  "event_time_policy": "A data de uma entrada não é tratada como instante exato de aquisição nem como prova da ordem entre previsão e observação.",
+  "entries": [
+    {
+      "id": "R010-01",
+      "pdf_pages": [
+        117
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "design_proposal",
+      "source_claim_or_record": "Condensadores entre voltas sucessivas do secundário, Diagrama3; baterias primárias equivalentes a0,144µF.",
+      "qualification": "Proposta representada; o recorte não demonstra construção e desempenho da configuração nova.",
+      "new_hardware_validated": false
+    },
+    {
+      "id": "R010-02",
+      "pdf_pages": [
+        117
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "inference_from_reported_prior_measurement",
+      "source_claim_or_record": "Fator de força eletromotriz18 em lugar de usar automaticamente35:1, considerando afastamento, diâmetros e medições anteriores de indutância mútua.",
+      "qualification": "Não há série de medições anterior reproduzida; não é observação nova de540kV ou500kV.",
+      "measured_voltage_V": null,
+      "assumed_primary_V": 30000,
+      "estimated_factor": 18
+    },
+    {
+      "id": "R010-03",
+      "pdf_pages": [
+        117
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "conditional_energy_estimate",
+      "source_claim_or_record": "Com0,144µF, carga18kV e1200interrupções/s, a fonte estima28kW e corrente de alimentação próxima de1A.",
+      "qualification": "Energia por evento e frequência assumidas. O cálculo não mede consumo real nem potência útil.",
+      "conditional_energy_J": 23.328,
+      "conditional_power_W": 27993.6
+    },
+    {
+      "id": "R010-04",
+      "pdf_pages": [
+        117
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "reported_observation_with_missing_method",
+      "source_claim_or_record": "Tesla relata ausência de aumento perceptível de temperatura após operação prolongada do transformador.",
+      "qualification": "Não há duração, posição do sensor, método, resolução, temperatura ambiente ou registro temporal quantitativo neste recorte.",
+      "temperature_increase_measured_K": null,
+      "duration_s": null
+    },
+    {
+      "id": "R010-05",
+      "pdf_pages": [
+        118
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "explicit_parameter_assumption",
+      "source_claim_or_record": "Adota provisoriamente18Ω para o arco; obtém18kV/18Ω=1000A.",
+      "qualification": "Relação aritmética dentro de uma estimativa. Não há forma de onda, estado inicial do circuito ou resistência dinâmica do arco medida aqui.",
+      "arc_R_ohm_assumed": 18,
+      "actual_peak_current_A": null
+    },
+    {
+      "id": "R010-06",
+      "pdf_pages": [
+        118
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "printed_internal_discrepancy",
+      "source_claim_or_record": "A cadeia de capacidade contém30/(15000×3×10^5), depois30/(45×10^7), depois termo com numerador3 que dá6000cm; prosa pede8000cm.",
+      "qualification": "Imagens ampliadas confirmam a impressão. O primeiro e o segundo termos diferem por10. Origem editorial/manuscrita da discrepância permanece desconhecida.",
+      "raw_ocr_preserved": true,
+      "source_corrected_silently": false
+    },
+    {
+      "id": "R010-07",
+      "pdf_pages": [
+        118
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "modern_conditional_decision_comparison",
+      "source_claim_or_record": "Duas jarras somam6480cm; exigência6000cm levaria a2jarras, exigência8000cm levaria a3, com componentes iguais e arredondamento para inteiro.",
+      "qualification": "Comparação aritmética desta rodada; ambas as exigências continuam hipóteses. Não é recomendação de montagem nem ensaio de isolamento.",
+      "source_authorship_of_threshold_test": false
+    },
+    {
+      "id": "R010-08",
+      "pdf_pages": [
+        118
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "source_inference_about_distributed_effects",
+      "source_claim_or_record": "A associação resulta em185cm aproximadamente, comparada a3600cm anteriormente relatados como medidos; fonte infere redução a cerca de5%.",
+      "qualification": "O quociente de capacidades não basta para inferir modos distribuídos, perdas ou tensões locais.",
+      "historical_reported_capacity_cm": 3600,
+      "replicated_measurement": false
+    },
+    {
+      "id": "R010-09",
+      "pdf_pages": [
+        118
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "surface_discharge_design_estimate",
+      "source_claim_or_record": "Divide uma centelha suposta de12pés entre36condensadores, resultando em4polegadas por componente.",
+      "qualification": "Não estabelece relação linear universal entre tensão e distância. A conta anterior de capacidade divide por35; ambas foram preservadas.",
+      "validated_clearance": false
+    },
+    {
+      "id": "R010-10",
+      "pdf_pages": [
+        119
+      ],
+      "source_entry_date": "1899-07-31",
+      "event_time_exact": null,
+      "category": "criteria_left_open",
+      "source_claim_or_record": "Relações i=E c_s ω, W=c_s E²ω/2 e L_p C_p=c_s L_s; encerramento declara continuação futura.",
+      "qualification": "Watts como rótulo na fonte não valida potência real média. Energia armazenada, frequência angular, fase e frequência de eventos são grandezas distintas.",
+      "completed_demonstration": false
+    },
+    {
+      "id": "R010-11",
+      "pdf_pages": [
+        120,
+        121
+      ],
+      "source_entry_date": null,
+      "event_time_exact": null,
+      "category": "declared_documentary_gap",
+      "source_claim_or_record": "Lista de agosto informa itens parcialmente desenvolvidos omitidos por falta de tempo, incluindo ondas estacionárias, hora universal e direção para navios.",
+      "qualification": "As datas4,6,31 são itens da lista, não entradas experimentais aqui lidas. No fac-símile, algumas letras e rasuras permanecem sem transcrição.",
+      "omitted_item_dates": [
+        "1899-08-04",
+        "1899-08-06",
+        "1899-08-31"
+      ],
+      "omitted_results_observed": false
+    },
+    {
+      "id": "R010-12",
+      "pdf_pages": [
+        122
+      ],
+      "source_entry_date": "1899-08-01",
+      "event_time_exact": null,
+      "category": "reported_visual_observation",
+      "source_claim_or_record": "Nitidez, proximidade e tamanho aparentes de objetos distantes variam nas condições descritas.",
+      "qualification": "Relatos reunidos na entrada de1agosto, sobretudo relativos ao mês anterior; horários e dados ambientais concomitantes não estão fornecidos.",
+      "individual_event_dates": null
+    },
+    {
+      "id": "R010-13",
+      "pdf_pages": [
+        122
+      ],
+      "source_entry_date": "1899-08-01",
+      "event_time_exact": null,
+      "category": "expectation_compared_with_hearsay",
+      "source_claim_or_record": "Tesla julga meia hora suficiente para fotografia ao luar, mas relata informação recebida de exposições de1½a2horas.",
+      "qualification": "Não descreve nesta página experiência fotográfica própria destinada a comparar essas durações.",
+      "proposed_exposure_minutes": 30,
+      "reported_exposure_minutes_range": [
+        90,
+        120
+      ],
+      "author_experiment_reported": false
+    },
+    {
+      "id": "R010-14",
+      "pdf_pages": [
+        123
+      ],
+      "source_entry_date": "1899-08-01",
+      "event_time_exact": null,
+      "category": "environmental_hypothesis",
+      "source_claim_or_record": "Relata sons alcançando grandes distâncias e conjectura contribuição da eletrificação do ar; também propõe explicações para cintilação e anéis lunares.",
+      "qualification": "Preservar qualificadores de dúvida. Não existem medições conjuntas de acústica, meteorologia e campo elétrico neste recorte.",
+      "causal_explanation_established": false
+    },
+    {
+      "id": "R010-15",
+      "pdf_pages": [
+        123
+      ],
+      "source_entry_date": "1899-08-01",
+      "event_time_exact": null,
+      "category": "historical_bodily_anecdote",
+      "source_claim_or_record": "Relatos de secura de pele, unhas e cabelo, suor e sintomas de pessoas doentes.",
+      "qualification": "Atribuição histórica. Não constitui estudo clínico nem recomendação de saúde.",
+      "clinical_evidence_claimed": false
+    },
+    {
+      "id": "R010-16",
+      "pdf_pages": [
+        124
+      ],
+      "source_entry_date": "1899-08-01",
+      "event_time_exact": null,
+      "category": "qualitative_change_and_recognition",
+      "source_claim_or_record": "Nuvens formam-se e desaparecem; poucos momentos sem olhar podem resultar em outro aspecto. O observador reconhece formas semelhantes a objetos conhecidos.",
+      "qualification": "Sem duração quantitativa ou rastreamento individual de nuvens. Reconhecimento de semelhança não identifica o objeto nem estabelece a causa da mudança.",
+      "latency_s": null,
+      "measurement_deadline_s": null
+    }
+  ]
+}

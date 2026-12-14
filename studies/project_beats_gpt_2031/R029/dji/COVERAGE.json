@@ -1,0 +1,43 @@
+{
+  "round": "R029",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "new_full_manual_read": false,
+  "new_hardware_test": false,
+  "prior_manual_sha256": "9b85587eff087d2c62bdcb15e8dd3fdf5c81747073cbd07d4345dde82f67a619",
+  "prior_manual_page_reread": 51,
+  "source_sections": [
+    {
+      "url": "https://www.dji.com/air-3s/faq",
+      "sections": [
+        "nightscape vision",
+        "GNSS-free path memory",
+        "front LiDAR"
+      ],
+      "retrieval_ref": "turn964663889view0"
+    },
+    {
+      "url": "https://www.dji.com/air-3s/specs",
+      "sections": [
+        "sensing",
+        "video transmission"
+      ],
+      "retrieval_refs": [
+        "turn964663889view1",
+        "turn373985474view1"
+      ],
+      "redirect_language": "German"
+    },
+    {
+      "url": "https://support.dji.com/help/content?customId=en-us03400008741&documentType=artical&lang=en&paperDocType=paper&re=AU&spaceId=34",
+      "sections": [
+        "Vision Assist",
+        "FAQs",
+        "disable positioning and obstacle sensing"
+      ],
+      "retrieval_ref": "turn964663889view2"
+    }
+  ],
+  "remaining_issue": "Manual51 blanket night statement vs FAQ conditional illuminance; no formal erratum found",
+  "inference": "UI frame rate/minimum video latency does not identify flight-control loop frequency/worst-case deadline"
+}

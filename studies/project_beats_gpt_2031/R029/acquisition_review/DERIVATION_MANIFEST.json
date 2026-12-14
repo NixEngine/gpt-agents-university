@@ -1,0 +1,25 @@
+{
+  "stage": "before producer API review",
+  "files": [
+    {
+      "path": "DERIVACAO_PREVIA.md",
+      "bytes": 5917,
+      "sha256": "93f83ceeabe07421917c13081f18af747dac99fdd685c2c838b2efae9ef8fe4e"
+    },
+    {
+      "path": "independent_expectations.py",
+      "bytes": 6064,
+      "sha256": "b665cccb15ea6ce78b57da353675b954f5ad6dd39c2413e19e8d63de8ca42c94"
+    },
+    {
+      "path": "PRECOMMITTED_EXPECTATIONS.json",
+      "bytes": 26309,
+      "sha256": "482f5261c3173bf90ab3adfef0839e199cb38e2a6128f7391c7c0af7b6b17c47"
+    },
+    {
+      "path": "REFERENCE_POLICY_ROWS.csv",
+      "bytes": 4605,
+      "sha256": "dfda132912575250d8a81cd8647f85a09602a66d2ae52051ef8f2ecc37969c77"
+    }
+  ]
+}

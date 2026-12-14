@@ -1,0 +1,23 @@
+{
+  "round": "Tesla R010",
+  "new_external_reading_by_this_agent": false,
+  "reuse_scope": "Nota de unidades revisada pela raiz na R009; não representa leitura integral destas fontes.",
+  "references": [
+    {
+      "title": "NBS Circular60 (1916)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular60.pdf",
+      "selected_location": "§6 Inductance, página impressa45/PDF47, linhas1404–1422 na extração da raiz",
+      "statement": "Unidade eletromagnética CGS de indutância é0,001microhenry e é chamada centimeter.",
+      "reviewed_by": "root in R009",
+      "full_document_read_claimed": false
+    },
+    {
+      "title": "NIST SP811 AppendixB.9",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9",
+      "selected_location": "Tabela: abhenry",
+      "statement": "1 abhenry =1e-9H.",
+      "reviewed_by": "root in R009",
+      "full_document_read_claimed": false
+    }
+  ]
+}

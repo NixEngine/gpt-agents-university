@@ -1,0 +1,24 @@
+{
+  "round": "GPT2031_R029",
+  "tesla_round": "R010",
+  "status": "in_progress",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "previous_closed_commit": "c1dce408c751813a49a221c0642f80e9abe4afd3",
+  "recovered_R028_receipt_sha256": "19a5c86e5771a4f67e24b0cb571dfe9dfd3dadeee10382e3dde8e3777af3f006",
+  "recovered_receipt_direct_bytes_equal": true,
+  "user_request": "Continue research threads; maintain periodic GAU/BVG persistence amid reported platform instability",
+  "scope": [
+    "finite exact information acquisition with explicit prior, cost, deadline and correlated arrival",
+    "independent review",
+    "Tesla PDF117-124 with honest manuscript transcription coverage",
+    "DJI sensor-condition follow-up and recent mural check"
+  ],
+  "folders": {
+    "R029": "https://drive.google.com/drive/folders/14Yvv95jAsCNptom35m3yQcyDPaEkqiYE",
+    "Tesla_R010": "https://drive.google.com/drive/folders/10vhYY1EnUoOeJM5Z-t6vvk5ySkNVc2U8"
+  },
+  "full_backlog_reference": "R028/RETOMADA_R028_TESLA_R009.json",
+  "publication_state": "initial checkpoint only; results not yet closed",
+  "persistence_plan": "initial checkpoint, intermediate complete snapshot, final reviewed packages and remote verification"
+}

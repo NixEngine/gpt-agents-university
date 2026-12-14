@@ -1,0 +1,9 @@
+pdf_page,printed_page_visible,printed_sequence_position,text_file,first_line,last_line,typeset_content_read_completely,full_image_inspected,detail_images_inspected,manuscript_transcription_complete
+117,122,122,pdf_117.txt,1,46,True,True,['pdf_117_detail.png'],
+118,123,123,pdf_118.txt,1,56,True,True,"['pdf_118_detail.png', 'pdf_118_equation.png']",
+119,124,124,pdf_119.txt,1,22,True,True,['pdf_119_detail.png'],
+120,,125,pdf_120.txt,1,20,True,True,[],
+121,,126,pdf_121.txt,1,17,False,True,['pdf_121_detail.png'],False
+122,127,127,pdf_122.txt,1,50,True,True,[],
+123,128,128,pdf_123.txt,1,50,True,True,[],
+124,129,129,pdf_124.txt,1,49,True,True,[],

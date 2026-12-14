@@ -1,0 +1,260 @@
+{
+  "round": "GPT2031_R029",
+  "tesla_round": "R010",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "previous_closed_commit": "c1dce408c751813a49a221c0642f80e9abe4afd3",
+  "status": "finite work complete; publication verified separately in final receipt",
+  "user_formulation": {
+    "author": "Júnior",
+    "text": "Prepare-se antes. Aja durante. Reflita depois."
+  },
+  "recovery": {
+    "prior_receipt_sha256": "19a5c86e5771a4f67e24b0cb571dfe9dfd3dadeee10382e3dde8e3777af3f006",
+    "remote_receipt_matches_local_bytes": true
+  },
+  "acquisition": {
+    "code_sha256": "3e92c7cf1afd11daa4f2154f0810f6cd22fd8ad3dba60bf3a748f56c4747cf6d",
+    "runner_sha256": "dedaf137f05eb8ce261af5c587f255e90dae05d630a3f7d7fd7bb57ccc6250ae",
+    "producer_final": {
+      "scenarios": 14,
+      "joint_cells": 112,
+      "posterior_histories": 42,
+      "policy_evaluations": 140,
+      "risk_terms": 1120,
+      "protocol_commitments": 22,
+      "protocol_trajectories": 176,
+      "groups_passed": 18,
+      "groups_total": 18,
+      "rejected_attempts": 19,
+      "failed": false
+    },
+    "review_initial": {
+      "target_sha256": "d1c6b2e612b909cb277ec3201e31eb2382c1d04565ee7cc583f71f3798c07be2",
+      "audit_sha256": "4f4487048d7e4c98fa9899d32c0b9982add6f2a15ad9a3a7873be4fad02e6158",
+      "probes": 31,
+      "total": 31,
+      "passed": false,
+      "probes_passed": 29,
+      "probes_failed": 2,
+      "failed": [
+        "outer_policy_must_match_frozen_payload",
+        "review_must_reject_action_contradicting_commitment"
+      ],
+      "groups": [
+        {
+          "name": "finite_numeric_contract",
+          "total": 15,
+          "passed": 15,
+          "failed": 0
+        },
+        {
+          "name": "cutoff_and_late_information",
+          "total": 8,
+          "passed": 8,
+          "failed": 0
+        },
+        {
+          "name": "commitment_and_action_consistency",
+          "total": 2,
+          "passed": 0,
+          "failed": 2
+        },
+        {
+          "name": "input_domain",
+          "total": 4,
+          "passed": 4,
+          "failed": 0
+        },
+        {
+          "name": "scenario_identity_and_record_integrity",
+          "total": 2,
+          "passed": 2,
+          "failed": 0
+        }
+      ],
+      "groups_passed": 4,
+      "groups_total": 5,
+      "independent_scenarios": 15,
+      "policy_evaluations": 150,
+      "joint_cells": 120,
+      "posterior_histories": 45,
+      "replayed_trajectories": 120,
+      "scope": "Finite declared model; class-based receipt cutoff; no physical validation or clock conversion"
+    },
+    "review_final": {
+      "target_sha256": "3e92c7cf1afd11daa4f2154f0810f6cd22fd8ad3dba60bf3a748f56c4747cf6d",
+      "audit_sha256": "4f4487048d7e4c98fa9899d32c0b9982add6f2a15ad9a3a7873be4fad02e6158",
+      "probes": 31,
+      "total": 31,
+      "passed": true,
+      "probes_passed": 31,
+      "probes_failed": 0,
+      "failed": [],
+      "groups": [
+        {
+          "name": "finite_numeric_contract",
+          "total": 15,
+          "passed": 15,
+          "failed": 0
+        },
+        {
+          "name": "cutoff_and_late_information",
+          "total": 8,
+          "passed": 8,
+          "failed": 0
+        },
+        {
+          "name": "commitment_and_action_consistency",
+          "total": 2,
+          "passed": 2,
+          "failed": 0
+        },
+        {
+          "name": "input_domain",
+          "total": 4,
+          "passed": 4,
+          "failed": 0
+        },
+        {
+          "name": "scenario_identity_and_record_integrity",
+          "total": 2,
+          "passed": 2,
+          "failed": 0
+        }
+      ],
+      "groups_passed": 5,
+      "groups_total": 5,
+      "independent_scenarios": 15,
+      "policy_evaluations": 150,
+      "joint_cells": 120,
+      "posterior_histories": 45,
+      "replayed_trajectories": 120,
+      "scope": "Finite declared model; class-based receipt cutoff; no physical validation or clock conversion"
+    },
+    "new_declared_prior": true,
+    "new_declared_arrival_law": true,
+    "objective": "expected symmetric 0-1 loss plus acquisition cost",
+    "prior_R028_API_unchanged": true,
+    "clock_R027_conversion_integrated": false,
+    "external_authentication": false,
+    "physical_test": false,
+    "hardware_authority": false,
+    "initial_counterexamples_preserved": true
+  },
+  "tesla": {
+    "round": "Tesla R010",
+    "integration_round": "R029",
+    "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+    "completed_pdf_page_range": [
+      117,
+      124
+    ],
+    "typeset_pages_read_completely": [
+      117,
+      118,
+      119,
+      120,
+      122,
+      123,
+      124
+    ],
+    "manuscript_page_inspected_with_partial_recognition": 121,
+    "raw_extracted_lines_total": 310,
+    "typeset_extraction_lines_read": 293,
+    "manuscript_ocr_lines_not_credited": 17,
+    "full_page_images_inspected": 8,
+    "detail_images_inspected": 5,
+    "conditional_arithmetic_groups": 8,
+    "ledger_records": 16,
+    "historical_entry_in_progress": "1899-08-01",
+    "next_pdf_page": 125,
+    "next_printed_sequence_position": 130,
+    "last_context": "Nuvens com formas reconhecíveis; semelhanças a montanhas e águas do oceano; entrada de1agosto continua.",
+    "next_page_read": false,
+    "remaining_uncertainties": [
+      "Origem da discrepância de capacidade na PDF118.",
+      "Fac-símile PDF121 não transcrito integralmente.",
+      "Observações atmosféricas sem séries quantitativas, instantes exatos ou controles concomitantes.",
+      "Construção e ensaio da proposta de condensadores interpostos não demonstrados neste recorte."
+    ],
+    "remote_publication_by_this_agent": false,
+    "parent_should_persist_integrated": true
+  },
+  "dji": {
+    "round": "R029",
+    "date_local": "2026-12-13",
+    "timezone": "America/Sao_Paulo",
+    "new_full_manual_read": false,
+    "new_hardware_test": false,
+    "prior_manual_sha256": "9b85587eff087d2c62bdcb15e8dd3fdf5c81747073cbd07d4345dde82f67a619",
+    "prior_manual_page_reread": 51,
+    "source_sections": [
+      {
+        "url": "https://www.dji.com/air-3s/faq",
+        "sections": [
+          "nightscape vision",
+          "GNSS-free path memory",
+          "front LiDAR"
+        ],
+        "retrieval_ref": "turn964663889view0"
+      },
+      {
+        "url": "https://www.dji.com/air-3s/specs",
+        "sections": [
+          "sensing",
+          "video transmission"
+        ],
+        "retrieval_refs": [
+          "turn964663889view1",
+          "turn373985474view1"
+        ],
+        "redirect_language": "German"
+      },
+      {
+        "url": "https://support.dji.com/help/content?customId=en-us03400008741&documentType=artical&lang=en&paperDocType=paper&re=AU&spaceId=34",
+        "sections": [
+          "Vision Assist",
+          "FAQs",
+          "disable positioning and obstacle sensing"
+        ],
+        "retrieval_ref": "turn964663889view2"
+      }
+    ],
+    "remaining_issue": "Manual51 blanket night statement vs FAQ conditional illuminance; no formal erratum found",
+    "inference": "UI frame rate/minimum video latency does not identify flight-control loop frequency/worst-case deadline"
+  },
+  "peers_coverage": "Titles and final public-note addenda R35/R35b read; full note and packages not read/reproduced",
+  "credits": {
+    "risk_family": "Coordenação GPT R396",
+    "current_model": "GPT R029",
+    "cycle": "Júnior",
+    "peer_results_not_reproduced": "Grok.Prumo R35/R35b"
+  },
+  "folders": {
+    "R029": "https://drive.google.com/drive/folders/14Yvv95jAsCNptom35m3yQcyDPaEkqiYE",
+    "Tesla_R010": "https://drive.google.com/drive/folders/10vhYY1EnUoOeJM5Z-t6vvk5ySkNVc2U8"
+  },
+  "initial_checkpoint_id": "1Hi9Z-5J5_5unTecR1w9l2wSuCwkJdKG6",
+  "intermediate_snapshot": {
+    "id": "1quWkeZuN00tKxF_eTqYMX01T7pnm2deM",
+    "sha256": "51c1d3a8f5c36b9a2fe5f4291eaa6929d1f2e1cbe66147df865c60404960d9eb",
+    "remote_sha256_verified": true
+  },
+  "tesla_archive": {
+    "id": "1KKmCZ6lu7PYDBIuFTI4iqG5U5JYxFXRW",
+    "sha256": "cc3148758cfb75a02d39b75a2a84c26eaf69de60af3283d132cf951c5be4a73f",
+    "remote_sha256_verified": true
+  },
+  "next_threads": [
+    "Tesla PDF125 / printed130: continue entry1August1899; manuscriptPDF121 remains partial",
+    "Estimate or challenge arrival law from synchronized records; examine robustness to misspecified laws and informative missingness",
+    "Connect physical clock/calibration uncertainty to admissible information without turning intervals into unsupported probabilities",
+    "Read Prumo R35/R35b reports and reproduce before adopting thermal/cell baselines",
+    "Import Cedro/Gemini drainage acquisition intervals",
+    "RAP1 C18 full article remains unavailable; no new integral RAP1 reading this round",
+    "DJI manual51 versus conditional FAQ night vision: formal version explanation unresolved",
+    "CAN sliding windows not rerun; 2ms deadline erratum maintained; physical protection unvalidated"
+  ],
+  "publication_receipt": "RECIBO_FINAL_R029_TESLA_R010.json"
+}

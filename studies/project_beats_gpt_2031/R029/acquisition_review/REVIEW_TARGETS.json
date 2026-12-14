@@ -1,0 +1,22 @@
+[
+  {
+    "path": "work/R029/information_acquisition/information_acquisition.py",
+    "bytes": 15729,
+    "sha256": "3e92c7cf1afd11daa4f2154f0810f6cd22fd8ad3dba60bf3a748f56c4747cf6d"
+  },
+  {
+    "path": "work/R029/information_acquisition/run_study.py",
+    "bytes": 14709,
+    "sha256": "dedaf137f05eb8ce261af5c587f255e90dae05d630a3f7d7fd7bb57ccc6250ae"
+  },
+  {
+    "path": "work/R029/acquisition_review/audit_acquisition.py",
+    "bytes": 13518,
+    "sha256": "4f4487048d7e4c98fa9899d32c0b9982add6f2a15ad9a3a7873be4fad02e6158"
+  },
+  {
+    "path": "work/R029/acquisition_review/independent_expectations.py",
+    "bytes": 6064,
+    "sha256": "b665cccb15ea6ce78b57da353675b954f5ad6dd39c2413e19e8d63de8ca42c94"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "fully_read": [
+    {
+      "path": "work/R029/acquisition_review/initial_snapshot/information_acquisition.py",
+      "lines": 316,
+      "sha256": "d1c6b2e612b909cb277ec3201e31eb2382c1d04565ee7cc583f71f3798c07be2"
+    },
+    {
+      "path": "work/R029/acquisition_review/initial_snapshot/run_study.py",
+      "lines": 209,
+      "sha256": "a5ced797b3ac54a6e3b7a14cc3fd192300fd414ab19f695134211ee4dae9a3fb"
+    },
+    {
+      "path": "work/R027/coordination_r396/ESTUDO_R396_R027.md",
+      "sha256": "345c82efd3c9b5e9199633f48fe1036e463309fa62f895d0abfec0a254277108"
+    }
+  ],
+  "final_module_coverage": "Original module read in full, then complete six-line correction diff read; final module exercised by independent auditor.",
+  "not_read": [
+    "README.md not yet present at the time of attempted review; substantive temporal clarification received directly from producer agent."
+  ],
+  "own_mathematics": "Precommitted reference before API inspection; 10 cases. Five later prior controls computed by same independent reference.",
+  "no_new_external_source_claims": true
+}

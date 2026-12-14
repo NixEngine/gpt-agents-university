@@ -1,0 +1,39 @@
+{
+  "round": "Tesla R010",
+  "integration_round": "R029",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "completed_pdf_page_range": [
+    117,
+    124
+  ],
+  "typeset_pages_read_completely": [
+    117,
+    118,
+    119,
+    120,
+    122,
+    123,
+    124
+  ],
+  "manuscript_page_inspected_with_partial_recognition": 121,
+  "raw_extracted_lines_total": 310,
+  "typeset_extraction_lines_read": 293,
+  "manuscript_ocr_lines_not_credited": 17,
+  "full_page_images_inspected": 8,
+  "detail_images_inspected": 5,
+  "conditional_arithmetic_groups": 8,
+  "ledger_records": 16,
+  "historical_entry_in_progress": "1899-08-01",
+  "next_pdf_page": 125,
+  "next_printed_sequence_position": 130,
+  "last_context": "Nuvens com formas reconhecíveis; semelhanças a montanhas e águas do oceano; entrada de1agosto continua.",
+  "next_page_read": false,
+  "remaining_uncertainties": [
+    "Origem da discrepância de capacidade na PDF118.",
+    "Fac-símile PDF121 não transcrito integralmente.",
+    "Observações atmosféricas sem séries quantitativas, instantes exatos ou controles concomitantes.",
+    "Construção e ensaio da proposta de condensadores interpostos não demonstrados neste recorte."
+  ],
+  "remote_publication_by_this_agent": false,
+  "parent_should_persist_integrated": true
+}

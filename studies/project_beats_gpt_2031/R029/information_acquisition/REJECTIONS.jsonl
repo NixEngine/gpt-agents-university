@@ -1,0 +1,19 @@
+{"case":"changed_policy_keeps_old_payload","error_type":"ContractError","inputs":null,"message":"commitment payload/scenario/objective/policy inconsistency","status":"rejected"}
+{"case":"changed_objective_in_payload","error_type":"ContractError","inputs":null,"message":"commitment payload/scenario/objective/policy inconsistency","status":"rejected"}
+{"case":"changed_action_in_review","error_type":"ContractError","inputs":null,"message":"original action inconsistent with commitment and admitted receipt/history","status":"rejected"}
+{"case":"changed_paid_cost_in_review","error_type":"ContractError","inputs":null,"message":"original action inconsistent with commitment and admitted receipt/history","status":"rejected"}
+{"case":"late_receipt_before_deadline_action","error_type":"ContractError","inputs":null,"message":"signal receipt outside request/deadline interval","status":"rejected"}
+{"case":"review_before_late_receipt","error_type":"ContractError","inputs":null,"message":"late receipt not yet available at review","status":"rejected"}
+{"case":"nonlate_receipt_as_late_review","error_type":"ContractError","inputs":null,"message":"late-signal review requires receipt after deadline","status":"rejected"}
+{"case":"unbought_signal","error_type":"ContractError","inputs":null,"message":"cannot receive unbought signal","status":"rejected"}
+{"case":"wrong_scenario_commitment","error_type":"ContractError","inputs":null,"message":"commitment/scenario mismatch","status":"rejected"}
+{"case":"frozen_action_mutation","error_type":"FrozenInstanceError","inputs":null,"message":"cannot assign to field 'selected_action'","status":"rejected"}
+{"case":"frozen_commitment_mutation","error_type":"FrozenInstanceError","inputs":null,"message":"cannot assign to field 'policy'","status":"rejected"}
+{"case":"frozen_review_mutation","error_type":"FrozenInstanceError","inputs":null,"message":"cannot assign to field 'changes_original_action'","status":"rejected"}
+{"case":"bool_prior","error_type":"ContractError","inputs":null,"message":"p_theta_high: exact int/Fraction required","status":"rejected"}
+{"case":"float_rho","error_type":"ContractError","inputs":null,"message":"on_time_theta_high: exact int/Fraction required","status":"rejected"}
+{"case":"nan_alpha","error_type":"ContractError","inputs":null,"message":"signal_accuracy: exact int/Fraction required","status":"rejected"}
+{"case":"negative_cost","error_type":"ContractError","inputs":null,"message":"negative acquisition cost","status":"rejected"}
+{"case":"rho_outside_unit_interval","error_type":"ContractError","inputs":null,"message":"on_time_theta_low: outside [0,1]","status":"rejected"}
+{"case":"late_time_not_late","error_type":"ContractError","inputs":null,"message":"require request <= on-time arrival <= deadline < late arrival","status":"rejected"}
+{"case":"boolean_receipt_time","error_type":"ContractError","inputs":null,"message":"receipt tick must be integer","status":"rejected"}

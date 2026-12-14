@@ -1,0 +1,53 @@
+{
+  "target_sha256": "d1c6b2e612b909cb277ec3201e31eb2382c1d04565ee7cc583f71f3798c07be2",
+  "audit_sha256": "4f4487048d7e4c98fa9899d32c0b9982add6f2a15ad9a3a7873be4fad02e6158",
+  "probes": 31,
+  "total": 31,
+  "passed": false,
+  "probes_passed": 29,
+  "probes_failed": 2,
+  "failed": [
+    "outer_policy_must_match_frozen_payload",
+    "review_must_reject_action_contradicting_commitment"
+  ],
+  "groups": [
+    {
+      "name": "finite_numeric_contract",
+      "total": 15,
+      "passed": 15,
+      "failed": 0
+    },
+    {
+      "name": "cutoff_and_late_information",
+      "total": 8,
+      "passed": 8,
+      "failed": 0
+    },
+    {
+      "name": "commitment_and_action_consistency",
+      "total": 2,
+      "passed": 0,
+      "failed": 2
+    },
+    {
+      "name": "input_domain",
+      "total": 4,
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "name": "scenario_identity_and_record_integrity",
+      "total": 2,
+      "passed": 2,
+      "failed": 0
+    }
+  ],
+  "groups_passed": 4,
+  "groups_total": 5,
+  "independent_scenarios": 15,
+  "policy_evaluations": 150,
+  "joint_cells": 120,
+  "posterior_histories": 45,
+  "replayed_trajectories": 120,
+  "scope": "Finite declared model; class-based receipt cutoff; no physical validation or clock conversion"
+}
