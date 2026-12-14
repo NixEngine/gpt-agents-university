@@ -1,0 +1,42 @@
+{
+  "round": "R035",
+  "status": "frozen",
+  "scope": "dependency declaration only; packaging still waits for overall round freeze from coordination",
+  "declared_utc": "2026-12-14T04:27:06.780230+00:00",
+  "dependencies": [],
+  "reason_no_external_dependencies": "The complete archived input ledger and all legacy modules are already preserved inside R035/transicoes; no CSV or additional external module is required according to the producer.",
+  "included_complete_dependencies": [
+    {
+      "path_inside_R035": "transicoes/vendor/r034_lifecycle.py",
+      "origin": "R034/adaptador/lifecycle.py",
+      "bytes": 5451,
+      "sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281",
+      "full_copy_matches_origin": true
+    },
+    {
+      "path_inside_R035": "transicoes/vendor/r033_adapter_ledger.py",
+      "origin": "R034/adaptador/vendor/r033_adapter_ledger.py",
+      "bytes": 10987,
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+      "full_copy_matches_origin": true
+    },
+    {
+      "path_inside_R035": "transicoes/vendor/r032_ledger.py",
+      "origin": "R034/adaptador/vendor/r032_ledger.py",
+      "bytes": 9927,
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+      "full_copy_matches_origin": true
+    },
+    {
+      "path_inside_R035": "transicoes/inputs/R034_LEDGER_ORIGINAL.jsonl",
+      "origin": "R034/adaptador/run_001/ledger.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "full_copy_matches_origin": true
+    }
+  ],
+  "producer_confirmation": "/root/r031_drenagem: complete R034 ledger, lifecycle R034, adapter R033, ledger R032 copied; no CSV or other external module required",
+  "source_root_for_archive": "studies/project_beats_gpt_2031",
+  "new_simulation_steps": 0,
+  "input_bytes_inspected_without_execution": true
+}

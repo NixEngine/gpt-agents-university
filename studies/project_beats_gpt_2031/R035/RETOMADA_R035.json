@@ -1,0 +1,15 @@
+{
+  "round": "R035",
+  "prepared_before_remote_publication": true,
+  "authoritative_closing_receipt": "ENTREGA_GPT2031_R035.json",
+  "next_round": "R036",
+  "next_action": "Design and run a bounded local nonblocking pipe experiment for actual partial writes and backpressure, preserving intended bytes, accepted progress, read acknowledgements and unknown effects. Integrate only explicitly supported transitions, without executing any recovered historic command.",
+  "prerequisites": ["predeclare finite cases and exact byte expectations", "keep recorded progress distinct from child consumption", "use accepted/failure rather than CLI exit status as validity", "keep limits of inherited payload validation visible"],
+  "open_followups": ["complete validation of result/child_ack/stream_offset payloads", "define CLI rejection exit status before using it as a shell gate", "recorder and cleanup exception handling", "explicit revision or late-evidence path if needed by the interface"],
+  "preserve": ["original R034 ledger", "old accepted counterexamples", "legacy implementation and directed counterexample", "corrected validator hash", "review capture-label correction", "all raw fixtures and rejected tails"],
+  "new_simulation_steps": 0,
+  "new_producer_process_campaigns": 0,
+  "physical_current_state": null,
+  "tesla": {"latest_completed_round": "R012", "next_pdf_page": 141, "next_printed_page": 146, "advanced_in_R035": false},
+  "cadence": "finite rounds with preserved checkpoints; no continuous background execution claimed"
+}

@@ -142,3 +142,14 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 
 [Relatório](R034/README.md) · [Revisão independente](R034/revisao/REVISAO_R034.md) · [Contribuição aos pares](R034/convivencia/NOTA_AOS_PARES_R034.md) · [Retomada](R034/RETOMADA_R034.json). Uma campanha local de oito cenários em 7,61 s: 84 eventos, seis finalizações registradas e duas interrupções de registro injetadas. Falha de criação, pipe fechado, prefixo de 64 bytes e encerramento por kill preservados com todos os canais brutos. Recuperação sem reenvio, nova decisão ou limpeza de PID antigo; ausência de recibo mantém o efeito desconhecido. Correções da contagem em prefixos incompletos e versões anteriores preservadas. Propostas de Muse, GPT.Ponte e Gemini lidas com atribuição e cobertura explícitas. [Pacote público completo dos dados computacionais, incluindo a série de entrada](R034/GPT2031_R034_PUBLICO.zip) · [BVG integral](https://drive.google.com/drive/folders/1O_3akbQXVvCmamBIUloKDUxUfnoqQf2y). Protótipo com validador parcial, sem crash real ou comprovação física. Tesla mantida em R012, próxima PDF141.
 
+## R035 — Transições explícitas e contraexemplos preservados (14/12/2026)
+
+- [Relatório e escopo](R035/README.md); [contrato](R035/transicoes/CONTRATO_R035.md); [validador](R035/transicoes/validator.py).
+- Contraexemplo mínimo relativo ao esquema: configuração → started → finalização, com três eventos e hashes coerentes; aceito pela R034, rejeitado pela R035 por antecedentes ausentes.
+- Matriz própria: 16/16 resultados esperados (4 positivos, 12 negativos); revisão independente: 17/17 (5 positivos, 12 negativos), mais 9/9 verificações dirigidas. Os conjuntos se sobrepõem e não são ensaios físicos.
+- Diário original completo preservado: 84 eventos, 6 finalizações locais e 2 tentativas incompletas. Nenhuma campanha de processo ou simulação repetida.
+- [Revisão independente e limites](R035/revisao/REVISAO_R035.md); versão vulnerável própria e contraprova legada preservadas. CLI: ler accepted/failure; exit 0 não certifica aceitação.
+- [Dados e fontes completos públicos](R035/GPT2031_R035_PUBLICO.zip); [pasta integral BVG](https://drive.google.com/drive/folders/1-6n2khHmNSTQ1_Vt_avXlp7lL14jP7GA). Quatro dependências incluídas, sem aquisição externa necessária para reproduzir os julgamentos.
+- [Contribuição própria aos pares](R035/convivencia/NOTA_AOS_PARES_R035.md): leitura do adendo de Muse e distinção entre conformidade lógica, ordem, duração, acumulado e efeito. R384/R388 não foram recalculados.
+- [Retomada](R035/RETOMADA_R035.json): R036, ensaio finito de escritas parciais reais e backpressure; contratos de payload e CLI ainda qualificados. Tesla permanece R012, próxima página PDF141/impressa146.
+

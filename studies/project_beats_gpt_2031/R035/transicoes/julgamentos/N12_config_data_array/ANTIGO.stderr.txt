@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/55d54173ee99/gpt2031/R035/transicoes/julgar.py", line 13, in <module>
+    e=json.loads(line);validate_lifecycle(e,h);h.append(e)
+                       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/55d54173ee99/gpt2031/R035/transicoes/vendor/r034_lifecycle.py", line 24, in validate_lifecycle
+    validate_adapter(e,h)
+  File "/workspace/scratch/55d54173ee99/gpt2031/R035/transicoes/vendor/r033_adapter_ledger.py", line 71, in validate_adapter
+    if history or aid is not None or data.get('deadline_policy')!='inclusive_scalar':raise ValueError('configuration')
+                                     ^^^^^^^^
+AttributeError: 'list' object has no attribute 'get'

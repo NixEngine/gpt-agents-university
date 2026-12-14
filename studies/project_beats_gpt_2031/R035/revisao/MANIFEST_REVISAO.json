@@ -1,0 +1,250 @@
+{
+  "round": "R035",
+  "frozen_utc": "2026-12-14T04:31:57.731552+00:00",
+  "files": [
+    {
+      "path": "COBERTURA_LEITURA.json",
+      "bytes": 2246,
+      "sha256": "a21f1a005c61dc19af7a9409460876ec52b7a7e044dd506c2358476c33d3a97e"
+    },
+    {
+      "path": "CONFERENCIA_DEPENDENCIAS.json",
+      "bytes": 1430,
+      "sha256": "0b63e167b46f5df06d810a368a55cd64ba7078a8698b652089a3ade5195ad761"
+    },
+    {
+      "path": "CRITERIOS_PREVIOS.md",
+      "bytes": 4655,
+      "sha256": "fedbb728a3587a2a6708cf18f35fa39dfc2b8e69ef9691b110bce32056671e1f"
+    },
+    {
+      "path": "FALHAS_DA_REVISAO.md",
+      "bytes": 1669,
+      "sha256": "04604bc403a9676b62d26d80e941d28a9c1863e81caa90a056c9f70e45e0e828"
+    },
+    {
+      "path": "MAPA_VERSOES.json",
+      "bytes": 674,
+      "sha256": "da395dd0efa4387a053c97fdcc0913015be08a7f50e9997ecac89a1cdab14fac"
+    },
+    {
+      "path": "MATRIZ_INDEPENDENTE.json",
+      "bytes": 6134,
+      "sha256": "9d14913dfd7da4f6d80c213ce4059905cd385ddd86be6781e2ea582fbeea8f3f"
+    },
+    {
+      "path": "PRECOMMIT_CRITERIOS.json",
+      "bytes": 312,
+      "sha256": "75e4155d6ca5af5aaab7a6e7fe3e6de67d6cec6f3b0547837d5f51848d5ff3a9"
+    },
+    {
+      "path": "PROBES_FRONTEIRAS_R035.json",
+      "bytes": 5962,
+      "sha256": "0c8a1678e15b533554ce9f87114cc15bc1466c5c03b56ece355a8fd354b943f4"
+    },
+    {
+      "path": "RECUPERACAO_R034_ERRO_ESTRUTURAL.json",
+      "bytes": 1424,
+      "sha256": "a25683decd95376335f9ccb94b41ca9ab82bcdf4fc266e9c3c812686edf793df"
+    },
+    {
+      "path": "REPRODUZIR_REVISAO.md",
+      "bytes": 2498,
+      "sha256": "5d635125b50b7c9221be446d5d10c6ebb51067457d2df8434c2f0a8c3c6fb7c8"
+    },
+    {
+      "path": "RESULTADO_R034_BASELINE.json",
+      "bytes": 6710,
+      "sha256": "87d21c16fa4dd6b488eb6f9dcb87e6881e0853293a18cd4fd7a5cfab226d7d75"
+    },
+    {
+      "path": "RESULTADO_R035_V1.json",
+      "bytes": 7556,
+      "sha256": "4abd56b305b505b3adfea4001c54a3e98dd1013b3c6d0bd8ca4247bcd0b98cd5"
+    },
+    {
+      "path": "REVISAO_CONTRATO.json",
+      "bytes": 1065,
+      "sha256": "9ff6558d45b0265d58d59caa79b45633dcc47651ca0d47bb665ac82f499c30f1"
+    },
+    {
+      "path": "REVISAO_R035.md",
+      "bytes": 9794,
+      "sha256": "45bcc490b13f7c151bb3424dabfc0995605bf44d22a9e7364ebc3a1f72673d35"
+    },
+    {
+      "path": "avaliar_matriz_r035.py",
+      "bytes": 3904,
+      "sha256": "4ee5c5f3a16a6adaa7668e649ea1336cc63e3b70945f0fc084d9e525b14227ba"
+    },
+    {
+      "path": "fixtures/D01_legacy_write_without_intent.jsonl",
+      "bytes": 5287,
+      "sha256": "09856178c95338e886fdc962d5bf957b4b8c3932876eaa468d69883086d47357"
+    },
+    {
+      "path": "fixtures/N01_premature_finalization.jsonl",
+      "bytes": 3739,
+      "sha256": "fd744947689da951d124e1d30eee28fdacc0c6ced06ee16d77090d42e687b9f5"
+    },
+    {
+      "path": "fixtures/N02_duplicate_finalization.jsonl",
+      "bytes": 16762,
+      "sha256": "13b31aa389cc48ec168cbdb0c4faeddd8137168d12512dd73e6705250485eb7b"
+    },
+    {
+      "path": "fixtures/N03_stdout_after_finalization.jsonl",
+      "bytes": 18467,
+      "sha256": "f4bbd8de3460f9c82be175b7c90c3efd783ada113774c4b333ff767af8f9b0a3"
+    },
+    {
+      "path": "fixtures/N04_spawn_error_then_success.jsonl",
+      "bytes": 4993,
+      "sha256": "b7afe714cf6f4188a8c82d34cb1f457bd173956c0f9a3ceb680b3419e92de80d"
+    },
+    {
+      "path": "fixtures/N05_duplicate_spawn_intent.jsonl",
+      "bytes": 4299,
+      "sha256": "c1a54b179063991de7a2de4be29f5debce1948b0323e0f14001221321a1d7972"
+    },
+    {
+      "path": "fixtures/N06_write_without_process.jsonl",
+      "bytes": 5327,
+      "sha256": "7b40c1d7eceb9614abe2c957ef5ebc2c6add255625f32ca777ad1645b8ee23b9"
+    },
+    {
+      "path": "fixtures/N07_duplicate_write_result.jsonl",
+      "bytes": 6459,
+      "sha256": "1e1efdae0c5c146b987fdf1012f5e731b6418718477b80d847375276e37db64b"
+    },
+    {
+      "path": "fixtures/N08_orphan_write_result.jsonl",
+      "bytes": 4884,
+      "sha256": "b95568c5b5270c222a3777523f1a4a033bbdad8f775c99123db0d8e415cc0622"
+    },
+    {
+      "path": "fixtures/N09_foreign_epoch.jsonl",
+      "bytes": 3627,
+      "sha256": "124b92c48ffc6ecbd79ffbe8970adef30f492656f38c1762a1969e86f8a66ba1"
+    },
+    {
+      "path": "fixtures/N10_foreign_run.jsonl",
+      "bytes": 2964,
+      "sha256": "3efe7f9f3c76a72d0e0d9e8581f6442e57400876ce4566766ebc35288e586408"
+    },
+    {
+      "path": "fixtures/N11_config_data_list.jsonl",
+      "bytes": 342,
+      "sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6"
+    },
+    {
+      "path": "fixtures/N12_hash_corrupted.jsonl",
+      "bytes": 2987,
+      "sha256": "cc8d36577723759201bb33a8e8cb7b7ef1aa6220ea49702ee9bdad1bf26667b3"
+    },
+    {
+      "path": "fixtures/P01_original_integral.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535"
+    },
+    {
+      "path": "fixtures/P02_started_only.jsonl",
+      "bytes": 2987,
+      "sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab"
+    },
+    {
+      "path": "fixtures/P03_write_pending.jsonl",
+      "bytes": 5311,
+      "sha256": "cce28ed615d5bbc6439b9dc967dd984c1bde256ee29ecaff0755ea2d36c2d2a9"
+    },
+    {
+      "path": "fixtures/P04_horizon_without_finalization.jsonl",
+      "bytes": 15256,
+      "sha256": "3d4575d2ea2e256e6dc16aebfd29f785160c815b7518540b536c30b8fe97ed88"
+    },
+    {
+      "path": "fixtures/P05_buffered_after_process_exit.jsonl",
+      "bytes": 11718,
+      "sha256": "c3e1877bb6bca09d203ffd78cad38d0dd0930374c77a97135615a7ee4e9d90b9"
+    },
+    {
+      "path": "gerar_matriz.py",
+      "bytes": 5339,
+      "sha256": "6acc5e36cb1f4f06f009496904a9ef25ae3fdab8f97f381a19cb411a36f8a67e"
+    },
+    {
+      "path": "historico/LEITURA_V1.json",
+      "bytes": 275,
+      "sha256": "d450eebc7981ddf34aef325aa98b396ad5dd30c396b0ce28d7388b7c2981aa0b"
+    },
+    {
+      "path": "historico/validator_observado_v1.py",
+      "bytes": 9292,
+      "sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726"
+    },
+    {
+      "path": "historico/validator_pre_correcao_legado.py",
+      "bytes": 9385,
+      "sha256": "db914a6487a86c8ef30fb4a75bdd065e5d3aeff68ed20a9cf3356ca83e31def4"
+    },
+    {
+      "path": "inspecoes/N03_stdout_after_finalization/JULGAMENTO.json",
+      "bytes": 756,
+      "sha256": "1d28c305e55eed94c6c51f30bcc649695b17400f9f1772387708cec50ccf569e"
+    },
+    {
+      "path": "inspecoes/N03_stdout_after_finalization/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 16009,
+      "sha256": "ccd66bc0e656f8085b7213cf80afe0bba667c650de9ec719b863a49a8ae8c71c"
+    },
+    {
+      "path": "inspecoes/N03_stdout_after_finalization/TAIL_PRESERVADO.bin",
+      "bytes": 2458,
+      "sha256": "e02bd5537f8557d57c84b4ae5082b6f2d483826d3143afc3b63ed454becf5bc8"
+    },
+    {
+      "path": "inspecoes/N11_config_data_list/JULGAMENTO.json",
+      "bytes": 688,
+      "sha256": "b24d92ebb05107ffeca4950b0e9a28563128908a05a4c6182946e459e86c4c8b"
+    },
+    {
+      "path": "inspecoes/N11_config_data_list/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "inspecoes/N11_config_data_list/TAIL_PRESERVADO.bin",
+      "bytes": 342,
+      "sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6"
+    },
+    {
+      "path": "inspecoes/P03_write_pending/JULGAMENTO.json",
+      "bytes": 581,
+      "sha256": "d323d4cf2e1e95688f925a82a954b2d879b16683377e4d5650c324176d986926"
+    },
+    {
+      "path": "inspecoes/P03_write_pending/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 5311,
+      "sha256": "cce28ed615d5bbc6439b9dc967dd984c1bde256ee29ecaff0755ea2d36c2d2a9"
+    },
+    {
+      "path": "inspecoes/P03_write_pending/TAIL_PRESERVADO.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "probe_recuperacao_baseline.py",
+      "bytes": 1731,
+      "sha256": "5f0bc481dbb341ca7d8605d9ca1397fe219ca477c70ce69ae92a246af3aeca49"
+    },
+    {
+      "path": "probes_fronteiras_r035.py",
+      "bytes": 4514,
+      "sha256": "dbc3c409966f0ddbdffa492be777a47ae48f7cf5e71e17053efd803f72071537"
+    }
+  ],
+  "excludes": [
+    "MANIFEST_REVISAO.json",
+    "__pycache__"
+  ]
+}

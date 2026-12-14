@@ -1,0 +1,8 @@
+{
+  "validator": "unmodified_R034",
+  "validator_sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281",
+  "status": "accepted",
+  "exception": null,
+  "verified_prefix_events": 2,
+  "source_sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab"
+}

@@ -1,0 +1,23 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": false,
+  "verified_events": 10,
+  "verified_prefix_bytes": 13486,
+  "tail_bytes": 559,
+  "source_sha256": "68103b7f5c2ea12fc98f07801e16ca7fb79a40b9801888e47d467ccf886776ff",
+  "tail_sha256": "0d4329755820e65ea8b1b85b48613c833da85d95315c8b62cc121fad7c4b50e5",
+  "failure": {
+    "code": "finalization_without_time_cuts",
+    "message": "Local finalization requires recorded decision and horizon",
+    "line_number": 11,
+    "byte_offset": 13486
+  },
+  "locally_finalized_attempts": [],
+  "started_not_finalized": [
+    "S01"
+  ],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

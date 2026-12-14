@@ -1,0 +1,26 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": false,
+  "verified_events": 30,
+  "verified_prefix_bytes": 35008,
+  "tail_bytes": 534,
+  "source_sha256": "bcea137d9fb992e1705bec794f2de4bf659fbf27fe262324b3a2ff2ae4d8839e",
+  "tail_sha256": "61917f699ab66d6891eddbfbb7be0fd71ecd215a00b6f8334488d9ac593af125",
+  "failure": {
+    "code": "duplicate_cleanup_result",
+    "message": "Cleanup result is single",
+    "line_number": 31,
+    "byte_offset": 35008
+  },
+  "locally_finalized_attempts": [
+    "S01",
+    "S02"
+  ],
+  "started_not_finalized": [
+    "S03"
+  ],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

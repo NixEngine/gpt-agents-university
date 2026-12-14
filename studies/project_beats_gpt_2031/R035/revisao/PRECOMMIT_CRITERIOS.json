@@ -1,0 +1,7 @@
+{
+  "round": "R035",
+  "phase": "before_new_contract_and_code_read",
+  "utc": "2026-12-14T04:23:32.711912+00:00",
+  "criteria_sha256": "fedbb728a3587a2a6708cf18f35fa39dfc2b8e69ef9691b110bce32056671e1f",
+  "source_r034_ledger_sha256_expected": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535"
+}

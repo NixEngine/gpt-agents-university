@@ -1,0 +1,173 @@
+{
+  "utc": "2026-12-14T04:29:11.401013+00:00",
+  "purpose": "directed_followup_to_code_inspection_not_preselected_matrix",
+  "old_validator_sha256": "db914a6487a86c8ef30fb4a75bdd065e5d3aeff68ed20a9cf3356ca83e31def4",
+  "new_validator_sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726",
+  "legacy_fixture_sha256": "09856178c95338e886fdc962d5bf957b4b8c3932876eaa468d69883086d47357",
+  "checks": [
+    {
+      "name": "legacy_hole_demonstrated",
+      "passed": true,
+      "detail": {
+        "profile": "R035.local-transitions.v1",
+        "accepted": true,
+        "verified_events": 5,
+        "verified_prefix_bytes": 5287,
+        "tail_bytes": 0,
+        "source_sha256": "09856178c95338e886fdc962d5bf957b4b8c3932876eaa468d69883086d47357",
+        "tail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "failure": null,
+        "locally_finalized_attempts": [],
+        "started_not_finalized": [
+          "S01"
+        ],
+        "global_campaign_completion": "not_established_by_this_profile",
+        "authenticated": false,
+        "physical_current_state": null,
+        "effect_authorized_or_executed": false
+      }
+    },
+    {
+      "name": "legacy_rejected_after_correction",
+      "passed": true,
+      "detail": {
+        "profile": "R035.local-transitions.v1",
+        "accepted": false,
+        "verified_events": 4,
+        "verified_prefix_bytes": 4310,
+        "tail_bytes": 977,
+        "source_sha256": "09856178c95338e886fdc962d5bf957b4b8c3932876eaa468d69883086d47357",
+        "tail_sha256": "36fcb3b2d6e4153f742095e3dd06784b5733c8201b9df7369effe6900924236b",
+        "failure": {
+          "code": "unsupported_kind",
+          "message": "Kind is outside this profile",
+          "line_number": 5,
+          "byte_offset": 4310
+        },
+        "locally_finalized_attempts": [],
+        "started_not_finalized": [
+          "S01"
+        ],
+        "global_campaign_completion": "not_established_by_this_profile",
+        "authenticated": false,
+        "physical_current_state": null,
+        "effect_authorized_or_executed": false
+      }
+    },
+    {
+      "name": "N11_config_data_list_prefix_and_verdict",
+      "passed": true,
+      "detail": {
+        "profile": "R035.local-transitions.v1",
+        "accepted": false,
+        "verified_events": 0,
+        "verified_prefix_bytes": 0,
+        "tail_bytes": 342,
+        "source_sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6",
+        "tail_sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6",
+        "failure": {
+          "code": "data_not_object",
+          "message": "data must be a JSON object",
+          "line_number": 1,
+          "byte_offset": 0
+        },
+        "locally_finalized_attempts": [],
+        "started_not_finalized": [],
+        "global_campaign_completion": "not_established_by_this_profile",
+        "authenticated": false,
+        "physical_current_state": null,
+        "effect_authorized_or_executed": false
+      }
+    },
+    {
+      "name": "N11_config_data_list_complete_partition_and_unknowns",
+      "passed": true,
+      "detail": {
+        "source_sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6",
+        "bytes": 342,
+        "prefix_bytes": 0,
+        "tail_bytes": 342
+      }
+    },
+    {
+      "name": "N03_stdout_after_finalization_prefix_and_verdict",
+      "passed": true,
+      "detail": {
+        "profile": "R035.local-transitions.v1",
+        "accepted": false,
+        "verified_events": 12,
+        "verified_prefix_bytes": 16009,
+        "tail_bytes": 2458,
+        "source_sha256": "f4bbd8de3460f9c82be175b7c90c3efd783ada113774c4b333ff767af8f9b0a3",
+        "tail_sha256": "e02bd5537f8557d57c84b4ae5082b6f2d483826d3143afc3b63ed454becf5bc8",
+        "failure": {
+          "code": "event_after_local_finalization",
+          "message": "No later event for this attempt belongs to this profile",
+          "line_number": 13,
+          "byte_offset": 16009
+        },
+        "locally_finalized_attempts": [
+          "S01"
+        ],
+        "started_not_finalized": [],
+        "global_campaign_completion": "not_established_by_this_profile",
+        "authenticated": false,
+        "physical_current_state": null,
+        "effect_authorized_or_executed": false
+      }
+    },
+    {
+      "name": "N03_stdout_after_finalization_complete_partition_and_unknowns",
+      "passed": true,
+      "detail": {
+        "source_sha256": "f4bbd8de3460f9c82be175b7c90c3efd783ada113774c4b333ff767af8f9b0a3",
+        "bytes": 18467,
+        "prefix_bytes": 16009,
+        "tail_bytes": 2458
+      }
+    },
+    {
+      "name": "P03_write_pending_prefix_and_verdict",
+      "passed": true,
+      "detail": {
+        "profile": "R035.local-transitions.v1",
+        "accepted": true,
+        "verified_events": 5,
+        "verified_prefix_bytes": 5311,
+        "tail_bytes": 0,
+        "source_sha256": "cce28ed615d5bbc6439b9dc967dd984c1bde256ee29ecaff0755ea2d36c2d2a9",
+        "tail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "failure": null,
+        "locally_finalized_attempts": [],
+        "started_not_finalized": [
+          "S01"
+        ],
+        "global_campaign_completion": "not_established_by_this_profile",
+        "authenticated": false,
+        "physical_current_state": null,
+        "effect_authorized_or_executed": false
+      }
+    },
+    {
+      "name": "P03_write_pending_complete_partition_and_unknowns",
+      "passed": true,
+      "detail": {
+        "source_sha256": "cce28ed615d5bbc6439b9dc967dd984c1bde256ee29ecaff0755ea2d36c2d2a9",
+        "bytes": 5311,
+        "prefix_bytes": 5311,
+        "tail_bytes": 0
+      }
+    },
+    {
+      "name": "no_effect_calls",
+      "passed": true,
+      "detail": {
+        "popen": 0,
+        "kill": 0
+      }
+    }
+  ],
+  "passed": 9,
+  "total": 9,
+  "module_sources_unchanged": true
+}

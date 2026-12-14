@@ -1,0 +1,14 @@
+{
+  "round": "R035",
+  "started_utc": "2026-12-14T04:22:15Z",
+  "user_timezone": "America/Sao_Paulo",
+  "scope": "minimal counterexamples to the R034 partial lifecycle validator, explicit event transitions, targeted correction and peer contribution",
+  "base_commit": "0cc25e3d4b0aff2f569d17ecd008af349a18f803",
+  "base_raw_ledger_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+  "execution_policy": "finite validation of preserved records and declared synthetic mutations; no producer/process campaign, simulation or hardware actuation",
+  "preservation": "all original inputs, pre-correction acceptance, synthetic counterexamples, versions and review outcomes",
+  "publication": "own work and computational data to GAU; integral evidence to BVG; received source originals only in integral edition",
+  "next_checkpoint": "after counterexample and explicit contract, before final correction review",
+  "tesla_advanced": false,
+  "native_memory_write_claimed": false
+}

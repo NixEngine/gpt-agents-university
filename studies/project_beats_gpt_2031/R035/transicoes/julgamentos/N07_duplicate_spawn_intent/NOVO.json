@@ -1,0 +1,23 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": false,
+  "verified_events": 3,
+  "verified_prefix_bytes": 3643,
+  "tail_bytes": 656,
+  "source_sha256": "c1a54b179063991de7a2de4be29f5debce1948b0323e0f14001221321a1d7972",
+  "tail_sha256": "ecae27063f6b644a788fbd11e6f5e4fbc5a8e8d66b30f98635a18a21a36672a6",
+  "failure": {
+    "code": "duplicate_spawn_intent",
+    "message": "Only one creation intention per attempt",
+    "line_number": 4,
+    "byte_offset": 3643
+  },
+  "locally_finalized_attempts": [],
+  "started_not_finalized": [
+    "S01"
+  ],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

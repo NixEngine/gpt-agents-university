@@ -1,0 +1,23 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": false,
+  "verified_events": 12,
+  "verified_prefix_bytes": 16009,
+  "tail_bytes": 663,
+  "source_sha256": "b74213612c8bc97f100185004e1de9a699e790ff6ab21e90daff4784ed40ceb0",
+  "tail_sha256": "08e796487cc27f24e8b24aabda02eeb739a0c8498aed5e5a3c6521c9a8eb3e24",
+  "failure": {
+    "code": "event_after_local_finalization",
+    "message": "No later event for this attempt belongs to this profile",
+    "line_number": 13,
+    "byte_offset": 16009
+  },
+  "locally_finalized_attempts": [
+    "S01"
+  ],
+  "started_not_finalized": [],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

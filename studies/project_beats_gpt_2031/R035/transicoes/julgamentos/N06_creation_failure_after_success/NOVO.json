@@ -1,0 +1,23 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": false,
+  "verified_events": 4,
+  "verified_prefix_bytes": 4310,
+  "tail_bytes": 683,
+  "source_sha256": "1210bcbb9124ddf8c3a522a8488cd9de777eebec5a44c27ae1f83913b82ef641",
+  "tail_sha256": "b7a1ac601c455906dc797c4e45d5537efa90283d115ff6a30e83053b9923cf64",
+  "failure": {
+    "code": "creation_outcome_already_recorded",
+    "message": "Creation failure/success are exclusive and single",
+    "line_number": 5,
+    "byte_offset": 4310
+  },
+  "locally_finalized_attempts": [],
+  "started_not_finalized": [
+    "S01"
+  ],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

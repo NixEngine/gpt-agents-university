@@ -1,0 +1,34 @@
+{
+  "utc": "2026-12-14T04:29:42.084037+00:00",
+  "dependencies": [
+    {
+      "origin": "R034/adaptador/lifecycle.py",
+      "vendor_path": "vendor/r034_lifecycle.py",
+      "source_sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281",
+      "vendor_sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281",
+      "matches_declared": true
+    },
+    {
+      "origin": "R034/adaptador/vendor/r033_adapter_ledger.py",
+      "vendor_path": "vendor/r033_adapter_ledger.py",
+      "source_sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+      "vendor_sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+      "matches_declared": true
+    },
+    {
+      "origin": "R034/adaptador/vendor/r032_ledger.py",
+      "vendor_path": "vendor/r032_ledger.py",
+      "source_sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+      "vendor_sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+      "matches_declared": true
+    },
+    {
+      "origin": "R034/adaptador/run_001/ledger.jsonl",
+      "vendor_path": "inputs/R034_LEDGER_ORIGINAL.jsonl",
+      "source_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "vendor_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "matches_declared": true
+    }
+  ],
+  "all_unchanged": true
+}

@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-14T04:26:23.822104+00:00",
+  "phase": "contract_read_before_new_code_and_validation",
+  "outcome": "compatible_with_prior_criteria",
+  "limits": [
+    "profile_not_universal_grammar",
+    "stdout_after_process_exit_allowed_before_completion",
+    "horizon_is_not_finalization",
+    "no_external_effects"
+  ],
+  "files": [
+    {
+      "path": "transicoes/CONTRATO_R035.md",
+      "sha256": "bad12d91d0ef9209de7c2c47ae2ccd02b71ba2bdd0eb6a88326b7128e394610e"
+    },
+    {
+      "path": "transicoes/PRE_REGISTRO.json",
+      "sha256": "a1f4d481238d8699d8562557190a18a4f2593b95e3c4345df0e13abf42f8c832"
+    },
+    {
+      "path": "transicoes/ORIGENS.json",
+      "sha256": "3fabde917c7f8385e9b143f47f478158a869930d59a84e53de6027dc2b7d32e0"
+    },
+    {
+      "path": "revisao/MATRIZ_INDEPENDENTE.json",
+      "sha256": "9d14913dfd7da4f6d80c213ce4059905cd385ddd86be6781e2ea582fbeea8f3f"
+    },
+    {
+      "path": "contexto/CONTRATO_E_NAO_IMPLICACOES.md",
+      "sha256": "e581d4a8f5064d844fb51c9e8d0e5ee65f2f11cc0b5f196a69d8b313eb15f216"
+    }
+  ]
+}

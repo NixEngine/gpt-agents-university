@@ -1,0 +1,1127 @@
+{
+  "round": "R035",
+  "edition": "publica",
+  "scope": "frozen computational records, own notes and complete declared dependencies; received originals only in integral_bvg",
+  "zip_prefix": "studies/project_beats_gpt_2031",
+  "files": [
+    {
+      "path": "R035/CHECKPOINT_INICIO_R035.json",
+      "bytes": 998,
+      "sha256": "da2ba6f22c60a7219d2c63ddd37c36c14f4662d53dab8eb654c547b395414d34"
+    },
+    {
+      "path": "R035/DEPENDENCIAS_EMPACOTAMENTO.json",
+      "bytes": 1920,
+      "sha256": "5334825d0f5a43524c7a6fd5a01f9dd1a4f0b1c72a739149dc67e36ef7b967c3"
+    },
+    {
+      "path": "R035/README.md",
+      "bytes": 8558,
+      "sha256": "7eb34cbb384ce0c764c91e1dab1635be4e34b117c7d83e60153f5290fab6109f"
+    },
+    {
+      "path": "R035/RETOMADA_R035.json",
+      "bytes": 1541,
+      "sha256": "358693a92abd56971c5b288da9e795a8281ac4d5b44948c1ac909d64254e646a"
+    },
+    {
+      "path": "R035/contexto/CONTRATO_E_NAO_IMPLICACOES.md",
+      "bytes": 4702,
+      "sha256": "e581d4a8f5064d844fb51c9e8d0e5ee65f2f11cc0b5f196a69d8b313eb15f216"
+    },
+    {
+      "path": "R035/convivencia/COBERTURA_LEITURA_R035.json",
+      "bytes": 4990,
+      "sha256": "c6d9d3902767a628b43a8f00d01428d5823494a021495301d3f6346331a6d6bd"
+    },
+    {
+      "path": "R035/convivencia/MANIFESTO_CONVIVENCIA.json",
+      "bytes": 1721,
+      "sha256": "9f4f524e318bec36e21d7af63d8a4661785a450238343dded963188e05bcbf36"
+    },
+    {
+      "path": "R035/convivencia/NOTA_AOS_PARES_R035.md",
+      "bytes": 11301,
+      "sha256": "2dad3e96fb2c7ebd336fa0b39b35e1fd66e516e7afaa1487c6142bed5d3cc7c7"
+    },
+    {
+      "path": "R035/convivencia/PROVENIENCIA_EDICAO_PUBLICA.md",
+      "bytes": 1620,
+      "sha256": "10d857703f0116ce0db32eaeb0282b4fed2c333a98f35631404ea562d36bdbd6"
+    },
+    {
+      "path": "R035/empacotar_r035.py",
+      "bytes": 8003,
+      "sha256": "6e7ca692f557821e1d3abbb71d521bdd7ccf4d60e672d53e24fb9434e7d2407d"
+    },
+    {
+      "path": "R035/revisao/COBERTURA_LEITURA.json",
+      "bytes": 2246,
+      "sha256": "a21f1a005c61dc19af7a9409460876ec52b7a7e044dd506c2358476c33d3a97e"
+    },
+    {
+      "path": "R035/revisao/CONFERENCIA_DEPENDENCIAS.json",
+      "bytes": 1430,
+      "sha256": "0b63e167b46f5df06d810a368a55cd64ba7078a8698b652089a3ade5195ad761"
+    },
+    {
+      "path": "R035/revisao/CRITERIOS_PREVIOS.md",
+      "bytes": 4655,
+      "sha256": "fedbb728a3587a2a6708cf18f35fa39dfc2b8e69ef9691b110bce32056671e1f"
+    },
+    {
+      "path": "R035/revisao/FALHAS_DA_REVISAO.md",
+      "bytes": 1669,
+      "sha256": "04604bc403a9676b62d26d80e941d28a9c1863e81caa90a056c9f70e45e0e828"
+    },
+    {
+      "path": "R035/revisao/MANIFEST_REVISAO.json",
+      "bytes": 8319,
+      "sha256": "5f2cc314eb85f71addb23ec44805680aa840bb19c110466b210b885e21b3c4c4"
+    },
+    {
+      "path": "R035/revisao/MAPA_VERSOES.json",
+      "bytes": 674,
+      "sha256": "da395dd0efa4387a053c97fdcc0913015be08a7f50e9997ecac89a1cdab14fac"
+    },
+    {
+      "path": "R035/revisao/MATRIZ_INDEPENDENTE.json",
+      "bytes": 6134,
+      "sha256": "9d14913dfd7da4f6d80c213ce4059905cd385ddd86be6781e2ea582fbeea8f3f"
+    },
+    {
+      "path": "R035/revisao/PRECOMMIT_CRITERIOS.json",
+      "bytes": 312,
+      "sha256": "75e4155d6ca5af5aaab7a6e7fe3e6de67d6cec6f3b0547837d5f51848d5ff3a9"
+    },
+    {
+      "path": "R035/revisao/PROBES_FRONTEIRAS_R035.json",
+      "bytes": 5962,
+      "sha256": "0c8a1678e15b533554ce9f87114cc15bc1466c5c03b56ece355a8fd354b943f4"
+    },
+    {
+      "path": "R035/revisao/RECUPERACAO_R034_ERRO_ESTRUTURAL.json",
+      "bytes": 1424,
+      "sha256": "a25683decd95376335f9ccb94b41ca9ab82bcdf4fc266e9c3c812686edf793df"
+    },
+    {
+      "path": "R035/revisao/REPRODUZIR_REVISAO.md",
+      "bytes": 2498,
+      "sha256": "5d635125b50b7c9221be446d5d10c6ebb51067457d2df8434c2f0a8c3c6fb7c8"
+    },
+    {
+      "path": "R035/revisao/RESULTADO_R034_BASELINE.json",
+      "bytes": 6710,
+      "sha256": "87d21c16fa4dd6b488eb6f9dcb87e6881e0853293a18cd4fd7a5cfab226d7d75"
+    },
+    {
+      "path": "R035/revisao/RESULTADO_R035_V1.json",
+      "bytes": 7556,
+      "sha256": "4abd56b305b505b3adfea4001c54a3e98dd1013b3c6d0bd8ca4247bcd0b98cd5"
+    },
+    {
+      "path": "R035/revisao/REVISAO_CONTRATO.json",
+      "bytes": 1065,
+      "sha256": "9ff6558d45b0265d58d59caa79b45633dcc47651ca0d47bb665ac82f499c30f1"
+    },
+    {
+      "path": "R035/revisao/REVISAO_R035.md",
+      "bytes": 9794,
+      "sha256": "45bcc490b13f7c151bb3424dabfc0995605bf44d22a9e7364ebc3a1f72673d35"
+    },
+    {
+      "path": "R035/revisao/avaliar_matriz_r035.py",
+      "bytes": 3904,
+      "sha256": "4ee5c5f3a16a6adaa7668e649ea1336cc63e3b70945f0fc084d9e525b14227ba"
+    },
+    {
+      "path": "R035/revisao/fixtures/D01_legacy_write_without_intent.jsonl",
+      "bytes": 5287,
+      "sha256": "09856178c95338e886fdc962d5bf957b4b8c3932876eaa468d69883086d47357"
+    },
+    {
+      "path": "R035/revisao/fixtures/N01_premature_finalization.jsonl",
+      "bytes": 3739,
+      "sha256": "fd744947689da951d124e1d30eee28fdacc0c6ced06ee16d77090d42e687b9f5"
+    },
+    {
+      "path": "R035/revisao/fixtures/N02_duplicate_finalization.jsonl",
+      "bytes": 16762,
+      "sha256": "13b31aa389cc48ec168cbdb0c4faeddd8137168d12512dd73e6705250485eb7b"
+    },
+    {
+      "path": "R035/revisao/fixtures/N03_stdout_after_finalization.jsonl",
+      "bytes": 18467,
+      "sha256": "f4bbd8de3460f9c82be175b7c90c3efd783ada113774c4b333ff767af8f9b0a3"
+    },
+    {
+      "path": "R035/revisao/fixtures/N04_spawn_error_then_success.jsonl",
+      "bytes": 4993,
+      "sha256": "b7afe714cf6f4188a8c82d34cb1f457bd173956c0f9a3ceb680b3419e92de80d"
+    },
+    {
+      "path": "R035/revisao/fixtures/N05_duplicate_spawn_intent.jsonl",
+      "bytes": 4299,
+      "sha256": "c1a54b179063991de7a2de4be29f5debce1948b0323e0f14001221321a1d7972"
+    },
+    {
+      "path": "R035/revisao/fixtures/N06_write_without_process.jsonl",
+      "bytes": 5327,
+      "sha256": "7b40c1d7eceb9614abe2c957ef5ebc2c6add255625f32ca777ad1645b8ee23b9"
+    },
+    {
+      "path": "R035/revisao/fixtures/N07_duplicate_write_result.jsonl",
+      "bytes": 6459,
+      "sha256": "1e1efdae0c5c146b987fdf1012f5e731b6418718477b80d847375276e37db64b"
+    },
+    {
+      "path": "R035/revisao/fixtures/N08_orphan_write_result.jsonl",
+      "bytes": 4884,
+      "sha256": "b95568c5b5270c222a3777523f1a4a033bbdad8f775c99123db0d8e415cc0622"
+    },
+    {
+      "path": "R035/revisao/fixtures/N09_foreign_epoch.jsonl",
+      "bytes": 3627,
+      "sha256": "124b92c48ffc6ecbd79ffbe8970adef30f492656f38c1762a1969e86f8a66ba1"
+    },
+    {
+      "path": "R035/revisao/fixtures/N10_foreign_run.jsonl",
+      "bytes": 2964,
+      "sha256": "3efe7f9f3c76a72d0e0d9e8581f6442e57400876ce4566766ebc35288e586408"
+    },
+    {
+      "path": "R035/revisao/fixtures/N11_config_data_list.jsonl",
+      "bytes": 342,
+      "sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6"
+    },
+    {
+      "path": "R035/revisao/fixtures/N12_hash_corrupted.jsonl",
+      "bytes": 2987,
+      "sha256": "cc8d36577723759201bb33a8e8cb7b7ef1aa6220ea49702ee9bdad1bf26667b3"
+    },
+    {
+      "path": "R035/revisao/fixtures/P01_original_integral.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535"
+    },
+    {
+      "path": "R035/revisao/fixtures/P02_started_only.jsonl",
+      "bytes": 2987,
+      "sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab"
+    },
+    {
+      "path": "R035/revisao/fixtures/P03_write_pending.jsonl",
+      "bytes": 5311,
+      "sha256": "cce28ed615d5bbc6439b9dc967dd984c1bde256ee29ecaff0755ea2d36c2d2a9"
+    },
+    {
+      "path": "R035/revisao/fixtures/P04_horizon_without_finalization.jsonl",
+      "bytes": 15256,
+      "sha256": "3d4575d2ea2e256e6dc16aebfd29f785160c815b7518540b536c30b8fe97ed88"
+    },
+    {
+      "path": "R035/revisao/fixtures/P05_buffered_after_process_exit.jsonl",
+      "bytes": 11718,
+      "sha256": "c3e1877bb6bca09d203ffd78cad38d0dd0930374c77a97135615a7ee4e9d90b9"
+    },
+    {
+      "path": "R035/revisao/gerar_matriz.py",
+      "bytes": 5339,
+      "sha256": "6acc5e36cb1f4f06f009496904a9ef25ae3fdab8f97f381a19cb411a36f8a67e"
+    },
+    {
+      "path": "R035/revisao/historico/LEITURA_V1.json",
+      "bytes": 275,
+      "sha256": "d450eebc7981ddf34aef325aa98b396ad5dd30c396b0ce28d7388b7c2981aa0b"
+    },
+    {
+      "path": "R035/revisao/historico/validator_observado_v1.py",
+      "bytes": 9292,
+      "sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726"
+    },
+    {
+      "path": "R035/revisao/historico/validator_pre_correcao_legado.py",
+      "bytes": 9385,
+      "sha256": "db914a6487a86c8ef30fb4a75bdd065e5d3aeff68ed20a9cf3356ca83e31def4"
+    },
+    {
+      "path": "R035/revisao/inspecoes/N03_stdout_after_finalization/JULGAMENTO.json",
+      "bytes": 756,
+      "sha256": "1d28c305e55eed94c6c51f30bcc649695b17400f9f1772387708cec50ccf569e"
+    },
+    {
+      "path": "R035/revisao/inspecoes/N03_stdout_after_finalization/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 16009,
+      "sha256": "ccd66bc0e656f8085b7213cf80afe0bba667c650de9ec719b863a49a8ae8c71c"
+    },
+    {
+      "path": "R035/revisao/inspecoes/N03_stdout_after_finalization/TAIL_PRESERVADO.bin",
+      "bytes": 2458,
+      "sha256": "e02bd5537f8557d57c84b4ae5082b6f2d483826d3143afc3b63ed454becf5bc8"
+    },
+    {
+      "path": "R035/revisao/inspecoes/N11_config_data_list/JULGAMENTO.json",
+      "bytes": 688,
+      "sha256": "b24d92ebb05107ffeca4950b0e9a28563128908a05a4c6182946e459e86c4c8b"
+    },
+    {
+      "path": "R035/revisao/inspecoes/N11_config_data_list/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/revisao/inspecoes/N11_config_data_list/TAIL_PRESERVADO.bin",
+      "bytes": 342,
+      "sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6"
+    },
+    {
+      "path": "R035/revisao/inspecoes/P03_write_pending/JULGAMENTO.json",
+      "bytes": 581,
+      "sha256": "d323d4cf2e1e95688f925a82a954b2d879b16683377e4d5650c324176d986926"
+    },
+    {
+      "path": "R035/revisao/inspecoes/P03_write_pending/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 5311,
+      "sha256": "cce28ed615d5bbc6439b9dc967dd984c1bde256ee29ecaff0755ea2d36c2d2a9"
+    },
+    {
+      "path": "R035/revisao/inspecoes/P03_write_pending/TAIL_PRESERVADO.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/revisao/probe_recuperacao_baseline.py",
+      "bytes": 1731,
+      "sha256": "5f0bc481dbb341ca7d8605d9ca1397fe219ca477c70ce69ae92a246af3aeca49"
+    },
+    {
+      "path": "R035/revisao/probes_fronteiras_r035.py",
+      "bytes": 4514,
+      "sha256": "dbc3c409966f0ddbdffa492be777a47ae48f7cf5e71e17053efd803f72071537"
+    },
+    {
+      "path": "R035/transicoes/ADENDO_ESCOPO.md",
+      "bytes": 797,
+      "sha256": "b3c2fb1bc4114e0b29da4d02c267f15a08a49340c49c6436476b11a5ec45b05f"
+    },
+    {
+      "path": "R035/transicoes/CONTRATO_R035.md",
+      "bytes": 4985,
+      "sha256": "bad12d91d0ef9209de7c2c47ae2ccd02b71ba2bdd0eb6a88326b7128e394610e"
+    },
+    {
+      "path": "R035/transicoes/MANIFESTO_SHA256.json",
+      "bytes": 29847,
+      "sha256": "70a75fd96736e6fad0d79901a888542e69ff2c011a415228a7df69ff6287a9ba"
+    },
+    {
+      "path": "R035/transicoes/MATRIZ.json",
+      "bytes": 6676,
+      "sha256": "7530771dded0a585cae195ef731571cc990ce96c162307e2802edef63ee0f4a7"
+    },
+    {
+      "path": "R035/transicoes/ORIGENS.json",
+      "bytes": 922,
+      "sha256": "3fabde917c7f8385e9b143f47f478158a869930d59a84e53de6027dc2b7d32e0"
+    },
+    {
+      "path": "R035/transicoes/PRE_REGISTRO.json",
+      "bytes": 1265,
+      "sha256": "a1f4d481238d8699d8562557190a18a4f2593b95e3c4345df0e13abf42f8c832"
+    },
+    {
+      "path": "R035/transicoes/PROVENIENCIA.json",
+      "bytes": 2005,
+      "sha256": "48a1f3a99ca430d2e04ce8bff8a6442728cdade3321843878b37fed536d666a2"
+    },
+    {
+      "path": "R035/transicoes/README.md",
+      "bytes": 3488,
+      "sha256": "8b669a141bf321adf41f3e1ddfd493f36a1803807b82b813baaa8c8bfa715881"
+    },
+    {
+      "path": "R035/transicoes/RELATORIO_R035.md",
+      "bytes": 8973,
+      "sha256": "8e96dfb5404b070402c99e4f3cbfb13bc825d034ca435632b6e4c67527820fb1"
+    },
+    {
+      "path": "R035/transicoes/RESULTADOS.json",
+      "bytes": 4731,
+      "sha256": "f19b41a295e386a54272b6a79d990de9aac26e1bdfee32df8bb23f8c8a0d5e22"
+    },
+    {
+      "path": "R035/transicoes/fixtures.py",
+      "bytes": 5177,
+      "sha256": "f3f5508930c8029f7ebd0d82652c3e063a86ae5a46fe53bc72fc98b402a4ce9a"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N01_minimal_premature_finalization.jsonl",
+      "bytes": 3545,
+      "sha256": "a52282a3907eef472f41f5e574633d901cd2ce64e23abb53ad3ae710225e8df2"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N02_duplicate_finalization.jsonl",
+      "bytes": 16568,
+      "sha256": "bba18b08d16bd9b51d262ff3da5ee5998acdf435a9df84128660962466fe7218"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N03_new_write_after_finalization.jsonl",
+      "bytes": 16672,
+      "sha256": "b74213612c8bc97f100185004e1de9a699e790ff6ab21e90daff4784ed40ceb0"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N04_finalization_without_horizon.jsonl",
+      "bytes": 14045,
+      "sha256": "68103b7f5c2ea12fc98f07801e16ca7fb79a40b9801888e47d467ccf886776ff"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N05_creation_success_after_failure.jsonl",
+      "bytes": 20012,
+      "sha256": "8419287c64d8cd1c30b465ab307d7a01e6f8dda1ff70dd568e92b643ef6fe41d"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N06_creation_failure_after_success.jsonl",
+      "bytes": 4993,
+      "sha256": "1210bcbb9124ddf8c3a522a8488cd9de777eebec5a44c27ae1f83913b82ef641"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N07_duplicate_spawn_intent.jsonl",
+      "bytes": 4299,
+      "sha256": "c1a54b179063991de7a2de4be29f5debce1948b0323e0f14001221321a1d7972"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N08_duplicate_process_exit.jsonl",
+      "bytes": 12221,
+      "sha256": "dba9665ae2709732956d70d10b869a2b01556868166e056fb88e1a120b65293f"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N09_new_write_after_exit.jsonl",
+      "bytes": 12376,
+      "sha256": "42f4ff94514d27104098b4f6d80c4c2d9038e826b9742fc3a74985a3db8bf38a"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N10_finalization_with_pending_write.jsonl",
+      "bytes": 85027,
+      "sha256": "04bbb4e0d5bbdffb78a7797050e4e1b9ab9e96230541ad6b3f04227aab60fd18"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N11_duplicate_cleanup_result.jsonl",
+      "bytes": 35542,
+      "sha256": "bcea137d9fb992e1705bec794f2de4bf659fbf27fe262324b3a2ff2ae4d8839e"
+    },
+    {
+      "path": "R035/transicoes/fixtures/N12_config_data_array.jsonl",
+      "bytes": 342,
+      "sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6"
+    },
+    {
+      "path": "R035/transicoes/fixtures/P01_original_84.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535"
+    },
+    {
+      "path": "R035/transicoes/fixtures/P02_started_prefix.jsonl",
+      "bytes": 2987,
+      "sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab"
+    },
+    {
+      "path": "R035/transicoes/fixtures/P03_pending_write_prefix.jsonl",
+      "bytes": 79830,
+      "sha256": "48bfa983c4bc8596416caf89dccfb9e77b8ccdde939f1c069a37369a188e3dd8"
+    },
+    {
+      "path": "R035/transicoes/fixtures/P04_pipe_after_process_exit.jsonl",
+      "bytes": 16009,
+      "sha256": "f19769dd3f711a5475b8eaf4f8229c92b8c84c9bda18f5c64c60bcab49ca9c49"
+    },
+    {
+      "path": "R035/transicoes/historico/validator_v1_legacy.py",
+      "bytes": 9385,
+      "sha256": "db914a6487a86c8ef30fb4a75bdd065e5d3aeff68ed20a9cf3356ca83e31def4"
+    },
+    {
+      "path": "R035/transicoes/inputs/R034_LEDGER_ORIGINAL.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N01_minimal_premature_finalization/ANTIGO.json",
+      "bytes": 290,
+      "sha256": "07aba670bc4e9e75d0cd755c0bf90f04ccf1067d9b1d2535b51f046bb07ca444"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N01_minimal_premature_finalization/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N01_minimal_premature_finalization/ANTIGO.stdout.txt",
+      "bytes": 36,
+      "sha256": "feac576b56eb63f617cac0fd049aeb804c878ba5584a30b316fe4664cd465c28"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N01_minimal_premature_finalization/NOVO.json",
+      "bytes": 753,
+      "sha256": "744e9ef0cda404bf5fde24c9a6562e62ef68bda28f58f6ce0989604be2181969"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N01_minimal_premature_finalization/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N01_minimal_premature_finalization/NOVO.stdout.txt",
+      "bytes": 695,
+      "sha256": "8491497d60266301b1c0baa84c5915492cda01eb4732c9f35f0743de02e161a7"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N01_minimal_premature_finalization/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 2987,
+      "sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N01_minimal_premature_finalization/TAIL_PRESERVADO.bin",
+      "bytes": 558,
+      "sha256": "744a0b80eda37bcf201eaf518ea17e53dc8f1cc614ca37dbe1e7a1cd9e97e16d"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N02_duplicate_finalization/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "a905b69537f90990ad9d6b884cae621dc6d7cce2dfd5524ce9df31b30d8c14dc"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N02_duplicate_finalization/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N02_duplicate_finalization/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "33697cc7a51a02adf71388185168f20a90e3fbd6540f0fe7a3c7a64452aef705"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N02_duplicate_finalization/NOVO.json",
+      "bytes": 755,
+      "sha256": "1839779b440d7e29ffc5ce403fad10d32e876bb52af98a9f33bd54f18db75574"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N02_duplicate_finalization/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N02_duplicate_finalization/NOVO.stdout.txt",
+      "bytes": 697,
+      "sha256": "88a33e21d7f2ca4dc28001f7190481bb4b66133fbbc29e21d6dc5a7b00eaa07a"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N02_duplicate_finalization/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 16009,
+      "sha256": "ccd66bc0e656f8085b7213cf80afe0bba667c650de9ec719b863a49a8ae8c71c"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N02_duplicate_finalization/TAIL_PRESERVADO.bin",
+      "bytes": 559,
+      "sha256": "b013f1de24093d3ff99014696b725b96e704a582fdf08f937ea0a14dabfebd32"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N03_new_write_after_finalization/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "4ebf3f5fb55648178f8203cbbacb3238bc87316a5ba973237edf0c0038245ef7"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N03_new_write_after_finalization/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N03_new_write_after_finalization/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "33697cc7a51a02adf71388185168f20a90e3fbd6540f0fe7a3c7a64452aef705"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N03_new_write_after_finalization/NOVO.json",
+      "bytes": 755,
+      "sha256": "add298d6385a75b3ca369c6ae0835326b75e0ea0c19be42c7df288537866d1e5"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N03_new_write_after_finalization/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N03_new_write_after_finalization/NOVO.stdout.txt",
+      "bytes": 697,
+      "sha256": "48acf243d54db0fded20bafd3c4bed6cdbbe78814bdb92313450e87a29442b07"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N03_new_write_after_finalization/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 16009,
+      "sha256": "ccd66bc0e656f8085b7213cf80afe0bba667c650de9ec719b863a49a8ae8c71c"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N03_new_write_after_finalization/TAIL_PRESERVADO.bin",
+      "bytes": 663,
+      "sha256": "08e796487cc27f24e8b24aabda02eeb739a0c8498aed5e5a3c6521c9a8eb3e24"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N04_finalization_without_horizon/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "1729703a9801cf47867e2d9357bec30efedd8e1cb9622e94ab3168f69b56f209"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N04_finalization_without_horizon/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N04_finalization_without_horizon/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "61853997b69d06cea1b878c1dff9186ee435d9cefd8bb300944b9255d0930184"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N04_finalization_without_horizon/NOVO.json",
+      "bytes": 757,
+      "sha256": "6296f0a97ad3c6ed36b0ad70bd841f6913927bf0dd748fa7802ae8f53480a47e"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N04_finalization_without_horizon/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N04_finalization_without_horizon/NOVO.stdout.txt",
+      "bytes": 699,
+      "sha256": "5930c892fb8ba4be052fd0a480705cbebd5810153f5b6901060ca348c8ea8491"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N04_finalization_without_horizon/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 13486,
+      "sha256": "37418efb65f7af55e86e35b3b927734439266667cd0e806a7cb00780748c43ef"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N04_finalization_without_horizon/TAIL_PRESERVADO.bin",
+      "bytes": 559,
+      "sha256": "0d4329755820e65ea8b1b85b48613c833da85d95315c8b62cc121fad7c4b50e5"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N05_creation_success_after_failure/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "7c96d48fd3bb4f136c86081758e8bf753491dacc7580a5c0f6864c6c7550ea9f"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N05_creation_success_after_failure/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N05_creation_success_after_failure/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "9fa277b75d8f31878a06576baa173841ce1e5b8e0e0fba2d50ef83ae8c3c11d1"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N05_creation_success_after_failure/NOVO.json",
+      "bytes": 765,
+      "sha256": "00c0a3c2bdecda8bf66c0ecf6684c32eb08a77bdd7bdc5ab1c64106f65267687"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N05_creation_success_after_failure/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N05_creation_success_after_failure/NOVO.stdout.txt",
+      "bytes": 699,
+      "sha256": "8d73bf46334d1b177dec0143c479779f11405d29910d36a7000029f233c83eae"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N05_creation_success_after_failure/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 19344,
+      "sha256": "868077bb7a806ead7afa0d8738dd3ab90de1fdb9cbea732d5cbab86ab3c045c7"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N05_creation_success_after_failure/TAIL_PRESERVADO.bin",
+      "bytes": 668,
+      "sha256": "5d59b3cec75091906c5965630799fb4b74d683ab11a26d8afdc43b3644176768"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N06_creation_failure_after_success/ANTIGO.json",
+      "bytes": 290,
+      "sha256": "5a02b85eb1acf924d33f76b1a67e3ff6a62cfdde1b7a045fa7c19cc3868ef4a9"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N06_creation_failure_after_success/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N06_creation_failure_after_success/ANTIGO.stdout.txt",
+      "bytes": 36,
+      "sha256": "fff2708eba51d684a079b3ea3dd5e91a52e13e7bcce43995551ee7eea41fd9ab"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N06_creation_failure_after_success/NOVO.json",
+      "bytes": 748,
+      "sha256": "4b88c4df4b55a32469f6ad440ba5bfaa1000c04006b10fcf2be3d86f39e431c8"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N06_creation_failure_after_success/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N06_creation_failure_after_success/NOVO.stdout.txt",
+      "bytes": 690,
+      "sha256": "3026412ded812bc9956350ffb680d569bbd632be08839ea36eace9ce3dbeaf63"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N06_creation_failure_after_success/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 4310,
+      "sha256": "7b1ea2063af14284f1704a195a46d09e5921f89a007e529b53c8bf1aad6d9dcb"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N06_creation_failure_after_success/TAIL_PRESERVADO.bin",
+      "bytes": 683,
+      "sha256": "b7a1ac601c455906dc797c4e45d5537efa90283d115ff6a30e83053b9923cf64"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N07_duplicate_spawn_intent/ANTIGO.json",
+      "bytes": 290,
+      "sha256": "d6d8eaeb8a85ba65d4286f499fa4e574cc2723939fffed5d2019c192c9431348"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N07_duplicate_spawn_intent/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N07_duplicate_spawn_intent/ANTIGO.stdout.txt",
+      "bytes": 36,
+      "sha256": "e59bccd358e53c3fc46005d6ace667c96ce52d384e10309dd30ab373683750b1"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N07_duplicate_spawn_intent/NOVO.json",
+      "bytes": 727,
+      "sha256": "5bfa47150786897b5d6a3c6c11348cb7b5f0b2c25c3420b0b6c6c60591a3895b"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N07_duplicate_spawn_intent/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N07_duplicate_spawn_intent/NOVO.stdout.txt",
+      "bytes": 669,
+      "sha256": "dcb9fc7457e6baa100ce7c120c307ede3afbbd66e406570dd2dd3c07aa9a8ceb"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N07_duplicate_spawn_intent/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 3643,
+      "sha256": "6db8895e78c64d6985fb5978ca6d478c6452f825a0644740463a0d4b1e950871"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N07_duplicate_spawn_intent/TAIL_PRESERVADO.bin",
+      "bytes": 656,
+      "sha256": "ecae27063f6b644a788fbd11e6f5e4fbc5a8e8d66b30f98635a18a21a36672a6"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N08_duplicate_process_exit/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "83cc5b99787f69827238e9e8a56ed0e286e259250764f162e19467a151782e04"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N08_duplicate_process_exit/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N08_duplicate_process_exit/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "ea2eee1b132943f1d876fb487adef6f9af872f37885d0a2821e70b1a21d5f67b"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N08_duplicate_process_exit/NOVO.json",
+      "bytes": 732,
+      "sha256": "b89a7febaac72bdc86c2c6f03a05972620621ede5a9f7cbababcfd4d9575030e"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N08_duplicate_process_exit/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N08_duplicate_process_exit/NOVO.stdout.txt",
+      "bytes": 674,
+      "sha256": "b2050ba39cb89ce450657c4047ad8c42e6adf10098089649bff5b41b3cb18823"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N08_duplicate_process_exit/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 11718,
+      "sha256": "33c6c19cd7f448c32b1f4f26d45b61fa1367b92e0e9446d89443ae34cb162d59"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N08_duplicate_process_exit/TAIL_PRESERVADO.bin",
+      "bytes": 503,
+      "sha256": "15d365a3ecdbbc538399f85cc607f2b3b80a5f6c986fddcd4b05b89a696d53dc"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N09_new_write_after_exit/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "90dfd04922dc86342e9d78c63426608d0fe14a05fd99372a76f1b71ff88cd940"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N09_new_write_after_exit/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N09_new_write_after_exit/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "ea2eee1b132943f1d876fb487adef6f9af872f37885d0a2821e70b1a21d5f67b"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N09_new_write_after_exit/NOVO.json",
+      "bytes": 760,
+      "sha256": "70df22e1c96246cdd92b5b489c0c4d72f95f821329fbaf81ad5785b04c30fc54"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N09_new_write_after_exit/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N09_new_write_after_exit/NOVO.stdout.txt",
+      "bytes": 702,
+      "sha256": "9b5115b9339c639e453e675f9f9690f02a66f259fd82fdfa591a432dd56bfc5f"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N09_new_write_after_exit/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 11718,
+      "sha256": "33c6c19cd7f448c32b1f4f26d45b61fa1367b92e0e9446d89443ae34cb162d59"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N09_new_write_after_exit/TAIL_PRESERVADO.bin",
+      "bytes": 658,
+      "sha256": "9ef3dc0bb2ad6479225e748f7738efd40a4eac4620723a45e6b0a3e094c444fa"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N10_finalization_with_pending_write/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "176b02eded4a4cda02d89fd0cfa03a57ac0b689a34259350bc9f3685bd5dec25"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N10_finalization_with_pending_write/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N10_finalization_with_pending_write/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "2ea359b53509fedc754f7b97f55d73b8513968008589fdf943fba8f79d7e9238"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N10_finalization_with_pending_write/NOVO.json",
+      "bytes": 797,
+      "sha256": "bd8a04ea7554141663cd6d74bbdfd6c5f20e1ca168374325d5d785db2b62e353"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N10_finalization_with_pending_write/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N10_finalization_with_pending_write/NOVO.stdout.txt",
+      "bytes": 711,
+      "sha256": "32d7cb4863b78c814903bec47ba5e73a8f9d6ab1c214d5d9fef77e13ff821870"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N10_finalization_with_pending_write/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 84468,
+      "sha256": "e53e3ffb4806c6803a154514b85e0b93975ba76bf8f9d9a85433a47bbb954533"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N10_finalization_with_pending_write/TAIL_PRESERVADO.bin",
+      "bytes": 559,
+      "sha256": "8c694ac8bc30c319b130f0150688a7a9b586bc65c778b84113edd0dfd65cc3ab"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N11_duplicate_cleanup_result/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "92d47d35d88d618f8ec51d7ff441e4c25d20c708faca9b5cb2e0ff71238a3028"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N11_duplicate_cleanup_result/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N11_duplicate_cleanup_result/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "ed925ff49fd3d4433d1f99494879f2e2c174e01c542cb15b159ed61683a33125"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N11_duplicate_cleanup_result/NOVO.json",
+      "bytes": 742,
+      "sha256": "7d5cce4c0453a3a94579d7ccd8d27f6c5ac50aa00d1dc3bfc902be387718cb94"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N11_duplicate_cleanup_result/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N11_duplicate_cleanup_result/NOVO.stdout.txt",
+      "bytes": 672,
+      "sha256": "bdaae4145ee1537fbc93785e15e256be81ccfd0cca14b8097deae3447069141a"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N11_duplicate_cleanup_result/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 35008,
+      "sha256": "6493321ff18235f41e5d67148cdc7e151aac200603d913a7096f3b3b6b14aff2"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N11_duplicate_cleanup_result/TAIL_PRESERVADO.bin",
+      "bytes": 534,
+      "sha256": "61917f699ab66d6891eddbfbb7be0fd71ecd215a00b6f8334488d9ac593af125"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N12_config_data_array/ANTIGO.json",
+      "bytes": 382,
+      "sha256": "5590a0f13af1eb04b432d5b8f7c5b2bdba0d03f6b3a5508598f45bb4f6f28591"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N12_config_data_array/ANTIGO.stderr.txt",
+      "bytes": 729,
+      "sha256": "2732244c2e64428077b06842f6c0b7ca0d76b3a27563bff788e39c4c945db21e"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N12_config_data_array/ANTIGO.stdout.txt",
+      "bytes": 59,
+      "sha256": "d84c9b3819d158bd6f2bc1c5e5fd7279e0d4887558d4bf2526069617f077a271"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N12_config_data_array/NOVO.json",
+      "bytes": 688,
+      "sha256": "b24d92ebb05107ffeca4950b0e9a28563128908a05a4c6182946e459e86c4c8b"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N12_config_data_array/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N12_config_data_array/NOVO.stdout.txt",
+      "bytes": 638,
+      "sha256": "4af43ec769172bd94990cf74af5622ab294f044f148d2dd82715f907d6f0905e"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N12_config_data_array/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/N12_config_data_array/TAIL_PRESERVADO.bin",
+      "bytes": 342,
+      "sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P01_original_84/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "64e930a9063ba88831f2460d1a3046a86e59111386c9e429374ba37146664cd8"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P01_original_84/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P01_original_84/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "2ea359b53509fedc754f7b97f55d73b8513968008589fdf943fba8f79d7e9238"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P01_original_84/NOVO.json",
+      "bytes": 662,
+      "sha256": "306379c1bdfefd2e47dbb72440b86d93a35189ec2be14296fd6596ff22697a18"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P01_original_84/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P01_original_84/NOVO.stdout.txt",
+      "bytes": 592,
+      "sha256": "07e7c799a589ac0e00b6bbd1f14d9189430abaeb6c28155c4b8d4f0cacf64d9b"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P01_original_84/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P01_original_84/TAIL_PRESERVADO.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P02_started_prefix/ANTIGO.json",
+      "bytes": 290,
+      "sha256": "fedaaa7f4da3cef18d2e1cfe9c8ee7424872233b428584674695644e0eee08a5"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P02_started_prefix/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P02_started_prefix/ANTIGO.stdout.txt",
+      "bytes": 36,
+      "sha256": "427fb363cb6d2c57d6f9c15195c26e9c91866196a9f024444aed5891668b162a"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P02_started_prefix/NOVO.json",
+      "bytes": 581,
+      "sha256": "914949dc7188478e3b6fa991b50d4e5cf1a2962e6c0e658aa65d46ac7b6adc26"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P02_started_prefix/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P02_started_prefix/NOVO.stdout.txt",
+      "bytes": 543,
+      "sha256": "07fa203ac8355b32a0f55854019b136f616cc10abb83bdc3d228d886400e69c1"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P02_started_prefix/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 2987,
+      "sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P02_started_prefix/TAIL_PRESERVADO.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P03_pending_write_prefix/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "39aba1ff92dc798ebdaef354e40a8d1d2a6e4bc8a3d77812f6bcc099c7217daf"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P03_pending_write_prefix/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P03_pending_write_prefix/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "1f6c9ab1abe3ed9a837917ff60b9591ed44f6688011099b9ad3eaadbf7c4e20e"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P03_pending_write_prefix/NOVO.json",
+      "bytes": 651,
+      "sha256": "8bbac8ba4325b0f6cc761bb2cb39940b1908980ed47ef141e8bcc19996bdeb85"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P03_pending_write_prefix/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P03_pending_write_prefix/NOVO.stdout.txt",
+      "bytes": 585,
+      "sha256": "2b5d5c9a52b8ad81cd4af095c3412f765d2d43257bcbd5e317fc1f59447d580d"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P03_pending_write_prefix/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 79830,
+      "sha256": "48bfa983c4bc8596416caf89dccfb9e77b8ccdde939f1c069a37369a188e3dd8"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P03_pending_write_prefix/TAIL_PRESERVADO.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P04_pipe_after_process_exit/ANTIGO.json",
+      "bytes": 291,
+      "sha256": "79f313b467ec83ab5757383944ba4589227563a2211777b77505b3f598c2e526"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P04_pipe_after_process_exit/ANTIGO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P04_pipe_after_process_exit/ANTIGO.stdout.txt",
+      "bytes": 37,
+      "sha256": "d557e9106914835d4c4d74cec4a53f9014c812bffd7c95795c624be360cc5a08"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P04_pipe_after_process_exit/NOVO.json",
+      "bytes": 583,
+      "sha256": "9613eb54db598474e9809eee4903a508bc5d7d44867c2b0b90252d48a2f8c3d1"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P04_pipe_after_process_exit/NOVO.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P04_pipe_after_process_exit/NOVO.stdout.txt",
+      "bytes": 545,
+      "sha256": "502f325006b3069e1fdd9029321cde2e8c47dac40fb292c1e3b9f09c968f7c25"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P04_pipe_after_process_exit/PREFIXO_VERIFICADO.jsonl",
+      "bytes": 16009,
+      "sha256": "f19769dd3f711a5475b8eaf4f8229c92b8c84c9bda18f5c64c60bcab49ca9c49"
+    },
+    {
+      "path": "R035/transicoes/julgamentos/P04_pipe_after_process_exit/TAIL_PRESERVADO.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "R035/transicoes/julgar.py",
+      "bytes": 2915,
+      "sha256": "ff413586fff65a3ff39af1fdf74f1190b9085fe0bb65f211d5f28a1215f4552f"
+    },
+    {
+      "path": "R035/transicoes/validator.py",
+      "bytes": 9292,
+      "sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726"
+    },
+    {
+      "path": "R035/transicoes/vendor/r032_ledger.py",
+      "bytes": 9927,
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d"
+    },
+    {
+      "path": "R035/transicoes/vendor/r033_adapter_ledger.py",
+      "bytes": 10987,
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde"
+    },
+    {
+      "path": "R035/transicoes/vendor/r034_lifecycle.py",
+      "bytes": 5451,
+      "sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281"
+    }
+  ],
+  "file_count_excluding_this_manifest": 221,
+  "manifest_hash_policy": "generated staging manifest excludes itself; original manifests remain unchanged",
+  "dependencies": [],
+  "dependency_declaration_sha256": "5334825d0f5a43524c7a6fd5a01f9dd1a4f0b1c72a739149dc67e36ef7b967c3",
+  "new_simulation_steps": 0,
+  "private_originals_included": false,
+  "private_originals_omitted_count": 4,
+  "exclusions": [
+    "reproducible __pycache__ bytecode",
+    "every originais_privados directory and its descendants"
+  ],
+  "bytecode_files_omitted_count": 4,
+  "studies_executed_by_packager": false,
+  "external_publication_performed": false
+}

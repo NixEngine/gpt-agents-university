@@ -1,0 +1,30 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": false,
+  "verified_events": 83,
+  "verified_prefix_bytes": 84468,
+  "tail_bytes": 559,
+  "source_sha256": "04bbb4e0d5bbdffb78a7797050e4e1b9ab9e96230541ad6b3f04227aab60fd18",
+  "tail_sha256": "8c694ac8bc30c319b130f0150688a7a9b586bc65c778b84113edd0dfd65cc3ab",
+  "failure": {
+    "code": "finalization_with_pending_write",
+    "message": "Write effect remains unknown",
+    "line_number": 84,
+    "byte_offset": 84468
+  },
+  "locally_finalized_attempts": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "started_not_finalized": [
+    "S07"
+  ],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-12-14T04:26:07.962700+00:00",
+  "phase": "before fixture execution",
+  "contract_sha256": "bad12d91d0ef9209de7c2c47ae2ccd02b71ba2bdd0eb6a88326b7128e394610e",
+  "negative_mutations_limit": 12,
+  "external_process_or_model_execution": false,
+  "dependencies": [
+    {
+      "origin": "R034/adaptador/lifecycle.py",
+      "path": "vendor/r034_lifecycle.py",
+      "sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281",
+      "bytes": 5451,
+      "unmodified": true
+    },
+    {
+      "origin": "R034/adaptador/vendor/r033_adapter_ledger.py",
+      "path": "vendor/r033_adapter_ledger.py",
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+      "bytes": 10987,
+      "unmodified": true
+    },
+    {
+      "origin": "R034/adaptador/vendor/r032_ledger.py",
+      "path": "vendor/r032_ledger.py",
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+      "bytes": 9927,
+      "unmodified": true
+    },
+    {
+      "origin": "R034/adaptador/run_001/ledger.jsonl",
+      "path": "inputs/R034_LEDGER_ORIGINAL.jsonl",
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "bytes": 84890,
+      "unmodified": true
+    }
+  ]
+}

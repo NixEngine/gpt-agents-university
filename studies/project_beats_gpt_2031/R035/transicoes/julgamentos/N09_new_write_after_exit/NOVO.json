@@ -1,0 +1,23 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": false,
+  "verified_events": 9,
+  "verified_prefix_bytes": 11718,
+  "tail_bytes": 658,
+  "source_sha256": "42f4ff94514d27104098b4f6d80c4c2d9038e826b9742fc3a74985a3db8bf38a",
+  "tail_sha256": "9ef3dc0bb2ad6479225e748f7738efd40a4eac4620723a45e6b0a3e094c444fa",
+  "failure": {
+    "code": "new_write_after_channel_shutdown",
+    "message": "No new write after exit, cleanup or failure in this profile",
+    "line_number": 10,
+    "byte_offset": 11718
+  },
+  "locally_finalized_attempts": [],
+  "started_not_finalized": [
+    "S01"
+  ],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

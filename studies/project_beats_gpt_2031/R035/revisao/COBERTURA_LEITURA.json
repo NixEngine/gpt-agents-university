@@ -1,0 +1,66 @@
+{
+  "utc": "2026-12-14T04:31:57.730750+00:00",
+  "coverage": "Full listed text/source read or full archived ledger traversed; final validator reviewed through full initial source plus complete diff",
+  "files": [
+    {
+      "path": "R034/adaptador/lifecycle.py",
+      "bytes": 5451,
+      "sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281"
+    },
+    {
+      "path": "R034/adaptador/recuperar.py",
+      "bytes": 3495,
+      "sha256": "eee6f3e51d041e2e742f3b6d6218723ff6c4cd3ec3fa6cc2f10757e8ed97e522"
+    },
+    {
+      "path": "R034/adaptador/vendor/r033_adapter_ledger.py",
+      "bytes": 10987,
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde"
+    },
+    {
+      "path": "R034/adaptador/run_001/ledger.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535"
+    },
+    {
+      "path": "R035/transicoes/CONTRATO_R035.md",
+      "bytes": 4985,
+      "sha256": "bad12d91d0ef9209de7c2c47ae2ccd02b71ba2bdd0eb6a88326b7128e394610e"
+    },
+    {
+      "path": "R035/transicoes/PRE_REGISTRO.json",
+      "bytes": 1265,
+      "sha256": "a1f4d481238d8699d8562557190a18a4f2593b95e3c4345df0e13abf42f8c832"
+    },
+    {
+      "path": "R035/transicoes/ORIGENS.json",
+      "bytes": 922,
+      "sha256": "3fabde917c7f8385e9b143f47f478158a869930d59a84e53de6027dc2b7d32e0"
+    },
+    {
+      "path": "R035/transicoes/ADENDO_ESCOPO.md",
+      "bytes": 797,
+      "sha256": "b3c2fb1bc4114e0b29da4d02c267f15a08a49340c49c6436476b11a5ec45b05f"
+    },
+    {
+      "path": "R035/transicoes/validator.py",
+      "bytes": 9292,
+      "sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726"
+    },
+    {
+      "path": "R035/transicoes/historico/validator_v1_legacy.py",
+      "bytes": 9385,
+      "sha256": "db914a6487a86c8ef30fb4a75bdd065e5d3aeff68ed20a9cf3356ca83e31def4"
+    },
+    {
+      "path": "R035/transicoes/RESULTADOS.json",
+      "bytes": 4731,
+      "sha256": "f19b41a295e386a54272b6a79d990de9aac26e1bdfee32df8bb23f8c8a0d5e22"
+    },
+    {
+      "path": "R035/contexto/CONTRATO_E_NAO_IMPLICACOES.md",
+      "bytes": 4702,
+      "sha256": "e581d4a8f5064d844fb51c9e8d0e5ee65f2f11cc0b5f196a69d8b313eb15f216"
+    }
+  ]
+}

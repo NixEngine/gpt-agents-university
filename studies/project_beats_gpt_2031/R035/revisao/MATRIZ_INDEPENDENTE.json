@@ -1,0 +1,160 @@
+{
+  "source_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+  "effects_executed": 0,
+  "canonical_hash_implementation": "independent_stdlib",
+  "cases": [
+    {
+      "case_id": "P01_original_integral",
+      "expected_valid": true,
+      "oracle": "84 eventos arquivados; nenhuma nova execução",
+      "synthetic": false,
+      "file": "fixtures/P01_original_integral.jsonl",
+      "events": 84,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535"
+    },
+    {
+      "case_id": "P02_started_only",
+      "expected_valid": true,
+      "oracle": "Início durável sem resultado continua prefixo admissível",
+      "synthetic": true,
+      "file": "fixtures/P02_started_only.jsonl",
+      "events": 2,
+      "sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab"
+    },
+    {
+      "case_id": "P03_write_pending",
+      "expected_valid": true,
+      "oracle": "Intenção de escrita sem resultado não é efeito ausente",
+      "synthetic": true,
+      "file": "fixtures/P03_write_pending.jsonl",
+      "events": 5,
+      "sha256": "cce28ed615d5bbc6439b9dc967dd984c1bde256ee29ecaff0755ea2d36c2d2a9"
+    },
+    {
+      "case_id": "P04_horizon_without_finalization",
+      "expected_valid": true,
+      "oracle": "Horizon não encerra a tentativa",
+      "synthetic": true,
+      "file": "fixtures/P04_horizon_without_finalization.jsonl",
+      "events": 11,
+      "sha256": "3d4575d2ea2e256e6dc16aebfd29f785160c815b7518540b536c30b8fe97ed88"
+    },
+    {
+      "case_id": "P05_buffered_after_process_exit",
+      "expected_valid": true,
+      "oracle": "stdout/received podem ser observados depois de process_exited e antes de finalização",
+      "synthetic": true,
+      "file": "fixtures/P05_buffered_after_process_exit.jsonl",
+      "events": 9,
+      "sha256": "c3e1877bb6bca09d203ffd78cad38d0dd0930374c77a97135615a7ee4e9d90b9"
+    },
+    {
+      "case_id": "N01_premature_finalization",
+      "expected_valid": false,
+      "oracle": "Finalização exige os antecedentes declarados",
+      "synthetic": true,
+      "file": "fixtures/N01_premature_finalization.jsonl",
+      "events": 3,
+      "sha256": "fd744947689da951d124e1d30eee28fdacc0c6ced06ee16d77090d42e687b9f5"
+    },
+    {
+      "case_id": "N02_duplicate_finalization",
+      "expected_valid": false,
+      "oracle": "Tentativa já finalizada não pode finalizar novamente",
+      "synthetic": true,
+      "file": "fixtures/N02_duplicate_finalization.jsonl",
+      "events": 13,
+      "sha256": "13b31aa389cc48ec168cbdb0c4faeddd8137168d12512dd73e6705250485eb7b"
+    },
+    {
+      "case_id": "N03_stdout_after_finalization",
+      "expected_valid": false,
+      "oracle": "Finalização é terminal para os eventos da mesma tentativa",
+      "synthetic": true,
+      "file": "fixtures/N03_stdout_after_finalization.jsonl",
+      "events": 13,
+      "sha256": "f4bbd8de3460f9c82be175b7c90c3efd783ada113774c4b333ff767af8f9b0a3"
+    },
+    {
+      "case_id": "N04_spawn_error_then_success",
+      "expected_valid": false,
+      "oracle": "Erro e sucesso da mesma criação não são resultados compatíveis",
+      "synthetic": true,
+      "file": "fixtures/N04_spawn_error_then_success.jsonl",
+      "events": 5,
+      "sha256": "b7afe714cf6f4188a8c82d34cb1f457bd173956c0f9a3ceb680b3419e92de80d"
+    },
+    {
+      "case_id": "N05_duplicate_spawn_intent",
+      "expected_valid": false,
+      "oracle": "Uma única criação no perfil atual da tentativa",
+      "synthetic": true,
+      "file": "fixtures/N05_duplicate_spawn_intent.jsonl",
+      "events": 4,
+      "sha256": "c1a54b179063991de7a2de4be29f5debce1948b0323e0f14001221321a1d7972"
+    },
+    {
+      "case_id": "N06_write_without_process",
+      "expected_valid": false,
+      "oracle": "Intenção de criação falhada não fornece processo para escrita",
+      "synthetic": true,
+      "file": "fixtures/N06_write_without_process.jsonl",
+      "events": 5,
+      "sha256": "7b40c1d7eceb9614abe2c957ef5ebc2c6add255625f32ca777ad1645b8ee23b9"
+    },
+    {
+      "case_id": "N07_duplicate_write_result",
+      "expected_valid": false,
+      "oracle": "Resultado de W1 não pode ser contado duas vezes",
+      "synthetic": true,
+      "file": "fixtures/N07_duplicate_write_result.jsonl",
+      "events": 7,
+      "sha256": "1e1efdae0c5c146b987fdf1012f5e731b6418718477b80d847375276e37db64b"
+    },
+    {
+      "case_id": "N08_orphan_write_result",
+      "expected_valid": false,
+      "oracle": "Resultado exige intenção da operação correspondente",
+      "synthetic": true,
+      "file": "fixtures/N08_orphan_write_result.jsonl",
+      "events": 5,
+      "sha256": "b95568c5b5270c222a3777523f1a4a033bbdad8f775c99123db0d8e415cc0622"
+    },
+    {
+      "case_id": "N09_foreign_epoch",
+      "expected_valid": false,
+      "oracle": "Época incompatível não pode ser silenciosamente identificada",
+      "synthetic": true,
+      "file": "fixtures/N09_foreign_epoch.jsonl",
+      "events": 3,
+      "sha256": "124b92c48ffc6ecbd79ffbe8970adef30f492656f38c1762a1969e86f8a66ba1"
+    },
+    {
+      "case_id": "N10_foreign_run",
+      "expected_valid": false,
+      "oracle": "Início precisa pertencer à execução configurada",
+      "synthetic": true,
+      "file": "fixtures/N10_foreign_run.jsonl",
+      "events": 2,
+      "sha256": "3efe7f9f3c76a72d0e0d9e8581f6442e57400876ce4566766ebc35288e586408"
+    },
+    {
+      "case_id": "N11_config_data_list",
+      "expected_valid": false,
+      "oracle": "JSON válido não equivale a evento estruturalmente válido; erro deve ficar contido",
+      "synthetic": true,
+      "file": "fixtures/N11_config_data_list.jsonl",
+      "events": 1,
+      "sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6"
+    },
+    {
+      "case_id": "N12_hash_corrupted",
+      "expected_valid": false,
+      "oracle": "Controle de integridade: cadeia não pode aceitar hash inválido",
+      "synthetic": true,
+      "file": "fixtures/N12_hash_corrupted.jsonl",
+      "events": 2,
+      "sha256": "cc8d36577723759201bb33a8e8cb7b7ef1aa6220ea49702ee9bdad1bf26667b3"
+    }
+  ]
+}

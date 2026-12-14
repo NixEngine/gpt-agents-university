@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-14T04:28:19.664736+00:00",
+  "source": "R035/transicoes/validator.py",
+  "sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726",
+  "reason": "legacy request_written accepted without write_intent; review before producer correction"
+}

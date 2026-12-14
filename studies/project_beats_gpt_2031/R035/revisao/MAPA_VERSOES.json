@@ -1,0 +1,16 @@
+{
+  "labels_are_not_identity": true,
+  "v1_vulnerable": {
+    "sha256": "db914a6487a86c8ef30fb4a75bdd065e5d3aeff68ed20a9cf3356ca83e31def4",
+    "copy": "historico/validator_pre_correcao_legado.py",
+    "evidence": "PROBES_FRONTEIRAS_R035.json"
+  },
+  "corrected_final": {
+    "sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726",
+    "copy_with_initial_inaccurate_label": "historico/validator_observado_v1.py",
+    "matrix_output_with_initial_inaccurate_label": "RESULTADO_R035_V1.json",
+    "matches": 17,
+    "total": 17
+  },
+  "qualification": "Producer corrected before reviewer snapshot; historical labels preserved and corrected by SHA-256."
+}

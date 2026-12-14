@@ -1,0 +1,154 @@
+{
+  "results": [
+    {
+      "name": "P01_original_84",
+      "expected_new_acceptance": true,
+      "old_status": "accepted",
+      "new_accepted": true,
+      "new_failure_code": null,
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "P02_started_prefix",
+      "expected_new_acceptance": true,
+      "old_status": "accepted",
+      "new_accepted": true,
+      "new_failure_code": null,
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "P03_pending_write_prefix",
+      "expected_new_acceptance": true,
+      "old_status": "accepted",
+      "new_accepted": true,
+      "new_failure_code": null,
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "P04_pipe_after_process_exit",
+      "expected_new_acceptance": true,
+      "old_status": "accepted",
+      "new_accepted": true,
+      "new_failure_code": null,
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N01_minimal_premature_finalization",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "finalization_without_time_cuts",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N02_duplicate_finalization",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "event_after_local_finalization",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N03_new_write_after_finalization",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "event_after_local_finalization",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N04_finalization_without_horizon",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "finalization_without_time_cuts",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N05_creation_success_after_failure",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "creation_outcome_already_recorded",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N06_creation_failure_after_success",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "creation_outcome_already_recorded",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N07_duplicate_spawn_intent",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "duplicate_spawn_intent",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N08_duplicate_process_exit",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "duplicate_process_exit",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N09_new_write_after_exit",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "new_write_after_channel_shutdown",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N10_finalization_with_pending_write",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "finalization_with_pending_write",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N11_duplicate_cleanup_result",
+      "expected_new_acceptance": false,
+      "old_status": "accepted",
+      "new_accepted": false,
+      "new_failure_code": "duplicate_cleanup_result",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    },
+    {
+      "name": "N12_config_data_array",
+      "expected_new_acceptance": false,
+      "old_status": "unhandled_error",
+      "new_accepted": false,
+      "new_failure_code": "data_not_object",
+      "comparison_passed": true,
+      "all_input_bytes_preserved": true
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "old_accepted_negative": 11,
+  "old_unhandled_errors": 1,
+  "producer_or_model_executions": 0,
+  "hash_checks_are_not_authentication": true
+}

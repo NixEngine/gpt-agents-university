@@ -1,0 +1,167 @@
+{
+  "source_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+  "scope": "4 positives and 12 preregistered directed negatives",
+  "hash_recomputation_is_not_authentication": true,
+  "fixtures": [
+    {
+      "name": "P01_original_84",
+      "path": "fixtures/P01_original_84.jsonl",
+      "expected_new_acceptance": true,
+      "description": "Unmodified complete R034 stream; six locally finalized, two incomplete",
+      "events": 84,
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "fixture_not_new_measurement": false
+    },
+    {
+      "name": "P02_started_prefix",
+      "path": "fixtures/P02_started_prefix.jsonl",
+      "expected_new_acceptance": true,
+      "description": "Valid incomplete prefix ending in started",
+      "events": 2,
+      "bytes": 2987,
+      "sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "P03_pending_write_prefix",
+      "path": "fixtures/P03_pending_write_prefix.jsonl",
+      "expected_new_acceptance": true,
+      "description": "Valid incomplete prefix ending in S07 write intention",
+      "events": 79,
+      "bytes": 79830,
+      "sha256": "48bfa983c4bc8596416caf89dccfb9e77b8ccdde939f1c069a37369a188e3dd8",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "P04_pipe_after_process_exit",
+      "path": "fixtures/P04_pipe_after_process_exit.jsonl",
+      "expected_new_acceptance": true,
+      "description": "S01 process exit observed before stdout chunk/completion; buffers still admissible",
+      "events": 12,
+      "bytes": 16009,
+      "sha256": "f19769dd3f711a5475b8eaf4f8229c92b8c84c9bda18f5c64c60bcab49ca9c49",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N01_minimal_premature_finalization",
+      "path": "fixtures/N01_minimal_premature_finalization.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Three-event counterexample: config, started, fabricated local finalization",
+      "events": 3,
+      "bytes": 3545,
+      "sha256": "a52282a3907eef472f41f5e574633d901cd2ce64e23abb53ad3ae710225e8df2",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N02_duplicate_finalization",
+      "path": "fixtures/N02_duplicate_finalization.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Second finalization after genuine S01 local closure",
+      "events": 13,
+      "bytes": 16568,
+      "sha256": "bba18b08d16bd9b51d262ff3da5ee5998acdf435a9df84128660962466fe7218",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N03_new_write_after_finalization",
+      "path": "fixtures/N03_new_write_after_finalization.jsonl",
+      "expected_new_acceptance": false,
+      "description": "New effect intention after local closure",
+      "events": 13,
+      "bytes": 16672,
+      "sha256": "b74213612c8bc97f100185004e1de9a699e790ff6ab21e90daff4784ed40ceb0",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N04_finalization_without_horizon",
+      "path": "fixtures/N04_finalization_without_horizon.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Decision exists but horizon is absent",
+      "events": 11,
+      "bytes": 14045,
+      "sha256": "68103b7f5c2ea12fc98f07801e16ca7fb79a40b9801888e47d467ccf886776ff",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N05_creation_success_after_failure",
+      "path": "fixtures/N05_creation_success_after_failure.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Creation success claimed after recorded spawn failure",
+      "events": 16,
+      "bytes": 20012,
+      "sha256": "8419287c64d8cd1c30b465ab307d7a01e6f8dda1ff70dd568e92b643ef6fe41d",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N06_creation_failure_after_success",
+      "path": "fixtures/N06_creation_failure_after_success.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Creation failure claimed after process handle obtained",
+      "events": 5,
+      "bytes": 4993,
+      "sha256": "1210bcbb9124ddf8c3a522a8488cd9de777eebec5a44c27ae1f83913b82ef641",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N07_duplicate_spawn_intent",
+      "path": "fixtures/N07_duplicate_spawn_intent.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Repeated creation intention",
+      "events": 4,
+      "bytes": 4299,
+      "sha256": "c1a54b179063991de7a2de4be29f5debce1948b0323e0f14001221321a1d7972",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N08_duplicate_process_exit",
+      "path": "fixtures/N08_duplicate_process_exit.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Duplicate exit observation",
+      "events": 10,
+      "bytes": 12221,
+      "sha256": "dba9665ae2709732956d70d10b869a2b01556868166e056fb88e1a120b65293f",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N09_new_write_after_exit",
+      "path": "fixtures/N09_new_write_after_exit.jsonl",
+      "expected_new_acceptance": false,
+      "description": "New write after observed process exit; differs from buffered reads",
+      "events": 10,
+      "bytes": 12376,
+      "sha256": "42f4ff94514d27104098b4f6d80c4c2d9038e826b9742fc3a74985a3db8bf38a",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N10_finalization_with_pending_write",
+      "path": "fixtures/N10_finalization_with_pending_write.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Supporting terminal observations/cuts fabricated; W1 result remains absent",
+      "events": 84,
+      "bytes": 85027,
+      "sha256": "04bbb4e0d5bbdffb78a7797050e4e1b9ab9e96230541ad6b3f04227aab60fd18",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N11_duplicate_cleanup_result",
+      "path": "fixtures/N11_duplicate_cleanup_result.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Second cleanup result before finalization",
+      "events": 31,
+      "bytes": 35542,
+      "sha256": "bcea137d9fb992e1705bec794f2de4bf659fbf27fe262324b3a2ff2ae4d8839e",
+      "fixture_not_new_measurement": true
+    },
+    {
+      "name": "N12_config_data_array",
+      "path": "fixtures/N12_config_data_array.jsonl",
+      "expected_new_acceptance": false,
+      "description": "Structurally wrong JSON data with a coherent hash",
+      "events": 1,
+      "bytes": 342,
+      "sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6",
+      "fixture_not_new_measurement": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": true,
+  "verified_events": 12,
+  "verified_prefix_bytes": 16009,
+  "tail_bytes": 0,
+  "source_sha256": "f19769dd3f711a5475b8eaf4f8229c92b8c84c9bda18f5c64c60bcab49ca9c49",
+  "tail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "failure": null,
+  "locally_finalized_attempts": [
+    "S01"
+  ],
+  "started_not_finalized": [],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

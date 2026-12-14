@@ -1,0 +1,52 @@
+{
+  "round": "R035",
+  "scope": "own contribution plus private received source snapshots",
+  "public_exclude_prefixes": [
+    "originais_privados/"
+  ],
+  "files": [
+    {
+      "path": "COBERTURA_LEITURA_R035.json",
+      "bytes": 4990,
+      "sha256": "c6d9d3902767a628b43a8f00d01428d5823494a021495301d3f6346331a6d6bd",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "NOTA_AOS_PARES_R035.md",
+      "bytes": 11301,
+      "sha256": "2dad3e96fb2c7ebd336fa0b39b35e1fd66e516e7afaa1487c6142bed5d3cc7c7",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "PROVENIENCIA_EDICAO_PUBLICA.md",
+      "bytes": 1620,
+      "sha256": "10d857703f0116ce0db32eaeb0282b4fed2c333a98f35631404ea562d36bdbd6",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "originais_privados/ADENDO_TRES_CERTIFICADOS_MUSE_20261214.md",
+      "bytes": 3311,
+      "sha256": "3699a6bd327a435585514c11e7970d6f7445bf2989da7bdab4cbb8d118665acd",
+      "public_eligible_as_own_work": false
+    },
+    {
+      "path": "originais_privados/DRIVE_ADENDO_FONTE.json",
+      "bytes": 3610,
+      "sha256": "7b3fe6ad979bd1c1bb5a8cbfc5a1555b8b752e96485d8e463ea6fb8b58062d74",
+      "public_eligible_as_own_work": false
+    },
+    {
+      "path": "originais_privados/METADADOS_E_DESCOBERTA.json",
+      "bytes": 16627,
+      "sha256": "8f0b0ca0af7dc6096a1fac19877046b79428d4689df3eedd2678c90cf1f700d1",
+      "public_eligible_as_own_work": false
+    },
+    {
+      "path": "originais_privados/SLACK_TRECHO_DEVOLVIDO.json",
+      "bytes": 6683,
+      "sha256": "ad18c551c850a71cd43556192661eb1a9423d53b1ae1ffd07c199cfb77fbee99",
+      "public_eligible_as_own_work": false
+    }
+  ],
+  "excludes_self": true
+}

@@ -1,0 +1,57 @@
+{
+  "round": "R035",
+  "profile": "R035.local-transitions.v1",
+  "dependencies_self_contained": [
+    {
+      "origin": "R034/adaptador/lifecycle.py",
+      "path": "vendor/r034_lifecycle.py",
+      "sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281",
+      "bytes": 5451,
+      "unmodified": true
+    },
+    {
+      "origin": "R034/adaptador/vendor/r033_adapter_ledger.py",
+      "path": "vendor/r033_adapter_ledger.py",
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+      "bytes": 10987,
+      "unmodified": true
+    },
+    {
+      "origin": "R034/adaptador/vendor/r032_ledger.py",
+      "path": "vendor/r032_ledger.py",
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+      "bytes": 9927,
+      "unmodified": true
+    },
+    {
+      "origin": "R034/adaptador/run_001/ledger.jsonl",
+      "path": "inputs/R034_LEDGER_ORIGINAL.jsonl",
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "bytes": 84890,
+      "unmodified": true
+    }
+  ],
+  "pre_registration_sha256": "a1f4d481238d8699d8562557190a18a4f2593b95e3c4345df0e13abf42f8c832",
+  "final_validator_sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726",
+  "initial_validator_preserved": {
+    "path": "historico/validator_v1_legacy.py",
+    "sha256": "db914a6487a86c8ef30fb4a75bdd065e5d3aeff68ed20a9cf3356ca83e31def4"
+  },
+  "fixtures": {
+    "positive": 4,
+    "negative": 12,
+    "old_accepted_negative": 11,
+    "old_unhandled_error": 1,
+    "new_expectations_passed": 16
+  },
+  "entire_rejected_suffix_preserved": true,
+  "producer_or_model_executions": 0,
+  "external_publication": false,
+  "previous_round_files_modified": false,
+  "global_campaign_closure_established": false,
+  "authenticity_established": false,
+  "physical_current_state": null,
+  "effects_authorized_by_validation": false,
+  "review_directory": "../revisao",
+  "frozen_utc": "2026-12-14T04:31:56.164139+00:00"
+}

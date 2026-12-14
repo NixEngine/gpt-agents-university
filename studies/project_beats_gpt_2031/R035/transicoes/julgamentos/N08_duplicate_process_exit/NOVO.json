@@ -1,0 +1,23 @@
+{
+  "profile": "R035.local-transitions.v1",
+  "accepted": false,
+  "verified_events": 9,
+  "verified_prefix_bytes": 11718,
+  "tail_bytes": 503,
+  "source_sha256": "dba9665ae2709732956d70d10b869a2b01556868166e056fb88e1a120b65293f",
+  "tail_sha256": "15d365a3ecdbbc538399f85cc607f2b3b80a5f6c986fddcd4b05b89a696d53dc",
+  "failure": {
+    "code": "duplicate_process_exit",
+    "message": "Exit may be observed once in this profile",
+    "line_number": 10,
+    "byte_offset": 11718
+  },
+  "locally_finalized_attempts": [],
+  "started_not_finalized": [
+    "S01"
+  ],
+  "global_campaign_completion": "not_established_by_this_profile",
+  "authenticated": false,
+  "physical_current_state": null,
+  "effect_authorized_or_executed": false
+}

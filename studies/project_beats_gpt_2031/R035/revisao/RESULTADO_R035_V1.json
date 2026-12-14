@@ -1,0 +1,235 @@
+{
+  "phase": "new",
+  "utc": "2026-12-14T04:28:19.843208+00:00",
+  "module_path": "R035/revisao/historico/validator_observado_v1.py",
+  "module_sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726",
+  "cases": [
+    {
+      "case_id": "P01_original_integral",
+      "expected_valid": true,
+      "accepted": true,
+      "matches_oracle": true,
+      "verified_prefix_events": 84,
+      "exception": null,
+      "fixture_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "P02_started_only",
+      "expected_valid": true,
+      "accepted": true,
+      "matches_oracle": true,
+      "verified_prefix_events": 2,
+      "exception": null,
+      "fixture_sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "P03_write_pending",
+      "expected_valid": true,
+      "accepted": true,
+      "matches_oracle": true,
+      "verified_prefix_events": 5,
+      "exception": null,
+      "fixture_sha256": "cce28ed615d5bbc6439b9dc967dd984c1bde256ee29ecaff0755ea2d36c2d2a9",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "P04_horizon_without_finalization",
+      "expected_valid": true,
+      "accepted": true,
+      "matches_oracle": true,
+      "verified_prefix_events": 11,
+      "exception": null,
+      "fixture_sha256": "3d4575d2ea2e256e6dc16aebfd29f785160c815b7518540b536c30b8fe97ed88",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "P05_buffered_after_process_exit",
+      "expected_valid": true,
+      "accepted": true,
+      "matches_oracle": true,
+      "verified_prefix_events": 9,
+      "exception": null,
+      "fixture_sha256": "c3e1877bb6bca09d203ffd78cad38d0dd0930374c77a97135615a7ee4e9d90b9",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N01_premature_finalization",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 2,
+      "exception": {
+        "type": "ValidationError",
+        "message": "Local finalization requires recorded decision and horizon",
+        "is_value_error": true
+      },
+      "fixture_sha256": "fd744947689da951d124e1d30eee28fdacc0c6ced06ee16d77090d42e687b9f5",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N02_duplicate_finalization",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 12,
+      "exception": {
+        "type": "ValidationError",
+        "message": "No later event for this attempt belongs to this profile",
+        "is_value_error": true
+      },
+      "fixture_sha256": "13b31aa389cc48ec168cbdb0c4faeddd8137168d12512dd73e6705250485eb7b",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N03_stdout_after_finalization",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 12,
+      "exception": {
+        "type": "ValidationError",
+        "message": "No later event for this attempt belongs to this profile",
+        "is_value_error": true
+      },
+      "fixture_sha256": "f4bbd8de3460f9c82be175b7c90c3efd783ada113774c4b333ff767af8f9b0a3",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N04_spawn_error_then_success",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 4,
+      "exception": {
+        "type": "ValidationError",
+        "message": "Creation failure/success are exclusive and single",
+        "is_value_error": true
+      },
+      "fixture_sha256": "b7afe714cf6f4188a8c82d34cb1f457bd173956c0f9a3ceb680b3419e92de80d",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N05_duplicate_spawn_intent",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 3,
+      "exception": {
+        "type": "ValidationError",
+        "message": "Only one creation intention per attempt",
+        "is_value_error": true
+      },
+      "fixture_sha256": "c1a54b179063991de7a2de4be29f5debce1948b0323e0f14001221321a1d7972",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N06_write_without_process",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 4,
+      "exception": {
+        "type": "ValidationError",
+        "message": "Writing requires a process handle record",
+        "is_value_error": true
+      },
+      "fixture_sha256": "7b40c1d7eceb9614abe2c957ef5ebc2c6add255625f32ca777ad1645b8ee23b9",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N07_duplicate_write_result",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 6,
+      "exception": {
+        "type": "ValidationError",
+        "message": "ValueError: duplicate write result",
+        "is_value_error": true
+      },
+      "fixture_sha256": "1e1efdae0c5c146b987fdf1012f5e731b6418718477b80d847375276e37db64b",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N08_orphan_write_result",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 4,
+      "exception": {
+        "type": "ValidationError",
+        "message": "ValueError: write result without intention",
+        "is_value_error": true
+      },
+      "fixture_sha256": "b95568c5b5270c222a3777523f1a4a033bbdad8f775c99123db0d8e415cc0622",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N09_foreign_epoch",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 2,
+      "exception": {
+        "type": "ValidationError",
+        "message": "ValueError: clock/order",
+        "is_value_error": true
+      },
+      "fixture_sha256": "124b92c48ffc6ecbd79ffbe8970adef30f492656f38c1762a1969e86f8a66ba1",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N10_foreign_run",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 1,
+      "exception": {
+        "type": "ValidationError",
+        "message": "ValueError: run_id mismatch",
+        "is_value_error": true
+      },
+      "fixture_sha256": "3efe7f9f3c76a72d0e0d9e8581f6442e57400876ce4566766ebc35288e586408",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N11_config_data_list",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 0,
+      "exception": {
+        "type": "ValidationError",
+        "message": "data must be a JSON object",
+        "is_value_error": true
+      },
+      "fixture_sha256": "5f4e299cd7444ba2645069743f434ea513920c6bcdadad0c6eccc802962ae5a6",
+      "input_unchanged": true
+    },
+    {
+      "case_id": "N12_hash_corrupted",
+      "expected_valid": false,
+      "accepted": false,
+      "matches_oracle": true,
+      "verified_prefix_events": 1,
+      "exception": {
+        "type": "ValidationError",
+        "message": "ValueError: hash",
+        "is_value_error": true
+      },
+      "fixture_sha256": "cc8d36577723759201bb33a8e8cb7b7ef1aa6220ea49702ee9bdad1bf26667b3",
+      "input_unchanged": true
+    }
+  ],
+  "matches": 17,
+  "total": 17,
+  "effects_guard_calls": {
+    "subprocess_popen": 0,
+    "os_kill": 0
+  },
+  "executed_diary_effects": 0,
+  "module_unchanged": true,
+  "r034_original_unchanged": true
+}
