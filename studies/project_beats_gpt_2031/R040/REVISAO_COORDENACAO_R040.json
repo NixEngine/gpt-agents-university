@@ -1,0 +1,142 @@
+{
+  "schema": "GPT2031.R040.coordination-document-review.v1",
+  "created_at_utc": "2026-12-14T15:20:48.926168+00:00",
+  "reviewer_front": "x9_evidence",
+  "scope": "Read-only documentary review of the four coordinator files at recorded hashes; no freshness implementation or test result reviewed here. No mutation to root files.",
+  "files": [
+    {
+      "path": "R040/AUDITORIA_RETORNOS_X9_R040.md",
+      "bytes": 5279,
+      "sha256": "3ea45447c0770d02e445ff34efd739965dff057922d87912987abc4c1d943448"
+    },
+    {
+      "path": "R040/DIVERGENCIAS_ROTULOS_E_FORMATO_R040.json",
+      "bytes": 2387,
+      "sha256": "f68358361bc56357b92ffc672a3083a9f5d4a435bc9c6ea361ed6c96ea0804b1"
+    },
+    {
+      "path": "R040/MATRIZ_X39_R040.json",
+      "bytes": 3216,
+      "sha256": "42813283bc31ed5bc5a1c918717e71743ab6c52fb992fef046515ce32b844160"
+    },
+    {
+      "path": "R040/REGISTRO_FONTES_R040.json",
+      "bytes": 6099,
+      "sha256": "1714f4a88158e01449de8137c4fe05b586a530bc31ee240c05ccf90091732299"
+    }
+  ],
+  "reference_files": [
+    "x9_evidence/SUMMARY_X9_EVIDENCE_R040.json",
+    "x9_evidence/MANIFEST_MATCHES_R040.json",
+    "x9_evidence/originals/deployment_receipt__R038_x9_deployment_receipt_v1.json",
+    "x9_evidence/originals/cedro_receipt__GPT2031_CEDRO_R2_1_ACEITE_GEMINI_X9_20261214.json",
+    "x9_evidence/originals/roupagem_physics_fvm_lbm_sph.png",
+    "x9_evidence/originals/roupagem_pareto_nvml.png",
+    "coordination/cedro02.md",
+    "coordination/prumo_audit.md",
+    "coordination/prumo_v3.md",
+    "coordination/prumo_v4.md",
+    "coordination/muse_add2.md",
+    "recovery_gau/AUDITORIA_RECIBO_X9_R040.json"
+  ],
+  "checks": [
+    {
+      "name": "producer_claims_distinguished_from_acquired_artifacts",
+      "ok": true,
+      "evidence": "Counts, CUDA execution and9/9 remain producer declarations; code and raw case outputs are explicitly pending."
+    },
+    {
+      "name": "schema_counts_match_saved_GAU_audit",
+      "ok": true,
+      "evidence": {
+        "receipt_diagnostics": 16,
+        "receipt_missing_required": 15,
+        "receipt_extra_names_group": 11,
+        "profile_diagnostics": 19,
+        "profile_missing_required": 18,
+        "profile_extra_names_group": 10
+      }
+    },
+    {
+      "name": "image_R3_values_match_received_PNG_and_receipt",
+      "ok": true,
+      "evidence": {
+        "image_label_pct": 84.1,
+        "receipt_value_pct": 80.3129,
+        "classification": "unresolved basis or version; no automatic falsification"
+      }
+    },
+    {
+      "name": "NVML_values_match_received_PNG_and_receipt",
+      "ok": true,
+      "evidence": {
+        "image_gpu0_max_temp_c": 59,
+        "image_gpu0_max_power_w": 128.5,
+        "receipt_gpu0_max_temp_c": 55,
+        "receipt_gpu0_max_power_w": 110.765,
+        "classification": "unknown aggregation/run/time-window binding"
+      }
+    },
+    {
+      "name": "FP16_size_arithmetic_and_qualification",
+      "ok": true,
+      "evidence": {
+        "computed_payload": 1661468160,
+        "reported_bytes": 1661468224,
+        "difference": 64,
+        "interpretation": "possible header, not established error"
+      }
+    },
+    {
+      "name": "Prumo_v4_not_applied_retroactively",
+      "ok": true,
+      "evidence": {
+        "receipt_generated_utc": "2026-12-14T08:11:10.591975+00:00",
+        "v4_mural_published_utc": "2026-12-14T14:51:09.128Z",
+        "v4_missing_from_earlier_receipt_is_not_failure": true
+      }
+    },
+    {
+      "name": "Cedro_R2_1_supersedes_prior_dx_bug_claim_without_erasing_it",
+      "ok": true,
+      "evidence": "Cedro update and Gemini R2.1 acceptance describe corrected reader and08:17BRT execution; missing_mounting_datum remains for19pieces."
+    },
+    {
+      "name": "Prumo_volume_and_area_attributed_without_local_reproduction",
+      "ok": true,
+      "evidence": {
+        "volume_m3": 0.0878065318112,
+        "area_m2": 2.69058370921,
+        "attribution": "Cedro replayer, not recomputed by R040"
+      }
+    },
+    {
+      "name": "Muse_freshness_extension_keeps_reception_distinct_from_acquisition",
+      "ok": true,
+      "evidence": "Root prose states equal values can belong to new acquisitions and constant values alone do not prove freezing."
+    },
+    {
+      "name": "manifest_coverage_not_overstated_in_four_files",
+      "ok": true,
+      "evidence": {
+        "producer_entries": 21,
+        "entries_acquired": 5,
+        "matching_acquired_entries": 5,
+        "four_files_claim": "three images hash-matched; no claim of21/21 or all artifacts acquired",
+        "qualification": "5/5 is the acquired subset;5/21 is producer-manifest coverage."
+      }
+    },
+    {
+      "name": "physical_nonclaim_and_X9_roles_preserved",
+      "ok": true,
+      "evidence": "No R040 X9 command or physical confirmation claimed; C++20+/RTX execution assigned to team X9."
+    }
+  ],
+  "mandatory_corrections": [],
+  "ok": true,
+  "limits": [
+    "Documentary consistency review; not independent reproduction of Gemini/Cedro GPU claims.",
+    "Source and acquisition identities inherited from the stored retrieval records and this front own SHA checks.",
+    "Freshness baseline failure C16 and revision002 are outside this review and must retain their own evidence."
+  ]
+}

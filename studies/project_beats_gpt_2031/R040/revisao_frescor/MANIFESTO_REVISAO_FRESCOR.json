@@ -1,0 +1,568 @@
+{
+  "schema": "GPT2031.R040.freshness-review-manifest.v1",
+  "files": [
+    {
+      "path": "BASELINE_SOURCE_MANIFEST.json",
+      "bytes": 7702,
+      "sha256": "9326485c5a64d382651681b48363d534db895edc680dee0284b84c68081aad61"
+    },
+    {
+      "path": "CONCLUSAO_REVISAO_R040.json",
+      "bytes": 936,
+      "sha256": "e34b3c7919bae07c8ee37af0f7233ddf82fd261acb5213e06fe4fba38fe429b4"
+    },
+    {
+      "path": "EXECUCAO_REVISAO.json",
+      "bytes": 1088,
+      "sha256": "9c88718971a53dce424ee55cc714d30432b982c2de3e647a2113f08c5f6ce668"
+    },
+    {
+      "path": "PRE_REGISTRO_REVISAO.json",
+      "bytes": 742,
+      "sha256": "e4c794e2b4aa06c5bff172ca473b180d6a1a5cba8b45127df08f96a76f7a5e9d"
+    },
+    {
+      "path": "PRE_REGISTRO_REVISAO_V11.json",
+      "bytes": 566,
+      "sha256": "c712a779a195cb9141eed794fa9e6763534e1c3c44e5fd898504e98e4c01a33f"
+    },
+    {
+      "path": "REVISAO_BASELINE.json",
+      "bytes": 45393,
+      "sha256": "6ef6932dd94fe6707e47f2b32c24e361a6caafb8041b68ad8d5b85d18fcbe61a"
+    },
+    {
+      "path": "REVISAO_BASELINE.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "REVISAO_BASELINE.stdout.txt",
+      "bytes": 910,
+      "sha256": "60e201b6fc8d85e80794314f955db79ede15496c1ba8207e384704dd73ea9332"
+    },
+    {
+      "path": "REVISAO_FRESCOR_R040.md",
+      "bytes": 7394,
+      "sha256": "56f2183058d803636223e78ab39046c8f1dc69686cd10acd1f56f0c876fc0284"
+    },
+    {
+      "path": "REVISAO_V11.json",
+      "bytes": 49275,
+      "sha256": "ed492895b92286997f862a3794e34bdb346794e370fe5ca1e8ec86056f229fd1"
+    },
+    {
+      "path": "REVISAO_V11.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "REVISAO_V11.stdout.txt",
+      "bytes": 772,
+      "sha256": "b78f00ee37831418efa60c033e1624adfbea9dcad4bbc245d69548cdc3eb115b"
+    },
+    {
+      "path": "REVISION_002_SOURCE_MANIFEST.json",
+      "bytes": 8410,
+      "sha256": "0987acf5009937219214bfb5eda12cd37eb74b498642c2340512eec25be49e1c"
+    },
+    {
+      "path": "frozen_baseline/CONTRACT.json",
+      "bytes": 1808,
+      "sha256": "86b6826fd759ba21a3e452265fc51e6bc0a2a286a67fc36958fda0674aa001bf"
+    },
+    {
+      "path": "frozen_baseline/CONTRATO_FRESCOR_R040.md",
+      "bytes": 7094,
+      "sha256": "3c59320f627736940af27e9e93e06afc8e5cfbf85582fadc3f0643cb301ddfee"
+    },
+    {
+      "path": "frozen_baseline/EXECUTION.json",
+      "bytes": 398,
+      "sha256": "abff66759f90128f578b18b3e5f2beb5f169628b3483e9584ca5a7379712f2bc"
+    },
+    {
+      "path": "frozen_baseline/INPUT_SCHEMA.json",
+      "bytes": 6595,
+      "sha256": "7b2d65fbb9cf352f095210e8907e0af61b471e9cd9cb8d978ee137e111c8e2fe"
+    },
+    {
+      "path": "frozen_baseline/PRECOMMIT_CODE.json",
+      "bytes": 665,
+      "sha256": "2cea3411fbf552e25bb54ceb5dfc9087d29b49bd1077e75859e2c71721d5edca"
+    },
+    {
+      "path": "frozen_baseline/PRE_REGISTRO.json",
+      "bytes": 3975,
+      "sha256": "60ddd71c2bb29b1bed010e0936e088f3a17c9ccca40f0c2f5596921a42c288cb"
+    },
+    {
+      "path": "frozen_baseline/RUN_001.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "frozen_baseline/RUN_001.stdout.json",
+      "bytes": 608,
+      "sha256": "dbfa0388a2610a08058d95108ae1801888171052b0fcc0c754b65de15248b7fe"
+    },
+    {
+      "path": "frozen_baseline/evaluator.py",
+      "bytes": 6285,
+      "sha256": "03d66ae5786540939833ced2a1e77de3632a64efb66db1d645b00cb980ba3397"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C01_fresh_baseline.json",
+      "bytes": 1798,
+      "sha256": "aea86f3a8770c9ee902268f39482c5ee5bb4d59ef412ce05646fd9aa056631c6"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C02_new_arrival_old_content.json",
+      "bytes": 1799,
+      "sha256": "d239ac3b2452c1fe9afeb20969945e95240ef932168ae59fed667b0e26969e43"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C03_content_boundary_inclusive.json",
+      "bytes": 1796,
+      "sha256": "28182fb622fcc9005ed62122723bbc18dc52e501353cda21b7042fa0fd9739be"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C04_content_stale_strict.json",
+      "bytes": 1797,
+      "sha256": "1944c5b5a412b13a2bdf2fb0059944e571da1a56a25c15983b105d6c9d907b43"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C05_content_boundary_crossing.json",
+      "bytes": 1818,
+      "sha256": "e0c97c731694bb51c72953c8caece09a6cab4100781c59077c3d5dac4496582d"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C06_old_arrival.json",
+      "bytes": 1787,
+      "sha256": "21d5a97fe4838d85a59ef140769a820c614175ed011a8f16b205d21312f58e84"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C07_equal_values_distinct_acquisitions.json",
+      "bytes": 3227,
+      "sha256": "7216c9f998674f4b51c702b2759165a500349af3ad820cd4341253d72fd0cdc7"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C08_retransmitted_identity.json",
+      "bytes": 3233,
+      "sha256": "032798842b2e36dc2f494dde881f81477b379dc3bd701f902caaea4addd50d35"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C09_identity_payload_conflict.json",
+      "bytes": 3204,
+      "sha256": "c0eb373a79a17549bf202689a161c545481995dd9b5e7d95ed19adc58b6c816f"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C10_identity_object_revision_conflict.json",
+      "bytes": 3228,
+      "sha256": "bc5ee7f41d1012a4d3fe62321a6a7d13bcc66c9536b1776a9c44d59d62336e3d"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C11_sequence_alias.json",
+      "bytes": 3228,
+      "sha256": "8ed9a3014f4c185fc5b1157f556a3efb0d7686f59609494478acaf236e528461"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C12_incomparable_acquisition_clock.json",
+      "bytes": 1804,
+      "sha256": "d304acb832cef1c683415dd429912a1a5f6e3b35db478f96b833a201aecc9014"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C13_new_epoch_without_clock_map.json",
+      "bytes": 3231,
+      "sha256": "dbc1fcccc8a3538d1ff8d143560b110efb20647bd5d71d51ffb0a957d2550c4d"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C14_definitely_future_acquisition.json",
+      "bytes": 1848,
+      "sha256": "f8aeb906496a8267cdedba48335a502376f195dc21bed0bd48c3eef28d541312"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C15_acquisition_straddles_judgment.json",
+      "bytes": 1846,
+      "sha256": "e619a38e673a31795e83bb4534d2ca714fbb2c7418bff602e60d82b36fea2e9c"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C16_definitely_future_receipt.json",
+      "bytes": 1837,
+      "sha256": "8f9dcf5e188ed6fdb4a4a4dd6c6df0ba81d6de0e10b02a80491825d280e175eb"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C17_impossible_acquisition_receipt_order.json",
+      "bytes": 1846,
+      "sha256": "d0e070bcf0b6cdee0ab24888476723b7c2e93e691881fb821563cc02c3a9d0da"
+    },
+    {
+      "path": "frozen_baseline/fixtures/C18_payload_hash_mismatch.json",
+      "bytes": 1774,
+      "sha256": "8ef6955579dfc000746ca4a6c0377a50630daba3c3c4a3cefd926e4a9474a404"
+    },
+    {
+      "path": "frozen_baseline/run_001/C01_fresh_baseline.result.json",
+      "bytes": 1533,
+      "sha256": "ef75d4d17a62ab791f87b8a41edc8cf84c343da98862b2c93d9235abc243df6c"
+    },
+    {
+      "path": "frozen_baseline/run_001/C02_new_arrival_old_content.result.json",
+      "bytes": 1546,
+      "sha256": "0fd150a794c134c5aca38a5cb2e5578fac1b32f166ec4f22a701f588e301c74e"
+    },
+    {
+      "path": "frozen_baseline/run_001/C03_content_boundary_inclusive.result.json",
+      "bytes": 1547,
+      "sha256": "8ba84311eb2a8080ddfbd4467e0317e01b89c253cd732fb1a283adbcb3ce7da9"
+    },
+    {
+      "path": "frozen_baseline/run_001/C04_content_stale_strict.result.json",
+      "bytes": 1543,
+      "sha256": "283c2d19dbd029dd59ad4e53c145975f1e7e23c9ee440fb2cc784c1616ae672c"
+    },
+    {
+      "path": "frozen_baseline/run_001/C05_content_boundary_crossing.result.json",
+      "bytes": 1562,
+      "sha256": "d4cc760d12ad25064cc0720ce0e50c53bfd3afb2b4e201429547bcb7b18c3847"
+    },
+    {
+      "path": "frozen_baseline/run_001/C06_old_arrival.result.json",
+      "bytes": 1532,
+      "sha256": "22ca2d5d157888d326398a78620dfa35922a0a9309e7e3b732cca81a2b69f26f"
+    },
+    {
+      "path": "frozen_baseline/run_001/C07_equal_values_distinct_acquisitions.result.json",
+      "bytes": 2903,
+      "sha256": "09eaf32713144c7070b9b14737164619337971bfab757ec526c52f92a7297384"
+    },
+    {
+      "path": "frozen_baseline/run_001/C08_retransmitted_identity.result.json",
+      "bytes": 2903,
+      "sha256": "e73be9a1a97f79d4869644d3e0a5c9432a70b8e42e115ef925258bc5c07e462c"
+    },
+    {
+      "path": "frozen_baseline/run_001/C09_identity_payload_conflict.result.json",
+      "bytes": 2864,
+      "sha256": "32b7b4f072cc3b7c829a8eda880983e1acbee48c370a581b0b098292ae6b7735"
+    },
+    {
+      "path": "frozen_baseline/run_001/C10_identity_object_revision_conflict.result.json",
+      "bytes": 2872,
+      "sha256": "58052d6330c55ef808550d98186940169b9e91e2e5a086402e23af6a55b91d85"
+    },
+    {
+      "path": "frozen_baseline/run_001/C11_sequence_alias.result.json",
+      "bytes": 2855,
+      "sha256": "aabfeaf0c2fd921f5f2e4b4a0451100034751320239d8727357f33520f3a1ab3"
+    },
+    {
+      "path": "frozen_baseline/run_001/C12_incomparable_acquisition_clock.result.json",
+      "bytes": 1519,
+      "sha256": "6876a31b53cdd02addec3b49737f6cae17cc0d6a7ffd07c347630f106b44dd97"
+    },
+    {
+      "path": "frozen_baseline/run_001/C13_new_epoch_without_clock_map.result.json",
+      "bytes": 2868,
+      "sha256": "3b133faac2223c870962904128fbcd92b43eca66232cc4f9a1f97a6dc1f10503"
+    },
+    {
+      "path": "frozen_baseline/run_001/C14_definitely_future_acquisition.result.json",
+      "bytes": 1614,
+      "sha256": "32a3ac678d87dedad48d05857778c63e44267c11e0829e1d17759adec69e85e5"
+    },
+    {
+      "path": "frozen_baseline/run_001/C15_acquisition_straddles_judgment.result.json",
+      "bytes": 1593,
+      "sha256": "881e36cf3189ea61b14fe4ffc625d688f1d86659aa55031d84661fb337c063c4"
+    },
+    {
+      "path": "frozen_baseline/run_001/C16_definitely_future_receipt.result.json",
+      "bytes": 1604,
+      "sha256": "696ad2c82b10cd32b9f3289f84a4e92216939d08c4089a34e6110e1dba2f20db"
+    },
+    {
+      "path": "frozen_baseline/run_001/C17_impossible_acquisition_receipt_order.result.json",
+      "bytes": 1601,
+      "sha256": "c9d55b3fe204e8a1830cdf3d353d2147dcbc03d0959b69d646e386a67eae3583"
+    },
+    {
+      "path": "frozen_baseline/run_001/C18_payload_hash_mismatch.result.json",
+      "bytes": 1500,
+      "sha256": "a0002863fd6adfd663f68d7cf920eb771eaefaae39b34ee42d2c1e6e788b3689"
+    },
+    {
+      "path": "frozen_baseline/run_001/SUMMARY.json",
+      "bytes": 608,
+      "sha256": "dbfa0388a2610a08058d95108ae1801888171052b0fcc0c754b65de15248b7fe"
+    },
+    {
+      "path": "frozen_baseline/run_suite.py",
+      "bytes": 2164,
+      "sha256": "e675e8855ffa192a14cc631a4a26365a8cbf14f70f664ce52905e809280717e0"
+    },
+    {
+      "path": "frozen_revision_002/CONTRACT.json",
+      "bytes": 2112,
+      "sha256": "eafe87f477bb9d57e8cf81eb3e701d65f11221deab445ba7c0549b47bc8b551f"
+    },
+    {
+      "path": "frozen_revision_002/CONTRATO_FRESCOR_R040.md",
+      "bytes": 7837,
+      "sha256": "55b08fffe64459fe70bbfe1a46b86817f24a3109c34ac827d634748429620d7e"
+    },
+    {
+      "path": "frozen_revision_002/EXECUTION.json",
+      "bytes": 510,
+      "sha256": "2cbd5522a6ef5760120337f79f05fb2c340d692586224e7fb2396a212fba21fa"
+    },
+    {
+      "path": "frozen_revision_002/INPUT_SCHEMA.json",
+      "bytes": 6601,
+      "sha256": "3c7c12f80dc6a076c785bbd3268610d050db5fe451152696eaff8b2278e7bb37"
+    },
+    {
+      "path": "frozen_revision_002/PRECOMMIT_CODE.json",
+      "bytes": 665,
+      "sha256": "2b0ba23e18a8eec465b1c6e0b92371d838101fef5e3b3506e099cc71979bb436"
+    },
+    {
+      "path": "frozen_revision_002/PRE_REGISTRO.json",
+      "bytes": 5065,
+      "sha256": "d9f3a1ecc016b89646fb29eb070001107aa868761dff18c4c414cb1512235105"
+    },
+    {
+      "path": "frozen_revision_002/RUN_001.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "frozen_revision_002/RUN_001.stdout.json",
+      "bytes": 608,
+      "sha256": "5b6ed0e367ed79e6f564e7dbc12cc07d608c555e6492805d12956b23782bd901"
+    },
+    {
+      "path": "frozen_revision_002/evaluator.py",
+      "bytes": 6221,
+      "sha256": "5067680dfd500153527ed16d74e3fe9c1ef295693d3408ed71b52d20df3a6191"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C01_fresh_baseline.json",
+      "bytes": 1798,
+      "sha256": "aea86f3a8770c9ee902268f39482c5ee5bb4d59ef412ce05646fd9aa056631c6"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C02_new_arrival_old_content.json",
+      "bytes": 1799,
+      "sha256": "d239ac3b2452c1fe9afeb20969945e95240ef932168ae59fed667b0e26969e43"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C03_content_boundary_inclusive.json",
+      "bytes": 1796,
+      "sha256": "28182fb622fcc9005ed62122723bbc18dc52e501353cda21b7042fa0fd9739be"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C04_content_stale_strict.json",
+      "bytes": 1797,
+      "sha256": "1944c5b5a412b13a2bdf2fb0059944e571da1a56a25c15983b105d6c9d907b43"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C05_content_boundary_crossing.json",
+      "bytes": 1818,
+      "sha256": "e0c97c731694bb51c72953c8caece09a6cab4100781c59077c3d5dac4496582d"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C06_old_arrival.json",
+      "bytes": 1787,
+      "sha256": "21d5a97fe4838d85a59ef140769a820c614175ed011a8f16b205d21312f58e84"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C07_equal_values_distinct_acquisitions.json",
+      "bytes": 3227,
+      "sha256": "7216c9f998674f4b51c702b2759165a500349af3ad820cd4341253d72fd0cdc7"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C08_retransmitted_identity.json",
+      "bytes": 3233,
+      "sha256": "032798842b2e36dc2f494dde881f81477b379dc3bd701f902caaea4addd50d35"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C09_identity_payload_conflict.json",
+      "bytes": 3204,
+      "sha256": "c0eb373a79a17549bf202689a161c545481995dd9b5e7d95ed19adc58b6c816f"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C10_identity_object_revision_conflict.json",
+      "bytes": 3228,
+      "sha256": "bc5ee7f41d1012a4d3fe62321a6a7d13bcc66c9536b1776a9c44d59d62336e3d"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C11_sequence_alias.json",
+      "bytes": 3228,
+      "sha256": "8ed9a3014f4c185fc5b1157f556a3efb0d7686f59609494478acaf236e528461"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C12_incomparable_acquisition_clock.json",
+      "bytes": 1804,
+      "sha256": "d304acb832cef1c683415dd429912a1a5f6e3b35db478f96b833a201aecc9014"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C13_new_epoch_without_clock_map.json",
+      "bytes": 3231,
+      "sha256": "dbc1fcccc8a3538d1ff8d143560b110efb20647bd5d71d51ffb0a957d2550c4d"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C14_definitely_future_acquisition.json",
+      "bytes": 1848,
+      "sha256": "f8aeb906496a8267cdedba48335a502376f195dc21bed0bd48c3eef28d541312"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C15_acquisition_straddles_judgment.json",
+      "bytes": 1846,
+      "sha256": "e619a38e673a31795e83bb4534d2ca714fbb2c7418bff602e60d82b36fea2e9c"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C16_definitely_future_receipt.json",
+      "bytes": 1884,
+      "sha256": "1ad4bcb8fa6eca5cb14050a2e75d8da1e1ce4a876f9a05819fb83d3eae8669a2"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C17_impossible_acquisition_receipt_order.json",
+      "bytes": 1846,
+      "sha256": "d0e070bcf0b6cdee0ab24888476723b7c2e93e691881fb821563cc02c3a9d0da"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C18_payload_hash_mismatch.json",
+      "bytes": 1774,
+      "sha256": "8ef6955579dfc000746ca4a6c0377a50630daba3c3c4a3cefd926e4a9474a404"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C19_both_future_but_ordered.json",
+      "bytes": 1928,
+      "sha256": "d0c3ad002489031072690c7195f8a68cefa9201d14f665fb61be8835bf412600"
+    },
+    {
+      "path": "frozen_revision_002/fixtures/C20_future_acquisition_incomparable_receipt.json",
+      "bytes": 1893,
+      "sha256": "a5c1bb64dea70c9362a9f913f0f745b6c8d92d479de2acc1a3b9c1cccf8d25d4"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C01_fresh_baseline.result.json",
+      "bytes": 1533,
+      "sha256": "ef75d4d17a62ab791f87b8a41edc8cf84c343da98862b2c93d9235abc243df6c"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C02_new_arrival_old_content.result.json",
+      "bytes": 1546,
+      "sha256": "0fd150a794c134c5aca38a5cb2e5578fac1b32f166ec4f22a701f588e301c74e"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C03_content_boundary_inclusive.result.json",
+      "bytes": 1547,
+      "sha256": "8ba84311eb2a8080ddfbd4467e0317e01b89c253cd732fb1a283adbcb3ce7da9"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C04_content_stale_strict.result.json",
+      "bytes": 1543,
+      "sha256": "283c2d19dbd029dd59ad4e53c145975f1e7e23c9ee440fb2cc784c1616ae672c"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C05_content_boundary_crossing.result.json",
+      "bytes": 1562,
+      "sha256": "d4cc760d12ad25064cc0720ce0e50c53bfd3afb2b4e201429547bcb7b18c3847"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C06_old_arrival.result.json",
+      "bytes": 1532,
+      "sha256": "22ca2d5d157888d326398a78620dfa35922a0a9309e7e3b732cca81a2b69f26f"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C07_equal_values_distinct_acquisitions.result.json",
+      "bytes": 2903,
+      "sha256": "09eaf32713144c7070b9b14737164619337971bfab757ec526c52f92a7297384"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C08_retransmitted_identity.result.json",
+      "bytes": 2903,
+      "sha256": "e73be9a1a97f79d4869644d3e0a5c9432a70b8e42e115ef925258bc5c07e462c"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C09_identity_payload_conflict.result.json",
+      "bytes": 2864,
+      "sha256": "32b7b4f072cc3b7c829a8eda880983e1acbee48c370a581b0b098292ae6b7735"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C10_identity_object_revision_conflict.result.json",
+      "bytes": 2872,
+      "sha256": "58052d6330c55ef808550d98186940169b9e91e2e5a086402e23af6a55b91d85"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C11_sequence_alias.result.json",
+      "bytes": 2855,
+      "sha256": "aabfeaf0c2fd921f5f2e4b4a0451100034751320239d8727357f33520f3a1ab3"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C12_incomparable_acquisition_clock.result.json",
+      "bytes": 1519,
+      "sha256": "6876a31b53cdd02addec3b49737f6cae17cc0d6a7ffd07c347630f106b44dd97"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C13_new_epoch_without_clock_map.result.json",
+      "bytes": 2868,
+      "sha256": "3b133faac2223c870962904128fbcd92b43eca66232cc4f9a1f97a6dc1f10503"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C14_definitely_future_acquisition.result.json",
+      "bytes": 1614,
+      "sha256": "32a3ac678d87dedad48d05857778c63e44267c11e0829e1d17759adec69e85e5"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C15_acquisition_straddles_judgment.result.json",
+      "bytes": 1593,
+      "sha256": "881e36cf3189ea61b14fe4ffc625d688f1d86659aa55031d84661fb337c063c4"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C16_definitely_future_receipt.result.json",
+      "bytes": 1594,
+      "sha256": "39ba0768145b4d47145b38d8f928884c5f3f44d44c152e271e728a16b4497c78"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C17_impossible_acquisition_receipt_order.result.json",
+      "bytes": 1601,
+      "sha256": "c9d55b3fe204e8a1830cdf3d353d2147dcbc03d0959b69d646e386a67eae3583"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C18_payload_hash_mismatch.result.json",
+      "bytes": 1500,
+      "sha256": "a0002863fd6adfd663f68d7cf920eb771eaefaae39b34ee42d2c1e6e788b3689"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C19_both_future_but_ordered.result.json",
+      "bytes": 1614,
+      "sha256": "28a7ce999055226a8e9ac7af484baa69705c9d0849815ce4ac78797879e2969a"
+    },
+    {
+      "path": "frozen_revision_002/run_001/C20_future_acquisition_incomparable_receipt.result.json",
+      "bytes": 1586,
+      "sha256": "e525f7aa13b0f5e27286fb3d6dbd86fcd1216795ec26f0ebfbf7f8f5aab20a89"
+    },
+    {
+      "path": "frozen_revision_002/run_001/SUMMARY.json",
+      "bytes": 608,
+      "sha256": "5b6ed0e367ed79e6f564e7dbc12cc07d608c555e6492805d12956b23782bd901"
+    },
+    {
+      "path": "frozen_revision_002/run_suite.py",
+      "bytes": 2164,
+      "sha256": "e675e8855ffa192a14cc631a4a26365a8cbf14f70f664ce52905e809280717e0"
+    },
+    {
+      "path": "oracle_review.py",
+      "bytes": 7706,
+      "sha256": "2200f4ee119b99b5c7860596bc0ad85211f1b747c4b83d30587712ad96849352"
+    }
+  ],
+  "total_files": 112,
+  "total_bytes": 354663,
+  "empty_files": 4
+}

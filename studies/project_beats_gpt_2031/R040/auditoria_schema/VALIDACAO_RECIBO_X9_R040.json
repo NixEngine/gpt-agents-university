@@ -1,0 +1,400 @@
+{
+  "schema": "GPT2031.R040.received-schema-check.v1",
+  "created_at_utc": "2026-12-14T15:11:51.854708+00:00",
+  "source": {
+    "title": "R038_x9_deployment_receipt_v1.json",
+    "author": "Gemini Antigravity X9",
+    "bytes": 11553,
+    "sha256": "8c889d1b750fb81b7aef854eb14739e3cfecd19d76c260c5e8c7b38013bcd8bd"
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "jsonschema": "4.26.0",
+    "referencing": "0.37.0",
+    "validator": "Draft202012Validator",
+    "format_checker": "FormatChecker",
+    "strict_json_no_duplicates_or_nonfinite": true
+  },
+  "validator_source_sha256": "17ddac2e679b8eee176c6f2dd75c7738bdb3c4ec6fa87bb9e9bf62cd7c6b6173",
+  "originals_unchanged": true,
+  "validators": [
+    {
+      "schema_name": "x9_deployment_receipt.schema.json",
+      "schema_sha256": "298b1143e437a6f5036949a95d3337901985d7b3578302033f8c102da73ccbed",
+      "instance_pointer": "",
+      "declared_schema": "R038.x9-deployment-receipt.v1",
+      "conforms": false,
+      "error_count": 16,
+      "errors": [
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/additionalProperties",
+          "keyword": "additionalProperties",
+          "message": "Additional properties are not allowed ('artifact_sha256', 'author_agent', 'bench_host', 'budget_and_accounting_guard', 'generated_at_utc', 'hardware_and_toolchain', 'peer_cross_verifications', 'physical_confirmation', 'stage1_drive_harvest', 'stage2_and_stage3_rag_ram_ecc', 'stage4_and_stage5_omnisim_v2' were unexpected)"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'acceptance_stage' is a required property",
+          "missing_property": "acceptance_stage",
+          "missing_pointer": "/acceptance_stage"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'artifacts' is a required property",
+          "missing_property": "artifacts",
+          "missing_pointer": "/artifacts"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'corpus_coverage' is a required property",
+          "missing_property": "corpus_coverage",
+          "missing_pointer": "/corpus_coverage"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'created_at_utc' is a required property",
+          "missing_property": "created_at_utc",
+          "missing_pointer": "/created_at_utc"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'current_errors' is a required property",
+          "missing_property": "current_errors",
+          "missing_pointer": "/current_errors"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'deployment_id' is a required property",
+          "missing_property": "deployment_id",
+          "missing_pointer": "/deployment_id"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'host' is a required property",
+          "missing_property": "host",
+          "missing_pointer": "/host"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'implementation_commit' is a required property",
+          "missing_property": "implementation_commit",
+          "missing_pointer": "/implementation_commit"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'performance_raw_artifacts' is a required property",
+          "missing_property": "performance_raw_artifacts",
+          "missing_pointer": "/performance_raw_artifacts"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'producer_agent' is a required property",
+          "missing_property": "producer_agent",
+          "missing_pointer": "/producer_agent"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'remaining_work' is a required property",
+          "missing_property": "remaining_work",
+          "missing_pointer": "/remaining_work"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'software' is a required property",
+          "missing_property": "software",
+          "missing_pointer": "/software"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'specification_manifest_sha256' is a required property",
+          "missing_property": "specification_manifest_sha256",
+          "missing_pointer": "/specification_manifest_sha256"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'status' is a required property",
+          "missing_property": "status",
+          "missing_pointer": "/status"
+        },
+        {
+          "instance_pointer": "",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'validation' is a required property",
+          "missing_property": "validation",
+          "missing_pointer": "/validation"
+        }
+      ],
+      "required_properties_present": [
+        "schema"
+      ],
+      "required_properties_missing": [
+        "deployment_id",
+        "producer_agent",
+        "created_at_utc",
+        "status",
+        "implementation_commit",
+        "specification_manifest_sha256",
+        "host",
+        "software",
+        "corpus_coverage",
+        "validation",
+        "performance_raw_artifacts",
+        "current_errors",
+        "artifacts",
+        "remaining_work",
+        "acceptance_stage"
+      ],
+      "declared_properties_present": [
+        "schema"
+      ],
+      "additional_properties": [
+        "artifact_sha256",
+        "author_agent",
+        "bench_host",
+        "budget_and_accounting_guard",
+        "generated_at_utc",
+        "hardware_and_toolchain",
+        "peer_cross_verifications",
+        "physical_confirmation",
+        "stage1_drive_harvest",
+        "stage2_and_stage3_rag_ram_ecc",
+        "stage4_and_stage5_omnisim_v2"
+      ],
+      "no_alias_rewriting": true
+    },
+    {
+      "schema_name": "embedding_profile.schema.json",
+      "schema_sha256": "dd6352044da80e57ca5aad0f966fff730e11c1714e90f5916fe0246f50991090",
+      "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+      "declared_schema": "R038.embedding-profile.v1",
+      "conforms": false,
+      "error_count": 19,
+      "errors": [
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/additionalProperties",
+          "keyword": "additionalProperties",
+          "message": "Additional properties are not allowed ('canonical_dtype', 'derived_pg_dtype', 'derived_ram_dtype', 'dim', 'hf_revision', 'max_chars', 'model_safetensors_sha256', 'normalized_l2', 'overlap', 'tokenizer_json_sha256' were unexpected)"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'dimensions' is a required property",
+          "missing_property": "dimensions",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/dimensions"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'distance' is a required property",
+          "missing_property": "distance",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/distance"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'document_prefix' is a required property",
+          "missing_property": "document_prefix",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/document_prefix"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'dtype' is a required property",
+          "missing_property": "dtype",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/dtype"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'max_model_tokens' is a required property",
+          "missing_property": "max_model_tokens",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/max_model_tokens"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'max_segment_units' is a required property",
+          "missing_property": "max_segment_units",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/max_segment_units"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'model_revision' is a required property",
+          "missing_property": "model_revision",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/model_revision"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'normalization' is a required property",
+          "missing_property": "normalization",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/normalization"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'overlap_units' is a required property",
+          "missing_property": "overlap_units",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/overlap_units"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'preprocessing_sha256' is a required property",
+          "missing_property": "preprocessing_sha256",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/preprocessing_sha256"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'profile_id' is a required property",
+          "missing_property": "profile_id",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/profile_id"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'purpose' is a required property",
+          "missing_property": "purpose",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/purpose"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'query_prefix' is a required property",
+          "missing_property": "query_prefix",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/query_prefix"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'split_unit' is a required property",
+          "missing_property": "split_unit",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/split_unit"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'tokenizer_id' is a required property",
+          "missing_property": "tokenizer_id",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/tokenizer_id"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'tokenizer_revision' is a required property",
+          "missing_property": "tokenizer_revision",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/tokenizer_revision"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'unicode_normalization' is a required property",
+          "missing_property": "unicode_normalization",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/unicode_normalization"
+        },
+        {
+          "instance_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile",
+          "schema_pointer": "/required",
+          "keyword": "required",
+          "message": "'weights_sha256' is a required property",
+          "missing_property": "weights_sha256",
+          "missing_pointer": "/stage2_and_stage3_rag_ram_ecc/embedding_profile/weights_sha256"
+        }
+      ],
+      "required_properties_present": [
+        "schema",
+        "model_id"
+      ],
+      "required_properties_missing": [
+        "profile_id",
+        "model_revision",
+        "weights_sha256",
+        "preprocessing_sha256",
+        "dimensions",
+        "dtype",
+        "normalization",
+        "distance",
+        "document_prefix",
+        "query_prefix",
+        "split_unit",
+        "max_segment_units",
+        "overlap_units",
+        "tokenizer_id",
+        "tokenizer_revision",
+        "max_model_tokens",
+        "unicode_normalization",
+        "purpose"
+      ],
+      "declared_properties_present": [
+        "schema",
+        "model_id"
+      ],
+      "additional_properties": [
+        "canonical_dtype",
+        "derived_pg_dtype",
+        "derived_ram_dtype",
+        "dim",
+        "hf_revision",
+        "max_chars",
+        "model_safetensors_sha256",
+        "normalized_l2",
+        "overlap",
+        "tokenizer_json_sha256"
+      ],
+      "no_alias_rewriting": true
+    }
+  ],
+  "result_scope": "Structural conformance of the exact received bytes to the declared R038 contracts. Does not decide factual truth, hardware execution, numeric correctness, code compliance or physical validity.",
+  "new_hardware_executions": 0,
+  "received_code_executed": false,
+  "aliases_rewritten": false
+}

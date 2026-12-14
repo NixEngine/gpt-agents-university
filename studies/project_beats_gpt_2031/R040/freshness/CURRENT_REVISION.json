@@ -1,0 +1,18 @@
+{
+  "module": "GPT2031.R040.freshness",
+  "active_candidate": "R040.sample-evidence.v1.1",
+  "active_directory": "revision_002",
+  "active_evaluator": "revision_002/evaluator.py",
+  "active_fixture_count": 20,
+  "active_sample_judgments": 26,
+  "baseline_directory": ".",
+  "baseline_status": "preserved_with_known_C16_oracle_and_evaluator_defect",
+  "baseline_fixture_count": 18,
+  "baseline_sample_judgments": 24,
+  "baseline_matched_original_expectations": 24,
+  "baseline_matched_independent_interval_oracle": 23,
+  "reference_execution_count": 2,
+  "x9_execution_count": 0,
+  "physical_confirmation": false,
+  "deployment_state": "candidate_not_deployed"
+}

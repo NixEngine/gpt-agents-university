@@ -1,0 +1,18 @@
+{
+  "schema": "GPT2031.R040.received-schema-precheck.v1",
+  "created_at_utc": "2026-12-14T15:11:51.388491+00:00",
+  "scope": "Two structural validations of exact received JSON objects against declared R038 contracts; aliases remain untouched; no code/hardware execution",
+  "input_sha256": "8c889d1b750fb81b7aef854eb14739e3cfecd19d76c260c5e8c7b38013bcd8bd",
+  "code_sha256": "17ddac2e679b8eee176c6f2dd75c7738bdb3c4ec6fa87bb9e9bf62cd7c6b6173",
+  "schemas": [
+    "x9_deployment_receipt.schema.json",
+    "embedding_profile.schema.json"
+  ],
+  "expectation": "Nonconformance is expected from prior static reading of required property names and aliases; no exact error count is fixed beforehand. Nonconformance does not imply false hardware or numerical claims.",
+  "outputs": [
+    "VALIDACAO_RECIBO_X9_R040.json",
+    "VALIDACAO_RECIBO_X9_R040.stdout.json",
+    "VALIDACAO_RECIBO_X9_R040.stderr.txt"
+  ],
+  "invocation_budget": 1
+}

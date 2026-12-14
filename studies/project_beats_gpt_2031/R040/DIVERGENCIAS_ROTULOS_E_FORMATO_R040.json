@@ -1,0 +1,64 @@
+{
+  "schema": "GPT2031.R040.artifact-differences.v1",
+  "findings": [
+    {
+      "id": "V40-01",
+      "source": "roupagem_physics_fvm_lbm_sph.png",
+      "image_location": "top row,third panel title R3",
+      "observed_label": "84.1%",
+      "receipt_pointer": "/stage4_and_stage5_omnisim_v2/gpu0_thermal_campaign/regimes/2/water_recovery_pct",
+      "receipt_value": 80.3129,
+      "classification": "unresolved_basis_or_version_binding",
+      "deduction": "The same R3 title and receipt differ numerically; Prumo gives a plausible basis distinction but these exact values lack shared mass/window evidence.",
+      "required_resolution": [
+        "metric basis",
+        "numerator and denominator",
+        "G,I,C with units and window",
+        "run_id",
+        "figure generator version/input hashes"
+      ],
+      "physical_claim": false
+    },
+    {
+      "id": "V40-02",
+      "source": "roupagem_pareto_nvml.png",
+      "image_location": "right panel, GPU0 legend",
+      "observed_label": {
+        "max_temp_c": 59,
+        "max_power_w": 128.5
+      },
+      "receipt_pointer": "/stage4_and_stage5_omnisim_v2/gpu0_thermal_campaign",
+      "receipt_value": {
+        "nvml_gpu0_max_temp_c": 55,
+        "nvml_gpu0_max_power_w": 110.765
+      },
+      "classification": "unresolved_measurement_window_or_run_binding",
+      "deduction": "Different measurement windows or campaigns may explain the values; neither falsification nor equivalence follows from the currently acquired summaries.",
+      "required_resolution": [
+        "raw NVML timestamps",
+        "GPU UUID",
+        "run_id",
+        "measurement window",
+        "figure data source hash"
+      ],
+      "physical_claim": false
+    },
+    {
+      "id": "V40-03",
+      "source": "deployment receipt FP16 matrix",
+      "receipt_pointer": "/stage2_and_stage3_rag_ram_ecc/ecc_ram_shm_mirror/fp16_matrix_bytes",
+      "reported_file_bytes": 1661468224,
+      "expected_payload_from_declared_shape": 1661468160,
+      "difference_bytes": 64,
+      "classification": "format_metadata_needed",
+      "deduction": "64 bytes may be a header. This arithmetic is a request for the file layout, not proof of a size error.",
+      "required_resolution": [
+        "format/header byte count",
+        "shape",
+        "endianness",
+        "payload offset and hash"
+      ],
+      "physical_claim": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "GPT2031.R040.freshness-review-execution.v1",
+  "recorded_at_utc": "2026-12-14T15:22:36.503839+00:00",
+  "runs": [
+    {
+      "label": "BASELINE",
+      "argv": [
+        "python3",
+        "oracle_review.py",
+        "--source",
+        "frozen_baseline",
+        "--results",
+        "frozen_baseline/run_001",
+        "--output",
+        "REVISAO_BASELINE.json"
+      ],
+      "exit_code_observed": 0,
+      "stdout": "REVISAO_BASELINE.stdout.txt",
+      "stderr": "REVISAO_BASELINE.stderr.txt",
+      "stderr_bytes": 0
+    },
+    {
+      "label": "V11",
+      "argv": [
+        "python3",
+        "oracle_review.py",
+        "--source",
+        "frozen_revision_002",
+        "--results",
+        "frozen_revision_002/run_001",
+        "--output",
+        "REVISAO_V11.json"
+      ],
+      "exit_code_observed": 0,
+      "stdout": "REVISAO_V11.stdout.txt",
+      "stderr": "REVISAO_V11.stderr.txt",
+      "stderr_bytes": 0
+    }
+  ],
+  "producer_code_invocations": 0,
+  "reviewer_oracle_invocations": 2,
+  "new_reviewer_fixtures": 0,
+  "physical_confirmation": false
+}

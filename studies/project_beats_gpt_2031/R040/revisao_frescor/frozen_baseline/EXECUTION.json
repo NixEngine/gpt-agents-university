@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "python3",
+    "/workspace/scratch/25860805d756/r040/freshness/run_suite.py",
+    "/workspace/scratch/25860805d756/r040/freshness/run_001"
+  ],
+  "started_at_utc": "2026-12-14T15:16:09.965467+00:00",
+  "finished_at_utc": "2026-12-14T15:16:10.071702+00:00",
+  "exit_code": 0,
+  "stdout_bytes": 608,
+  "stderr_bytes": 0,
+  "new_physical_measurements": 0,
+  "new_x9_executions": 0
+}

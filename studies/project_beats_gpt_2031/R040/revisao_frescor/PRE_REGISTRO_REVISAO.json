@@ -1,0 +1,10 @@
+{
+  "schema": "GPT2031.R040.freshness-review-prereg.v1",
+  "created_at_utc": "2026-12-14T15:18:13.626452+00:00",
+  "reviewer_exposure": "Read producer contract, source, fixtures and outputs before this finite independent check; no blinded or statistical-independence claim.",
+  "oracle_code_sha256": "2200f4ee119b99b5c7860596bc0ad85211f1b747c4b83d30587712ad96849352",
+  "expected_baseline_divergence": "C16 causal_order must remain ordered; receipt freshness inconsistent and rejection remain. Expected23/24outputrecords to match documented independent semantics.",
+  "new_fixtures_created_by_reviewer": 0,
+  "producer_code_execution": false,
+  "scope": "Finite possible-instant set reconstruction and identity-history check; no hardware."
+}

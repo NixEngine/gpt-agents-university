@@ -1,0 +1,57 @@
+{
+  "case_id": "C06_old_arrival",
+  "input_sha256": "21d5a97fe4838d85a59ef140769a820c614175ed011a8f16b205d21312f58e84",
+  "expected": [
+    {
+      "record_accepted": true,
+      "rejection": null,
+      "identity_status": "new_reported_identity",
+      "counts_as_new_reported_sample": true,
+      "content_freshness": "fresh",
+      "arrival_freshness": "stale",
+      "causal_order": "ordered",
+      "content_age_ns": [
+        60,
+        80
+      ],
+      "arrival_age_ns": [
+        30,
+        40
+      ],
+      "ledger_entries_before": 0,
+      "ledger_entries_after": 1,
+      "physical_confirmation": false,
+      "physical_consumed_bytes": null,
+      "independent_observation": null,
+      "measurement_validity": "not_assessed",
+      "claim_scope": "declared_metadata_and_local_ledger_only"
+    }
+  ],
+  "actual": [
+    {
+      "record_accepted": true,
+      "rejection": null,
+      "identity_status": "new_reported_identity",
+      "counts_as_new_reported_sample": true,
+      "content_freshness": "fresh",
+      "arrival_freshness": "stale",
+      "causal_order": "ordered",
+      "content_age_ns": [
+        60,
+        80
+      ],
+      "arrival_age_ns": [
+        30,
+        40
+      ],
+      "ledger_entries_before": 0,
+      "ledger_entries_after": 1,
+      "physical_confirmation": false,
+      "physical_consumed_bytes": null,
+      "independent_observation": null,
+      "measurement_validity": "not_assessed",
+      "claim_scope": "declared_metadata_and_local_ledger_only"
+    }
+  ],
+  "matched": true
+}

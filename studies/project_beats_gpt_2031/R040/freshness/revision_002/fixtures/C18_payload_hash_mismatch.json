@@ -1,0 +1,61 @@
+{
+  "case_id": "C18_payload_hash_mismatch",
+  "purpose": "Hash mismatch cannot be counted as a new record.",
+  "ledger_scope": "case-local-empty-at-start",
+  "judgment": {
+    "clock_domain": "mono-A",
+    "clock_epoch": "boot-A",
+    "now_ns": 1000
+  },
+  "policy": {
+    "max_content_age_ns": 100,
+    "max_arrival_age_ns": 20
+  },
+  "samples": [
+    {
+      "source_id": "fixture-source",
+      "channel_id": "imu-foot-left",
+      "acquisition_epoch": "boot-A",
+      "sample_id": "sample-10",
+      "sequence": 10,
+      "envelope_id": "envelope-1",
+      "object_id": "left-foot",
+      "object_revision": "fixture-r1",
+      "payload_encoding": "utf-8",
+      "payload": "{\"x\":0,\"y\":0,\"z\":0}",
+      "payload_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "acquisition": {
+        "clock_domain": "mono-A",
+        "clock_epoch": "boot-A",
+        "start_ns": 920,
+        "end_ns": 940
+      },
+      "receipt": {
+        "clock_domain": "mono-A",
+        "clock_epoch": "boot-A",
+        "start_ns": 990,
+        "end_ns": 995
+      }
+    }
+  ],
+  "expected": [
+    {
+      "record_accepted": false,
+      "rejection": "payload_hash_mismatch",
+      "identity_status": "not_committed",
+      "counts_as_new_reported_sample": false,
+      "content_freshness": "not_evaluated",
+      "arrival_freshness": "not_evaluated",
+      "causal_order": "not_evaluated",
+      "content_age_ns": null,
+      "arrival_age_ns": null,
+      "ledger_entries_before": 0,
+      "ledger_entries_after": 0,
+      "physical_confirmation": false,
+      "physical_consumed_bytes": null,
+      "independent_observation": null,
+      "measurement_validity": "not_assessed",
+      "claim_scope": "declared_metadata_and_local_ledger_only"
+    }
+  ]
+}

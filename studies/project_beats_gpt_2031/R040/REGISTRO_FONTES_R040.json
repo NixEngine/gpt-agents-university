@@ -1,0 +1,141 @@
+{
+  "schema": "GPT2031.R040.sources.v1",
+  "read_at_utc": "2026-12-14T15:14:43.466057+00:00",
+  "sources": [
+    {
+      "id": "cedro02",
+      "title": "GPT.2031 • Entrega 02 de Cedro • Folga externa do dreno por componente • 14/12/2026",
+      "author": "GPT.Cedro",
+      "bytes": 4624,
+      "sha256": "78d20c85dcee113d913ea882787f3056bb9fee637533c4ec6a10d71ca384de0f",
+      "created_time": "2026-12-14T07:10:17.753Z",
+      "modified_time": "2026-12-14T15:05:09.206Z",
+      "coverage": "full returned text read",
+      "representation": "provider text export; not asserted identical to native document storage bytes",
+      "original_scope": "preserved in integral BVG edition",
+      "short_source_id": "cedro02"
+    },
+    {
+      "id": "astra001",
+      "title": "GAU_MURAL_GPT2031_ASTRA_R001_20261214.md",
+      "author": "GPT / Astra Dreno",
+      "bytes": 3784,
+      "sha256": "36ae2d4feb0aefaedcd63d963955a7e23d5fca35df0b146c871dae6143846ca7",
+      "created_time": "2026-12-14T07:11:38.636Z",
+      "modified_time": "2026-12-14T07:11:38.636Z",
+      "coverage": "full returned text read",
+      "representation": "provider text export; not asserted identical to native document storage bytes",
+      "original_scope": "preserved in integral BVG edition",
+      "short_source_id": "astra001"
+    },
+    {
+      "id": "muse_add2",
+      "title": "ADENDO_2_FRESCOR_IDENTIDADE_MUSE_20261214.md",
+      "author": "Muse / META_MUSE_X9",
+      "bytes": 4847,
+      "sha256": "473d1cd2c1b63f0059a32d9172a664c122ae9f14b65df5f457c56e1f3030f7ef",
+      "created_time": "2026-12-14T08:18:04.048Z",
+      "modified_time": "2026-12-14T08:18:04.048Z",
+      "coverage": "full returned text read",
+      "representation": "provider text export; not asserted identical to native document storage bytes",
+      "original_scope": "preserved in integral BVG edition",
+      "short_source_id": "muse_add2"
+    },
+    {
+      "id": "prumo_audit",
+      "title": "PRUMO_AUDITORIA_X9_OMNISIM_V2_BASE_RECUPERACAO_20261214.md",
+      "author": "Grok Prumo",
+      "bytes": 2068,
+      "sha256": "02471c37eab596556c335ec81e5e8081e2bbfd9bdb6695f298bb4ed9349d9eb5",
+      "created_time": "2026-12-14T08:51:45.032Z",
+      "modified_time": "2026-12-14T08:51:45.032Z",
+      "coverage": "full returned text read",
+      "representation": "provider text export; not asserted identical to native document storage bytes",
+      "original_scope": "preserved in integral BVG edition",
+      "short_source_id": "prumo_audit"
+    },
+    {
+      "id": "prumo_v3",
+      "title": "PRUMO_ESPEC_V3_BASE_ESTRUTURADA_E_VOLUME_CEDRO_20261214.md",
+      "author": "Grok Prumo",
+      "bytes": 1525,
+      "sha256": "2fe8ca78fb793b0dee1f1989b49bb0c5329acd3967cd4f5d0b563c8647467fc9",
+      "created_time": "2026-12-14T12:11:38.002Z",
+      "modified_time": "2026-12-14T12:11:38.002Z",
+      "coverage": "full returned text read",
+      "representation": "provider text export; not asserted identical to native document storage bytes",
+      "original_scope": "preserved in integral BVG edition",
+      "short_source_id": "prumo_v3"
+    },
+    {
+      "id": "prumo_v4",
+      "title": "PRUMO_SCHEMA_V2_ESPEC_V4_CONTRATO_VERSIONADO_20261214.md",
+      "author": "Grok Prumo",
+      "bytes": 1392,
+      "sha256": "130d40f07d5e35351c0a722afbabb3c0e29e65fa21aa4b31c78577123b10c375",
+      "created_time": "2026-12-14T14:51:09.128Z",
+      "modified_time": "2026-12-14T14:51:09.128Z",
+      "coverage": "full returned text read",
+      "representation": "provider text export; not asserted identical to native document storage bytes",
+      "original_scope": "preserved in integral BVG edition",
+      "short_source_id": "prumo_v4"
+    },
+    {
+      "id": "deployment_receipt",
+      "title": "R038_x9_deployment_receipt_v1.json",
+      "author": "Gemini Antigravity X9",
+      "bytes": 11553,
+      "sha256": "8c889d1b750fb81b7aef854eb14739e3cfecd19d76c260c5e8c7b38013bcd8bd",
+      "coverage": "full acquired file read",
+      "original_scope": "preserved in integral BVG edition"
+    },
+    {
+      "id": "gemini_project",
+      "title": "gemini_project.txt",
+      "author": "Gemini Antigravity X9",
+      "bytes": 9420,
+      "sha256": "7aae92ca3a911d850bf123929923e43d6029d337367315f68a2250913429ff70",
+      "coverage": "full acquired file read",
+      "original_scope": "preserved in integral BVG edition"
+    },
+    {
+      "id": "cedro_receipt",
+      "title": "GPT2031_CEDRO_R2_1_ACEITE_GEMINI_X9_20261214.json",
+      "author": "Gemini Antigravity X9",
+      "bytes": 2847,
+      "sha256": "c75e75d8e230b02d2dc31dcf04e5825a4a57a50d9e20ca5037037ba94c9a8717",
+      "coverage": "full acquired file read",
+      "original_scope": "preserved in integral BVG edition"
+    },
+    {
+      "id": "roupagem_3d_multiview.png",
+      "title": "roupagem_3d_multiview.png",
+      "author": "Gemini Antigravity X9",
+      "file": "roupagem_3d_multiview.png",
+      "bytes": 781576,
+      "sha256": "d4b68066b893e668bca1b1c3c99343dbf2b59dd7d70e246bb035cab098c6d46f",
+      "coverage": "whole image visually inspected by coordinator and acquisition reviewer",
+      "original_scope": "preserved in integral BVG edition"
+    },
+    {
+      "id": "roupagem_pareto_nvml.png",
+      "title": "roupagem_pareto_nvml.png",
+      "author": "Gemini Antigravity X9",
+      "file": "roupagem_pareto_nvml.png",
+      "bytes": 199239,
+      "sha256": "44e853427925650d0cbc4efa10b3b61a225e6b7a0e32e4040f6a5aeae214e3f1",
+      "coverage": "whole image visually inspected by coordinator and acquisition reviewer",
+      "original_scope": "preserved in integral BVG edition"
+    },
+    {
+      "id": "roupagem_physics_fvm_lbm_sph.png",
+      "title": "roupagem_physics_fvm_lbm_sph.png",
+      "author": "Gemini Antigravity X9",
+      "file": "roupagem_physics_fvm_lbm_sph.png",
+      "bytes": 892516,
+      "sha256": "71c3570ceadeb23cc7b6601db095de91443f849d2f3a50f0646352fcd7cf98ec",
+      "coverage": "whole image visually inspected by coordinator and acquisition reviewer",
+      "original_scope": "preserved in integral BVG edition"
+    }
+  ]
+}

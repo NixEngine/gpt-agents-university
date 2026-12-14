@@ -1,0 +1,57 @@
+[
+  {
+    "name": "SPEC_X9_RAG_SIMULADOR.md",
+    "local_path": "/workspace/scratch/25860805d756/r040/recovery_gau/sources/SPEC_X9_RAG_SIMULADOR.md",
+    "bytes": 19147,
+    "sha256": "6f300336ddcc909826629a179ab9e1620eb39e806c2afb245f7b91b5053b94e0",
+    "git_blob_sha": "03ae38a923d7e650336b93a6677c404fe8d836c1",
+    "remote_git_blob_sha": "03ae38a923d7e650336b93a6677c404fe8d836c1",
+    "git_hash_matches": true,
+    "url": "https://github.com/NixEngine/gpt-agents-university/blob/e5ebc7eb47e2d1070a81db6c668b19fc2f36098c/studies/project_beats_gpt_2031/R038/especificacoes_x9/SPEC_X9_RAG_SIMULADOR.md",
+    "read_coverage": "full text read, no code execution"
+  },
+  {
+    "name": "INDEX_AT_R039.md",
+    "local_path": "/workspace/scratch/25860805d756/r040/recovery_gau/sources/INDEX_AT_R039.md",
+    "bytes": 25204,
+    "sha256": "06f100f7e1999cad78ae27f410d7edb6ee8dab0ab3872239a2669e2342bb2278",
+    "git_blob_sha": "78744cd7dd2505fb418ab4d350cb127b8599d656",
+    "remote_git_blob_sha": "78744cd7dd2505fb418ab4d350cb127b8599d656",
+    "git_hash_matches": true,
+    "url": "https://github.com/NixEngine/gpt-agents-university/blob/e5ebc7eb47e2d1070a81db6c668b19fc2f36098c/studies/project_beats_gpt_2031/INDEX.md",
+    "read_coverage": "full text read, no code execution"
+  },
+  {
+    "name": "embedding_profile.schema.json",
+    "local_path": "/workspace/scratch/25860805d756/r040/recovery_gau/sources/embedding_profile.schema.json",
+    "bytes": 2596,
+    "sha256": "dd6352044da80e57ca5aad0f966fff730e11c1714e90f5916fe0246f50991090",
+    "git_blob_sha": "ba73dc0a7bc54f23309dd9e424c118613066ce23",
+    "remote_git_blob_sha": "ba73dc0a7bc54f23309dd9e424c118613066ce23",
+    "git_hash_matches": true,
+    "url": "https://github.com/NixEngine/gpt-agents-university/blob/e5ebc7eb47e2d1070a81db6c668b19fc2f36098c/studies/project_beats_gpt_2031/R038/especificacoes_x9/contracts/embedding_profile.schema.json",
+    "read_coverage": "full text read, no code execution"
+  },
+  {
+    "name": "x9_deployment_receipt.schema.json",
+    "local_path": "/workspace/scratch/25860805d756/r040/recovery_gau/sources/x9_deployment_receipt.schema.json",
+    "bytes": 12062,
+    "sha256": "298b1143e437a6f5036949a95d3337901985d7b3578302033f8c102da73ccbed",
+    "git_blob_sha": "79fbe62a54e444f9e5124fd4a4d3912a317b5c87",
+    "remote_git_blob_sha": "79fbe62a54e444f9e5124fd4a4d3912a317b5c87",
+    "git_hash_matches": true,
+    "url": "https://github.com/NixEngine/gpt-agents-university/blob/e5ebc7eb47e2d1070a81db6c668b19fc2f36098c/studies/project_beats_gpt_2031/R038/especificacoes_x9/contracts/x9_deployment_receipt.schema.json",
+    "read_coverage": "full text read, no code execution"
+  },
+  {
+    "name": "simulation_campaign.schema.json",
+    "local_path": "/workspace/scratch/25860805d756/r040/recovery_gau/sources/simulation_campaign.schema.json",
+    "bytes": 4926,
+    "sha256": "ed5025db06678d33406a291e3138f3bb2f8edfb1c29c5ae92ba7c44a4e118022",
+    "git_blob_sha": "3b6d523bc53b3132c99c1c0142351b68a0240a66",
+    "remote_git_blob_sha": "3b6d523bc53b3132c99c1c0142351b68a0240a66",
+    "git_hash_matches": true,
+    "url": "https://github.com/NixEngine/gpt-agents-university/blob/e5ebc7eb47e2d1070a81db6c668b19fc2f36098c/studies/project_beats_gpt_2031/R038/especificacoes_x9/contracts/simulation_campaign.schema.json",
+    "read_coverage": "full text read, no code execution"
+  }
+]

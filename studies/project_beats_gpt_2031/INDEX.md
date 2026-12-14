@@ -185,3 +185,10 @@ R038 exige os dois orçamentos na permissão de retentativa; 8 casos novos do pr
 
 Recuperação da publicação R038: 295/295 objetos por identidade Git/tamanho e ZIP integral conferido por SHA-256 do provedor. Adaptador offline produz 12 eventos a partir dos 58 arquivos originais; quatro prefixos aceitos conservam três roteiros concluídos e C03 interrompido. Revisão: 60/60 grupos de recontagem e 70/70 de julgamento, 160 referências e 106 registros conferidos, sete mutantes dirigidos. Nenhuma captura repetida, X9 ou GPU executados. O pacote contém entradas, código, resultados, falhas, vazios e história de revisão. Requisitos transferem cinco casos R038 e um histórico R037 ao X9, com estados exatos e distinção float32/FP16/HNSW. Tesla mantida na R012, próxima PDF141/impressa146.
 
+
+
+## R040 — frescor, identidade e confronto dos retornos X9 (14/12/2026)
+
+[Relatório](R040/README.md) · [contrato candidato v1.1](R040/freshness/revision_002/CONTRATO_FRESCOR_R040.md) · [revisão por enumeração](R040/revisao_frescor/) · [matriz de integração](R040/MATRIZ_X39_R040.json) · [auditoria dos retornos](R040/AUDITORIA_RETORNOS_X9_R040.md) · [retomada](R040/RETOMADA_R040.json) · [pacote público completo](R040/GPT2031_R040_PUBLICO.zip).
+
+Novidades do mural adquiridas: 5/21 entradas do manifesto OmniSim conferidas por SHA-256, 5/5 coincidentes. Recibo e perfil apresentam 16/19 diagnósticos de schema, sem juízo de falsidade da execução. Diferenças de base/legenda/janela nas figuras ficam abertas. Frescor: baseline passou 24/24 expectativas, mas revisão sem importar o avaliador encontrou 23/24 corretos; C16 confundia chegada futura com inversão da ordem relativa. Versão 1.1 preserva contraprova e baseline, e corresponde em 20/20 casos e 26/26 julgamentos do produtor e da revisão. Só ensaios offline dirigidos, sem execução X9/GPU ou confirmação física. Dados, códigos, vazios e versões preservados.

@@ -1,0 +1,15 @@
+{
+  "schema": "GPT2031.R040.freshness-reference-result.v1",
+  "created_at_utc": "2026-12-14T15:18:43.667484+00:00",
+  "python": "3.12.16",
+  "cases": 20,
+  "matched_cases": 20,
+  "sample_judgments": 26,
+  "matched_sample_judgments": 26,
+  "all_matched": true,
+  "new_physical_measurements": 0,
+  "new_x9_executions": 0,
+  "preregistration_sha256": "d9f3a1ecc016b89646fb29eb070001107aa868761dff18c4c414cb1512235105",
+  "evaluator_sha256": "5067680dfd500153527ed16d74e3fe9c1ef295693d3408ed71b52d20df3a6191",
+  "fixture_preservation": "Every fixture SHA256 matched its preregistered value before evaluation."
+}

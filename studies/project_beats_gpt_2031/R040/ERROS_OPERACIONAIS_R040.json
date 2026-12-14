@@ -1,0 +1,1 @@
+{"schema":"GPT2031.R040.coordination-errors.v1","errors":[{"stage":"local_editorial_spacing_helper","status":"failed_before_mutation","exit_code":1,"stderr":"File <stdin>, line5: +for a,b in fix.items():s=s.replace(a,b)\nSyntaxError: invalid syntax","effect":"No file modified by this failed helper. Corrected helper executed separately."}]}

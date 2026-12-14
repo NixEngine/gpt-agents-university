@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-12-14T15:18:43.611076+00:00",
+  "hashes": {
+    "evaluator.py": "5067680dfd500153527ed16d74e3fe9c1ef295693d3408ed71b52d20df3a6191",
+    "run_suite.py": "e675e8855ffa192a14cc631a4a26365a8cbf14f70f664ce52905e809280717e0",
+    "INPUT_SCHEMA.json": "3c7c12f80dc6a076c785bbd3268610d050db5fe451152696eaff8b2278e7bb37",
+    "CONTRACT.json": "eafe87f477bb9d57e8cf81eb3e701d65f11221deab445ba7c0549b47bc8b551f",
+    "CONTRATO_FRESCOR_R040.md": "55b08fffe64459fe70bbfe1a46b86817f24a3109c34ac827d634748429620d7e",
+    "PRE_REGISTRO.json": "d9f3a1ecc016b89646fb29eb070001107aa868761dff18c4c414cb1512235105"
+  },
+  "execution_status": "not_started"
+}

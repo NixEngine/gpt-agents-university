@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gpt2031:R040:sample-evidence:input:1",
+  "title": "R040.sample-evidence.v1 candidate input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "ledger_context_id",
+    "judgment",
+    "policy",
+    "samples"
+  ],
+  "properties": {
+    "contract": {
+      "const": "R040.sample-evidence.v1"
+    },
+    "ledger_context_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "judgment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clock_domain",
+        "clock_epoch",
+        "now_ns"
+      ],
+      "properties": {
+        "clock_domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clock_epoch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "now_ns": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9223372036854775807,
+          "description": "Semantic rule also requires an integer JSON token; decimal/exponent representations and booleans are rejected by the reference parser."
+        }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_content_age_ns",
+        "max_arrival_age_ns"
+      ],
+      "properties": {
+        "max_content_age_ns": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9223372036854775807,
+          "description": "Semantic rule also requires an integer JSON token; decimal/exponent representations and booleans are rejected by the reference parser."
+        },
+        "max_arrival_age_ns": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9223372036854775807,
+          "description": "Semantic rule also requires an integer JSON token; decimal/exponent representations and booleans are rejected by the reference parser."
+        }
+      }
+    },
+    "samples": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "channel_id",
+          "acquisition_epoch",
+          "sample_id",
+          "envelope_id",
+          "object_id",
+          "object_revision",
+          "sequence",
+          "payload_encoding",
+          "payload",
+          "payload_sha256",
+          "acquisition",
+          "receipt"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "channel_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "acquisition_epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sample_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "envelope_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "object_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "object_revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sequence": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9223372036854775807,
+            "description": "Semantic rule also requires an integer JSON token; decimal/exponent representations and booleans are rejected by the reference parser."
+          },
+          "payload_encoding": {
+            "const": "utf-8"
+          },
+          "payload": {
+            "type": "string"
+          },
+          "payload_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "acquisition": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "clock_domain",
+              "clock_epoch",
+              "start_ns",
+              "end_ns"
+            ],
+            "properties": {
+              "clock_domain": {
+                "type": "string",
+                "minLength": 1
+              },
+              "clock_epoch": {
+                "type": "string",
+                "minLength": 1
+              },
+              "start_ns": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9223372036854775807,
+                "description": "Semantic rule also requires an integer JSON token; decimal/exponent representations and booleans are rejected by the reference parser."
+              },
+              "end_ns": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9223372036854775807,
+                "description": "Semantic rule also requires an integer JSON token; decimal/exponent representations and booleans are rejected by the reference parser."
+              }
+            },
+            "description": "Additional semantic constraint: start_ns <= end_ns."
+          },
+          "receipt": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "clock_domain",
+              "clock_epoch",
+              "start_ns",
+              "end_ns"
+            ],
+            "properties": {
+              "clock_domain": {
+                "type": "string",
+                "minLength": 1
+              },
+              "clock_epoch": {
+                "type": "string",
+                "minLength": 1
+              },
+              "start_ns": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9223372036854775807,
+                "description": "Semantic rule also requires an integer JSON token; decimal/exponent representations and booleans are rejected by the reference parser."
+              },
+              "end_ns": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9223372036854775807,
+                "description": "Semantic rule also requires an integer JSON token; decimal/exponent representations and booleans are rejected by the reference parser."
+              }
+            },
+            "description": "Additional semantic constraint: start_ns <= end_ns."
+          }
+        }
+      }
+    }
+  },
+  "description": "Schema validates structure only. Byte hashes, ordering, immutable bindings, integer-token syntax and transactional ledger behavior are semantic checks. Fixture envelopes additionally contain purpose and expected outputs; run_suite supplies their judgment/policy/samples to the reference evaluator."
+}

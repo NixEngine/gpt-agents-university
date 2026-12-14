@@ -1,0 +1,24 @@
+{
+  "schema": "GPT2031.R040.freshness-review-conclusion.v1",
+  "created_at_utc": "2026-12-14T15:22:36.504064+00:00",
+  "baseline": {
+    "cases": 18,
+    "matching_cases": 17,
+    "sample_judgments": 24,
+    "matching_sample_judgments": 23,
+    "difference": "C16 /0/causal_order: oracle ordered, producer inconsistent"
+  },
+  "revision_002": {
+    "cases": 20,
+    "matching_cases": 20,
+    "sample_judgments": 26,
+    "matching_sample_judgments": 26,
+    "differences": [],
+    "evaluator_sha256": "5067680dfd500153527ed16d74e3fe9c1ef295693d3408ed71b52d20df3a6191"
+  },
+  "oracle_sha256": "2200f4ee119b99b5c7860596bc0ad85211f1b747c4b83d30587712ad96849352",
+  "remaining_mandatory_fixes": [],
+  "scope": "Finite, well-shaped synthetic fixtures; exact supplied-clock semantics and local identity history. Same-family review, not statistical independence.",
+  "received_producer_code_executed": false,
+  "physical_confirmation": false
+}

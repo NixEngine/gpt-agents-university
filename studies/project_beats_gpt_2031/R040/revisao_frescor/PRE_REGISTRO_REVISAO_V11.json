@@ -1,0 +1,11 @@
+{
+  "schema": "GPT2031.R040.freshness-review-revision-plan.v1",
+  "created_at_utc": "2026-12-14T15:20:00.202648+00:00",
+  "expected_cases": 20,
+  "expected_sample_judgments": 26,
+  "expected_result": "All20cases/26judgments consistent with the same independent oracle; C16 correction only affects causal_order, C19 and C20 are producer controls requested by coordination.",
+  "oracle_source_sha256": "2200f4ee119b99b5c7860596bc0ad85211f1b747c4b83d30587712ad96849352",
+  "reviewer_new_fixtures": 0,
+  "new_producer_invocations": 0,
+  "new_physical_measurements": 0
+}

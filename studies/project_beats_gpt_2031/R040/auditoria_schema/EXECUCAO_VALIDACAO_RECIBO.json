@@ -1,0 +1,28 @@
+{
+  "schema": "GPT2031.R040.schema-validation-execution.v1",
+  "recorded_at_utc": "2026-12-14T15:15:05.091593+00:00",
+  "argv": [
+    "python3",
+    "validate_received_receipt.py",
+    "--receipt",
+    "../x9_evidence/originals/deployment_receipt__R038_x9_deployment_receipt_v1.json",
+    "--schemas",
+    "sources",
+    "--output",
+    "VALIDACAO_RECIBO_X9_R040.json"
+  ],
+  "exit_code_observed": 0,
+  "exit_code_meaning": "The validation runner completed; exit 0 does not mean either source object conforms. Check conforms fields.",
+  "new_process_invocations_of_validator": 1,
+  "received_code_executed": false,
+  "stdout": {
+    "path": "VALIDACAO_RECIBO_X9_R040.stdout.json",
+    "bytes": 1396,
+    "sha256": "57cc2e3836e874fd489e9ffc8ea7d7e3aa5d29bdc1b4a73eba79352fb4335d84"
+  },
+  "stderr": {
+    "path": "VALIDACAO_RECIBO_X9_R040.stderr.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

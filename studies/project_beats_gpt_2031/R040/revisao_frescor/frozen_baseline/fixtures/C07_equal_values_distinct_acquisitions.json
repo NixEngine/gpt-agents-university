@@ -1,0 +1,116 @@
+{
+  "case_id": "C07_equal_values_distinct_acquisitions",
+  "purpose": "Equal payload bytes do not imply a frozen sample.",
+  "ledger_scope": "case-local-empty-at-start",
+  "judgment": {
+    "clock_domain": "mono-A",
+    "clock_epoch": "boot-A",
+    "now_ns": 1000
+  },
+  "policy": {
+    "max_content_age_ns": 100,
+    "max_arrival_age_ns": 20
+  },
+  "samples": [
+    {
+      "source_id": "fixture-source",
+      "channel_id": "imu-foot-left",
+      "acquisition_epoch": "boot-A",
+      "sample_id": "sample-10",
+      "sequence": 10,
+      "envelope_id": "envelope-1",
+      "object_id": "left-foot",
+      "object_revision": "fixture-r1",
+      "payload_encoding": "utf-8",
+      "payload": "{\"x\":0,\"y\":0,\"z\":0}",
+      "payload_sha256": "35461afe4a2d42dcc8948534195c5e79c22332615508a7a0627de91e52c3b5c8",
+      "acquisition": {
+        "clock_domain": "mono-A",
+        "clock_epoch": "boot-A",
+        "start_ns": 920,
+        "end_ns": 940
+      },
+      "receipt": {
+        "clock_domain": "mono-A",
+        "clock_epoch": "boot-A",
+        "start_ns": 990,
+        "end_ns": 995
+      }
+    },
+    {
+      "source_id": "fixture-source",
+      "channel_id": "imu-foot-left",
+      "acquisition_epoch": "boot-A",
+      "sample_id": "sample-11",
+      "sequence": 11,
+      "envelope_id": "envelope-2",
+      "object_id": "left-foot",
+      "object_revision": "fixture-r1",
+      "payload_encoding": "utf-8",
+      "payload": "{\"x\":0,\"y\":0,\"z\":0}",
+      "payload_sha256": "35461afe4a2d42dcc8948534195c5e79c22332615508a7a0627de91e52c3b5c8",
+      "acquisition": {
+        "clock_domain": "mono-A",
+        "clock_epoch": "boot-A",
+        "start_ns": 960,
+        "end_ns": 970
+      },
+      "receipt": {
+        "clock_domain": "mono-A",
+        "clock_epoch": "boot-A",
+        "start_ns": 996,
+        "end_ns": 998
+      }
+    }
+  ],
+  "expected": [
+    {
+      "record_accepted": true,
+      "rejection": null,
+      "identity_status": "new_reported_identity",
+      "counts_as_new_reported_sample": true,
+      "content_freshness": "fresh",
+      "arrival_freshness": "fresh",
+      "causal_order": "ordered",
+      "content_age_ns": [
+        60,
+        80
+      ],
+      "arrival_age_ns": [
+        5,
+        10
+      ],
+      "ledger_entries_before": 0,
+      "ledger_entries_after": 1,
+      "physical_confirmation": false,
+      "physical_consumed_bytes": null,
+      "independent_observation": null,
+      "measurement_validity": "not_assessed",
+      "claim_scope": "declared_metadata_and_local_ledger_only"
+    },
+    {
+      "record_accepted": true,
+      "rejection": null,
+      "identity_status": "new_reported_identity",
+      "counts_as_new_reported_sample": true,
+      "content_freshness": "fresh",
+      "arrival_freshness": "fresh",
+      "causal_order": "ordered",
+      "content_age_ns": [
+        30,
+        40
+      ],
+      "arrival_age_ns": [
+        2,
+        4
+      ],
+      "ledger_entries_before": 1,
+      "ledger_entries_after": 2,
+      "physical_confirmation": false,
+      "physical_consumed_bytes": null,
+      "independent_observation": null,
+      "measurement_validity": "not_assessed",
+      "claim_scope": "declared_metadata_and_local_ledger_only"
+    }
+  ]
+}

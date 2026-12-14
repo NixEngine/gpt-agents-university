@@ -1,0 +1,108 @@
+{
+  "schema": "GPT2031.R040.freshness-preregistration.v1.1",
+  "created_at_utc": "2026-12-14T15:18:43.016878+00:00",
+  "contract_status": "candidate_not_deployed",
+  "execution_status": "not_executed",
+  "case_count": 20,
+  "sample_judgments": 26,
+  "previous_preregistration": "../PRE_REGISTRO.json",
+  "previous_preregistration_sha256": "60ddd71c2bb29b1bed010e0936e088f3a17c9ccca40f0c2f5596921a42c288cb",
+  "change_reason": "Independent review found that original C16 expectation and evaluator conflated receipt-after-judgment with acquisition-after-receipt.",
+  "changes": [
+    "C16 causal_order becomes ordered; receipt freshness remains inconsistent; record remains rejected; ledger remains unchanged.",
+    "C19 directly exercises the acquisition-in-future branch with acquisition and receipt both future but mutually ordered.",
+    "C20 tests the same future-acquisition branch when acquisition and receipt clocks are incomparable."
+  ],
+  "frozen_baseline": "../BASELINE_MANIFEST.json",
+  "expected_semantic_effect": "Preserve causal_order from acquisition versus receipt; future rejection against judgment does not overwrite that independent relation.",
+  "scope": "One reference rerun after a concrete semantic defect. No physical measurement, X9 or GPU execution.",
+  "oracle": "v1 expectations retained byte-identically except C16, plus a hand-specified C19; corroborated by the separate interval-enumeration review.",
+  "failure_policy": "Preserve all outputs and errors. Do not edit this preregistration or fixtures to obtain a pass.",
+  "fixtures": [
+    {
+      "path": "fixtures/C01_fresh_baseline.json",
+      "sha256": "aea86f3a8770c9ee902268f39482c5ee5bb4d59ef412ce05646fd9aa056631c6"
+    },
+    {
+      "path": "fixtures/C02_new_arrival_old_content.json",
+      "sha256": "d239ac3b2452c1fe9afeb20969945e95240ef932168ae59fed667b0e26969e43"
+    },
+    {
+      "path": "fixtures/C03_content_boundary_inclusive.json",
+      "sha256": "28182fb622fcc9005ed62122723bbc18dc52e501353cda21b7042fa0fd9739be"
+    },
+    {
+      "path": "fixtures/C04_content_stale_strict.json",
+      "sha256": "1944c5b5a412b13a2bdf2fb0059944e571da1a56a25c15983b105d6c9d907b43"
+    },
+    {
+      "path": "fixtures/C05_content_boundary_crossing.json",
+      "sha256": "e0c97c731694bb51c72953c8caece09a6cab4100781c59077c3d5dac4496582d"
+    },
+    {
+      "path": "fixtures/C06_old_arrival.json",
+      "sha256": "21d5a97fe4838d85a59ef140769a820c614175ed011a8f16b205d21312f58e84"
+    },
+    {
+      "path": "fixtures/C07_equal_values_distinct_acquisitions.json",
+      "sha256": "7216c9f998674f4b51c702b2759165a500349af3ad820cd4341253d72fd0cdc7"
+    },
+    {
+      "path": "fixtures/C08_retransmitted_identity.json",
+      "sha256": "032798842b2e36dc2f494dde881f81477b379dc3bd701f902caaea4addd50d35"
+    },
+    {
+      "path": "fixtures/C09_identity_payload_conflict.json",
+      "sha256": "c0eb373a79a17549bf202689a161c545481995dd9b5e7d95ed19adc58b6c816f"
+    },
+    {
+      "path": "fixtures/C10_identity_object_revision_conflict.json",
+      "sha256": "bc5ee7f41d1012a4d3fe62321a6a7d13bcc66c9536b1776a9c44d59d62336e3d"
+    },
+    {
+      "path": "fixtures/C11_sequence_alias.json",
+      "sha256": "8ed9a3014f4c185fc5b1157f556a3efb0d7686f59609494478acaf236e528461"
+    },
+    {
+      "path": "fixtures/C12_incomparable_acquisition_clock.json",
+      "sha256": "d304acb832cef1c683415dd429912a1a5f6e3b35db478f96b833a201aecc9014"
+    },
+    {
+      "path": "fixtures/C13_new_epoch_without_clock_map.json",
+      "sha256": "dbc1fcccc8a3538d1ff8d143560b110efb20647bd5d71d51ffb0a957d2550c4d"
+    },
+    {
+      "path": "fixtures/C14_definitely_future_acquisition.json",
+      "sha256": "f8aeb906496a8267cdedba48335a502376f195dc21bed0bd48c3eef28d541312"
+    },
+    {
+      "path": "fixtures/C15_acquisition_straddles_judgment.json",
+      "sha256": "e619a38e673a31795e83bb4534d2ca714fbb2c7418bff602e60d82b36fea2e9c"
+    },
+    {
+      "path": "fixtures/C16_definitely_future_receipt.json",
+      "sha256": "1ad4bcb8fa6eca5cb14050a2e75d8da1e1ce4a876f9a05819fb83d3eae8669a2"
+    },
+    {
+      "path": "fixtures/C17_impossible_acquisition_receipt_order.json",
+      "sha256": "d0e070bcf0b6cdee0ab24888476723b7c2e93e691881fb821563cc02c3a9d0da"
+    },
+    {
+      "path": "fixtures/C18_payload_hash_mismatch.json",
+      "sha256": "8ef6955579dfc000746ca4a6c0377a50630daba3c3c4a3cefd926e4a9474a404"
+    },
+    {
+      "path": "fixtures/C19_both_future_but_ordered.json",
+      "sha256": "d0c3ad002489031072690c7195f8a68cefa9201d14f665fb61be8835bf412600"
+    },
+    {
+      "path": "fixtures/C20_future_acquisition_incomparable_receipt.json",
+      "sha256": "a5c1bb64dea70c9362a9f913f0f745b6c8d92d479de2acc1a3b9c1cccf8d25d4"
+    }
+  ],
+  "supersedes_unexecuted_preregistration": {
+    "file": "PRE_REGISTRO_19_CASES_NOT_EXECUTED.json",
+    "sha256": "cc1094152bed20f144bd793567d7c960870e3937281c0ee96e48b05ffd58cbb8",
+    "reason": "Coordinator requested a second directed control for incomparable acquisition/receipt clocks before the corrected evaluator was created or run."
+  }
+}

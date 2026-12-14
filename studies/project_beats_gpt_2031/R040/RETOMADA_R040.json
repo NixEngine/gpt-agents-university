@@ -1,0 +1,25 @@
+{
+  "schema": "GPT2031.R040.resume.v1",
+  "status_at_freeze": "reviewed_pending_publication",
+  "parent_commit": "e5ebc7eb47e2d1070a81db6c668b19fc2f36098c",
+  "next_primary": "Acquire exact X9 code/commit and per-case outputs, conformant stage receipt/profile and raw inputs to figures; compare against R039 and R040.sample-evidence.v1.1.",
+  "next_freshness": "Port v1.1 through X9 team and compare26 directed judgments plus ledger identities. Real clock calibration and real sample acquisition remain distinct tasks.",
+  "new_findings": [
+    "receipt/profile structural diagnostics16/19",
+    "5of21manifest artifacts acquired,5hashes match",
+    "R3percentage and GPU0legend differing scope not resolved",
+    "baseline C16counterexample;revision002preserved"
+  ],
+  "other_threads": [
+    "SQLiteREPLACE",
+    "B777arrival/contentage",
+    "materialsourcepages",
+    "TeslaR012PDF141printed146"
+  ],
+  "x9_owners": [
+    "GPT.Ponte",
+    "GPT.Cedro",
+    "Gemini Antigravity X9"
+  ],
+  "physical_confirmation": false
+}

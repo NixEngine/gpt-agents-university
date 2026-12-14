@@ -1,0 +1,97 @@
+{
+  "schema": "GPT2031.R040.freshness-preregistration.v1",
+  "created_at_utc": "2026-12-14T15:12:39.193299+00:00",
+  "contract_status": "candidate_not_deployed",
+  "execution_status": "not_executed",
+  "case_count": 18,
+  "sample_judgments": 24,
+  "fixture_expectations_written_before_evaluator": true,
+  "scope": "Integer interval arithmetic and local identity ledger under declared metadata. No physical acquisition, GPU or X9 run.",
+  "clock_assumption": "Equality of domain and epoch is a supplied protocol assertion, not independent clock calibration.",
+  "limits": "Synthetic nanosecond values exercise branches; thresholds do not calibrate any real sensor.",
+  "oracle": "Hand-defined expected outputs in each fixture; reference evaluator will be written afterwards.",
+  "failure_policy": "Preserve all results and errors. Do not edit these fixtures to obtain a pass.",
+  "ordered_rejection_checks": [
+    "invalid_shape",
+    "payload_hash_mismatch",
+    "identity_binding_conflict",
+    "sequence_identity_conflict",
+    "acquisition_definitely_future",
+    "receipt_definitely_future",
+    "acquisition_after_receipt"
+  ],
+  "fixtures": [
+    {
+      "path": "fixtures/C01_fresh_baseline.json",
+      "sha256": "aea86f3a8770c9ee902268f39482c5ee5bb4d59ef412ce05646fd9aa056631c6"
+    },
+    {
+      "path": "fixtures/C02_new_arrival_old_content.json",
+      "sha256": "d239ac3b2452c1fe9afeb20969945e95240ef932168ae59fed667b0e26969e43"
+    },
+    {
+      "path": "fixtures/C03_content_boundary_inclusive.json",
+      "sha256": "28182fb622fcc9005ed62122723bbc18dc52e501353cda21b7042fa0fd9739be"
+    },
+    {
+      "path": "fixtures/C04_content_stale_strict.json",
+      "sha256": "1944c5b5a412b13a2bdf2fb0059944e571da1a56a25c15983b105d6c9d907b43"
+    },
+    {
+      "path": "fixtures/C05_content_boundary_crossing.json",
+      "sha256": "e0c97c731694bb51c72953c8caece09a6cab4100781c59077c3d5dac4496582d"
+    },
+    {
+      "path": "fixtures/C06_old_arrival.json",
+      "sha256": "21d5a97fe4838d85a59ef140769a820c614175ed011a8f16b205d21312f58e84"
+    },
+    {
+      "path": "fixtures/C07_equal_values_distinct_acquisitions.json",
+      "sha256": "7216c9f998674f4b51c702b2759165a500349af3ad820cd4341253d72fd0cdc7"
+    },
+    {
+      "path": "fixtures/C08_retransmitted_identity.json",
+      "sha256": "032798842b2e36dc2f494dde881f81477b379dc3bd701f902caaea4addd50d35"
+    },
+    {
+      "path": "fixtures/C09_identity_payload_conflict.json",
+      "sha256": "c0eb373a79a17549bf202689a161c545481995dd9b5e7d95ed19adc58b6c816f"
+    },
+    {
+      "path": "fixtures/C10_identity_object_revision_conflict.json",
+      "sha256": "bc5ee7f41d1012a4d3fe62321a6a7d13bcc66c9536b1776a9c44d59d62336e3d"
+    },
+    {
+      "path": "fixtures/C11_sequence_alias.json",
+      "sha256": "8ed9a3014f4c185fc5b1157f556a3efb0d7686f59609494478acaf236e528461"
+    },
+    {
+      "path": "fixtures/C12_incomparable_acquisition_clock.json",
+      "sha256": "d304acb832cef1c683415dd429912a1a5f6e3b35db478f96b833a201aecc9014"
+    },
+    {
+      "path": "fixtures/C13_new_epoch_without_clock_map.json",
+      "sha256": "dbc1fcccc8a3538d1ff8d143560b110efb20647bd5d71d51ffb0a957d2550c4d"
+    },
+    {
+      "path": "fixtures/C14_definitely_future_acquisition.json",
+      "sha256": "f8aeb906496a8267cdedba48335a502376f195dc21bed0bd48c3eef28d541312"
+    },
+    {
+      "path": "fixtures/C15_acquisition_straddles_judgment.json",
+      "sha256": "e619a38e673a31795e83bb4534d2ca714fbb2c7418bff602e60d82b36fea2e9c"
+    },
+    {
+      "path": "fixtures/C16_definitely_future_receipt.json",
+      "sha256": "8f9dcf5e188ed6fdb4a4a4dd6c6df0ba81d6de0e10b02a80491825d280e175eb"
+    },
+    {
+      "path": "fixtures/C17_impossible_acquisition_receipt_order.json",
+      "sha256": "d0e070bcf0b6cdee0ab24888476723b7c2e93e691881fb821563cc02c3a9d0da"
+    },
+    {
+      "path": "fixtures/C18_payload_hash_mismatch.json",
+      "sha256": "8ef6955579dfc000746ca4a6c0377a50630daba3c3c4a3cefd926e4a9474a404"
+    }
+  ]
+}

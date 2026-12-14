@@ -1,0 +1,57 @@
+{
+  "schema": "GPT2031.R040.integration-progress.v1",
+  "previous_requirements": "R039/REQUISITOS_X9_R039.json",
+  "round": "R040",
+  "rows": [
+    {
+      "id": "X39-01",
+      "reported_progress": "R038/R039 contract and 9/9 aggregate asserted; rejection precedence explicitly described.",
+      "observed_artifact": "Versioned receipt bytes acquired.",
+      "remaining": "Implementation commit, validity_contract.hpp and each H01/N01/N02/N03/P01/P02 raw result/state.",
+      "status": "reported_aggregate_not_case_verified"
+    },
+    {
+      "id": "X39-02",
+      "reported_progress": "7304 unique documents,1081685 chunks and public occurrence join invariant asserted.",
+      "observed_artifact": "Counts and SQL invariant description in report.",
+      "remaining": "Corpus snapshot manifest, source/revision/occurrence export, duplicate provenance and visibility query evidence.",
+      "status": "reported_not_catalog_verified"
+    },
+    {
+      "id": "X39-03",
+      "reported_progress": "Model name, HF revision and weights/tokenizer hashes now present.",
+      "observed_artifact": "Embedding profile fragment acquired;19 schema diagnostics.",
+      "remaining": "Conformant versioned profile incl preprocessing hash, prefixes, segmentation unit, max_model_tokens and tokenizer revision.",
+      "status": "semantic_progress_structural_mismatch"
+    },
+    {
+      "id": "X39-04",
+      "reported_progress": "Canonical float32-le, RAM float16-le and PostgreSQL halfvec(768) explicitly distinguished.",
+      "observed_artifact": "Three format labels in exact receipt.",
+      "remaining": "Derived vector lineage/conversion hashes and two paired exact/approximation comparisons on fixed query set.",
+      "status": "semantic_progress_evaluation_pending"
+    },
+    {
+      "id": "X39-05",
+      "reported_progress": "PostgreSQL17/pgvector0.8.0 loading and index reported.",
+      "observed_artifact": "Sizes, durations and table description; deployment schema has16 diagnostics.",
+      "remaining": "Installed-version outputs, effective DDL, transaction/revision tests and raw performance artifacts.",
+      "status": "reported_deployment_not_reproduced"
+    },
+    {
+      "id": "X39-06",
+      "reported_progress": "Two GPU UUIDs, toolchain and aggregate NVML maxima recorded.",
+      "observed_artifact": "Receipt and original PNG hashes agree with manifest.",
+      "remaining": "Raw NVML time series, run/stage/window binding, BUS lease/release evidence; resolve image vs receipt maxima scope.",
+      "status": "telemetry_report_acquired_scope_pending"
+    },
+    {
+      "id": "X39-07",
+      "reported_progress": "physical_confirmation=false retained; mesh and simulation summaries provided; CedroR2.1 receipt includes57 CPU/CUDA component pairs.",
+      "observed_artifact": "Three PNGs and two producer receipts acquired.",
+      "remaining": "Raw fields/reference tolerances/campaign outputs; no independent X9 or physical reproduction by R040.",
+      "status": "computational_claims_and_visuals_acquired"
+    }
+  ],
+  "interpretation": "Nonconformance of serialization is not falsification of hardware or numerical claims. Missing acquisition means not verified, not absent from X9."
+}

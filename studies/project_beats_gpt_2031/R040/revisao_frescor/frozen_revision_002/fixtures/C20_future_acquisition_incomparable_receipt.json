@@ -1,0 +1,64 @@
+{
+  "case_id": "C20_future_acquisition_incomparable_receipt",
+  "purpose": "Future acquisition rejects the record while acquisition/receipt clock-domain mismatch remains incomparable.",
+  "ledger_scope": "case-local-empty-at-start",
+  "judgment": {
+    "clock_domain": "mono-A",
+    "clock_epoch": "boot-A",
+    "now_ns": 1000
+  },
+  "policy": {
+    "max_content_age_ns": 100,
+    "max_arrival_age_ns": 20
+  },
+  "samples": [
+    {
+      "source_id": "fixture-source",
+      "channel_id": "imu-foot-left",
+      "acquisition_epoch": "boot-A",
+      "sample_id": "sample-10",
+      "sequence": 10,
+      "envelope_id": "envelope-1",
+      "object_id": "left-foot",
+      "object_revision": "fixture-r1",
+      "payload_encoding": "utf-8",
+      "payload": "{\"x\":0,\"y\":0,\"z\":0}",
+      "payload_sha256": "35461afe4a2d42dcc8948534195c5e79c22332615508a7a0627de91e52c3b5c8",
+      "acquisition": {
+        "clock_domain": "mono-A",
+        "clock_epoch": "boot-A",
+        "start_ns": 1001,
+        "end_ns": 1002
+      },
+      "receipt": {
+        "clock_domain": "remote-clock",
+        "clock_epoch": "boot-A",
+        "start_ns": 990,
+        "end_ns": 995
+      }
+    }
+  ],
+  "expected": [
+    {
+      "record_accepted": false,
+      "rejection": "acquisition_definitely_future",
+      "identity_status": "not_committed",
+      "counts_as_new_reported_sample": false,
+      "content_freshness": "inconsistent",
+      "arrival_freshness": "indeterminate",
+      "causal_order": "incomparable",
+      "content_age_ns": [
+        -2,
+        -1
+      ],
+      "arrival_age_ns": null,
+      "ledger_entries_before": 0,
+      "ledger_entries_after": 0,
+      "physical_confirmation": false,
+      "physical_consumed_bytes": null,
+      "independent_observation": null,
+      "measurement_validity": "not_assessed",
+      "claim_scope": "declared_metadata_and_local_ledger_only"
+    }
+  ]
+}
