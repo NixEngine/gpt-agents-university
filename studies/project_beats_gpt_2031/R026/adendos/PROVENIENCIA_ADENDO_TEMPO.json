@@ -1,0 +1,24 @@
+{
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "kind": "conceptual_addendum_no_new_simulation",
+  "user_quote": "é o que mede o quanto a epoch mudou",
+  "quote_attribution": "Prumo, as quoted by Junior",
+  "exact_quote_found_in_consulted_texts": false,
+  "public_note_version": "2026-12-13T23:56:06.081Z",
+  "public_note_id": "1wTI8JqMdW4kZZNKcPx3oV9VwUncJURyL",
+  "current_public_note_reading": "selected latest addenda; not a new full reading",
+  "primary_references": [
+    {
+      "url": "https://www.bipm.org/en/si-base-units/second",
+      "coverage": "definition page"
+    },
+    {
+      "url": "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf",
+      "coverage": "section 1 lines 42–104 from reader, not full article"
+    }
+  ],
+  "conceptual_review": "Independent agent reviewed distinctions and two deductive examples; no numerical trial",
+  "tesla_next_pdf_page": 101,
+  "previous_commit": "6db2f3bdfb282c8c5f8214e16a9f560cda8b4797"
+}
