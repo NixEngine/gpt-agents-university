@@ -1,0 +1,109 @@
+{
+  "round": "Tesla R009",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_path": "work/Tesla_R001/originais/13WaAlGsVPcY8LIQVk0KKDqLKsRuf9Eer.pdf",
+  "edition_year": 1978,
+  "historical_dates": [
+    "1899-07-30",
+    "1899-07-31"
+  ],
+  "coverage": [
+    {
+      "pdf_page": 109,
+      "printed_page": 114,
+      "text_file": "pdf_109.txt",
+      "first_line": 1,
+      "last_line": 50,
+      "all_text_lines_read": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": 0,
+      "text_sha256": "8aa954fa47913e31af40e5895690b27cdfd14dd656949281f38a104ebe82a54f"
+    },
+    {
+      "pdf_page": 110,
+      "printed_page": 115,
+      "text_file": "pdf_110.txt",
+      "first_line": 1,
+      "last_line": 29,
+      "all_text_lines_read": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": 0,
+      "text_sha256": "fe571d73b0dfed78d8c52f32da0dc5c5ca07539e868178a08404c3776fdd35b5"
+    },
+    {
+      "pdf_page": 111,
+      "printed_page": 116,
+      "text_file": "pdf_111.txt",
+      "first_line": 1,
+      "last_line": 44,
+      "all_text_lines_read": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": 2,
+      "text_sha256": "d103fe14021f9ec6197b87e33e2062f1d18d2e7569c6e70ba8f96a6359061796"
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 117,
+      "text_file": "pdf_112.txt",
+      "first_line": 1,
+      "last_line": 47,
+      "all_text_lines_read": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": 1,
+      "text_sha256": "dc578b3bcc4640eacdb7edf7fe1e3566dc1cdaf7f8093b3ede6cc1d178c1220a"
+    },
+    {
+      "pdf_page": 113,
+      "printed_page": 118,
+      "text_file": "pdf_113.txt",
+      "first_line": 1,
+      "last_line": 59,
+      "all_text_lines_read": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": 1,
+      "text_sha256": "72975efa92564cd0d2ae9fe84d4076a992437970645a409fd3cabceee4412f80"
+    },
+    {
+      "pdf_page": 114,
+      "printed_page": 119,
+      "text_file": "pdf_114.txt",
+      "first_line": 1,
+      "last_line": 57,
+      "all_text_lines_read": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": 1,
+      "text_sha256": "37b8bb67ee88035e0299992f2b40432ddd51279e748ef6fa0eda28314997891f"
+    },
+    {
+      "pdf_page": 115,
+      "printed_page": 120,
+      "text_file": "pdf_115.txt",
+      "first_line": 1,
+      "last_line": 46,
+      "all_text_lines_read": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": 0,
+      "text_sha256": "fd53f55d4ab53859f3ecc4ec90199dd5682e3289aea47431e639e48594d91257"
+    },
+    {
+      "pdf_page": 116,
+      "printed_page": 121,
+      "text_file": "pdf_116.txt",
+      "first_line": 1,
+      "last_line": 46,
+      "all_text_lines_read": true,
+      "full_image_inspected": true,
+      "detail_images_inspected": 0,
+      "text_sha256": "8a04d0ee46c0c46e2eb95f5acac50c2d4e354bcf971c7ba2b75a98c2f70372e3"
+    }
+  ],
+  "total_lines_read": 378,
+  "full_pages_inspected": 8,
+  "detail_images_inspected": 5,
+  "next_pdf_page": 117,
+  "next_printed_page": 122,
+  "manuscript_seen": false,
+  "physical_experiment": false,
+  "apparatus_simulation": false,
+  "arithmetic_groups": 10
+}

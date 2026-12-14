@@ -1,0 +1,134 @@
+{
+  "files": [
+    {
+      "path": "COUNTEREXAMPLE_REORDER.json",
+      "bytes": 4103,
+      "sha256": "35cbe2ac5e7f4592b0183299580eb13514b0498cfba8a91609a35cbeb6fef75a"
+    },
+    {
+      "path": "FINAL_SUMMARY.json",
+      "bytes": 1255,
+      "sha256": "e34cdfccb84b8e03123170f0c6b834746be165e92e44b1a9e7fcea80fcfe7d98"
+    },
+    {
+      "path": "INITIAL_SUMMARY.json",
+      "bytes": 1286,
+      "sha256": "929325b613025a930e026e468ac2bbc5b78769a889dfb5881ef319b9d739156c"
+    },
+    {
+      "path": "REVIEW_TARGETS.json",
+      "bytes": 270,
+      "sha256": "2b4dbc57bda269a11431155452478036410fcaf5ee08dafdcc4cfd2cadd63b4e"
+    },
+    {
+      "path": "REVISAO_INDEPENDENTE_R028.md",
+      "bytes": 5994,
+      "sha256": "4d85ffe7170655fd453784a527863cff1ec0d1ece5805d451447e32230d57f88"
+    },
+    {
+      "path": "audit_decision_contract.py",
+      "bytes": 12794,
+      "sha256": "3b89ff26120af9a1734fcbd8357dec4d12e0e1172af2f62bb3bc51fb49faa9a0"
+    },
+    {
+      "path": "final/AUDIT.json",
+      "bytes": 918,
+      "sha256": "c224113539b88cb3ffb453c2b026717158c62f2c3067178b58309866790a9795"
+    },
+    {
+      "path": "final/INDEPENDENT_RISK_CELLS.json",
+      "bytes": 12966,
+      "sha256": "8b8a0f85ea664f216fd65999d4042e0a0efb05f599348c54daa7dcda6ff488d4"
+    },
+    {
+      "path": "final/JOURNAL.jsonl",
+      "bytes": 34733,
+      "sha256": "72aee6f12ec8736ac8249193048c8cad74be3eb2dcb0af6503f5206a56902ab0"
+    },
+    {
+      "path": "final/PROBES.jsonl",
+      "bytes": 28970,
+      "sha256": "a01ff30a08c11b8909c610beaff9a1229a41a0366fcab80c5767699fc863ecc9"
+    },
+    {
+      "path": "initial/AUDIT.json",
+      "bytes": 960,
+      "sha256": "c698dae79afb5547be23c66a3e6a201ae26e5e8b8e455a4366a16b33c243a9ac"
+    },
+    {
+      "path": "initial/INDEPENDENT_RISK_CELLS.json",
+      "bytes": 12966,
+      "sha256": "8b8a0f85ea664f216fd65999d4042e0a0efb05f599348c54daa7dcda6ff488d4"
+    },
+    {
+      "path": "initial/JOURNAL.jsonl",
+      "bytes": 34732,
+      "sha256": "68ea8e8fd2c4d05c26612f630920d2a0615821d360ba2d4dc860e180f8d55732"
+    },
+    {
+      "path": "initial/PROBES.jsonl",
+      "bytes": 28970,
+      "sha256": "5c13b668304e8f4781ab1c0ed5847793d04a4429e95a368ad784a29f6e06b796"
+    },
+    {
+      "path": "initial_snapshot/ATTEMPTS.jsonl",
+      "bytes": 14988,
+      "sha256": "74e26a0e1a6f3adca6111a713f1c89559ac927d16229b84ad16d8b37508c8ea2"
+    },
+    {
+      "path": "initial_snapshot/CLOCK_RAW_OBSERVATION.jsonl",
+      "bytes": 587,
+      "sha256": "6178eb35c6610470c66cce762e5a20f326977267cb05da56c2ea8c89ee6edd89"
+    },
+    {
+      "path": "initial_snapshot/CLOCK_RECEIPT.json",
+      "bytes": 2390,
+      "sha256": "f7f43909e90ad3f5f40829d807ea7f5be83825ffb29ae2ee76152d18e869d123"
+    },
+    {
+      "path": "initial_snapshot/JOURNAL.jsonl",
+      "bytes": 24913,
+      "sha256": "02eada5b44921d0eb6ca82f8661d807df841bfa444e267b1bacaa17069e450b1"
+    },
+    {
+      "path": "initial_snapshot/MANIFEST.json",
+      "bytes": 1689,
+      "sha256": "8c3c9c33154f6d49119944904fed946789ac1eb6f53a6d61908025004989b2c5"
+    },
+    {
+      "path": "initial_snapshot/PRODUCER_CHECKS.json",
+      "bytes": 15735,
+      "sha256": "9350c537418f86dcdc3101e1c1d15748be770d24c2f25a15f23db1d3a805e274"
+    },
+    {
+      "path": "initial_snapshot/README.md",
+      "bytes": 9913,
+      "sha256": "4570ba5a76260ac5fed6ae12aca5a3346138476eb55bd2fce3dc5d8f022e6ee2"
+    },
+    {
+      "path": "initial_snapshot/REQUIREMENTS.md",
+      "bytes": 1403,
+      "sha256": "af14b40653708c1502e246e084967a63c50b25bd93e2ece47c5cde0b61a9faa7"
+    },
+    {
+      "path": "initial_snapshot/RISK_TABLE.csv",
+      "bytes": 423,
+      "sha256": "e8f21bc72594d85b070de9ffaa7f9949a2fa89f659a347aa4a61742698582612"
+    },
+    {
+      "path": "initial_snapshot/STUDY_RESULTS.json",
+      "bytes": 16215,
+      "sha256": "942e016e126902927ae0e3c11c71d8a38e633ea1818b56012a81b4aff141a358"
+    },
+    {
+      "path": "initial_snapshot/decision_contract.py",
+      "bytes": 18868,
+      "sha256": "2748bcdd6b335d15628c606626601f3530f8b8b3468caf7150d7c5ccf59b33c5"
+    },
+    {
+      "path": "initial_snapshot/run_study.py",
+      "bytes": 14310,
+      "sha256": "5e814c779c302cb88a933cb8bd2802c3a3a45dbbec59f5b0a190be93dace0b12"
+    }
+  ]
+}

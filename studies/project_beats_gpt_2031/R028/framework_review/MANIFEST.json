@@ -1,0 +1,46 @@
+{
+  "scope": "Independent full reading and conceptual comparison; no external publication or new simulation",
+  "source_files_modified": false,
+  "files": [
+    {
+      "path": "DELTAS_V1_V2.json",
+      "bytes": 21385,
+      "sha256": "dd2edca80df56b5afcf044d4d1e7c371e4f5613dd90e9aeb1f54fb449611facb"
+    },
+    {
+      "path": "DELTAS_V2_V3.json",
+      "bytes": 20406,
+      "sha256": "6d8b6409e23490285a3eb991bb103b68e7b6fbdbcaf8da0bfca99e52f67844a5"
+    },
+    {
+      "path": "DIFF_V1_V2.patch",
+      "bytes": 22064,
+      "sha256": "45008fb2e86876ef1f1209610c1e1b213ce6cee0709d2e53e3a0149b5ff44a95"
+    },
+    {
+      "path": "DIFF_V2_V3.patch",
+      "bytes": 21572,
+      "sha256": "a0e352ee54be2dad355ffec13ede9d489ded456f8b8acdb8a2f882671f5ae886"
+    },
+    {
+      "path": "ESTUDO_FRAMEWORK_E_R396.md",
+      "bytes": 12862,
+      "sha256": "1848329c5b5957f956e77fb273ac08f9b4d545df99dceff7ed8515662a050c6b"
+    },
+    {
+      "path": "PROPOSTAS_ENSAIOS.json",
+      "bytes": 4289,
+      "sha256": "bb7b485064ecec3a1666bad5f66781a18a2a485c7d1e4893206593efd64de47e"
+    },
+    {
+      "path": "READING_COVERAGE.json",
+      "bytes": 3865,
+      "sha256": "c0c86f8b8cced3eb49fd7f4769a8b4868357c30a97d3a314e3bbf8076413e953"
+    },
+    {
+      "path": "RESPOSTA_POSSIVEL_COORDENACAO.md",
+      "bytes": 2391,
+      "sha256": "cbf96acccbd5f060eca49d5d8ded0d522d27373c53c56f73f148f20b872db3d8"
+    }
+  ]
+}

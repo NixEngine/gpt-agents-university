@@ -1,0 +1,345 @@
+{
+  "round": "Tesla R009",
+  "source_pdf_pages": [
+    109,
+    116
+  ],
+  "groups": 10,
+  "physical_measurement": false,
+  "apparatus_simulation": false,
+  "rows": [
+    {
+      "id": "A01",
+      "pdf_pages": [
+        111
+      ],
+      "kind": "wavelength_and_winding_arithmetic",
+      "assumed_speed_miles_per_second": 186000,
+      "frequency_Hz": 240000,
+      "wavelength_miles": {
+        "exact_fraction": "31/40",
+        "decimal": 0.775
+      },
+      "half_wavelength_feet": {
+        "exact_fraction": "2046",
+        "decimal": 2046.0
+      },
+      "turns_if_mean_length_exactly_4_5_inches": {
+        "exact_fraction": "5456",
+        "decimal": 5456.0
+      },
+      "actual_reported_turns": 5120,
+      "mean_turn_inches_needed_for_reported_turn_count": {
+        "exact_fraction": "3069/640",
+        "decimal": 4.7953125
+      },
+      "qualification": "The text says a little over4.5in, not exactly4.5in. Propagation speed and winding-mode equivalence are design assumptions, not validated by this arithmetic."
+    },
+    {
+      "id": "A02",
+      "pdf_pages": [
+        111
+      ],
+      "kind": "LC_inverse_from_printed_parameters",
+      "f_Hz": 240000,
+      "C_F": {
+        "exact_fraction": "1/2000000",
+        "decimal": 5e-07
+      },
+      "required_L_H": 8.795241635619599e-07,
+      "required_L_historical_cm_using_1cm_equals_1nH": 879.5241635619599,
+      "literal_expression_2_over_480pi_squared_H": 8.795241635619601e-07,
+      "printed_result_historical_cm": 9000,
+      "ratio_printed_to_reconstructed": 10.232805843049446,
+      "frequency_if_L_equals_printed_9000cm_Hz": 75026.35967975884,
+      "qualification": "The printed inverse expression and declared frequency/capacitance agree with each other but not with9000cm. Historical cause of discrepancy unknown; no manuscript inspected."
+    },
+    {
+      "id": "A03",
+      "pdf_pages": [
+        111
+      ],
+      "kind": "literal_geometric_expression",
+      "literal_expression": "(28.3*2500/9.525)*1.257",
+      "computed_result": {
+        "exact_fraction": "1185770/127",
+        "decimal": 9336.771653543306
+      },
+      "printed_result": 9358,
+      "qualification": "Only literal printed arithmetic is checked. The coefficient1.257 and geometric inductance model are not independently validated."
+    },
+    {
+      "id": "A04",
+      "pdf_pages": [
+        112
+      ],
+      "kind": "series_parallel_capacity_arithmetic",
+      "old_jar_uF": {
+        "exact_fraction": "167/50000",
+        "decimal": 0.00334
+      },
+      "new_jar_uF": {
+        "exact_fraction": "367/100000",
+        "decimal": 0.00367
+      },
+      "rows": [
+        {
+          "new_tanks_in_left_group": 1,
+          "left_group_uF": {
+            "exact_fraction": "701/6250",
+            "decimal": 0.11216
+          },
+          "right_group_uF": {
+            "exact_fraction": "1101/6250",
+            "decimal": 0.17616
+          },
+          "computed_total_uF": {
+            "exact_fraction": "771801/22525000",
+            "decimal": 0.034264195338512764
+          },
+          "printed_total_uF": {
+            "exact_fraction": "107/3125",
+            "decimal": 0.03424
+          },
+          "printed_minus_computed_uF": {
+            "exact_fraction": "-109/4505000",
+            "decimal": -2.4195338512763594e-05
+          }
+        },
+        {
+          "new_tanks_in_left_group": 2,
+          "left_group_uF": {
+            "exact_fraction": "534/3125",
+            "decimal": 0.17088
+          },
+          "right_group_uF": {
+            "exact_fraction": "1101/6250",
+            "decimal": 0.17616
+          },
+          "computed_total_uF": {
+            "exact_fraction": "32663/753125",
+            "decimal": 0.04336995850622407
+          },
+          "printed_total_uF": {
+            "exact_fraction": "271/6250",
+            "decimal": 0.04336
+          },
+          "printed_minus_computed_uF": {
+            "exact_fraction": "-3/301250",
+            "decimal": -9.95850622406639e-06
+          }
+        },
+        {
+          "new_tanks_in_left_group": 3,
+          "left_group_uF": {
+            "exact_fraction": "287/1250",
+            "decimal": 0.2296
+          },
+          "right_group_uF": {
+            "exact_fraction": "1101/6250",
+            "decimal": 0.17616
+          },
+          "computed_total_uF": {
+            "exact_fraction": "315987/6340000",
+            "decimal": 0.049840220820189275
+          },
+          "printed_total_uF": {
+            "exact_fraction": "249/5000",
+            "decimal": 0.0498
+          },
+          "printed_minus_computed_uF": {
+            "exact_fraction": "-51/1268000",
+            "decimal": -4.0220820189274446e-05
+          }
+        }
+      ],
+      "qualification": "C1/C2 follow printed reciprocal equations. C3 extends the same topology after adding tank a as described and drawn; differences are small relative to unspecified measurement precision."
+    },
+    {
+      "id": "A05",
+      "pdf_pages": [
+        112
+      ],
+      "kind": "reported_settled_voltage_changes",
+      "initial_V": 102,
+      "rows": [
+        {
+          "settled_V": 122,
+          "ratio": {
+            "exact_fraction": "61/51",
+            "decimal": 1.196078431372549
+          },
+          "increase_percent": {
+            "exact_fraction": "1000/51",
+            "decimal": 19.607843137254903
+          },
+          "transient_peak_V": null
+        },
+        {
+          "settled_V": 126,
+          "ratio": {
+            "exact_fraction": "21/17",
+            "decimal": 1.2352941176470589
+          },
+          "increase_percent": {
+            "exact_fraction": "400/17",
+            "decimal": 23.529411764705884
+          },
+          "transient_peak_V": null
+        },
+        {
+          "settled_V": 130,
+          "ratio": {
+            "exact_fraction": "65/51",
+            "decimal": 1.2745098039215685
+          },
+          "increase_percent": {
+            "exact_fraction": "1400/51",
+            "decimal": 27.45098039215686
+          },
+          "transient_peak_V": null
+        }
+      ],
+      "qualification": "Source states a higher transient before settling. Peaks, duration, instrument bandwidth and sampled time series are not quantified;130V is not substituted for peak."
+    },
+    {
+      "id": "A06",
+      "pdf_pages": [
+        113
+      ],
+      "kind": "per_bottle_voltage_normalization",
+      "new_deflection_7_bottles": {
+        "exact_fraction": "1033/50",
+        "decimal": 20.66
+      },
+      "new_test_V": 164,
+      "old_deflection_2_bottles": {
+        "exact_fraction": "197/10",
+        "decimal": 19.7
+      },
+      "old_test_V": 167,
+      "new_per_bottle_at_old_voltage": {
+        "exact_fraction": "172511/57400",
+        "decimal": 3.005418118466899
+      },
+      "old_per_bottle": {
+        "exact_fraction": "197/20",
+        "decimal": 9.85
+      },
+      "new_to_old_ratio": {
+        "exact_fraction": "172511/565390",
+        "decimal": 0.3051185907072994
+      },
+      "ratio_rounded_in_source": {
+        "exact_fraction": "3/10",
+        "decimal": 0.3
+      },
+      "new_tank_39_vs_old_16_ratio_using_rounded": {
+        "exact_fraction": "117/160",
+        "decimal": 0.73125
+      },
+      "new_tank_ratio_using_unrounded": {
+        "exact_fraction": "6727929/9046240",
+        "decimal": 0.7437265648490422
+      },
+      "qualification": "Reproduces the source linear deflection/voltage normalization. Individual repeated readings are absent; only their reported averages are available."
+    },
+    {
+      "id": "A07",
+      "pdf_pages": [
+        113,
+        114
+      ],
+      "kind": "area_weight_thickness_and_dielectric_inference",
+      "old_area_without_common_pi_square_inches": {
+        "exact_fraction": "52049/1024",
+        "decimal": 50.8291015625
+      },
+      "new_area_without_common_pi_square_inches": {
+        "exact_fraction": "22675/768",
+        "decimal": 29.524739583333332
+      },
+      "area_old_over_new": {
+        "exact_fraction": "156147/90700",
+        "decimal": 1.721576626240353
+      },
+      "mass_new_over_old": {
+        "exact_fraction": "3/4",
+        "decimal": 0.75
+      },
+      "thickness_new_over_old_if_uniform_equal_density": {
+        "exact_fraction": "468441/362800",
+        "decimal": 1.2911824696802645
+      },
+      "thickness_ratio_reported_after_breaking_bottles": 3,
+      "epsilon_ratio_with_source_rounded_C_and_reported_thickness": {
+        "exact_fraction": "1405323/907000",
+        "decimal": 1.5494189636163176
+      },
+      "epsilon_ratio_with_unrounded_C_and_reported_thickness": {
+        "exact_fraction": "80811225351/51280873000",
+        "decimal": 1.5758551019792506
+      },
+      "qualification": "Average geometry and thickness remain approximations. Weight proxy assumes comparable density and uniform thickness; source specifically identifies uneven/heavy bottoms as confounder and revises using broken bottles."
+    },
+    {
+      "id": "A08",
+      "pdf_pages": [
+        114,
+        115
+      ],
+      "kind": "alternative_bottle_comparison",
+      "Vichy_to_Maniton_deflection_same_voltage": {
+        "exact_fraction": "43/90",
+        "decimal": 0.4777777777777778
+      },
+      "surface_ratio_from_listed_cylinders": {
+        "exact_fraction": "91/100",
+        "decimal": 0.91
+      },
+      "source_approx_surface_ratio": {
+        "exact_fraction": "23/25",
+        "decimal": 0.92
+      },
+      "qualification": "A mechanically suitable thick wall can have insufficient capacitance for the chosen two-set topology. This is a source-specific suitability judgment, not a universal ranking of materials."
+    },
+    {
+      "id": "A09",
+      "pdf_pages": [
+        115
+      ],
+      "kind": "failure_observation_not_probability_estimate",
+      "sample_count_reported": 7,
+      "failures_reported_after_some_time_at_22500V": 3,
+      "test_frequency_Hz": 144,
+      "source_series_withstand_inference_V": 30000,
+      "failure_dependence_candidates": [
+        "electrical oscillation after a rupture",
+        "mechanical concussion after a rupture"
+      ],
+      "empirical_failure_probability": null,
+      "time_to_failure_distribution": null,
+      "qualification": "Do not turn3/7 into an independent reliability estimate: exposure duration and dependence are unresolved; the144Hz test is not a240kHz qualification. The30000V series statement is a historical inference, not a reproduced rating."
+    },
+    {
+      "id": "A10",
+      "pdf_pages": [
+        109,
+        110
+      ],
+      "kind": "conditional_electrostatic_counterexample",
+      "assumptions": [
+        "isolated spherical conductor approximation",
+        "electrostatic state",
+        "same assigned potential V"
+      ],
+      "relations": [
+        "V=kQ/R",
+        "E_surface=kQ/R^2=V/R"
+      ],
+      "radius_ratio": 2,
+      "same_potential_surface_field_ratio_small_to_large": 2,
+      "qualification": "Different surface fields can occur at the same potential. This does not model Tesla dynamic apparatus; high-frequency voltage differences along a real wire require separate evidence. Visible leakage alone does not identify voltage difference."
+    }
+  ]
+}

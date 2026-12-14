@@ -1,0 +1,33 @@
+{
+  "round": "Tesla R009 / GPT2031 R028",
+  "verification_performed_by": "root (agente principal)",
+  "purpose": "Confirmar a unidade histórica de indutância usada no recálculo; não determinar a origem da discrepância na edição de Tesla.",
+  "full_publications_read": false,
+  "sources": [
+    {
+      "title": "NBS Circular60 (1916)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular60.pdf",
+      "section": "6 — Inductance",
+      "printed_page": 45,
+      "pdf_page_one_based": 47,
+      "selected_reader_lines": [
+        1404,
+        1422
+      ],
+      "retrieval_ref": "turn215662014view0",
+      "selected_content": "Unidade eletromagnética cgs indicada como0.001microhenry e denominada historicamente centimeter.",
+      "entire_document_read": false
+    },
+    {
+      "title": "NIST SP811 — AppendixB.9",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9",
+      "selected_content": "Linha de conversão de abhenry:1abH=1e-9H.",
+      "retrieval_ref": "turn261004919view1",
+      "entire_document_read": false
+    }
+  ],
+  "conversion_used": "1 historical cm of inductance =1 nH =1e-9H",
+  "source_Tesla_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "arithmetic_rerun_for_this_update": false,
+  "origin_of_Tesla_discrepancy_determined": false
+}

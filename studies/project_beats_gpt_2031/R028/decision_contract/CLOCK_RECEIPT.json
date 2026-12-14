@@ -1,0 +1,41 @@
+{
+  "receipt_id": "completion-receipt",
+  "raw_observation": "{\"record\":{\"available_at\":{\"clock\":\"observer-clock\",\"epoch\":\"epoch-0\",\"tick\":104},\"event_time\":{\"clock\":\"processor-counter\",\"epoch\":\"boot-0\",\"tick\":100},\"observer_id\":\"processor\",\"received_at\":{\"clock\":\"observer-clock\",\"epoch\":\"epoch-0\",\"tick\":105},\"recipient_id\":\"GPT-study\",\"record_id\":\"completion-D-clock\",\"reference\":{\"name\":\"decision-completion:D_clock_audit\",\"version\":\"e53e45fb194408dcdcbd912fd6201595f6968595c3466ed86c8bbd6d36ece6ee\"},\"source_kind\":\"physical_measurement\",\"source_trace\":\"synthetic completion record\",\"value\":\"finished\"},\"record_type\":\"Observation\",\"sequence\":1}\n",
+  "observation_id": "completion-D-clock",
+  "observation_sha256": "6178eb35c6610470c66cce762e5a20f326977267cb05da56c2ea8c89ee6edd89",
+  "source_context": {
+    "generation": "generation-0",
+    "unit": "tick",
+    "available_at": {
+      "clock": "observer-clock",
+      "epoch": "epoch-0",
+      "unit": "ms",
+      "tick": "0"
+    },
+    "received_at": {
+      "clock": "observer-clock",
+      "epoch": "epoch-0",
+      "unit": "ms",
+      "tick": "0"
+    },
+    "source_trace": "synthetic generation context",
+    "cycles": null,
+    "observation_id": null,
+    "observation_sha256": null
+  },
+  "calibration_snapshot": "{\"available_at\":{\"clock\":\"observer-clock\",\"epoch\":\"epoch-0\",\"tick\":\"0\",\"unit\":\"ms\"},\"calibration_id\":\"completion-map\",\"modulus\":null,\"offset\":{\"high\":\"1\",\"low\":\"-1\"},\"rate\":{\"high\":\"1\",\"low\":\"1\"},\"received_at\":{\"clock\":\"observer-clock\",\"epoch\":\"epoch-0\",\"tick\":\"0\",\"unit\":\"ms\"},\"reference_clock\":\"observer-clock\",\"reference_epoch\":\"epoch-0\",\"reference_unit\":\"ms\",\"source_clock\":\"processor-counter\",\"source_epoch\":\"boot-0\",\"source_generation\":\"generation-0\",\"source_max\":200,\"source_min\":0,\"source_trace\":\"synthetic completion calibration\",\"source_unit\":\"tick\",\"version\":\"1\"}",
+  "calibration_sha256": "76b4000d0f8cd8831e9fe5f7bc58584950834b93b15de34219bdb386455c49cf",
+  "query_cutoff": {
+    "clock": "observer-clock",
+    "epoch": "epoch-0",
+    "unit": "ms",
+    "tick": "105"
+  },
+  "unwrapped_tick": 100,
+  "reference_interval": {
+    "low": "99",
+    "high": "101"
+  },
+  "status": "translated",
+  "authorizes_action": false
+}

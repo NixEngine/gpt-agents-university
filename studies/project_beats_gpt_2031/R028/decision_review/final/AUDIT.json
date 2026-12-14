@@ -1,0 +1,43 @@
+{
+  "producer_sha256": "249b66f91c64cabee85318e6d43447c50c0ac49d52a86313c155826e1c151e95",
+  "mode": "final",
+  "groups": [
+    {
+      "name": "independent_numerical_contract",
+      "passed": true,
+      "probes": 19
+    },
+    {
+      "name": "knowledge_cutoff_and_identity",
+      "passed": true,
+      "probes": 7
+    },
+    {
+      "name": "feasible_set_and_objective_frozen",
+      "passed": true,
+      "probes": 5
+    },
+    {
+      "name": "execution_review_and_oracle_asymmetry",
+      "passed": true,
+      "probes": 8
+    },
+    {
+      "name": "R027_receipt_identity_times_and_deadline",
+      "passed": true,
+      "probes": 11
+    },
+    {
+      "name": "immutability_and_export_integrity",
+      "passed": true,
+      "probes": 5
+    }
+  ],
+  "groups_passed": 6,
+  "groups_total": 6,
+  "probes_passed": 55,
+  "probes_total": 55,
+  "failed_cases": [],
+  "records": 20,
+  "physical_validation": false
+}

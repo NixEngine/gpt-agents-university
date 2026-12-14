@@ -1,0 +1,9 @@
+pdf_page,printed_page,text_file,first_line,last_line,all_text_lines_read,full_image_inspected,detail_images_inspected,text_sha256
+109,114,pdf_109.txt,1,50,True,True,0,8aa954fa47913e31af40e5895690b27cdfd14dd656949281f38a104ebe82a54f
+110,115,pdf_110.txt,1,29,True,True,0,fe571d73b0dfed78d8c52f32da0dc5c5ca07539e868178a08404c3776fdd35b5
+111,116,pdf_111.txt,1,44,True,True,2,d103fe14021f9ec6197b87e33e2062f1d18d2e7569c6e70ba8f96a6359061796
+112,117,pdf_112.txt,1,47,True,True,1,dc578b3bcc4640eacdb7edf7fe1e3566dc1cdaf7f8093b3ede6cc1d178c1220a
+113,118,pdf_113.txt,1,59,True,True,1,72975efa92564cd0d2ae9fe84d4076a992437970645a409fd3cabceee4412f80
+114,119,pdf_114.txt,1,57,True,True,1,37b8bb67ee88035e0299992f2b40432ddd51279e748ef6fa0eda28314997891f
+115,120,pdf_115.txt,1,46,True,True,0,fd53f55d4ab53859f3ecc4ec90199dd5682e3289aea47431e639e48594d91257
+116,121,pdf_116.txt,1,46,True,True,0,8a04d0ee46c0c46e2eb95f5acac50c2d4e354bcf971c7ba2b75a98c2f70372e3

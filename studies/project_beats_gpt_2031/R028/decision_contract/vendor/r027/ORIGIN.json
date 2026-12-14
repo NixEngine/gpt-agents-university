@@ -1,0 +1,8 @@
+{
+  "source_round": "R027",
+  "original_path": "work/R027/clock_contract/clock_contract.py",
+  "copied_path": "vendor/r027/clock_contract.py",
+  "sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c",
+  "copy_byte_identical_to_original": true,
+  "purpose": "standalone deadline audit using frozen clock contract"
+}

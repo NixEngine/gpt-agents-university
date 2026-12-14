@@ -1,0 +1,4 @@
+{"step": "extract_and_render", "status": "completed", "pages": [109, 116], "text_lines": 378, "full_images": 8, "detail_images": 5, "execution_errors": []}
+{"step": "sequential_reading", "status": "completed", "coverage_file": "coverage.json"}
+{"step": "conditional_arithmetic", "status": "completed", "exit_code": 0, "groups": 10, "physical_validation": false}
+{"step": "editorial_correction_before_freeze", "status": "corrected", "draft_value": "9337.01", "verified_value": "9336.771653543306", "printed_study_value": "9336.77", "origin": "draft report transcription, not source or script", "preserved_source_values": true}

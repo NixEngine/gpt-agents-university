@@ -1,0 +1,75 @@
+{
+  "scope": "producer and vendored dependency; independent review separate",
+  "files": [
+    {
+      "path": "ATTEMPTS.jsonl",
+      "bytes": 14988,
+      "sha256": "74e26a0e1a6f3adca6111a713f1c89559ac927d16229b84ad16d8b37508c8ea2"
+    },
+    {
+      "path": "CLOCK_RAW_OBSERVATION.jsonl",
+      "bytes": 587,
+      "sha256": "6178eb35c6610470c66cce762e5a20f326977267cb05da56c2ea8c89ee6edd89"
+    },
+    {
+      "path": "CLOCK_RECEIPT.json",
+      "bytes": 2390,
+      "sha256": "f7f43909e90ad3f5f40829d807ea7f5be83825ffb29ae2ee76152d18e869d123"
+    },
+    {
+      "path": "JOURNAL.jsonl",
+      "bytes": 24913,
+      "sha256": "02eada5b44921d0eb6ca82f8661d807df841bfa444e267b1bacaa17069e450b1"
+    },
+    {
+      "path": "PRODUCER_CHECKS.json",
+      "bytes": 15735,
+      "sha256": "9350c537418f86dcdc3101e1c1d15748be770d24c2f25a15f23db1d3a805e274"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 1726,
+      "sha256": "5e46bd19a8f1ce1629e212106f82e1e7bc6692c43fa1b1046285026b17303b84"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9913,
+      "sha256": "4570ba5a76260ac5fed6ae12aca5a3346138476eb55bd2fce3dc5d8f022e6ee2"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 1403,
+      "sha256": "af14b40653708c1502e246e084967a63c50b25bd93e2ece47c5cde0b61a9faa7"
+    },
+    {
+      "path": "RISK_TABLE.csv",
+      "bytes": 423,
+      "sha256": "e8f21bc72594d85b070de9ffaa7f9949a2fa89f659a347aa4a61742698582612"
+    },
+    {
+      "path": "STUDY_RESULTS.json",
+      "bytes": 16215,
+      "sha256": "942e016e126902927ae0e3c11c71d8a38e633ea1818b56012a81b4aff141a358"
+    },
+    {
+      "path": "decision_contract.py",
+      "bytes": 18868,
+      "sha256": "2748bcdd6b335d15628c606626601f3530f8b8b3468caf7150d7c5ccf59b33c5"
+    },
+    {
+      "path": "run_study.py",
+      "bytes": 14310,
+      "sha256": "5e814c779c302cb88a933cb8bd2802c3a3a45dbbec59f5b0a190be93dace0b12"
+    },
+    {
+      "path": "vendor/r027/ORIGIN.json",
+      "bytes": 337,
+      "sha256": "7fdfed12bf8ef230ee1b53a6f272db96c5f9dcafa64f2a29960da8a68141dd15"
+    },
+    {
+      "path": "vendor/r027/clock_contract.py",
+      "bytes": 14547,
+      "sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c"
+    }
+  ]
+}

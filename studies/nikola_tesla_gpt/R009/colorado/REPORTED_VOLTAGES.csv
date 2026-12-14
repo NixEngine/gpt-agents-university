@@ -1,0 +1,4 @@
+pdf_page,capacitance_uF_published,initial_V,settled_V,transient_peak_V,transient_duration_s,instrument
+112,0.03424,102,122,,,Weston voltmeter as reported
+112,0.04336,102,126,,,Weston voltmeter as reported
+112,0.0498,102,130,,,Weston voltmeter as reported

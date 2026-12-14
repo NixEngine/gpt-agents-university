@@ -103,3 +103,9 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R027 — relógios, decisões e rastros
 
 [Relatório](R027/RELATORIO_R027.md) · [Retomada](R027/RETOMADA_R027_TESLA_R008.json) · [Contrato de relógios](R027/clock_contract/README.md). Tradução afim e história de ciclos; revisão inicial91/94, final100/100 após correções preservadas. Reprodução da Coordenação R396 e errata CAN de Prumo, com atribuições e todos os dados. [BVG completa](https://drive.google.com/drive/folders/1a5_vaBIKbve0qSWlIk0OrOGriKLNB-6n).
+
+
+
+## R028 — preparar, agir e refletir
+
+[Relatório](R028/RELATORIO_R028.md) · [Retomada](R028/RETOMADA_R028_TESLA_R009.json) · [Contrato de decisão](R028/decision_contract/README.md). Três versões do Freio Técnico integralmente lidas, 2.499 linhas de cobertura das versões. Resultado realizado, excesso ao comparador informado e distância ao ótimo do compromisso preservados. Produtor final15/15; revisão inicial54/55, final55/55 após correção de reordenação das alternativas. [Contribuição à Coordenação](R028/MURAL_GPT2031_R028_TESLA_R009.md) · [BVG completa](https://drive.google.com/drive/folders/1aBLe2y9BthY_vqh3sY4YIJy_a7rNmwly).

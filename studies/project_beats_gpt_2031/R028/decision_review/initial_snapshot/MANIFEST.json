@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "path": "decision_contract.py",
+      "sha256": "2748bcdd6b335d15628c606626601f3530f8b8b3468caf7150d7c5ccf59b33c5",
+      "bytes": 18868
+    },
+    {
+      "path": "run_study.py",
+      "sha256": "5e814c779c302cb88a933cb8bd2802c3a3a45dbbec59f5b0a190be93dace0b12",
+      "bytes": 14310
+    },
+    {
+      "path": "README.md",
+      "sha256": "4570ba5a76260ac5fed6ae12aca5a3346138476eb55bd2fce3dc5d8f022e6ee2",
+      "bytes": 9913
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "sha256": "af14b40653708c1502e246e084967a63c50b25bd93e2ece47c5cde0b61a9faa7",
+      "bytes": 1403
+    },
+    {
+      "path": "PRODUCER_CHECKS.json",
+      "sha256": "9350c537418f86dcdc3101e1c1d15748be770d24c2f25a15f23db1d3a805e274",
+      "bytes": 15735
+    },
+    {
+      "path": "JOURNAL.jsonl",
+      "sha256": "02eada5b44921d0eb6ca82f8661d807df841bfa444e267b1bacaa17069e450b1",
+      "bytes": 24913
+    },
+    {
+      "path": "ATTEMPTS.jsonl",
+      "sha256": "74e26a0e1a6f3adca6111a713f1c89559ac927d16229b84ad16d8b37508c8ea2",
+      "bytes": 14988
+    },
+    {
+      "path": "STUDY_RESULTS.json",
+      "sha256": "942e016e126902927ae0e3c11c71d8a38e633ea1818b56012a81b4aff141a358",
+      "bytes": 16215
+    },
+    {
+      "path": "RISK_TABLE.csv",
+      "sha256": "e8f21bc72594d85b070de9ffaa7f9949a2fa89f659a347aa4a61742698582612",
+      "bytes": 423
+    },
+    {
+      "path": "CLOCK_RECEIPT.json",
+      "sha256": "f7f43909e90ad3f5f40829d807ea7f5be83825ffb29ae2ee76152d18e869d123",
+      "bytes": 2390
+    },
+    {
+      "path": "CLOCK_RAW_OBSERVATION.jsonl",
+      "sha256": "6178eb35c6610470c66cce762e5a20f326977267cb05da56c2ea8c89ee6edd89",
+      "bytes": 587
+    }
+  ]
+}

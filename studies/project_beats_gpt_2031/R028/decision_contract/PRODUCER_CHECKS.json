@@ -1,0 +1,540 @@
+{
+  "counts": {
+    "groups_total": 15,
+    "groups_passed": 15,
+    "records": 16,
+    "decisions": 5,
+    "reviews": 6,
+    "model_executions": 1,
+    "evidence_records": 4,
+    "rejected_attempts": 31,
+    "failed": false
+  },
+  "checks": [
+    {
+      "name": "distinct_declared_objectives",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new_knowledge_temporal_gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "oracle_excess_is_separate_from_ex_ante_gap",
+      "passed": true,
+      "detail": {
+        "authorizes_action": false,
+        "certificate_applicability": "conditional_original_scope",
+        "new_evidence": [
+          {
+            "available_at": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "110",
+              "unit": "ms"
+            },
+            "context_id": "law-context-1",
+            "event_time": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "110",
+              "unit": "ms"
+            },
+            "evidence_id": "late_t_002",
+            "kind": "parameter_disclosure",
+            "observation_word": null,
+            "parameter_t": "1/50",
+            "received_at": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "120",
+              "unit": "ms"
+            },
+            "recipient_id": "GPT-study",
+            "source_trace": "synthetic explicit disclosure; not inferred from one outcome",
+            "target_id": null,
+            "truth": null
+          },
+          {
+            "available_at": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "121",
+              "unit": "ms"
+            },
+            "context_id": "law-context-1",
+            "event_time": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "99",
+              "unit": "ms"
+            },
+            "evidence_id": "truth_case_1",
+            "kind": "outcome",
+            "observation_word": null,
+            "parameter_t": null,
+            "received_at": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "122",
+              "unit": "ms"
+            },
+            "recipient_id": "GPT-study",
+            "source_trace": "synthetic later truth disclosure",
+            "target_id": "future-case-1",
+            "truth": 1
+          }
+        ],
+        "objective_audit": {
+          "best_value": "1/10",
+          "different_objective": false,
+          "expanded_feasible_set": false,
+          "feasible_policies": [
+            {
+              "policy_id": "A",
+              "q_majority": "0"
+            },
+            {
+              "policy_id": "M",
+              "q_majority": "1"
+            },
+            {
+              "policy_id": "q_3_4",
+              "q_majority": "3/4"
+            }
+          ],
+          "gap": "0",
+          "objective": "worst_absolute_risk",
+          "scope": "conditional counterfactual audit; does not rewrite original certificate",
+          "selected_value": "1/10",
+          "uses_frozen_information_set": true,
+          "values": [
+            [
+              "A",
+              "1/10"
+            ],
+            [
+              "M",
+              "11/100"
+            ],
+            [
+              "q_3_4",
+              "43/400"
+            ]
+          ]
+        },
+        "oracle_audit": {
+          "comparator_information": "knows t; not the original policy's information set",
+          "is_ex_ante_suboptimality_gap": false,
+          "oracle_excess": "3/100",
+          "oracle_risk": "7/100",
+          "selected_policy_risk": "1/10",
+          "t": "1/50"
+        },
+        "original_decision_sha256": "c43f870b001c1e1a372158ad48709dc837bad72fb6732ffd3d841af59a593c03",
+        "original_ex_ante_gap": "0",
+        "original_objective": "worst_absolute_risk",
+        "original_scope": "conditional_on_declared_model_information_loss_objective_feasible_set",
+        "realized_outcome_audit": {
+          "execution_id": "execution_case_1",
+          "execution_sha256": "efc7b07f7b1dd56be53f562457cab5f7c2905619a19522a89ef337c4c73dfa96",
+          "is_expected_risk": false,
+          "predicted_label": 0,
+          "realized_loss": "1",
+          "truth": 1
+        }
+      }
+    },
+    {
+      "name": "realized_loss_not_expected_risk",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "changed_objective_is_explicit_counterfactual",
+      "passed": true,
+      "detail": {
+        "best_value": "1/10",
+        "different_objective": true,
+        "expanded_feasible_set": false,
+        "feasible_policies": [
+          {
+            "policy_id": "A",
+            "q_majority": "0"
+          },
+          {
+            "policy_id": "M",
+            "q_majority": "1"
+          },
+          {
+            "policy_id": "q_3_4",
+            "q_majority": "3/4"
+          }
+        ],
+        "gap": "3/400",
+        "objective": "worst_absolute_risk",
+        "scope": "conditional counterfactual audit; does not rewrite original certificate",
+        "selected_value": "43/400",
+        "uses_frozen_information_set": true,
+        "values": [
+          [
+            "A",
+            "1/10"
+          ],
+          [
+            "M",
+            "11/100"
+          ],
+          [
+            "q_3_4",
+            "43/400"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "restricted_feasible_set_does_not_prove_global_optimality",
+      "passed": true,
+      "detail": {
+        "best_value": "1/10",
+        "different_objective": false,
+        "expanded_feasible_set": true,
+        "feasible_policies": [
+          {
+            "policy_id": "A",
+            "q_majority": "0"
+          },
+          {
+            "policy_id": "M",
+            "q_majority": "1"
+          },
+          {
+            "policy_id": "q_3_4",
+            "q_majority": "3/4"
+          }
+        ],
+        "gap": "3/400",
+        "objective": "worst_absolute_risk",
+        "scope": "conditional counterfactual audit; does not rewrite original certificate",
+        "selected_value": "43/400",
+        "uses_frozen_information_set": true,
+        "values": [
+          [
+            "A",
+            "1/10"
+          ],
+          [
+            "M",
+            "11/100"
+          ],
+          [
+            "q_3_4",
+            "43/400"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "policy_set_membership_ignores_enumeration_order",
+      "passed": true,
+      "detail": {
+        "best_value": "1/10",
+        "different_objective": false,
+        "expanded_feasible_set": false,
+        "feasible_policies": [
+          {
+            "policy_id": "q_3_4",
+            "q_majority": "3/4"
+          },
+          {
+            "policy_id": "M",
+            "q_majority": "1"
+          },
+          {
+            "policy_id": "A",
+            "q_majority": "0"
+          }
+        ],
+        "gap": "0",
+        "objective": "worst_absolute_risk",
+        "scope": "conditional counterfactual audit; does not rewrite original certificate",
+        "selected_value": "1/10",
+        "uses_frozen_information_set": true,
+        "values": [
+          [
+            "q_3_4",
+            "43/400"
+          ],
+          [
+            "M",
+            "11/100"
+          ],
+          [
+            "A",
+            "1/10"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "reflection_prepares_a_new_distinct_decision",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_snapshot_not_rewritten",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outside_model_invalidates_applicability_without_new_risk",
+      "passed": true,
+      "detail": {
+        "authorizes_action": false,
+        "certificate_applicability": "applicability_invalidated_by_declared_out_of_model_signal",
+        "new_evidence": [
+          {
+            "available_at": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "110",
+              "unit": "ms"
+            },
+            "context_id": "law-context-1",
+            "event_time": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "110",
+              "unit": "ms"
+            },
+            "evidence_id": "outside_t_003",
+            "kind": "parameter_disclosure",
+            "observation_word": null,
+            "parameter_t": "3/100",
+            "received_at": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "120",
+              "unit": "ms"
+            },
+            "recipient_id": "GPT-study",
+            "source_trace": "synthetic explicit disclosure; not inferred from one outcome",
+            "target_id": null,
+            "truth": null
+          }
+        ],
+        "objective_audit": {
+          "best_value": "1/10",
+          "different_objective": false,
+          "expanded_feasible_set": false,
+          "feasible_policies": [
+            {
+              "policy_id": "A",
+              "q_majority": "0"
+            },
+            {
+              "policy_id": "M",
+              "q_majority": "1"
+            },
+            {
+              "policy_id": "q_3_4",
+              "q_majority": "3/4"
+            }
+          ],
+          "gap": "0",
+          "objective": "worst_absolute_risk",
+          "scope": "conditional counterfactual audit; does not rewrite original certificate",
+          "selected_value": "1/10",
+          "uses_frozen_information_set": true,
+          "values": [
+            [
+              "A",
+              "1/10"
+            ],
+            [
+              "M",
+              "11/100"
+            ],
+            [
+              "q_3_4",
+              "43/400"
+            ]
+          ]
+        },
+        "oracle_audit": null,
+        "original_decision_sha256": "c43f870b001c1e1a372158ad48709dc837bad72fb6732ffd3d841af59a593c03",
+        "original_ex_ante_gap": "0",
+        "original_objective": "worst_absolute_risk",
+        "original_scope": "conditional_on_declared_model_information_loss_objective_feasible_set",
+        "realized_outcome_audit": null
+      }
+    },
+    {
+      "name": "identity_temporal_loss_model_and_oracle_leak_rejections",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact_R396_formulas_and_no_pointwise_optimization",
+      "passed": true,
+      "detail": [
+        {
+          "t": "0",
+          "policy": "A",
+          "risk": "1/10",
+          "oracle_risk": "1/10",
+          "oracle_excess": "0",
+          "J_absolute_on_original_set": "1/10",
+          "J_oracle_excess_on_original_set": "3/100"
+        },
+        {
+          "t": "0",
+          "policy": "M",
+          "risk": "11/100",
+          "oracle_risk": "1/10",
+          "oracle_excess": "1/100",
+          "J_absolute_on_original_set": "11/100",
+          "J_oracle_excess_on_original_set": "1/100"
+        },
+        {
+          "t": "0",
+          "policy": "q_3_4",
+          "risk": "43/400",
+          "oracle_risk": "1/10",
+          "oracle_excess": "3/400",
+          "J_absolute_on_original_set": "43/400",
+          "J_oracle_excess_on_original_set": "3/400"
+        },
+        {
+          "t": "1/200",
+          "policy": "A",
+          "risk": "1/10",
+          "oracle_risk": "1/10",
+          "oracle_excess": "0",
+          "J_absolute_on_original_set": "1/10",
+          "J_oracle_excess_on_original_set": "3/100"
+        },
+        {
+          "t": "1/200",
+          "policy": "M",
+          "risk": "1/10",
+          "oracle_risk": "1/10",
+          "oracle_excess": "0",
+          "J_absolute_on_original_set": "11/100",
+          "J_oracle_excess_on_original_set": "1/100"
+        },
+        {
+          "t": "1/200",
+          "policy": "q_3_4",
+          "risk": "1/10",
+          "oracle_risk": "1/10",
+          "oracle_excess": "0",
+          "J_absolute_on_original_set": "43/400",
+          "J_oracle_excess_on_original_set": "3/400"
+        },
+        {
+          "t": "1/50",
+          "policy": "A",
+          "risk": "1/10",
+          "oracle_risk": "7/100",
+          "oracle_excess": "3/100",
+          "J_absolute_on_original_set": "1/10",
+          "J_oracle_excess_on_original_set": "3/100"
+        },
+        {
+          "t": "1/50",
+          "policy": "M",
+          "risk": "7/100",
+          "oracle_risk": "7/100",
+          "oracle_excess": "0",
+          "J_absolute_on_original_set": "11/100",
+          "J_oracle_excess_on_original_set": "1/100"
+        },
+        {
+          "t": "1/50",
+          "policy": "q_3_4",
+          "risk": "31/400",
+          "oracle_risk": "7/100",
+          "oracle_excess": "3/400",
+          "J_absolute_on_original_set": "43/400",
+          "J_oracle_excess_on_original_set": "3/400"
+        }
+      ]
+    },
+    {
+      "name": "clock_uncertainty_does_not_authorize_action",
+      "passed": true,
+      "detail": {
+        "assessment": {
+          "authorizes_action": false,
+          "deadline": {
+            "clock": "observer-clock",
+            "epoch": "epoch-0",
+            "tick": "100",
+            "unit": "ms"
+          },
+          "reason": "event interval crosses deadline",
+          "receipt_id": "completion-receipt",
+          "receipt_sha256": "1bd5fa77d258cf2ce6435e3431578db1c92b3d1a8f8731ee2cde7936766e1db0",
+          "status": "indeterminate"
+        },
+        "authorizes_action": false,
+        "original_information_unchanged": true,
+        "receipt_snapshot": {
+          "authorizes_action": false,
+          "calibration_sha256": "76b4000d0f8cd8831e9fe5f7bc58584950834b93b15de34219bdb386455c49cf",
+          "calibration_snapshot": "{\"available_at\":{\"clock\":\"observer-clock\",\"epoch\":\"epoch-0\",\"tick\":\"0\",\"unit\":\"ms\"},\"calibration_id\":\"completion-map\",\"modulus\":null,\"offset\":{\"high\":\"1\",\"low\":\"-1\"},\"rate\":{\"high\":\"1\",\"low\":\"1\"},\"received_at\":{\"clock\":\"observer-clock\",\"epoch\":\"epoch-0\",\"tick\":\"0\",\"unit\":\"ms\"},\"reference_clock\":\"observer-clock\",\"reference_epoch\":\"epoch-0\",\"reference_unit\":\"ms\",\"source_clock\":\"processor-counter\",\"source_epoch\":\"boot-0\",\"source_generation\":\"generation-0\",\"source_max\":200,\"source_min\":0,\"source_trace\":\"synthetic completion calibration\",\"source_unit\":\"tick\",\"version\":\"1\"}",
+          "observation_id": "completion-D-clock",
+          "observation_sha256": "6178eb35c6610470c66cce762e5a20f326977267cb05da56c2ea8c89ee6edd89",
+          "query_cutoff": {
+            "clock": "observer-clock",
+            "epoch": "epoch-0",
+            "tick": "105",
+            "unit": "ms"
+          },
+          "raw_observation": "{\"record\":{\"available_at\":{\"clock\":\"observer-clock\",\"epoch\":\"epoch-0\",\"tick\":104},\"event_time\":{\"clock\":\"processor-counter\",\"epoch\":\"boot-0\",\"tick\":100},\"observer_id\":\"processor\",\"received_at\":{\"clock\":\"observer-clock\",\"epoch\":\"epoch-0\",\"tick\":105},\"recipient_id\":\"GPT-study\",\"record_id\":\"completion-D-clock\",\"reference\":{\"name\":\"decision-completion:D_clock_audit\",\"version\":\"e53e45fb194408dcdcbd912fd6201595f6968595c3466ed86c8bbd6d36ece6ee\"},\"source_kind\":\"physical_measurement\",\"source_trace\":\"synthetic completion record\",\"value\":\"finished\"},\"record_type\":\"Observation\",\"sequence\":1}\n",
+          "receipt_id": "completion-receipt",
+          "reference_interval": {
+            "high": "101",
+            "low": "99"
+          },
+          "source_context": {
+            "available_at": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "0",
+              "unit": "ms"
+            },
+            "cycles": null,
+            "generation": "generation-0",
+            "observation_id": null,
+            "observation_sha256": null,
+            "received_at": {
+              "clock": "observer-clock",
+              "epoch": "epoch-0",
+              "tick": "0",
+              "unit": "ms"
+            },
+            "source_trace": "synthetic generation context",
+            "unit": "tick"
+          },
+          "status": "translated",
+          "unwrapped_tick": 100
+        },
+        "temporal_role": "retrospective audit of completion event, not retroactive actuation"
+      }
+    },
+    {
+      "name": "strict_numeric_parameters",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_records_preserve_no_external_authority",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

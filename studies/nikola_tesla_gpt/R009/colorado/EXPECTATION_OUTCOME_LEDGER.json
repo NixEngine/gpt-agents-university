@@ -1,0 +1,196 @@
+{
+  "kind": "historical_reconstruction",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "edition_year": 1978,
+  "date_precision": "entry day",
+  "original_timestamp_authentication": false,
+  "user_formulation": {
+    "author": "Junior",
+    "text": "Prepare-se antes. Aja durante. Reflita depois.",
+    "role": "current research index, not attributed to Tesla"
+  },
+  "records": [
+    {
+      "id": "T009-01",
+      "pdf_pages": [
+        109
+      ],
+      "entry_date": "1899-07-30",
+      "kind": "historical_observation_and_inference",
+      "content": "Visible streamers on wire coexist with failure of gap between large balls; author infers energy/curvature/potential differences.",
+      "qualification": "Surface field differs from potential; dynamic voltage distribution remains a separate question.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-02",
+      "pdf_pages": [
+        109
+      ],
+      "entry_date": "1899-07-30",
+      "kind": "historical_performance_claim",
+      "content": "Author reports streamers can reduce signaling distance to a quarter or less.",
+      "qualification": "No full event-distance measurements or comparison series supplied in excerpt.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-03",
+      "pdf_pages": [
+        110
+      ],
+      "entry_date": "1899-07-30",
+      "kind": "intervention_and_response",
+      "content": "Connection changes and heavy conductor alter appearance of arrester sparks despite strong discharges elsewhere.",
+      "qualification": "Spectral filtering/harmonic interpretation belongs to author; no independent measured spectrum in excerpt.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-04",
+      "pdf_pages": [
+        111
+      ],
+      "entry_date": "1899-07-30",
+      "kind": "expectation_and_design",
+      "content": "Stationary waves are hoped for; a matching receiving coil is designed using declared240000/s and half-wavelength wire length.",
+      "qualification": "Hope/design is not proof of stationary waves. Period/frequency wording retained.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-05",
+      "pdf_pages": [
+        111
+      ],
+      "entry_date": "1899-07-30",
+      "kind": "conditional_arithmetic_discrepancy",
+      "content": "Printed inverse LC expression gives879.524 historical cm while result is printed9000cm.",
+      "qualification": "Manuscript absent; origin of discrepancy unknown.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-06",
+      "pdf_pages": [
+        112
+      ],
+      "entry_date": "1899-07-30",
+      "kind": "reported_measurement",
+      "content": "Weston voltmeter gives settled122/126/130V from102V for three capacitances; initial peak higher.",
+      "qualification": "Peak magnitude, duration, instrument response and time series absent.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-07",
+      "pdf_pages": [
+        113
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "comparative_measurement",
+      "content": "Deflection normalized by bottle count and applied voltage; new/old capacitance ratio about0.3.",
+      "qualification": "Only reported averages, not individual three readings, provided.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-08",
+      "pdf_pages": [
+        114
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "proxy_failure_and_revision",
+      "content": "Mass/area predicts thickness ratio~1.3; breaking bottles indicates~3; heavy uneven bottoms identified as confounder.",
+      "qualification": "Neither uniform density nor complete thickness distribution measured in excerpt.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-09",
+      "pdf_pages": [
+        114
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "criterion_selection",
+      "content": "Author emphasizes weakest spot because rupture begins there.",
+      "qualification": "Average thickness and weakest-region criterion answer different questions.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-10",
+      "pdf_pages": [
+        114
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "conditional_material_inference",
+      "content": "Author estimates~55% greater specific inductive capacity from geometry, capacitance and thickness.",
+      "qualification": "Conditional on simplified geometry and thickness estimates; not a modern independently validated material characterization.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-11",
+      "pdf_pages": [
+        114,
+        115
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "alternative_selection",
+      "content": "Vichy bottles attractive but insufficient capacitance for intended two-set topology; Maniton selected.",
+      "qualification": "Criterion depends on circuit arrangement. No numeric regret computed.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-12",
+      "pdf_pages": [
+        115
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "failure_dependence_observation",
+      "content": "Seven bottles tested; three break after some time at22500V; one rupture followed by others.",
+      "qualification": "Electrical oscillations and mechanical concussion remain candidate causes. Do not assume independent failures.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-13",
+      "pdf_pages": [
+        115
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "historical_safety_inference",
+      "content": "Author concludes two sets in series would withstand at least30000V.",
+      "qualification": "Reported tests were at144Hz; inference is not a reproduced rating or qualification at240kHz.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-14",
+      "pdf_pages": [
+        115,
+        116
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "design_objective_and_proposal",
+      "content": "Distributed capacitance produces local charge motion; segmentation with series capacitors proposed to favor terminal transfer.",
+      "qualification": "Internal reactive storage is not automatically irreversible dissipation; no efficiency experiment executed here.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    },
+    {
+      "id": "T009-15",
+      "pdf_pages": [
+        116
+      ],
+      "entry_date": "1899-07-31",
+      "kind": "open_continuation",
+      "content": "Author starts to discuss a possible benefit from close turns near terminal C.",
+      "qualification": "Continuation lies on unread PDF117; outcome not inferred.",
+      "precise_event_time": null,
+      "precise_original_recording_time": null
+    }
+  ]
+}

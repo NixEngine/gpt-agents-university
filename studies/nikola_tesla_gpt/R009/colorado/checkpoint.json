@@ -1,0 +1,22 @@
+{
+  "round": "Tesla R009",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "completed_pdf_pages": [
+    109,
+    116
+  ],
+  "completed_printed_pages": [
+    114,
+    121
+  ],
+  "text_lines_read": 378,
+  "full_page_images_inspected": 8,
+  "detail_images_inspected": 5,
+  "arithmetic_groups": 10,
+  "historical_entry_in_progress": "1899-07-31",
+  "next_pdf_page": 117,
+  "next_printed_page": 122,
+  "last_context": "Potential advantage of closely spaced turns near terminal C; sentence continues on next page.",
+  "read_next_page": false,
+  "remote_publication_by_this_agent": false
+}

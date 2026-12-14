@@ -50,3 +50,9 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R008 — frequência, configuração e mecanismo de relógio
 
 [Colorado Springs PDF101–108](R008/colorado/ESTUDO_COLORADO_R008.md) · [Cobertura](R008/colorado/coverage.json). Entradas25–30/07/1899;390linhas,8páginas e4ampliações inspecionadas;8grupos de recálculos. Mesma frequência nominal com C×4 e L÷4; taxas do mecanismo de relógio; calibração estática/dinâmica. PróximaPDF109, impressa114. A PDF101 inicia25/07, agora confirmado no impresso. [BVG](https://drive.google.com/drive/folders/1mg3FSUdV4ji7EwuabS6zSUEmR8NjZcxX).
+
+
+
+## R009 — indicadores, inspeção e revisão
+
+[Colorado Springs PDF109–116](R009/colorado/ESTUDO_COLORADO_R009.md) · [Cobertura](R009/colorado/coverage.json). Entradas30–31/07/1899;378linhas,8páginas e5ampliações inspecionadas,10grupos de recálculos. Estimativa de espessura por peso/área revisada após inspeção; transitório e estabilização; rupturas possivelmente dependentes; discrepância LC preservada com conversão NBS/NIST. PróximaPDF117, impressa122. [BVG](https://drive.google.com/drive/folders/1Is1wY_s7tw-rygcxk97xbg8KRPbTV2CK).

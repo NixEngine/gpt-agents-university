@@ -1,0 +1,737 @@
+[
+  {
+    "q": "0",
+    "t": "0",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "1/1000",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "1/500",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "3/1000",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "1/250",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "1/200",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "3/500",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "7/1000",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "1/125",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "9/1000",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "1/100",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "11/1000",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "3/250",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "13/1000",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "7/500",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "3/200",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "2/125",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "17/1000",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "9/500",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "19/1000",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "0",
+    "t": "1/50",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "0",
+    "expected_risk": "41/400",
+    "producer_risk": "41/400",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "1/1000",
+    "expected_risk": "51/500",
+    "producer_risk": "51/500",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "1/500",
+    "expected_risk": "203/2000",
+    "producer_risk": "203/2000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "3/1000",
+    "expected_risk": "101/1000",
+    "producer_risk": "101/1000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "1/250",
+    "expected_risk": "201/2000",
+    "producer_risk": "201/2000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "1/200",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "3/500",
+    "expected_risk": "199/2000",
+    "producer_risk": "199/2000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "7/1000",
+    "expected_risk": "99/1000",
+    "producer_risk": "99/1000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "1/125",
+    "expected_risk": "197/2000",
+    "producer_risk": "197/2000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "9/1000",
+    "expected_risk": "49/500",
+    "producer_risk": "49/500",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "1/100",
+    "expected_risk": "39/400",
+    "producer_risk": "39/400",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "11/1000",
+    "expected_risk": "97/1000",
+    "producer_risk": "97/1000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "3/250",
+    "expected_risk": "193/2000",
+    "producer_risk": "193/2000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "13/1000",
+    "expected_risk": "12/125",
+    "producer_risk": "12/125",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "7/500",
+    "expected_risk": "191/2000",
+    "producer_risk": "191/2000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "3/200",
+    "expected_risk": "19/200",
+    "producer_risk": "19/200",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "2/125",
+    "expected_risk": "189/2000",
+    "producer_risk": "189/2000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "17/1000",
+    "expected_risk": "47/500",
+    "producer_risk": "47/500",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "9/500",
+    "expected_risk": "187/2000",
+    "producer_risk": "187/2000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "19/1000",
+    "expected_risk": "93/1000",
+    "producer_risk": "93/1000",
+    "passed": true
+  },
+  {
+    "q": "1/4",
+    "t": "1/50",
+    "expected_risk": "37/400",
+    "producer_risk": "37/400",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "0",
+    "expected_risk": "21/200",
+    "producer_risk": "21/200",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "1/1000",
+    "expected_risk": "13/125",
+    "producer_risk": "13/125",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "1/500",
+    "expected_risk": "103/1000",
+    "producer_risk": "103/1000",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "3/1000",
+    "expected_risk": "51/500",
+    "producer_risk": "51/500",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "1/250",
+    "expected_risk": "101/1000",
+    "producer_risk": "101/1000",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "1/200",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "3/500",
+    "expected_risk": "99/1000",
+    "producer_risk": "99/1000",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "7/1000",
+    "expected_risk": "49/500",
+    "producer_risk": "49/500",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "1/125",
+    "expected_risk": "97/1000",
+    "producer_risk": "97/1000",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "9/1000",
+    "expected_risk": "12/125",
+    "producer_risk": "12/125",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "1/100",
+    "expected_risk": "19/200",
+    "producer_risk": "19/200",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "11/1000",
+    "expected_risk": "47/500",
+    "producer_risk": "47/500",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "3/250",
+    "expected_risk": "93/1000",
+    "producer_risk": "93/1000",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "13/1000",
+    "expected_risk": "23/250",
+    "producer_risk": "23/250",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "7/500",
+    "expected_risk": "91/1000",
+    "producer_risk": "91/1000",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "3/200",
+    "expected_risk": "9/100",
+    "producer_risk": "9/100",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "2/125",
+    "expected_risk": "89/1000",
+    "producer_risk": "89/1000",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "17/1000",
+    "expected_risk": "11/125",
+    "producer_risk": "11/125",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "9/500",
+    "expected_risk": "87/1000",
+    "producer_risk": "87/1000",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "19/1000",
+    "expected_risk": "43/500",
+    "producer_risk": "43/500",
+    "passed": true
+  },
+  {
+    "q": "1/2",
+    "t": "1/50",
+    "expected_risk": "17/200",
+    "producer_risk": "17/200",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "0",
+    "expected_risk": "43/400",
+    "producer_risk": "43/400",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "1/1000",
+    "expected_risk": "53/500",
+    "producer_risk": "53/500",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "1/500",
+    "expected_risk": "209/2000",
+    "producer_risk": "209/2000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "3/1000",
+    "expected_risk": "103/1000",
+    "producer_risk": "103/1000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "1/250",
+    "expected_risk": "203/2000",
+    "producer_risk": "203/2000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "1/200",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "3/500",
+    "expected_risk": "197/2000",
+    "producer_risk": "197/2000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "7/1000",
+    "expected_risk": "97/1000",
+    "producer_risk": "97/1000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "1/125",
+    "expected_risk": "191/2000",
+    "producer_risk": "191/2000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "9/1000",
+    "expected_risk": "47/500",
+    "producer_risk": "47/500",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "1/100",
+    "expected_risk": "37/400",
+    "producer_risk": "37/400",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "11/1000",
+    "expected_risk": "91/1000",
+    "producer_risk": "91/1000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "3/250",
+    "expected_risk": "179/2000",
+    "producer_risk": "179/2000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "13/1000",
+    "expected_risk": "11/125",
+    "producer_risk": "11/125",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "7/500",
+    "expected_risk": "173/2000",
+    "producer_risk": "173/2000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "3/200",
+    "expected_risk": "17/200",
+    "producer_risk": "17/200",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "2/125",
+    "expected_risk": "167/2000",
+    "producer_risk": "167/2000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "17/1000",
+    "expected_risk": "41/500",
+    "producer_risk": "41/500",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "9/500",
+    "expected_risk": "161/2000",
+    "producer_risk": "161/2000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "19/1000",
+    "expected_risk": "79/1000",
+    "producer_risk": "79/1000",
+    "passed": true
+  },
+  {
+    "q": "3/4",
+    "t": "1/50",
+    "expected_risk": "31/400",
+    "producer_risk": "31/400",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "0",
+    "expected_risk": "11/100",
+    "producer_risk": "11/100",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "1/1000",
+    "expected_risk": "27/250",
+    "producer_risk": "27/250",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "1/500",
+    "expected_risk": "53/500",
+    "producer_risk": "53/500",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "3/1000",
+    "expected_risk": "13/125",
+    "producer_risk": "13/125",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "1/250",
+    "expected_risk": "51/500",
+    "producer_risk": "51/500",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "1/200",
+    "expected_risk": "1/10",
+    "producer_risk": "1/10",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "3/500",
+    "expected_risk": "49/500",
+    "producer_risk": "49/500",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "7/1000",
+    "expected_risk": "12/125",
+    "producer_risk": "12/125",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "1/125",
+    "expected_risk": "47/500",
+    "producer_risk": "47/500",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "9/1000",
+    "expected_risk": "23/250",
+    "producer_risk": "23/250",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "1/100",
+    "expected_risk": "9/100",
+    "producer_risk": "9/100",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "11/1000",
+    "expected_risk": "11/125",
+    "producer_risk": "11/125",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "3/250",
+    "expected_risk": "43/500",
+    "producer_risk": "43/500",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "13/1000",
+    "expected_risk": "21/250",
+    "producer_risk": "21/250",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "7/500",
+    "expected_risk": "41/500",
+    "producer_risk": "41/500",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "3/200",
+    "expected_risk": "2/25",
+    "producer_risk": "2/25",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "2/125",
+    "expected_risk": "39/500",
+    "producer_risk": "39/500",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "17/1000",
+    "expected_risk": "19/250",
+    "producer_risk": "19/250",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "9/500",
+    "expected_risk": "37/500",
+    "producer_risk": "37/500",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "19/1000",
+    "expected_risk": "9/125",
+    "producer_risk": "9/125",
+    "passed": true
+  },
+  {
+    "q": "1",
+    "t": "1/50",
+    "expected_risk": "7/100",
+    "producer_risk": "7/100",
+    "passed": true
+  }
+]

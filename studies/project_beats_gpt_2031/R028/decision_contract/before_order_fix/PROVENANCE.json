@@ -1,0 +1,45 @@
+{
+  "round": "GPT2031_R028",
+  "kind": "finite_synthetic_decision_commitment_review_contract",
+  "original_R396_deduction": "Coordenação GPT R395/R396",
+  "prior_reproduction": "GPT.2031 R027",
+  "user_formulation": {
+    "author": "Júnior",
+    "text": "Prepare-se antes. Aja durante. Reflita depois."
+  },
+  "model": "R396 fixed policies q, symmetric 0-1 loss; t within [0,1/50]",
+  "probabilities": "declared synthetic law, not learned from physical observations",
+  "physical_validation": false,
+  "hardware_authority": false,
+  "code_sha256": "2748bcdd6b335d15628c606626601f3530f8b8b3468caf7150d7c5ccf59b33c5",
+  "runner_sha256": "5e814c779c302cb88a933cb8bd2802c3a3a45dbbec59f5b0a190be93dace0b12",
+  "clock_dependency": {
+    "source_round": "R027",
+    "original_path": "work/R027/clock_contract/clock_contract.py",
+    "copied_path": "vendor/r027/clock_contract.py",
+    "sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c",
+    "copy_byte_identical_to_original": true,
+    "purpose": "standalone deadline audit using frozen clock contract"
+  },
+  "review_status": "initial producer frozen; independent review pending",
+  "first_producer_run": {
+    "groups_passed": 14,
+    "groups_total": 14,
+    "decisions": 5,
+    "reviews": 5,
+    "model_executions": 1,
+    "evidence_records": 4,
+    "rejected_attempts": 31,
+    "failure": false
+  },
+  "unchanged_sources": [
+    {
+      "path": "work/R027/coordination_r396/ESTUDO_R396_R027.md",
+      "sha256": "345c82efd3c9b5e9199633f48fe1036e463309fa62f895d0abfec0a254277108"
+    },
+    {
+      "path": "work/R027/coordination_r396/reproduce_r396.py",
+      "sha256": "e710bddcd9337ab31b0c9c4350bcf38fefbe6571c20797ed620b25928b298c50"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "round": "GPT2031_R028",
+  "kind": "finite_synthetic_decision_commitment_review_contract",
+  "original_R396_deduction": "Coordenação GPT R395/R396",
+  "prior_reproduction": "GPT.2031 R027",
+  "user_formulation": {
+    "author": "Júnior",
+    "text": "Prepare-se antes. Aja durante. Reflita depois."
+  },
+  "model": "R396 fixed policies q, symmetric 0-1 loss; t within [0,1/50]",
+  "probabilities": "declared synthetic law, not learned from physical observations",
+  "physical_validation": false,
+  "hardware_authority": false,
+  "code_sha256": "249b66f91c64cabee85318e6d43447c50c0ac49d52a86313c155826e1c151e95",
+  "runner_sha256": "7c10fbcb676b6666429955df61c63b28859a91b832a3382933661e02ffdca27d",
+  "clock_dependency": {
+    "source_round": "R027",
+    "original_path": "work/R027/clock_contract/clock_contract.py",
+    "copied_path": "vendor/r027/clock_contract.py",
+    "sha256": "e17989ccc8c33280ebfa85f0869b38f91215adb68f27d38d7fc98db77cdce29c",
+    "copy_byte_identical_to_original": true,
+    "purpose": "standalone deadline audit using frozen clock contract"
+  },
+  "review_status": "independent reordering counterexample corrected; final independent verification pending",
+  "first_producer_run": {
+    "groups_passed": 14,
+    "groups_total": 14,
+    "decisions": 5,
+    "reviews": 5,
+    "model_executions": 1,
+    "evidence_records": 4,
+    "rejected_attempts": 31,
+    "failure": false
+  },
+  "unchanged_sources": [
+    {
+      "path": "work/R027/coordination_r396/ESTUDO_R396_R027.md",
+      "sha256": "345c82efd3c9b5e9199633f48fe1036e463309fa62f895d0abfec0a254277108"
+    },
+    {
+      "path": "work/R027/coordination_r396/reproduce_r396.py",
+      "sha256": "e710bddcd9337ab31b0c9c4350bcf38fefbe6571c20797ed620b25928b298c50"
+    }
+  ],
+  "initial_snapshot": "before_order_fix/",
+  "independent_counterexample": {
+    "path": "../decision_review/COUNTEREXAMPLE_REORDER.json",
+    "sha256": "35cbe2ac5e7f4592b0183299580eb13514b0498cfba8a91609a35cbeb6fef75a",
+    "finding": "same feasible membership reordered was incorrectly flagged as expanded",
+    "correction": "compare ID-to-Policy maps, preserving list enumeration separately in payload"
+  },
+  "corrected_producer_run": {
+    "groups_passed": 15,
+    "groups_total": 15,
+    "decisions": 5,
+    "reviews": 6,
+    "model_executions": 1,
+    "evidence_records": 4,
+    "records": 16,
+    "rejected_attempts": 31,
+    "failure": false
+  }
+}

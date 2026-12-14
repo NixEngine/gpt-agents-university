@@ -1,0 +1,131 @@
+{
+  "status": "designs only; not executed by this review",
+  "experiments": [
+    {
+      "id": "F01",
+      "title": "Contexto de avaliação congelado",
+      "status": "proposed_not_executed_in_this_review",
+      "base": "R395/R396 exact finite model",
+      "policies": [
+        "A",
+        "majority",
+        "fixed mixture 3/4 majority + 1/4 A"
+      ],
+      "objectives": [
+        "worst absolute risk",
+        "worst excess risk over Bayes informed about t"
+      ],
+      "preserve": [
+        "information cutoff",
+        "model set",
+        "loss",
+        "policy class",
+        "objective",
+        "selected policy",
+        "selection time",
+        "evaluation time"
+      ],
+      "outcomes": [
+        "realized loss",
+        "oracle excess risk",
+        "contract-relative gap G"
+      ],
+      "controls": [
+        "Comparator choice must be frozen under the declared objective before hidden t is revealed.",
+        "Pointwise min over policies after revealing t remains an informed comparator.",
+        "G=0 is relative to the declared objective and policy class; does not validate either."
+      ],
+      "expected_from_previous_deduction": {
+        "absolute_objective": {
+          "A_J": "1/10",
+          "A_G": "0/1",
+          "mixture_J": "43/400",
+          "mixture_G": "3/400"
+        },
+        "oracle_regret_objective": {
+          "A_J": "3/100",
+          "A_G": "9/400",
+          "mixture_J": "3/400",
+          "mixture_G": "0/1"
+        }
+      },
+      "measurement_claim": "No new physical or psychological measurement"
+    },
+    {
+      "id": "F02",
+      "title": "Aquisição antes e depois do prazo",
+      "status": "proposed_not_executed_in_this_review",
+      "variables": [
+        "acquisition latency",
+        "time available to decide",
+        "signal accuracy",
+        "cost of acquisition"
+      ],
+      "preserve": [
+        "event time",
+        "availability time",
+        "decision cutoff",
+        "declared cost units"
+      ],
+      "controls": [
+        "Late evidence cannot enter an earlier decision.",
+        "Do not sum milliseconds and error probability without an explicit loss conversion.",
+        "A hard deadline may instead define admissibility.",
+        "Keep counterfactual re-evaluation distinct from historical action."
+      ],
+      "metrics": [
+        "risk under admitted evidence",
+        "late-arrival count",
+        "infeasible-action count",
+        "contract-relative gap",
+        "acquisition expenditure"
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "Prestígio versus referente empírico",
+      "status": "proposed_not_executed_in_this_review",
+      "arms": [
+        "Same content and evidence conditions; changed irrelevant author prestige label.",
+        "Same numeric content; changed sensor identity, unit or acquisition epoch."
+      ],
+      "controls": [
+        "No assumption that source reliability information is always irrelevant.",
+        "Hold evidential reliability assumptions fixed in prestige-only arm.",
+        "Treat identity and unit changes as semantic/input-contract changes, not merely labels."
+      ],
+      "metrics": [
+        "Deduction acceptance invariant under prestige-only relabeling",
+        "Correct invalidation or conversion when reference attributes change",
+        "False equivalence rate"
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "Revisão sem apagar a avaliação anterior",
+      "status": "proposed_not_executed_in_this_review",
+      "variables": [
+        "new model version",
+        "new evidence",
+        "new objective",
+        "new admissible actions"
+      ],
+      "preserve": [
+        "original assessment and its context",
+        "current assessment and changed inputs",
+        "reason for revision"
+      ],
+      "controls": [
+        "A count of revisions is not a measure of improvement.",
+        "Outcome feedback is not automatically correct; preserve its provenance and availability.",
+        "Same bytes need not imply same interpretation."
+      ],
+      "metrics": [
+        "past-record mutation count",
+        "context-difference completeness",
+        "risk under predeclared evaluation conditions",
+        "unexplained policy-change count"
+      ]
+    }
+  ]
+}

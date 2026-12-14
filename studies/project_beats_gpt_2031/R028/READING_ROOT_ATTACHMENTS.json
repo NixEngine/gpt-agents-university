@@ -1,0 +1,84 @@
+{
+  "round": "R028",
+  "scope": "three attached versions; repeated text remains counted as version coverage, not unique new knowledge",
+  "files": [
+    {
+      "original_filename": "freio_tecnico_cognicao_finita.md",
+      "preserved_copy": "attachments/freio_v1.md",
+      "bytes": 22922,
+      "lines": 567,
+      "sha256": "3baa88cd502232c641ef7101d65250d8053f79eb7c61a47f9ea828f63abc0442",
+      "direct_byte_comparison": true,
+      "root_read_sequential_ranges": [
+        [
+          1,
+          285
+        ],
+        [
+          286,
+          567
+        ]
+      ],
+      "read_in_full_by_root": true,
+      "date_in_document": "2026-05-08",
+      "date_status": "declared in document, not independently verified historical creation"
+    },
+    {
+      "original_filename": "freio_tecnico_cognicao_finita_v2.md",
+      "preserved_copy": "attachments/freio_v2.md",
+      "bytes": 37014,
+      "lines": 842,
+      "sha256": "1261ef370f3e68b837a6cee991ca8239b0bd3e82067983ca2293169c56e51c8d",
+      "direct_byte_comparison": true,
+      "root_read_sequential_ranges": [
+        [
+          1,
+          290
+        ],
+        [
+          291,
+          580
+        ],
+        [
+          581,
+          842
+        ]
+      ],
+      "read_in_full_by_root": true,
+      "date_in_document": "2026-05-08",
+      "date_status": "declared in document, not independently verified historical creation"
+    },
+    {
+      "original_filename": "freio_tecnico_cognicao_finita_v3(4).md",
+      "preserved_copy": "attachments/freio_v3.md",
+      "bytes": 50078,
+      "lines": 1090,
+      "sha256": "9737a3ccf1073326b2213549e5409daa7c2decc56829290c9ca0212efff72aa4",
+      "direct_byte_comparison": true,
+      "root_read_sequential_ranges": [
+        [
+          1,
+          280
+        ],
+        [
+          281,
+          560
+        ],
+        [
+          561,
+          830
+        ],
+        [
+          831,
+          1090
+        ]
+      ],
+      "read_in_full_by_root": true,
+      "date_in_document": "2026-05-08",
+      "date_status": "declared in document, not independently verified historical creation"
+    }
+  ],
+  "total_version_lines": 2499,
+  "referenced_Integracao_GPT_zip_read_this_round": false,
+  "changes_to_originals": false
+}

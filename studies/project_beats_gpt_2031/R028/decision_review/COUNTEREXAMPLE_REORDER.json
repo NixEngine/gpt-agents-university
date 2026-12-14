@@ -1,0 +1,137 @@
+{
+  "case": "same_feasible_set_reordered",
+  "original_ids": [
+    "A",
+    "M",
+    "Q"
+  ],
+  "review_ids": [
+    "Q",
+    "M",
+    "A"
+  ],
+  "expected_expanded_flag": false,
+  "actual_expanded_flag": true,
+  "gap": "0",
+  "producer_code_sha256": "2748bcdd6b335d15628c606626601f3530f8b8b3468caf7150d7c5ccf59b33c5",
+  "original_decision": {
+    "decision_id": "D",
+    "observer_id": "O",
+    "context_id": "C",
+    "target_id": "target",
+    "issued_at": {
+      "clock": "clock",
+      "epoch": "epoch",
+      "unit": "ms",
+      "tick": "10"
+    },
+    "evidence_cutoff": {
+      "clock": "clock",
+      "epoch": "epoch",
+      "unit": "ms",
+      "tick": "10"
+    },
+    "action_deadline": {
+      "clock": "clock",
+      "epoch": "epoch",
+      "unit": "ms",
+      "tick": "20"
+    },
+    "model": {
+      "model_id": "model",
+      "version": "1",
+      "definition_json": "{\"family\":\"R396\",\"loss_assumed\":\"symmetric_0_1\",\"oracle\":\"min(1/10,11/100-2*t)\",\"oracle_information\":\"knows true t\",\"origin\":\"Coordenacao GPT R395/R396; reproduced R027\",\"policy_information\":\"fixed q cannot depend on unknown t or current observation word\",\"risk_A\":\"1/10\",\"risk_M\":\"11/100-2*t\",\"risk_q\":\"1/10+q*(1/100-2*t)\",\"t_domain\":[\"0\",\"1/50\"],\"truth_prior\":\"1/2\"}",
+      "available_at": {
+        "clock": "clock",
+        "epoch": "epoch",
+        "unit": "ms",
+        "tick": "0"
+      },
+      "received_at": {
+        "clock": "clock",
+        "epoch": "epoch",
+        "unit": "ms",
+        "tick": "0"
+      },
+      "source_trace": "synthetic"
+    },
+    "loss": {
+      "loss_id": "loss",
+      "version": "1",
+      "matrix": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "available_at": {
+        "clock": "clock",
+        "epoch": "epoch",
+        "unit": "ms",
+        "tick": "0"
+      },
+      "received_at": {
+        "clock": "clock",
+        "epoch": "epoch",
+        "unit": "ms",
+        "tick": "0"
+      }
+    },
+    "information": [],
+    "admitted_t": {
+      "low": "0",
+      "high": "1/50"
+    },
+    "objective": "worst_absolute_risk",
+    "feasible_policies": [
+      {
+        "policy_id": "A",
+        "q_majority": "0"
+      },
+      {
+        "policy_id": "M",
+        "q_majority": "1"
+      },
+      {
+        "policy_id": "Q",
+        "q_majority": "3/4"
+      }
+    ],
+    "chosen_policy_id": "A",
+    "objective_values": [
+      [
+        "A",
+        "1/10"
+      ],
+      [
+        "M",
+        "11/100"
+      ],
+      [
+        "Q",
+        "43/400"
+      ]
+    ],
+    "best_declared_value": "1/10",
+    "chosen_value": "1/10",
+    "ex_ante_suboptimality_gap": "0",
+    "certificate_scope": "conditional_on_declared_model_information_loss_objective_feasible_set",
+    "authorizes_action": false
+  },
+  "review": {
+    "review_id": "R",
+    "decision_id": "D",
+    "decision_sha256": "51f17cded7d3473c5a3ba87032920a3a737ed120a43c8c72fa85a4d83a29a615",
+    "recorded_at": {
+      "clock": "clock",
+      "epoch": "epoch",
+      "unit": "ms",
+      "tick": "21"
+    },
+    "body_json": "{\"authorizes_action\":false,\"certificate_applicability\":\"conditional_original_scope\",\"new_evidence\":[],\"objective_audit\":{\"best_value\":\"1/10\",\"different_objective\":false,\"expanded_feasible_set\":true,\"feasible_policies\":[{\"policy_id\":\"Q\",\"q_majority\":\"3/4\"},{\"policy_id\":\"M\",\"q_majority\":\"1\"},{\"policy_id\":\"A\",\"q_majority\":\"0\"}],\"gap\":\"0\",\"objective\":\"worst_absolute_risk\",\"scope\":\"conditional counterfactual audit; does not rewrite original certificate\",\"selected_value\":\"1/10\",\"uses_frozen_information_set\":true,\"values\":[[\"Q\",\"43/400\"],[\"M\",\"11/100\"],[\"A\",\"1/10\"]]},\"oracle_audit\":null,\"original_decision_sha256\":\"51f17cded7d3473c5a3ba87032920a3a737ed120a43c8c72fa85a4d83a29a615\",\"original_ex_ante_gap\":\"0\",\"original_objective\":\"worst_absolute_risk\",\"original_scope\":\"conditional_on_declared_model_information_loss_objective_feasible_set\",\"realized_outcome_audit\":null}"
+  }
+}

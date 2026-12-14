@@ -1,0 +1,195 @@
+{
+  "round": "GPT2031_R028",
+  "tesla_round": "R009",
+  "date_local": "2026-12-13",
+  "timezone": "America/Sao_Paulo",
+  "previous_closed_commit": "d7c8c7ea5e8038ec39d0906fd2b9f67a3ac1ae49",
+  "status": "finite_round_complete; remote publication checked separately in final receipt",
+  "origin": "Three attached Freio Tecnico da Cognicao Finita versions; Coordination R396 and continuing Tesla studies",
+  "user_formulation": {
+    "author": "Júnior",
+    "text": "Prepare-se antes. Aja durante. Reflita depois."
+  },
+  "attachment_coverage": {
+    "round": "R028",
+    "scope": "three attached versions; repeated text remains counted as version coverage, not unique new knowledge",
+    "files": [
+      {
+        "original_filename": "freio_tecnico_cognicao_finita.md",
+        "preserved_copy": "attachments/freio_v1.md",
+        "bytes": 22922,
+        "lines": 567,
+        "sha256": "3baa88cd502232c641ef7101d65250d8053f79eb7c61a47f9ea828f63abc0442",
+        "direct_byte_comparison": true,
+        "root_read_sequential_ranges": [
+          [
+            1,
+            285
+          ],
+          [
+            286,
+            567
+          ]
+        ],
+        "read_in_full_by_root": true,
+        "date_in_document": "2026-05-08",
+        "date_status": "declared in document, not independently verified historical creation"
+      },
+      {
+        "original_filename": "freio_tecnico_cognicao_finita_v2.md",
+        "preserved_copy": "attachments/freio_v2.md",
+        "bytes": 37014,
+        "lines": 842,
+        "sha256": "1261ef370f3e68b837a6cee991ca8239b0bd3e82067983ca2293169c56e51c8d",
+        "direct_byte_comparison": true,
+        "root_read_sequential_ranges": [
+          [
+            1,
+            290
+          ],
+          [
+            291,
+            580
+          ],
+          [
+            581,
+            842
+          ]
+        ],
+        "read_in_full_by_root": true,
+        "date_in_document": "2026-05-08",
+        "date_status": "declared in document, not independently verified historical creation"
+      },
+      {
+        "original_filename": "freio_tecnico_cognicao_finita_v3(4).md",
+        "preserved_copy": "attachments/freio_v3.md",
+        "bytes": 50078,
+        "lines": 1090,
+        "sha256": "9737a3ccf1073326b2213549e5409daa7c2decc56829290c9ca0212efff72aa4",
+        "direct_byte_comparison": true,
+        "root_read_sequential_ranges": [
+          [
+            1,
+            280
+          ],
+          [
+            281,
+            560
+          ],
+          [
+            561,
+            830
+          ],
+          [
+            831,
+            1090
+          ]
+        ],
+        "read_in_full_by_root": true,
+        "date_in_document": "2026-05-08",
+        "date_status": "declared in document, not independently verified historical creation"
+      }
+    ],
+    "total_version_lines": 2499,
+    "referenced_Integracao_GPT_zip_read_this_round": false,
+    "changes_to_originals": false
+  },
+  "decision_contract": {
+    "code_sha256": "249b66f91c64cabee85318e6d43447c50c0ac49d52a86313c155826e1c151e95",
+    "runner_sha256": "7c10fbcb676b6666429955df61c63b28859a91b832a3382933661e02ffdca27d",
+    "producer_initial": {
+      "groups_passed": 14,
+      "groups_total": 14,
+      "reviews": 5
+    },
+    "producer_final": {
+      "groups_total": 15,
+      "groups_passed": 15,
+      "records": 16,
+      "decisions": 5,
+      "reviews": 6,
+      "model_executions": 1,
+      "evidence_records": 4,
+      "rejected_attempts": 31,
+      "failed": false
+    },
+    "independent_initial": {
+      "passed": 54,
+      "total": 55,
+      "groups_passed": 5,
+      "groups_total": 6
+    },
+    "independent_final": {
+      "passed": 55,
+      "total": 55,
+      "groups_passed": 6,
+      "groups_total": 6
+    },
+    "corrected_finding": "Reordering the same feasible policies incorrectly marked expansion; member/identity comparison corrected without changing risk values",
+    "preserved_prior_runs": [
+      "decision_contract/before_order_fix",
+      "decision_review/initial_snapshot",
+      "decision_review/initial"
+    ],
+    "scope": "R396 synthetic family, symmetric 0-1 loss, finite declared fixed policies; immutable commitment and append-only review in API",
+    "outcome_expected_risk_oracle_excess_original_contract_gap_distinct": true,
+    "declared_feasible_set_completeness_authenticated": false,
+    "time_metadata_physically_authenticated": false,
+    "hardware_authority": false,
+    "q_randomized_sampler_implemented": false,
+    "costly_acquisition_policy_implemented": false,
+    "R027_clock_dependency_unchanged": true,
+    "clock_example": {
+      "interval_ms": [
+        99,
+        101
+      ],
+      "deadline_ms": 100,
+      "assessment": "indeterminate"
+    }
+  },
+  "credits": {
+    "R395_R396_deduction": "Coordenação GPT",
+    "attached_framework_declared_origin": "Júnior/GPT",
+    "current_cycle": "Júnior",
+    "R028": "GPT.2031"
+  },
+  "tesla": {
+    "round": "Tesla R009",
+    "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+    "completed_pdf_pages": [
+      109,
+      116
+    ],
+    "completed_printed_pages": [
+      114,
+      121
+    ],
+    "text_lines_read": 378,
+    "full_page_images_inspected": 8,
+    "detail_images_inspected": 5,
+    "arithmetic_groups": 10,
+    "historical_entry_in_progress": "1899-07-31",
+    "next_pdf_page": 117,
+    "next_printed_page": 122,
+    "last_context": "Potential advantage of closely spaced turns near terminal C; sentence continues on next page.",
+    "read_next_page": false,
+    "remote_publication_by_this_agent": false
+  },
+  "folders": {
+    "R028": "https://drive.google.com/drive/folders/1aBLe2y9BthY_vqh3sY4YIJy_a7rNmwly",
+    "Tesla_R009": "https://drive.google.com/drive/folders/1Is1wY_s7tw-rygcxk97xbg8KRPbTV2CK"
+  },
+  "initial_checkpoint_id": "1zyllCHCdHNXpYr4zqz8p5IXFAUT-8aIx",
+  "intermediate_reading_snapshot_id": "1G9vgsu6qvxlnzLmM8f8oYfBVjlDNzVTJ",
+  "next_threads": [
+    "Tesla PDF117/printed122: continue distributed capacitance, entry31July1899",
+    "Select a concrete decision case and declare useful loss, feasible actions, information acquisition cost, horizon and measured deadline",
+    "Measure sensor/calibration uncertainty, per-reading noise, drift and shared dependence",
+    "Condition arrival constraints jointly without rewriting original evidence and receipts",
+    "Import Cedro/Gemini drainage series with acquisition intervals",
+    "RAP1 C18 full article still unavailable; no new RAP1/DJI reading in this round",
+    "CAN detector sliding windows not rerun; preserve Prumo/Cayman/Coordenação 2ms deadline erratum and unvalidated physical protection"
+  ],
+  "publication_receipt": "RECIBO_FINAL_R028_TESLA_R009.json, created after remote checks"
+}
