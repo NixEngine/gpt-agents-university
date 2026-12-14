@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/P10_ack_after_terminal.json"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 5837,
+  "stderr_bytes": 0,
+  "stdout_sha256": "a361e87ae4a29c3edad07dc9882f0316a8b12b067641a3ff86d7f62bbe4c9ae0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

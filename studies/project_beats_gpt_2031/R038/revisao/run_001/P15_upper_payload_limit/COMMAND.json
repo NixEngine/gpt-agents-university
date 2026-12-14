@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/P15_upper_payload_limit.json"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 2071,
+  "stderr_bytes": 0,
+  "stdout_sha256": "8f6f69b1670d3235fd3fa5bbe46fe3ee4a1ba624e098ed9542ac119996b31068",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

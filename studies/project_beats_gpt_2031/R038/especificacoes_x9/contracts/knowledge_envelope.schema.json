@@ -1,0 +1,244 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "R038.knowledge-envelope.v1"
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "record_kind": {
+      "enum": [
+        "source",
+        "revision",
+        "extraction",
+        "chunk",
+        "occurrence",
+        "embedding",
+        "observation",
+        "simulation_event",
+        "validation_result",
+        "ingest_receipt"
+      ]
+    },
+    "producer_agent": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "contract_schema": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "revision_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "raw": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "uri": {
+          "type": "string",
+          "minLength": 1
+        },
+        "media_type": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "sha256",
+        "bytes",
+        "uri",
+        "media_type"
+      ]
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "integral_only",
+        "unclassified"
+      ]
+    },
+    "timestamps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "stage": {
+            "enum": [
+              "acquired",
+              "issued",
+              "applied",
+              "received",
+              "observed",
+              "persisted"
+            ]
+          },
+          "clock_domain": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "clock_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "time_ns": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uncertainty_ns": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "evidence_kind": {
+            "enum": [
+              "direct",
+              "inferred",
+              "retrospective",
+              "none"
+            ]
+          }
+        },
+        "required": [
+          "stage",
+          "clock_domain",
+          "clock_epoch",
+          "time_ns",
+          "uncertainty_ns",
+          "evidence_kind"
+        ]
+      }
+    },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "quantity": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "state": {
+            "enum": [
+              "present",
+              "absent",
+              "invalid",
+              "stale"
+            ]
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "evidence_kind": {
+            "enum": [
+              "direct",
+              "inferred",
+              "retrospective",
+              "none"
+            ]
+          }
+        },
+        "required": [
+          "quantity",
+          "unit",
+          "state",
+          "value",
+          "evidence_kind"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "state": {
+                  "enum": [
+                    "present",
+                    "stale"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "type": "number"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "derived_from_sha256": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "uniqueItems": true
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema",
+    "record_id",
+    "record_kind",
+    "producer_agent",
+    "contract_schema",
+    "source_id",
+    "revision_id",
+    "raw",
+    "visibility",
+    "timestamps",
+    "measurements",
+    "derived_from_sha256",
+    "payload"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gpt2031:R038:knowledge-envelope:v1",
+  "description": "Envelope strict at the outer boundary. payload is validated by its own versioned contract_schema; this schema alone does not validate R037 or R038 writer semantics."
+}

@@ -1,0 +1,125 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "R038.embedding-profile.v1"
+    },
+    "profile_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "model_revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "weights_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "preprocessing_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "dimensions": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16000
+    },
+    "dtype": {
+      "const": "float32-le"
+    },
+    "normalization": {
+      "enum": [
+        "none",
+        "l2"
+      ]
+    },
+    "distance": {
+      "enum": [
+        "cosine",
+        "l2",
+        "inner_product"
+      ]
+    },
+    "document_prefix": {
+      "type": "string"
+    },
+    "query_prefix": {
+      "type": "string"
+    },
+    "split_unit": {
+      "enum": [
+        "unicode_codepoint",
+        "utf8_byte",
+        "token"
+      ]
+    },
+    "max_segment_units": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "overlap_units": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tokenizer_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "tokenizer_revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "max_model_tokens": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "unicode_normalization": {
+      "enum": [
+        "none",
+        "NFC",
+        "NFKC"
+      ]
+    },
+    "purpose": {
+      "enum": [
+        "test_fixture",
+        "production"
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "profile_id",
+    "model_id",
+    "model_revision",
+    "weights_sha256",
+    "preprocessing_sha256",
+    "dimensions",
+    "dtype",
+    "normalization",
+    "distance",
+    "document_prefix",
+    "query_prefix",
+    "split_unit",
+    "max_segment_units",
+    "overlap_units",
+    "tokenizer_id",
+    "tokenizer_revision",
+    "max_model_tokens",
+    "unicode_normalization",
+    "purpose"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gpt2031:R038:embedding-profile:v1",
+  "description": "profile_id is the SHA-256 of restricted canonical UTF-8 JSON containing all other fields. Adapter enforces overlap<max, tokenizer limits, finite nonzero cosine vectors and exact bytes/hash. SQL alone does not enforce these semantic checks."
+}

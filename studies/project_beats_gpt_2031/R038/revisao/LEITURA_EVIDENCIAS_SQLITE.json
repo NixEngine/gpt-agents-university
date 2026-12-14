@@ -1,0 +1,72 @@
+{
+  "scope": "static review of named inputs plus producer evidence; no producer suite rerun, no preserved DB opened",
+  "producer_passed": 23,
+  "producer_total": 23,
+  "ddl_matches_precommit": true,
+  "runner_matches_precommit": true,
+  "precommit_precedes_run": true,
+  "stdout_matches_cases": true,
+  "stderr_empty": true,
+  "files": [
+    {
+      "path": "sqlite_schema.sql",
+      "size": 9279,
+      "sha256": "3ece0d86dff61e5e9ca80477de6b8cf57d86ae3af7b42ec02ba5cf13c555c7ce"
+    },
+    {
+      "path": "test_sqlite.py",
+      "size": 9411,
+      "sha256": "fc2a9cd69f35e0a9d7d1bc22366cac8f0eadb201c6feceffb40c3210f72039f9"
+    },
+    {
+      "path": "postgresql_pgvector.sql",
+      "size": 7789,
+      "sha256": "cad1e8218fcee8e565745f7446974f9b37d4d1c71351827b98d0baeb1df67d6a"
+    },
+    {
+      "path": "README.md",
+      "size": 2898,
+      "sha256": "596a5704e63af0c83f103d9e95bde382b718ea03f7681e38c896176086d596e3"
+    },
+    {
+      "path": "PRE_REGISTRO_SQLITE.json",
+      "size": 1003,
+      "sha256": "8fa45f93570880605ffafcd3896d6b5d9b54bd3f9ed63ea55ac1b0abd7e3891c"
+    },
+    {
+      "path": "run_001/RESULTS.json",
+      "size": 6312,
+      "sha256": "718cd66b3edb35ea32d0a22ccccb8ee5ee90f379f0f16712c77fbae63f14cd29"
+    },
+    {
+      "path": "run_001/sql_trace.log",
+      "size": 20262,
+      "sha256": "cef489753900a319ad8541389fefc8e81fe5d6768ebf41e1b5aa2f4db6b9042a"
+    },
+    {
+      "path": "run_001/corpus.sqlite",
+      "size": 159744,
+      "sha256": "db46efd20630534fc390915f80e7dec8d00a05733a62d6499d6f8f4a8d33d6cb"
+    },
+    {
+      "path": "contracts/resource_proposal.json",
+      "size": 2911,
+      "sha256": "c4b7dca150c85d5762aaab39497d47ce6d12ad897b2805476de05c07dba0e9e1"
+    },
+    {
+      "path": "contracts/embedding_profile.schema.json",
+      "size": 2596,
+      "sha256": "dd6352044da80e57ca5aad0f966fff730e11c1714e90f5916fe0246f50991090"
+    },
+    {
+      "path": "contracts/knowledge_envelope.schema.json",
+      "size": 5241,
+      "sha256": "c3c9cd2ac82e665b51de07bb10da76a17041f514ed526cebccf432d91d595d18"
+    },
+    {
+      "path": "contracts/x9_deployment_receipt.schema.json",
+      "size": 12062,
+      "sha256": "298b1143e437a6f5036949a95d3337901985d7b3578302033f8c102da73ccbed"
+    }
+  ]
+}

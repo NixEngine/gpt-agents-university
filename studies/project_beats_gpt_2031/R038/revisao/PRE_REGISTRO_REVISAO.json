@@ -1,0 +1,17 @@
+{
+  "round": "R038",
+  "role": "independent_review",
+  "created_at_utc": "2026-12-14T06:02:44.772801+00:00",
+  "prior_files_read": [
+    "R037/RETOMADA_R037.json",
+    "R037/contrato/CONTRATO_R037.md",
+    "R037/contrato/ADENDO_CONTRATO_R037.md",
+    "R037/revisao/REVISAO_R037.md",
+    "R036/RETOMADA_R036.json",
+    "R036/revisao/REVISAO_R036.md"
+  ],
+  "new_contract_read": false,
+  "new_code_read": false,
+  "new_results_read": false,
+  "criteria_sha256": "f5ed4d53b0e3cc7f8164c9c06b95b8aff5e43557efa5fbb36b4780368ad39131"
+}

@@ -1,0 +1,60 @@
+{
+  "round": "R038",
+  "previous_commit": "5f96f5fcf7437174e7c339888bd76bb8f5ae2584",
+  "schema": "gpt2031-continuity/1.0.0",
+  "completed": {
+    "new_offline_contract_cases": {
+      "producer": 8,
+      "independent_review": 16
+    },
+    "historical_comparison_cases": {
+      "producer": 1,
+      "independent_review": 4
+    },
+    "validator_cli_invocations": 29,
+    "local_pipe_campaigns": 1,
+    "pipe_cases_started": 4,
+    "pipe_scripts_completed": 3,
+    "data_write_calls": 5,
+    "owned_children_reaped": 4,
+    "producer_reconciliation_groups": 76,
+    "independent_reconciliation_groups": 52,
+    "sqlite_cases": {
+      "matched": 23,
+      "total": 23
+    },
+    "catalogue_path_occurrences": 1937
+  },
+  "execution_environment": "local Linux session, not X9",
+  "not_executed": [
+    "X9 deployment",
+    "PostgreSQL/pgvector DDL",
+    "production embedding model",
+    "GPU/CUDA simulator",
+    "full corpus ingestion",
+    "real-capture-to-offline-contract adapter",
+    "B777/Ethernet hardware or physical actuator"
+  ],
+  "next_primary_action": "Implement and review the finite adapter from preserved R038 pipe records to R038.write-contract.v1, preserving interrupted operations and source event references; do not repeat capture unless required by a concrete uncovered case.",
+  "x9_handoff": {
+    "entry_point": "especificacoes_x9/README.md",
+    "catalogue": "catalogo/CATALOGO_FONTES_R038.json",
+    "required_next_evidence": "Completed deployment receipt identifying actual hardware/software, acquired source versions, fixed embedding profile, database tests, reference queries, resource measurements and raw errors.",
+    "coverage_limit": "catalogue covers one pinned GAU prefix, not all knowledge in BVG or other benches"
+  },
+  "open_limits": [
+    "no physical consumption measurement",
+    "no origin authentication or multi-writer/restart model",
+    "cleanup observed in one injected journal-failure case only",
+    "receipt claims from X9 not reproduced",
+    "historical R016/R017 raw 3D outputs not acquired",
+    "SQLite INSERT OR REPLACE with recursive_triggers=0 can bypass DELETE triggers; schema_version table has no such trigger. Adapter must forbid REPLACE; database is not generally immutable under arbitrary SQL."
+  ],
+  "tesla": {
+    "last_round": "R012",
+    "resume_pdf_page": 141,
+    "resume_printed_page": 146,
+    "advanced_this_round": false
+  },
+  "continuation_policy": "Finite rounds with explicit persistence and resume points; no unscheduled background execution implied."
+}

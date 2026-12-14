@@ -1,0 +1,14 @@
+{
+  "schema": "R038.review-freeze.v1",
+  "frozen_at_utc": "2026-12-14T06:14:29.943664+00:00",
+  "primary_review": "REVISAO_R038.md",
+  "new_contract_cases": 16,
+  "historical_comparisons": 4,
+  "capture_reconciliation_groups": 52,
+  "capture_campaign_reexecuted": false,
+  "sqlite_targeted_memory_controls": 1,
+  "producer_sqlite_suite_reexecuted": false,
+  "known_limit": "SQLite INSERT OR REPLACE can bypass intended immutability with recursive_triggers=0; explicitly documented, no tested DDL modified",
+  "external_publication_by_this_front": false,
+  "further_packaging_review_outside_frozen_directory": true
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "R038.resource-proposal.v1",
+  "status": "proposal_not_applied",
+  "hardware_basis": "user_report_not_preflight",
+  "reported_ram_bytes": 137438953472,
+  "reported_gpus": 2,
+  "reported_vram_per_gpu_bytes": 12884901888,
+  "start_conditions": {
+    "minimum_available_host_ram_bytes": 103079215104,
+    "stop_admission_if_available_ram_below_bytes": 17179869184,
+    "observed_device_UUID_required": true
+  },
+  "host_ram_planning_GiB": {
+    "postgres_shared_buffers": 16,
+    "rag_application_cache_cap": 8,
+    "embedding_workers_cpu_cap": 12,
+    "simulation_host_cap": 24,
+    "other_work_and_system_headroom": 20,
+    "reclaimable_OS_cache_target_max": 48
+  },
+  "notes": [
+    "The six planning entries sum128GiB, but OS cache is reclaimable and not reserved. Real peaks determine admission.",
+    "work_mem is per operation and concurrent backend; shared_buffers is not whole process memory.",
+    "Do not mlock all RAM. Raw corpus remains durable on disk; only measured hot working sets are cached."
+  ],
+  "postgres_starting_parameters": {
+    "shared_buffers": "16GB",
+    "work_mem": "16MB",
+    "maintenance_work_mem": "1GB",
+    "autovacuum_work_mem": "256MB",
+    "max_connections": 16,
+    "query_worker_concurrency_cap": 2,
+    "concurrent_index_builds_cap": 1
+  },
+  "gpu_jobs": [
+    {
+      "role": "retrieval_embeddings",
+      "device_uuid": null,
+      "max_device_allocation_bytes": 9663676416,
+      "initial_batch_size": 1
+    },
+    {
+      "role": "simulation_oracle_comparison",
+      "device_uuid": null,
+      "max_device_allocation_bytes": 9663676416,
+      "initial_batch_size": 1
+    }
+  ],
+  "gpu_notes": [
+    "Each GPU has its own allocation budget. No automatic24GiB pool is assumed.",
+    "Before admitting a batch, require measured freeVRAM>=predicted_next_peak+2GiB; lower batch if needed.",
+    "Do not run unbounded stress. Every campaign declares step count, time limit, byte budget, temperature/power policy and stop conditions from the actual hardware/driver.",
+    "Different work can be assigned to both GPUs; shard a model/simulator only after explicit multi-device correctness and transfer checks."
+  ],
+  "candidate_inherited_profiles": [
+    {
+      "name": "Gemini local-relativity proof of concept",
+      "model_id": "intfloat/multilingual-e5-base",
+      "dimensions_reported": 768,
+      "normalization_reported": "l2",
+      "document_prefix_reported": "passage: ",
+      "query_prefix_reported": "query: ",
+      "max_chars_reported": 1000,
+      "overlap_reported": 150,
+      "chunks_reported": 389,
+      "production_profile_id": null,
+      "status": "receipt_read_by_root;model_revision_weights_tokenizer_and_runtime_not_reverified"
+    },
+    {
+      "name": "Ethernet RAG older README",
+      "dimensions_reported": 384,
+      "production_profile_id": null,
+      "status": "separate_unknown_profile;do_not_mix_with768"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "round": "R038",
+  "status": "frozen",
+  "dependencies": [],
+  "note": "Código, fixtures, registros brutos, DDL e validadores históricos necessários estão dentro de R038. Os originais recebidos pertencem à edição integral. Dependências de runtime são declaradas nos READMEs; PostgreSQL, modelos de embeddings e CUDA/X9 não foram executados aqui."
+}

@@ -1,0 +1,233 @@
+{
+  "started_at_utc": "2026-12-14T06:07:12.087309+00:00",
+  "finished_at_utc": "2026-12-14T06:07:12.319136+00:00",
+  "cases": [
+    {
+      "id": "P01_permit_both_budgets",
+      "expected": {
+        "id": "P01_permit_both_budgets",
+        "fixture": "fixtures/P01_permit_both_budgets.json",
+        "validator": "validator.py",
+        "accepted": true,
+        "failure_code": null,
+        "checks": {
+          "calls": 2,
+          "accepted_prefix_bytes": 256,
+          "retry_permit_outstanding": true
+        }
+      },
+      "actual_accepted": true,
+      "actual_reason": null,
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true,
+        "state_calls": true,
+        "state_accepted_prefix_bytes": true,
+        "state_retry_permit_outstanding": true
+      },
+      "passed": true
+    },
+    {
+      "id": "P02_retry_consumes_permit",
+      "expected": {
+        "id": "P02_retry_consumes_permit",
+        "fixture": "fixtures/P02_retry_consumes_permit.json",
+        "validator": "validator.py",
+        "accepted": true,
+        "failure_code": null,
+        "checks": {
+          "calls": 3,
+          "accepted_prefix_bytes": 512,
+          "retries_consumed": 1,
+          "retry_permit_outstanding": false
+        }
+      },
+      "actual_accepted": true,
+      "actual_reason": null,
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true,
+        "state_calls": true,
+        "state_accepted_prefix_bytes": true,
+        "state_retries_consumed": true,
+        "state_retry_permit_outstanding": true
+      },
+      "passed": true
+    },
+    {
+      "id": "P03_exact_payload_limit",
+      "expected": {
+        "id": "P03_exact_payload_limit",
+        "fixture": "fixtures/P03_exact_payload_limit.json",
+        "validator": "validator.py",
+        "accepted": true,
+        "failure_code": null,
+        "checks": {
+          "calls": 0,
+          "remaining_unaccepted_bytes": 131072
+        }
+      },
+      "actual_accepted": true,
+      "actual_reason": null,
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true,
+        "state_calls": true,
+        "state_remaining_unaccepted_bytes": true
+      },
+      "passed": true
+    },
+    {
+      "id": "N01_no_call_budget",
+      "expected": {
+        "id": "N01_no_call_budget",
+        "fixture": "fixtures/N01_no_call_budget.json",
+        "validator": "validator.py",
+        "accepted": false,
+        "failure_code": "call_budget_at_permit",
+        "checks": {
+          "calls": 2,
+          "retry_permit_outstanding": false
+        }
+      },
+      "actual_accepted": false,
+      "actual_reason": "call_budget_at_permit",
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true,
+        "state_calls": true,
+        "state_retry_permit_outstanding": true
+      },
+      "passed": true
+    },
+    {
+      "id": "H01_R037_pending_permit",
+      "expected": {
+        "id": "H01_R037_pending_permit",
+        "fixture": "fixtures/H01_R037_pending_permit.json",
+        "validator": "vendor/R037_validator.py",
+        "accepted": true,
+        "failure_code": null,
+        "checks": {
+          "calls": 2,
+          "retry_permit_outstanding": true
+        }
+      },
+      "actual_accepted": true,
+      "actual_reason": null,
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true,
+        "state_calls": true,
+        "state_retry_permit_outstanding": true
+      },
+      "passed": true
+    },
+    {
+      "id": "N02_no_retry_budget",
+      "expected": {
+        "id": "N02_no_retry_budget",
+        "fixture": "fixtures/N02_no_retry_budget.json",
+        "validator": "validator.py",
+        "accepted": false,
+        "failure_code": "retry_budget",
+        "checks": {
+          "calls": 2,
+          "retry_permit_outstanding": false
+        }
+      },
+      "actual_accepted": false,
+      "actual_reason": "retry_budget",
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true,
+        "state_calls": true,
+        "state_retry_permit_outstanding": true
+      },
+      "passed": true
+    },
+    {
+      "id": "N03_both_budgets_exhausted",
+      "expected": {
+        "id": "N03_both_budgets_exhausted",
+        "fixture": "fixtures/N03_both_budgets_exhausted.json",
+        "validator": "validator.py",
+        "accepted": false,
+        "failure_code": "retry_budget",
+        "checks": {
+          "calls": 2,
+          "retry_permit_outstanding": false
+        }
+      },
+      "actual_accepted": false,
+      "actual_reason": "retry_budget",
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true,
+        "state_calls": true,
+        "state_retry_permit_outstanding": true
+      },
+      "passed": true
+    },
+    {
+      "id": "N04_payload_limit_exceeded",
+      "expected": {
+        "id": "N04_payload_limit_exceeded",
+        "fixture": "fixtures/N04_payload_limit_exceeded.json",
+        "validator": "validator.py",
+        "accepted": false,
+        "failure_code": "payload_size",
+        "checks": {}
+      },
+      "actual_accepted": false,
+      "actual_reason": "payload_size",
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true
+      },
+      "passed": true
+    },
+    {
+      "id": "N05_old_schema",
+      "expected": {
+        "id": "N05_old_schema",
+        "fixture": "fixtures/N05_old_schema.json",
+        "validator": "validator.py",
+        "accepted": false,
+        "failure_code": "schema",
+        "checks": {}
+      },
+      "actual_accepted": false,
+      "actual_reason": "schema",
+      "checks": {
+        "accepted": true,
+        "failure_code": true,
+        "CLI": true,
+        "stderr_empty": true
+      },
+      "passed": true
+    }
+  ],
+  "passed": 9,
+  "total": 9,
+  "R038_total": 8,
+  "historical_comparisons": 1,
+  "validator_sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9",
+  "actual_pipe_campaigns_by_this_runner": 0
+}

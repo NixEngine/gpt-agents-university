@@ -1,0 +1,10 @@
+{
+  "started_at_utc": "2026-12-14T06:07:12.087309+00:00",
+  "finished_at_utc": "2026-12-14T06:07:12.319136+00:00",
+  "passed": 9,
+  "total": 9,
+  "R038_total": 8,
+  "historical_comparisons": 1,
+  "validator_sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9",
+  "actual_pipe_campaigns_by_this_runner": 0
+}

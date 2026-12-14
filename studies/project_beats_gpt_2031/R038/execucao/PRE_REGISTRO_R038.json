@@ -1,0 +1,20 @@
+{
+  "round": "R038",
+  "created_at_utc": "2026-12-14T06:04:30.085038+00:00",
+  "before_new_implementation_or_execution": true,
+  "contract_sha256": "50118ea898678916641e8f48cb35ad14029c4abaf3e2f36124b2da407230acd0",
+  "offline_cases": 8,
+  "historical_comparison_invocations": 1,
+  "capture_cases": [
+    "C01_partial_EAGAIN_ACK_retry",
+    "C02_EPIPE",
+    "C03_journal_failure_cleanup",
+    "C04_normal_control"
+  ],
+  "new_network_or_X9_execution": false,
+  "max_case_effect_seconds": 15,
+  "max_data_writes_per_case": 8,
+  "max_commands_per_case": 8,
+  "automatic_reruns": false,
+  "freeze_target_utc": "2026-12-14T06:14:00Z"
+}

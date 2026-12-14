@@ -1,0 +1,64 @@
+{
+  "schema": "R038.readiness.v1",
+  "stages": [
+    {
+      "id": "sqlite_kernel",
+      "status": "executed_local_passed",
+      "evidence": "run_001/RESULTS.json",
+      "limit_or_next_action": "23/23 finite directed cases; synthetic inputs only"
+    },
+    {
+      "id": "postgres_pgvector",
+      "status": "specified_not_executed",
+      "evidence": "postgresql_pgvector.sql",
+      "limit_or_next_action": "Need observed versions, isolated server deployment and equivalent cases"
+    },
+    {
+      "id": "json_contracts",
+      "status": "specified",
+      "evidence": "contracts/",
+      "limit_or_next_action": "Structural schemas, semantic importer checks still required"
+    },
+    {
+      "id": "corpus_acquisition",
+      "status": "discovery_metadata_only",
+      "evidence": "../catalogo/CATALOGO_FONTES_R038.json",
+      "limit_or_next_action": "No corpus download/extraction/embedding by this front"
+    },
+    {
+      "id": "embedding_model",
+      "status": "candidate_unpinned_not_executed",
+      "evidence": "contracts/resource_proposal.json",
+      "limit_or_next_action": "Weights/revision/tokenizer/runtime must be pinned; 768 and384 remain separate"
+    },
+    {
+      "id": "x9_hardware",
+      "status": "user_report_only",
+      "evidence": "contracts/resource_proposal.json",
+      "limit_or_next_action": "Need hardwareUUIDs, observed memory, software and raw preflight evidence"
+    },
+    {
+      "id": "advanced_simulator",
+      "status": "interfaces_and_stages_only",
+      "evidence": "SPEC_X9_RAG_SIMULADOR.md",
+      "limit_or_next_action": "CPU reference, kernel implementation, per-case comparison and physical calibration remain"
+    }
+  ],
+  "executed_flags": {
+    "sqlite_local": true,
+    "production_corpus": false,
+    "postgres": false,
+    "embedding_model": false,
+    "x9": false,
+    "cuda": false,
+    "physical_validation": false
+  },
+  "required_next_receipt": "contracts/x9_deployment_receipt.schema.json",
+  "finite_sqlite_checks": 23,
+  "finite_sqlite_passed": 23,
+  "static_review_limitations": [
+    "schema_version SQLite is administrative and has no immutable trigger.",
+    "No INSERT OR REPLACE is permitted in the production adapter; default recursive trigger behavior weakens a DDL-only immutability claim.",
+    "Hash/range/norm semantic validation requires an importer; DDL format checks alone do not prove content."
+  ]
+}

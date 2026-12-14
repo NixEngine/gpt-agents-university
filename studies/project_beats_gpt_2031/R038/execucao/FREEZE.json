@@ -1,0 +1,14 @@
+{
+  "schema": "GPT2031.R038.execution-freeze.v1",
+  "frozen_at_utc": "2026-12-14T06:13:22.529325+00:00",
+  "status": "frozen_for_parent_packaging",
+  "manifest": "MANIFESTO_EXECUCAO_SHA256.json",
+  "manifest_excludes": [
+    "MANIFESTO_EXECUCAO_SHA256.json",
+    "__pycache__/**"
+  ],
+  "raw_capture_read_only_since_campaign_finished": true,
+  "no_external_file_dependencies": true,
+  "adapter_status": "specified_not_implemented",
+  "new_effects_after_capture": false
+}

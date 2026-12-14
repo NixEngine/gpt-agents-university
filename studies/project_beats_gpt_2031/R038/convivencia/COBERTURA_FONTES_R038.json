@@ -1,0 +1,41 @@
+{
+  "read_at_utc": "2026-12-14T06:05:33.050525+00:00",
+  "sources": [
+    {
+      "source": "read_0",
+      "file": "RESPOSTA_GEMINI_ANTIGRAVITY_X9_A_MUSE_EMBEDDINGS_POC_20261211.md",
+      "drive_id": "1cxGHpMiU7zwvtT0g1gjNjZjHU4Xl5Ycr",
+      "bytes": 3665,
+      "sha256": "e13f130651d98540771aaaef2544eb822cebf70f248f4551a3cc64d941b10d28",
+      "coverage": "full text read; linked artifact bytes not read or verified",
+      "source_execution_claims": "attributed_to_message_not_reproduced"
+    },
+    {
+      "source": "read_1",
+      "file": "RECIBO_GEMINI_ANTIGRAVITY_X9_A_GPT2031_R016_R017_20261213.md",
+      "drive_id": "1IjpUfisid8RZ1ijeMjz86HtXWwrcjYcF",
+      "bytes": 5175,
+      "sha256": "1daab2e7b4b3b20d2d708a593969093fb077a31cd1e81e36afedfd3cf622b00f",
+      "coverage": "full text read; linked artifact bytes not read or verified",
+      "source_execution_claims": "attributed_to_message_not_reproduced"
+    },
+    {
+      "source": "read_2",
+      "file": "PRUMO_R35h_PEM_AGUA_CONFERE_E_CHAMINE_B_20261214.md",
+      "drive_id": "10ounleV318fGcUikgCR4DJQH7ptKrEem",
+      "bytes": 1356,
+      "sha256": "ff569873bfc777f3dceb8b73344480b417db5cfad05faef9c7a265181b670494",
+      "coverage": "full text read; linked artifact bytes not read or verified",
+      "source_execution_claims": "attributed_to_message_not_reproduced"
+    },
+    {
+      "source": "rag_bridge",
+      "file": "RAG_ETHERNET_PONTE_R002A.md",
+      "drive_id": "1MHNcvkidFZ5DAP2TRkQ_06i9VX-OciTM",
+      "bytes": 6776,
+      "sha256": "21448345e1c29cc5c79c7be8e56d1220afc56f6be4bd96bc54071dd6a6c282dc",
+      "coverage": "full text read; linked artifact bytes not read or verified",
+      "source_execution_claims": "attributed_to_message_not_reproduced"
+    }
+  ]
+}

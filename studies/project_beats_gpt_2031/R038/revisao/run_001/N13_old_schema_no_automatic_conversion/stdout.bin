@@ -1,0 +1,12 @@
+{
+  "accepted": false,
+  "accepted_events": 0,
+  "failure": {
+    "code": "schema",
+    "event_index": null,
+    "message": "Wrong schema"
+  },
+  "final": null,
+  "schema": "R038.write-contract.v1",
+  "snapshots": []
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "R038.primary-source-register.v1",
+  "retrieved_date_utc": "2026-12-14",
+  "sources": [
+    {
+      "id": "SQLITE_FK",
+      "url": "https://www.sqlite.org/foreignkeys.html",
+      "coverage": "Chaves estrangeiras devem ser habilitadas por conexão antes da transação.",
+      "retrieval_ref": "turn452735850view0",
+      "primary_source": true
+    },
+    {
+      "id": "SQLITE_WAL",
+      "url": "https://www.sqlite.org/wal.html",
+      "coverage": "WAL mantém leitores/escritor e exige recursos compartilhados no mesmo host; backup deve incluir estado consistente.",
+      "retrieval_ref": "turn452735850view1",
+      "primary_source": true
+    },
+    {
+      "id": "SQLITE_STRICT",
+      "url": "https://www.sqlite.org/stricttables.html",
+      "coverage": "STRICT existe desde SQLite3.37.0 e permite conversão sem perda; validar tipos JSON no adaptador.",
+      "retrieval_ref": "turn439210991view0",
+      "primary_source": true
+    },
+    {
+      "id": "POSTGRES_MEMORY",
+      "url": "https://www.postgresql.org/docs/current/runtime-config-resource.html",
+      "coverage": "shared_buffers não representa toda memória; work_mem e manutenção dependem de concorrência. Valores propostos neste pacote são nossos e não foram aplicados.",
+      "retrieval_ref": "turn452735850view2",
+      "primary_source": true
+    },
+    {
+      "id": "PGVECTOR",
+      "url": "https://github.com/pgvector/pgvector",
+      "coverage": "README lido mostra v1.0.0 e PostgreSQL15+; busca exata/ANN, vector_dims, métricas e índices condicionados por dimensão. Nenhum servidor executado.",
+      "retrieval_ref": "turn452735850view3",
+      "primary_source": true
+    },
+    {
+      "id": "CUDA_MULTI_GPU",
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/multi-gpu-systems.html",
+      "coverage": "Contextos/alocações/distribuição de dados e acesso entre pares requerem gerenciamento por dispositivo. Orçamento separado de VRAM é decisão de projeto; hardware não inspecionado.",
+      "retrieval_ref": "turn939100473view0",
+      "primary_source": true
+    }
+  ],
+  "failed_retrievals": [
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/",
+      "state": "initial_open_not_accessible",
+      "replacement": "https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/multi-gpu-systems.html"
+    }
+  ],
+  "public_paraphrases": true,
+  "limitations": [
+    "Dynamic documentation pages may change; versions read do not assert installed versions on X9.",
+    "PostgreSQL DDL was not executed; documentation inspection is not engine validation.",
+    "Existing RAG receipts and metadata are preserved by root in sibling catalogo/convivencia directories."
+  ],
+  "consultation_receipt": "PRIMARY_DOC_RETRIEVAL_RECEIPT.json",
+  "raw_web_pages_distribution": "excluded_from_all_distribution_packages; preserved only as scratch consultation cache"
+}

@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/vendor/R037_validator.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/fixtures/H01_R037_pending_permit.json"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 6782,
+  "stderr_bytes": 0
+}

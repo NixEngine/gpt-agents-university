@@ -1,0 +1,101 @@
+{
+  "scope": "Eight new-profile cases plus one declared historical comparison",
+  "cases": [
+    {
+      "id": "P01_permit_both_budgets",
+      "fixture": "fixtures/P01_permit_both_budgets.json",
+      "validator": "validator.py",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "calls": 2,
+        "accepted_prefix_bytes": 256,
+        "retry_permit_outstanding": true
+      }
+    },
+    {
+      "id": "P02_retry_consumes_permit",
+      "fixture": "fixtures/P02_retry_consumes_permit.json",
+      "validator": "validator.py",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "calls": 3,
+        "accepted_prefix_bytes": 512,
+        "retries_consumed": 1,
+        "retry_permit_outstanding": false
+      }
+    },
+    {
+      "id": "P03_exact_payload_limit",
+      "fixture": "fixtures/P03_exact_payload_limit.json",
+      "validator": "validator.py",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "calls": 0,
+        "remaining_unaccepted_bytes": 131072
+      }
+    },
+    {
+      "id": "N01_no_call_budget",
+      "fixture": "fixtures/N01_no_call_budget.json",
+      "validator": "validator.py",
+      "accepted": false,
+      "failure_code": "call_budget_at_permit",
+      "checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      }
+    },
+    {
+      "id": "H01_R037_pending_permit",
+      "fixture": "fixtures/H01_R037_pending_permit.json",
+      "validator": "vendor/R037_validator.py",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "calls": 2,
+        "retry_permit_outstanding": true
+      }
+    },
+    {
+      "id": "N02_no_retry_budget",
+      "fixture": "fixtures/N02_no_retry_budget.json",
+      "validator": "validator.py",
+      "accepted": false,
+      "failure_code": "retry_budget",
+      "checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      }
+    },
+    {
+      "id": "N03_both_budgets_exhausted",
+      "fixture": "fixtures/N03_both_budgets_exhausted.json",
+      "validator": "validator.py",
+      "accepted": false,
+      "failure_code": "retry_budget",
+      "checks": {
+        "calls": 2,
+        "retry_permit_outstanding": false
+      }
+    },
+    {
+      "id": "N04_payload_limit_exceeded",
+      "fixture": "fixtures/N04_payload_limit_exceeded.json",
+      "validator": "validator.py",
+      "accepted": false,
+      "failure_code": "payload_size",
+      "checks": {}
+    },
+    {
+      "id": "N05_old_schema",
+      "fixture": "fixtures/N05_old_schema.json",
+      "validator": "validator.py",
+      "accepted": false,
+      "failure_code": "schema",
+      "checks": {}
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "accepted": false,
+  "accepted_events": 0,
+  "failure": {
+    "code": "payload_size",
+    "event_index": null,
+    "message": "Payload must contain1–512fullblocks"
+  },
+  "final": null,
+  "schema": "R038.write-contract.v1",
+  "snapshots": []
+}

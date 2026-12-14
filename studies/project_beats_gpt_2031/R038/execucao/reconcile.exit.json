@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/reconcile_capture.py",
+    "--run",
+    "capture_run_001",
+    "--output",
+    "RECONCILIACAO_CAPTURA.json"
+  ],
+  "returncode": 0
+}

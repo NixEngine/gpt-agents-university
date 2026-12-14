@@ -1,0 +1,9 @@
+{
+  "run_id": "R038-9fa28aec-2b5b-4271-94af-75390904b6e2",
+  "cases_started": 4,
+  "script_steps_completed": 3,
+  "owned_children_reaped": 4,
+  "data_write_calls": 5,
+  "injected_journal_failure_observed": true,
+  "interpretation": "Completion count excludes the deliberately interrupted C03; judgments are made separately from raw capture."
+}

@@ -1,0 +1,37 @@
+{
+  "utc": "2026-12-14T06:14:29.943055+00:00",
+  "reason": "Final documentary qualifications read after author incorporated independent SQLite finding; tested DDL and runner unchanged",
+  "files": [
+    {
+      "path": "SPEC_X9_RAG_SIMULADOR.md",
+      "size": 18707,
+      "sha256": "3aebd2314b4a6098947c7be3d533035b6dd8ec65b18106118008bc687e97d5db"
+    },
+    {
+      "path": "README.md",
+      "size": 2898,
+      "sha256": "596a5704e63af0c83f103d9e95bde382b718ea03f7681e38c896176086d596e3"
+    },
+    {
+      "path": "READINESS.json",
+      "size": 2393,
+      "sha256": "ab12613973705f84e914cd15bd85af0982d2d74cf0e565eb4e7a6d5b776d2ce3"
+    },
+    {
+      "path": "contracts/resource_proposal.json",
+      "size": 2911,
+      "sha256": "c4b7dca150c85d5762aaab39497d47ce6d12ad897b2805476de05c07dba0e9e1"
+    },
+    {
+      "path": "contracts/simulation_campaign.schema.json",
+      "size": 4926,
+      "sha256": "ed5025db06678d33406a291e3138f3bb2f8edfb1c29c5ae92ba7c44a4e118022"
+    },
+    {
+      "path": "JSON_SCHEMA_VALIDATION.json",
+      "size": 582,
+      "sha256": "8ad2a6e08122a55cd095f892e4c646f57e69cf8e0f79273f6d1766eaf56e7a02"
+    }
+  ],
+  "DDL_and_runner_unchanged": true
+}

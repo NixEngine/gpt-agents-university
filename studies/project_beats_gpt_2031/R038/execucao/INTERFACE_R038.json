@@ -1,0 +1,157 @@
+{
+  "interface_id": "GPT2031.R038.execution.v1",
+  "status": "implemented_offline_validator_and_separate_local_capture",
+  "author": "GPT.2031",
+  "requested_by": "Junior",
+  "offline_contract_schema": "R038.write-contract.v1",
+  "serialization": "UTF-8 JSON; exact object keys; canonical lowercase hexadecimal",
+  "limits": {
+    "payload_bytes_min": 256,
+    "payload_bytes_max": 131072,
+    "block_bytes": 256,
+    "block_count_max": 512,
+    "block_index_bytes": 8,
+    "block_index_endian": "big",
+    "max_write_calls_min": 1,
+    "max_write_calls_max": 8,
+    "max_retries_min": 0,
+    "max_retries_upper_bound": "max_write_calls",
+    "events_max": 128,
+    "identity_max_characters": 64
+  },
+  "envelope_fields": [
+    "schema",
+    "attempt_id",
+    "payload_hex",
+    "payload_sha256",
+    "block_bytes",
+    "max_write_calls",
+    "max_retries",
+    "events"
+  ],
+  "event_fields": {
+    "write": [
+      "kind",
+      "call_id",
+      "offset",
+      "requested",
+      "offered_hex",
+      "status",
+      "returned",
+      "errno",
+      "accepted_hex"
+    ],
+    "retry_permit": [
+      "kind",
+      "after_call",
+      "basis_ack_id"
+    ],
+    "read_command": [
+      "kind",
+      "read_id",
+      "start",
+      "count",
+      "ack_expected"
+    ],
+    "ack": [
+      "kind",
+      "ack_id",
+      "attempt_id",
+      "read_id",
+      "start",
+      "count",
+      "sha256",
+      "data_hex"
+    ],
+    "child_exit": [
+      "kind",
+      "returncode",
+      "protocol"
+    ],
+    "inferred": [
+      "kind",
+      "evidence_id",
+      "read_id"
+    ],
+    "retrospective": [
+      "kind",
+      "evidence_id",
+      "read_id",
+      "sha256",
+      "data_hex"
+    ]
+  },
+  "retry_permit_budget_checks_order": [
+    "retries_consumed < max_retries => retry_budget",
+    "calls < max_write_calls => call_budget_at_permit"
+  ],
+  "CLI": {
+    "argv": [
+      "python",
+      "validator.py",
+      "CASE.json"
+    ],
+    "accepted_exit_code": 0,
+    "rejected_or_input_error_exit_code": 2,
+    "normal_stdout": "JSON result with accepted, failure, accepted_events, final and snapshots",
+    "event_execution": false,
+    "unexpected_runtime_failure": "Do not convert non-contract execution failure into a normal accepted/rejected judgment."
+  },
+  "physical_consumed_bytes": "always null in offline validator",
+  "capture": {
+    "schema": "R038.pipe-capture.v1",
+    "argv": [
+      "python",
+      "pipe_capture.py",
+      "--output",
+      "NEW_DIRECTORY"
+    ],
+    "new_processes": 4,
+    "expected_cases": [
+      "C01",
+      "C02",
+      "C03",
+      "C04"
+    ],
+    "max_data_write_calls_per_case": 8,
+    "max_commands_per_case": 8,
+    "case_effect_budget_seconds": 15,
+    "ACK_wait_seconds": 3,
+    "pipe_requested_capacity": 4096,
+    "pipe_effective_capacity": "read from kernel and recorded; not assumed",
+    "network": false,
+    "X9": false,
+    "GPU": false,
+    "automatic_rerun": false,
+    "source_sha256": "b0dc5a906752c74ce83628620a09f44946d432ce025f08af6c42e69e16b1c575"
+  },
+  "adapter": {
+    "status": "specified_not_implemented",
+    "specification_file": "ADAPTADOR_CAPTURA_R038.md",
+    "must_not_run_during_ingestion": true
+  },
+  "runtime": "Python3 standard library; Linux-only requirements for real capture",
+  "external_file_dependencies": [],
+  "source_files": [
+    {
+      "path": "validator.py",
+      "sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9"
+    },
+    {
+      "path": "vendor/R037_validator.py",
+      "sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6"
+    },
+    {
+      "path": "CONTRATO_R038.md",
+      "sha256": "50118ea898678916641e8f48cb35ad14029c4abaf3e2f36124b2da407230acd0"
+    },
+    {
+      "path": "vendor/CONTRATO_R037.md",
+      "sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9"
+    },
+    {
+      "path": "vendor/ADENDO_CONTRATO_R037.md",
+      "sha256": "97a48d02129f249831336ca35be5a52dd4c8869d1956dd653c0959a6d29c7720"
+    }
+  ]
+}

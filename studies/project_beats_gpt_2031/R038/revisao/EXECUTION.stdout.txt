@@ -1,0 +1,1 @@
+{"summary": {"new_cases": {"passed": 16, "total": 16, "expected_positive": 5}, "baseline_R037": {"passed": 4, "total": 4, "expected_positive": 2}}, "all_passed": true, "failed": []}

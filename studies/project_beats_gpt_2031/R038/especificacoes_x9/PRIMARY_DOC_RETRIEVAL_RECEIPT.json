@@ -1,0 +1,81 @@
+{
+  "schema": "R038.primary-source-consultation-receipt.v1",
+  "raw_cache_distributed": false,
+  "raw_cache_sha256": "bd514ed5072f31ba3fa3bc167e8cb025b4bc5a655ec9b3bff7a66e570fc395c5",
+  "raw_cache_bytes": 103593,
+  "raw_cache_preservation": "non-distributed scratch cache outside R038",
+  "retrieval_groups": [
+    {
+      "tool_call_group": "x9_initial_2",
+      "canonical_json_bytes": 30591,
+      "canonical_json_sha256": "f3781a8257ee5095b45fd261ee4c4c13082f5805905ea086187ac15c2419acad"
+    },
+    {
+      "tool_call_group": "x9_docs_focus",
+      "canonical_json_bytes": 29561,
+      "canonical_json_sha256": "8a4326a03b6ecce1fb20100fd76d0909b6fa3b944c8db25b2348a0fe826cdd86"
+    },
+    {
+      "tool_call_group": "x9_nvidia_search",
+      "canonical_json_bytes": 22954,
+      "canonical_json_sha256": "1854671e7246d2234e3776dc64667f69f6867ff0a4672c176a5a9740092abe7f"
+    },
+    {
+      "tool_call_group": "x9_execution_1",
+      "canonical_json_bytes": 20091,
+      "canonical_json_sha256": "423fc161236fe6ed33f35484b9142469744fb30a7b8aa2dfd8b013df3e85bb73"
+    }
+  ],
+  "sources": [
+    {
+      "id": "SQLITE_FK",
+      "url": "https://www.sqlite.org/foreignkeys.html",
+      "coverage": "Chaves estrangeiras devem ser habilitadas por conexão antes da transação.",
+      "retrieval_ref": "turn452735850view0",
+      "primary_source": true
+    },
+    {
+      "id": "SQLITE_WAL",
+      "url": "https://www.sqlite.org/wal.html",
+      "coverage": "WAL mantém leitores/escritor e exige recursos compartilhados no mesmo host; backup deve incluir estado consistente.",
+      "retrieval_ref": "turn452735850view1",
+      "primary_source": true
+    },
+    {
+      "id": "SQLITE_STRICT",
+      "url": "https://www.sqlite.org/stricttables.html",
+      "coverage": "STRICT existe desde SQLite3.37.0 e permite conversão sem perda; validar tipos JSON no adaptador.",
+      "retrieval_ref": "turn439210991view0",
+      "primary_source": true
+    },
+    {
+      "id": "POSTGRES_MEMORY",
+      "url": "https://www.postgresql.org/docs/current/runtime-config-resource.html",
+      "coverage": "shared_buffers não representa toda memória; work_mem e manutenção dependem de concorrência. Valores propostos neste pacote são nossos e não foram aplicados.",
+      "retrieval_ref": "turn452735850view2",
+      "primary_source": true
+    },
+    {
+      "id": "PGVECTOR",
+      "url": "https://github.com/pgvector/pgvector",
+      "coverage": "README lido mostra v1.0.0 e PostgreSQL15+; busca exata/ANN, vector_dims, métricas e índices condicionados por dimensão. Nenhum servidor executado.",
+      "retrieval_ref": "turn452735850view3",
+      "primary_source": true
+    },
+    {
+      "id": "CUDA_MULTI_GPU",
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/multi-gpu-systems.html",
+      "coverage": "Contextos/alocações/distribuição de dados e acesso entre pares requerem gerenciamento por dispositivo. Orçamento separado de VRAM é decisão de projeto; hardware não inspecionado.",
+      "retrieval_ref": "turn939100473view0",
+      "primary_source": true
+    }
+  ],
+  "failed_retrievals": [
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/",
+      "state": "initial_open_not_accessible",
+      "replacement": "https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/multi-gpu-systems.html"
+    }
+  ],
+  "contains_extended_web_text": false
+}

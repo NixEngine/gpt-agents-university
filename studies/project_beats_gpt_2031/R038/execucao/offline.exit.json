@@ -1,0 +1,15 @@
+{
+  "label": "offline",
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/run_offline.py",
+    "--output",
+    "offline_run_001"
+  ],
+  "started_at_utc": "2026-12-14T06:07:12.056438+00:00",
+  "finished_at_utc": "2026-12-14T06:07:12.331066+00:00",
+  "returncode": 0,
+  "stdout_bytes": 330,
+  "stderr_bytes": 0,
+  "source_sha256": "e2d44adebc7f71b5d5c267fb38a0eb55a45e05127f280752bcf89d984b58bc06"
+}

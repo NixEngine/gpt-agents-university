@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-14T06:12:18.535530+00:00",
+  "sqlite_version": "3.53.1",
+  "real_project_db_opened": false,
+  "producer_suite_reexecuted": false,
+  "recursive_triggers": 0,
+  "update_error": "immutable",
+  "state_after_replace": [
+    [
+      "a",
+      "replaced"
+    ]
+  ],
+  "expected": {
+    "recursive_triggers": 0,
+    "update_error": "immutable",
+    "state_after_replace": [
+      [
+        "a",
+        "replaced"
+      ]
+    ]
+  },
+  "confirmed_boundary": true,
+  "trace": [
+    "CREATE TABLE x(id TEXT PRIMARY KEY, value TEXT) STRICT;",
+    "\nCREATE TRIGGER no_up BEFORE UPDATE ON x BEGIN SELECT RAISE(ABORT,'immutable'); END;",
+    "\nCREATE TRIGGER no_del BEFORE DELETE ON x BEGIN SELECT RAISE(ABORT,'immutable'); END;",
+    "\nINSERT INTO x VALUES('a','old');",
+    "PRAGMA recursive_triggers",
+    "BEGIN ",
+    "UPDATE x SET value='changed' WHERE id='a'",
+    "UPDATE x SET value='changed' WHERE id='a'",
+    "UPDATE x SET value='changed' WHERE id='a'",
+    "INSERT OR REPLACE INTO x VALUES('a','replaced')",
+    "SELECT * FROM x"
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "round": "R038",
+  "created_at_utc": "2026-12-14T06:05:02.751305+00:00",
+  "new_code_read": false,
+  "producer_results_read": false,
+  "schema": "R038.write-contract.v1",
+  "error_precedence": "retry_budget before call_budget_at_permit, as producer pre-registration communication",
+  "payload_formula": "block i: i.to_bytes(8,big) followed by248bytes ((19+53*i+7*j)%256), j0..247",
+  "new_cases": [
+    {
+      "id": "P01_joint_budget_then_write",
+      "file": "fixtures/P01_joint_budget_then_write.json",
+      "input_sha256": "0050b0708d3ea0c158ad2370ee9b66b5ebdda7e82e0ecb9f87bafd20742f7a60",
+      "expected_accepted": true,
+      "expected_failure_code": null,
+      "expected_final": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "retries_consumed": 1,
+        "retry_permit_outstanding": false,
+        "direct_ack_coverage_bytes": 256
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N02_call_budget_at_permit",
+      "file": "fixtures/N02_call_budget_at_permit.json",
+      "input_sha256": "e9b2d3187d32d7f7c9d0f817b71cfad18906fd1155de4edb3ff9a61062942152",
+      "expected_accepted": false,
+      "expected_failure_code": "call_budget_at_permit",
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 256,
+        "retry_permit_outstanding": false
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N03_retry_budget_at_permit",
+      "file": "fixtures/N03_retry_budget_at_permit.json",
+      "input_sha256": "cf77c866a6d21d7ddc9f2b8aa7ef93662219c47230f6f94ab95e092597a8af37",
+      "expected_accepted": false,
+      "expected_failure_code": "retry_budget",
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 256,
+        "retry_permit_outstanding": false
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N04_both_budgets_exhausted",
+      "file": "fixtures/N04_both_budgets_exhausted.json",
+      "input_sha256": "bba06e8e960be93d7e623805b113c372861d12cc75e33c6fa87db198c79b1a26",
+      "expected_accepted": false,
+      "expected_failure_code": "retry_budget",
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 256,
+        "retry_permit_outstanding": false
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "P05_pending_permit_has_both_budgets",
+      "file": "fixtures/P05_pending_permit_has_both_budgets.json",
+      "input_sha256": "21761e10c642c98a6455a6330a7a3449fb1b86857919c755eced251d1d7c3374",
+      "expected_accepted": true,
+      "expected_failure_code": null,
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 256,
+        "retry_permit_outstanding": true
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N06_call_after_last_budget",
+      "file": "fixtures/N06_call_after_last_budget.json",
+      "input_sha256": "23007f9c68181166c01bc24587e73023d3287bbea39aff6e99b63b347634e990",
+      "expected_accepted": false,
+      "expected_failure_code": "call_budget",
+      "expected_final": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "retries_consumed": 1,
+        "retry_permit_outstanding": false
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N07_new_id_without_coverage",
+      "file": "fixtures/N07_new_id_without_coverage.json",
+      "input_sha256": "48affbacaf2bc95027222da2ff385517d2274def92c06622d186fa17f99a83e0",
+      "expected_accepted": false,
+      "expected_failure_code": "permit_freshness",
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 256,
+        "retry_permit_outstanding": false,
+        "direct_ack_count_unique": 2
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N08_old_ack_duplicate_not_fresh",
+      "file": "fixtures/N08_old_ack_duplicate_not_fresh.json",
+      "input_sha256": "b06cf69ed8d87950c4b2f0d755afb09dc11c139106a2f1ee11946b13822ae123",
+      "expected_accepted": false,
+      "expected_failure_code": "permit_freshness",
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 256,
+        "retry_permit_outstanding": false,
+        "direct_ack_count_unique": 1,
+        "direct_ack_duplicates": 1
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N09_permit_after_terminal",
+      "file": "fixtures/N09_permit_after_terminal.json",
+      "input_sha256": "7687703035600c9ab34f28e638bf88a167351347b746c977bf898b4276f2d290",
+      "expected_accepted": false,
+      "expected_failure_code": "write_closed",
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "terminal_write": true,
+        "retry_permit_outstanding": false
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "P10_ack_after_terminal",
+      "file": "fixtures/P10_ack_after_terminal.json",
+      "input_sha256": "068d110e8b9f7de93040e8e63ec3b20b7e037b9b2101fd2b14a72baba6260667",
+      "expected_accepted": true,
+      "expected_failure_code": null,
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "terminal_write": true,
+        "direct_ack_coverage_bytes": 256
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N11_write_without_permit",
+      "file": "fixtures/N11_write_without_permit.json",
+      "input_sha256": "24b3072b7c7391e5524fb8fd07ab5b097ef7d7f2de4e3b65d5550f9cd4dbc985",
+      "expected_accepted": false,
+      "expected_failure_code": "retry_without_permit",
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "retry_permit_outstanding": false
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N12_boolean_call_budget",
+      "file": "fixtures/N12_boolean_call_budget.json",
+      "input_sha256": "91e9557b1ec598e0d7358fa89687d0f99ad43ee7e75716b45b49fe0b810361c9",
+      "expected_accepted": false,
+      "expected_failure_code": "integer",
+      "expected_final": {},
+      "extra_checks": [
+        "no_final"
+      ]
+    },
+    {
+      "id": "N13_old_schema_no_automatic_conversion",
+      "file": "fixtures/N13_old_schema_no_automatic_conversion.json",
+      "input_sha256": "b3b26b7d113399f37738c1358f0da751bd81ea80951f1d798cebe535492c539e",
+      "expected_accepted": false,
+      "expected_failure_code": "schema",
+      "expected_final": {},
+      "extra_checks": [
+        "no_final"
+      ]
+    },
+    {
+      "id": "P14_evidence_channels_and_cuts",
+      "file": "fixtures/P14_evidence_channels_and_cuts.json",
+      "input_sha256": "7259cf6dfdfd7a2868e2638ab793c9005c7dd1e4f186e757ed4b60a112d53dd2",
+      "expected_accepted": true,
+      "expected_failure_code": null,
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 1,
+        "inferred_coverage_bytes": 256,
+        "retrospective_coverage_bytes": 256,
+        "direct_ack_coverage_bytes": 0
+      },
+      "extra_checks": [
+        "evidence_snapshots"
+      ]
+    },
+    {
+      "id": "P15_upper_payload_limit",
+      "file": "fixtures/P15_upper_payload_limit.json",
+      "input_sha256": "41ff13e293c9233b85435f0c8ba292742728097bb63d956e1fcd75dda04fb4c9",
+      "expected_accepted": true,
+      "expected_failure_code": null,
+      "expected_final": {
+        "accepted_prefix_bytes": 0,
+        "remaining_unaccepted_bytes": 131072,
+        "calls": 0
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "N16_above_payload_limit",
+      "file": "fixtures/N16_above_payload_limit.json",
+      "input_sha256": "cbd45eb6c1157151fbda86ff6be0725a550c22df0a415465fba5ae399dec4da1",
+      "expected_accepted": false,
+      "expected_failure_code": "payload_size",
+      "expected_final": {},
+      "extra_checks": [
+        "no_final"
+      ]
+    }
+  ],
+  "baseline_R037": [
+    {
+      "id": "B01_existing_valid",
+      "file": "fixtures/B01_existing_valid.json",
+      "input_sha256": "6ebc5108ea68f278be57aedd5e0f2df6b144ac7a4e268ac74e8a9e322f69e2df",
+      "source_case": "P01_joint_budget_then_write",
+      "expected_accepted": true,
+      "expected_failure_code": null,
+      "expected_final": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "retries_consumed": 1
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "B02_old_pending_without_call_budget",
+      "file": "fixtures/B02_old_pending_without_call_budget.json",
+      "input_sha256": "19635f8b7eaee6293409e164ad08b64dc2ae8e07b543cc24b987f3ea56ffa721",
+      "source_case": "N02_call_budget_at_permit",
+      "expected_accepted": true,
+      "expected_failure_code": null,
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 256,
+        "retry_permit_outstanding": true
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "B03_existing_retry_rejection",
+      "file": "fixtures/B03_existing_retry_rejection.json",
+      "input_sha256": "0cb9aef77e65c2e2acee3caef74f5abbf34503a9eabc086cd81ef7e9e1e9777d",
+      "source_case": "N03_retry_budget_at_permit",
+      "expected_accepted": false,
+      "expected_failure_code": "retry_budget",
+      "expected_final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 256,
+        "retry_permit_outstanding": false
+      },
+      "extra_checks": []
+    },
+    {
+      "id": "B15_old_size_rejection",
+      "file": "fixtures/B15_old_size_rejection.json",
+      "input_sha256": "93cc5034fd7ad6f046976d9057ed1427eae856378d12c1af98b147c9f630000a",
+      "source_case": "P15_upper_payload_limit",
+      "expected_accepted": false,
+      "expected_failure_code": "payload_size",
+      "expected_final": {},
+      "extra_checks": [
+        "no_final"
+      ]
+    }
+  ],
+  "scope": "16new-contract cases (5positive11negative),4legacy comparisons; not OS campaigns or random samples"
+}

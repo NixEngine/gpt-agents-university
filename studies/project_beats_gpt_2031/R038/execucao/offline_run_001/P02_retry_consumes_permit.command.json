@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/validator.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/execucao/fixtures/P02_retry_consumes_permit.json"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 7728,
+  "stderr_bytes": 0
+}

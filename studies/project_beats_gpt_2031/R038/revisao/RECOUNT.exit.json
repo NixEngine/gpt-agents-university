@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "python",
+    "gpt2031/R038/revisao/recontar_captura_r038.py",
+    "--output",
+    "gpt2031/R038/revisao/RECONTAGEM_CAPTURA_R038.json"
+  ],
+  "exit_code": 0,
+  "utc": "2026-12-14T06:11:34.962757+00:00",
+  "checker_sha256": "a32bf57cc9dad8fad1fd31d4b92920e69dd8b00b2ae35668b7e5ef4aa1e41d33"
+}

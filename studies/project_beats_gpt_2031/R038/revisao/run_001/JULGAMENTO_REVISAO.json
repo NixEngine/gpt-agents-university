@@ -1,0 +1,1259 @@
+{
+  "round": "R038",
+  "started_at_utc": "2026-12-14T06:07:44.801825+00:00",
+  "expected_sha256": "d2d001014f8670e224fcb9d80e7728506ade8b8990cd897453a4452d590be676",
+  "new_validator_sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9",
+  "baseline_validator_sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6",
+  "new_os_campaigns": 0,
+  "new_cases": [
+    {
+      "id": "P01_joint_budget_then_write",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_retry_permit_outstanding": true,
+        "final_direct_ack_coverage_bytes": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "all_events_accepted": true,
+        "all_prefixes_preserved": true
+      },
+      "actual_accepted": true,
+      "failure": null,
+      "final": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 1,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": null
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/P01_joint_budget_then_write.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 7729,
+        "stderr_bytes": 0,
+        "stdout_sha256": "24e18104ec7a1b991efcc4ef28beba986bcd1a877e3b5587ea317e030dc97afa",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N02_call_budget_at_permit",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_direct_ack_coverage_bytes": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "call_budget_at_permit",
+        "event_index": 4,
+        "message": "Call budget exhausted before permission"
+      },
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N02_call_budget_at_permit.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 5839,
+        "stderr_bytes": 0,
+        "stdout_sha256": "4be739396a766a5e79019c6a18331a2eb4c602caddae8c61af589b07c9b2ac80",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N03_retry_budget_at_permit",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_direct_ack_coverage_bytes": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "retry_budget",
+        "event_index": 4,
+        "message": "Retry budget exhausted"
+      },
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N03_retry_budget_at_permit.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 5813,
+        "stderr_bytes": 0,
+        "stdout_sha256": "d5c9f82c33576a97b0d64b453a74f0af17b3964d467e64ed7f897363e24de828",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N04_both_budgets_exhausted",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_direct_ack_coverage_bytes": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "retry_budget",
+        "event_index": 4,
+        "message": "Retry budget exhausted"
+      },
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N04_both_budgets_exhausted.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 5813,
+        "stderr_bytes": 0,
+        "stdout_sha256": "d5c9f82c33576a97b0d64b453a74f0af17b3964d467e64ed7f897363e24de828",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P05_pending_permit_has_both_budgets",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_direct_ack_coverage_bytes": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "all_events_accepted": true,
+        "all_prefixes_preserved": true
+      },
+      "actual_accepted": true,
+      "failure": null,
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": true,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/P05_pending_permit_has_both_budgets.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 6783,
+        "stderr_bytes": 0,
+        "stdout_sha256": "f89688fd494a48aeefd78148c814b1c53eb628e99a580997db6c900d0693537b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N06_call_after_last_budget",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "call_budget",
+        "event_index": 6,
+        "message": "Write budget exhausted"
+      },
+      "final": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 1,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": null
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N06_call_after_last_budget.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 7701,
+        "stderr_bytes": 0,
+        "stdout_sha256": "02d6a8e092a8aa1f6fd4b155b3fe4ede3ceb52661bed99c992ff6eefd97ba1f9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N07_new_id_without_coverage",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_direct_ack_coverage_bytes": true,
+        "final_retry_permit_outstanding": true,
+        "final_direct_ack_count_unique": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "permit_freshness",
+        "event_index": 6,
+        "message": "ACK must follow current block and add direct coverage"
+      },
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 2,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N07_new_id_without_coverage.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 7742,
+        "stderr_bytes": 0,
+        "stdout_sha256": "7305f770976df53365d8c046dbf01ca45fd8452c4c3d5a74938b44e42080d8b4",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N08_old_ack_duplicate_not_fresh",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_direct_ack_coverage_bytes": true,
+        "final_retry_permit_outstanding": true,
+        "final_direct_ack_count_unique": true,
+        "final_direct_ack_duplicates": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "permit_freshness",
+        "event_index": 5,
+        "message": "ACK must follow current block and add direct coverage"
+      },
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 1,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N08_old_ack_duplicate_not_fresh.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 6797,
+        "stderr_bytes": 0,
+        "stdout_sha256": "8d187e37a7b2f503910fd394f1d77375cba1f42a10bc13e0093ab6193fd196b5",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N09_permit_after_terminal",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_terminal_write": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "write_closed",
+        "event_index": 2,
+        "message": "Retry permission after closure"
+      },
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 0,
+        "direct_ack_coverage_bytes": 0,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": true,
+        "would_block_call": null
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N09_permit_after_terminal.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 3929,
+        "stderr_bytes": 0,
+        "stdout_sha256": "7bb9dc0937ceed31b8be31f9ff9fc60bc64e87a833dba133c747250ca83a450c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P10_ack_after_terminal",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_terminal_write": true,
+        "final_direct_ack_coverage_bytes": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "all_events_accepted": true,
+        "all_prefixes_preserved": true
+      },
+      "actual_accepted": true,
+      "failure": null,
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": true,
+        "would_block_call": null
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/P10_ack_after_terminal.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 5837,
+        "stderr_bytes": 0,
+        "stdout_sha256": "a361e87ae4a29c3edad07dc9882f0316a8b12b067641a3ff86d7f62bbe4c9ae0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N11_write_without_permit",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "retry_without_permit",
+        "event_index": 2,
+        "message": "Would-block requires permission"
+      },
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 0,
+        "direct_ack_coverage_bytes": 0,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N11_write_without_permit.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 3940,
+        "stderr_bytes": 0,
+        "stdout_sha256": "1f0c18b45c9a261c75ecc52008050be89c9f0ac646ea68fbc98892d341f83c4c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N12_boolean_call_budget",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "no_initialized_state": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "integer",
+        "event_index": null,
+        "message": "max_write_calls outside declared integer range"
+      },
+      "final": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N12_boolean_call_budget.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 254,
+        "stderr_bytes": 0,
+        "stdout_sha256": "841aa4ef7f1627b0216ac6a392d632fca4aa3434dee058983ea69f4283f8b4fc",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N13_old_schema_no_automatic_conversion",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "no_initialized_state": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "schema",
+        "event_index": null,
+        "message": "Wrong schema"
+      },
+      "final": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N13_old_schema_no_automatic_conversion.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 219,
+        "stderr_bytes": 0,
+        "stdout_sha256": "2887e79039ae3ddbc5c7ff9b4931a2b98a8ea01b2aa89a23e89b567b01669340",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P14_evidence_channels_and_cuts",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_inferred_coverage_bytes": true,
+        "final_retrospective_coverage_bytes": true,
+        "final_direct_ack_coverage_bytes": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "all_events_accepted": true,
+        "all_prefixes_preserved": true,
+        "earlier_evidence_unchanged": true,
+        "inferred_own_cut": true,
+        "retrospective_own_cut": true
+      },
+      "actual_accepted": true,
+      "failure": null,
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 1,
+        "child_exit": {
+          "kind": "child_exit",
+          "protocol": "ordered_exact_reads_before_exit.v1",
+          "returncode": 0
+        },
+        "direct_ack_count_unique": 0,
+        "direct_ack_coverage_bytes": 0,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "retrospective_record": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          }
+        },
+        "inferred_coverage_bytes": 256,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 256,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": null
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/P14_evidence_channels_and_cuts.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 7253,
+        "stderr_bytes": 0,
+        "stdout_sha256": "56b991244a64254a4c3b791154ddc2aeae1a1f4b4690ec999a5353d9bfcf3706",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P15_upper_payload_limit",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_remaining_unaccepted_bytes": true,
+        "final_calls": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "all_events_accepted": true,
+        "all_prefixes_preserved": true
+      },
+      "actual_accepted": true,
+      "failure": null,
+      "final": {
+        "accepted_prefix_bytes": 0,
+        "calls": 0,
+        "child_exit": null,
+        "direct_ack_count_unique": 0,
+        "direct_ack_coverage_bytes": 0,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 131072,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": null
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/P15_upper_payload_limit.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 2071,
+        "stderr_bytes": 0,
+        "stdout_sha256": "8f6f69b1670d3235fd3fa5bbe46fe3ee4a1ba624e098ed9542ac119996b31068",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N16_above_payload_limit",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "no_initialized_state": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "payload_size",
+        "event_index": null,
+        "message": "Payload must contain1–512fullblocks"
+      },
+      "final": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N16_above_payload_limit.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 250,
+        "stderr_bytes": 0,
+        "stdout_sha256": "ac34c007b10165210929946dff9a43911934e350abae922537ced304a5e50999",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "baseline_R037": [
+    {
+      "id": "B01_existing_valid",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "all_events_accepted": true,
+        "all_prefixes_preserved": true
+      },
+      "actual_accepted": true,
+      "failure": null,
+      "final": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 512,
+        "retries_consumed": 1,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": null
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r037.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/B01_existing_valid.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 7729,
+        "stderr_bytes": 0,
+        "stdout_sha256": "0ece7949683dbdc7f18e4b7e60a16dc1edc64285b8022bf0e67f6c28415d8e7b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "B02_old_pending_without_call_budget",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_direct_ack_coverage_bytes": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "all_events_accepted": true,
+        "all_prefixes_preserved": true
+      },
+      "actual_accepted": true,
+      "failure": null,
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": true,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r037.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/B02_old_pending_without_call_budget.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 6783,
+        "stderr_bytes": 0,
+        "stdout_sha256": "3edeedfa59aae07c75241833bca948d1a953d14b6f9e1556ff12684dd34ccb0e",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "B03_existing_retry_rejection",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "final_accepted_prefix_bytes": true,
+        "final_calls": true,
+        "final_retries_consumed": true,
+        "final_direct_ack_coverage_bytes": true,
+        "final_retry_permit_outstanding": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "last_event_rejected_without_application": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "retry_budget",
+        "event_index": 4,
+        "message": "Retry budget exhausted"
+      },
+      "final": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "child_exit": null,
+        "direct_ack_count_unique": 1,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_duplicates": 0,
+        "evidence_status": {
+          "direct_ack": {
+            "coverage_count": 256,
+            "covered_bytes": 256,
+            "status": "present"
+          },
+          "inferred_under_declared_protocol": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          },
+          "retrospective_record": {
+            "coverage_count": 0,
+            "covered_bytes": null,
+            "status": "absent"
+          }
+        },
+        "inferred_coverage_bytes": 0,
+        "physical_consumed_bytes": null,
+        "remaining_unaccepted_bytes": 768,
+        "retries_consumed": 0,
+        "retrospective_coverage_bytes": 0,
+        "retry_permit_outstanding": false,
+        "terminal_write": false,
+        "would_block_call": "W2"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r037.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/B03_existing_retry_rejection.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 5813,
+        "stderr_bytes": 0,
+        "stdout_sha256": "7baee715a42b5067c9f736fd4000cc9e14ec3f0eef8ac5e461f47e23d3ed3477",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "B15_old_size_rejection",
+      "passed": true,
+      "checks": {
+        "stdout_json": true,
+        "stderr_empty": true,
+        "cli_exit": true,
+        "accepted": true,
+        "failure_code": true,
+        "physical_unknown_in_preserved_prefixes": true,
+        "direct_absent_not_zero": true,
+        "no_initialized_state": true
+      },
+      "actual_accepted": false,
+      "failure": {
+        "code": "payload_size",
+        "event_index": null,
+        "message": "Payload must contain1–16fullblocks"
+      },
+      "final": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r037.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/B15_old_size_rejection.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 249,
+        "stderr_bytes": 0,
+        "stdout_sha256": "85b66b04afc1de5bd3f0d180a7cb66698616c1c2db8e0c114294b129dcd326c6",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "finished_at_utc": "2026-12-14T06:07:45.287552+00:00",
+  "summary": {
+    "new_cases": {
+      "passed": 16,
+      "total": 16,
+      "expected_positive": 5
+    },
+    "baseline_R037": {
+      "passed": 4,
+      "total": 4,
+      "expected_positive": 2
+    }
+  },
+  "all_passed": true
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "R038.specification-freeze.v1",
+  "frozen_at_utc": "2026-12-14T06:14:59.244005+00:00",
+  "scope": "R038/especificacoes_x9",
+  "sqlite_cases": 23,
+  "sqlite_passed": 23,
+  "sqlite_schema_sha256": "3ece0d86dff61e5e9ca80477de6b8cf57d86ae3af7b42ec02ba5cf13c555c7ce",
+  "executed_test_code_sha256": "fc2a9cd69f35e0a9d7d1bc22366cac8f0eadb201c6feceffb40c3210f72039f9",
+  "execution_results_sha256": "718cd66b3edb35ea32d0a22ccccb8ee5ee90f379f0f16712c77fbae63f14cd29",
+  "specification_sha256": "6f300336ddcc909826629a179ab9e1620eb39e806c2afb245f7b91b5053b94e0",
+  "schema_structure_checks": 4,
+  "json_instance_validation": false,
+  "postgres_execution": false,
+  "x9_execution": false,
+  "gpu_execution": false,
+  "production_embedding_execution": false,
+  "corpus_ingestion_execution": false,
+  "known_limits": [
+    "SQLite schema_version is administrative, not protected by immutable triggers.",
+    "Application forbids REPLACE; DDL alone is not a general immutability/security boundary.",
+    "PG DDL is proposed and unexecuted; raw content validation, sync and retrieval adapters remain to implement."
+  ],
+  "parent_inputs": [
+    "../catalogo/CATALOGO_FONTES_R038.json",
+    "../convivencia/COBERTURA_FONTES_R038.json"
+  ],
+  "manifest_policy": "Public manifest excludes originais_privados and itself; integral manifest includes all files except itself.",
+  "editorial_corrections": "history/EDITORIAL_CORRECTIONS_20261214.json",
+  "webpage_originals_distributed": false
+}

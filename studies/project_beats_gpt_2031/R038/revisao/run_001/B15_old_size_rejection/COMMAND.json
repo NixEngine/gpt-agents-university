@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r037.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/B15_old_size_rejection.json"
+  ],
+  "returncode": 2,
+  "stdout_bytes": 249,
+  "stderr_bytes": 0,
+  "stdout_sha256": "85b66b04afc1de5bd3f0d180a7cb66698616c1c2db8e0c114294b129dcd326c6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

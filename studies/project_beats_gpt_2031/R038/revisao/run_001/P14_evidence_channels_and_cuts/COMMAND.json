@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/P14_evidence_channels_and_cuts.json"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 7253,
+  "stderr_bytes": 0,
+  "stdout_sha256": "56b991244a64254a4c3b791154ddc2aeae1a1f4b4690ec999a5353d9bfcf3706",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

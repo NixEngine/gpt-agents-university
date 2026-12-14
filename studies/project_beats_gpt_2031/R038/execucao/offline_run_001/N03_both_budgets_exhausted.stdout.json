@@ -1,0 +1,210 @@
+{
+  "accepted": false,
+  "accepted_events": 4,
+  "failure": {
+    "code": "retry_budget",
+    "event_index": 4,
+    "message": "Retry budget exhausted"
+  },
+  "final": {
+    "accepted_prefix_bytes": 256,
+    "calls": 2,
+    "child_exit": null,
+    "direct_ack_count_unique": 1,
+    "direct_ack_coverage_bytes": 256,
+    "direct_ack_duplicates": 0,
+    "evidence_status": {
+      "direct_ack": {
+        "coverage_count": 256,
+        "covered_bytes": 256,
+        "status": "present"
+      },
+      "inferred_under_declared_protocol": {
+        "coverage_count": 0,
+        "covered_bytes": null,
+        "status": "absent"
+      },
+      "retrospective_record": {
+        "coverage_count": 0,
+        "covered_bytes": null,
+        "status": "absent"
+      }
+    },
+    "inferred_coverage_bytes": 0,
+    "physical_consumed_bytes": null,
+    "remaining_unaccepted_bytes": 512,
+    "retries_consumed": 0,
+    "retrospective_coverage_bytes": 0,
+    "retry_permit_outstanding": false,
+    "terminal_write": false,
+    "would_block_call": "w2"
+  },
+  "schema": "R038.write-contract.v1",
+  "snapshots": [
+    {
+      "accepted_prefix_bytes": 0,
+      "calls": 0,
+      "child_exit": null,
+      "direct_ack_count_unique": 0,
+      "direct_ack_coverage_bytes": 0,
+      "direct_ack_duplicates": 0,
+      "evidence_status": {
+        "direct_ack": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "inferred_under_declared_protocol": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "retrospective_record": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        }
+      },
+      "inferred_coverage_bytes": 0,
+      "physical_consumed_bytes": null,
+      "remaining_unaccepted_bytes": 768,
+      "retries_consumed": 0,
+      "retrospective_coverage_bytes": 0,
+      "retry_permit_outstanding": false,
+      "terminal_write": false,
+      "would_block_call": null
+    },
+    {
+      "accepted_prefix_bytes": 256,
+      "calls": 1,
+      "child_exit": null,
+      "direct_ack_count_unique": 0,
+      "direct_ack_coverage_bytes": 0,
+      "direct_ack_duplicates": 0,
+      "evidence_status": {
+        "direct_ack": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "inferred_under_declared_protocol": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "retrospective_record": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        }
+      },
+      "inferred_coverage_bytes": 0,
+      "physical_consumed_bytes": null,
+      "remaining_unaccepted_bytes": 512,
+      "retries_consumed": 0,
+      "retrospective_coverage_bytes": 0,
+      "retry_permit_outstanding": false,
+      "terminal_write": false,
+      "would_block_call": null
+    },
+    {
+      "accepted_prefix_bytes": 256,
+      "calls": 2,
+      "child_exit": null,
+      "direct_ack_count_unique": 0,
+      "direct_ack_coverage_bytes": 0,
+      "direct_ack_duplicates": 0,
+      "evidence_status": {
+        "direct_ack": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "inferred_under_declared_protocol": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "retrospective_record": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        }
+      },
+      "inferred_coverage_bytes": 0,
+      "physical_consumed_bytes": null,
+      "remaining_unaccepted_bytes": 512,
+      "retries_consumed": 0,
+      "retrospective_coverage_bytes": 0,
+      "retry_permit_outstanding": false,
+      "terminal_write": false,
+      "would_block_call": "w2"
+    },
+    {
+      "accepted_prefix_bytes": 256,
+      "calls": 2,
+      "child_exit": null,
+      "direct_ack_count_unique": 0,
+      "direct_ack_coverage_bytes": 0,
+      "direct_ack_duplicates": 0,
+      "evidence_status": {
+        "direct_ack": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "inferred_under_declared_protocol": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "retrospective_record": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        }
+      },
+      "inferred_coverage_bytes": 0,
+      "physical_consumed_bytes": null,
+      "remaining_unaccepted_bytes": 512,
+      "retries_consumed": 0,
+      "retrospective_coverage_bytes": 0,
+      "retry_permit_outstanding": false,
+      "terminal_write": false,
+      "would_block_call": "w2"
+    },
+    {
+      "accepted_prefix_bytes": 256,
+      "calls": 2,
+      "child_exit": null,
+      "direct_ack_count_unique": 1,
+      "direct_ack_coverage_bytes": 256,
+      "direct_ack_duplicates": 0,
+      "evidence_status": {
+        "direct_ack": {
+          "coverage_count": 256,
+          "covered_bytes": 256,
+          "status": "present"
+        },
+        "inferred_under_declared_protocol": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        },
+        "retrospective_record": {
+          "coverage_count": 0,
+          "covered_bytes": null,
+          "status": "absent"
+        }
+      },
+      "inferred_coverage_bytes": 0,
+      "physical_consumed_bytes": null,
+      "remaining_unaccepted_bytes": 512,
+      "retries_consumed": 0,
+      "retrospective_coverage_bytes": 0,
+      "retry_permit_outstanding": false,
+      "terminal_write": false,
+      "would_block_call": "w2"
+    }
+  ]
+}

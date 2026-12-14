@@ -1,0 +1,24 @@
+{
+  "schema": "R038.json-schema-structure-check.v1",
+  "checks": [
+    {
+      "path": "contracts/embedding_profile.schema.json",
+      "meta_schema_valid": true
+    },
+    {
+      "path": "contracts/knowledge_envelope.schema.json",
+      "meta_schema_valid": true
+    },
+    {
+      "path": "contracts/simulation_campaign.schema.json",
+      "meta_schema_valid": true
+    },
+    {
+      "path": "contracts/x9_deployment_receipt.schema.json",
+      "meta_schema_valid": true
+    }
+  ],
+  "instance_or_semantic_validation": false,
+  "sqlite_rerun": false,
+  "all_json_parse": true
+}

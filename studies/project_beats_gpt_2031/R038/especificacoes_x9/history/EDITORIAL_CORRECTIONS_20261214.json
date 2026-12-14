@@ -1,0 +1,39 @@
+{
+  "schema": "R038.editorial-corrections.v1",
+  "at_utc": "2026-12-14T06:14:59.243797+00:00",
+  "changes": [
+    "Use bundled vendor R037 contract and add explicit current R038 contract link.",
+    "Distinguish four actually read documents from catalog/map source locators; historical external map is not execution dependency.",
+    "Remove extensive webpage retrieval text from every distribution package; preserve whole-cache hash/size, tool-group hashes and short own summaries."
+  ],
+  "previous_state_hashes": {
+    "SPEC_X9_RAG_SIMULADOR.md": {
+      "sha256": "3aebd2314b4a6098947c7be3d533035b6dd8ec65b18106118008bc687e97d5db",
+      "bytes": 18707
+    },
+    "SOURCE_REGISTER.json": {
+      "sha256": "995c971c1ca6cb129c54a5b718b1620da0f3676339e36f4514f8150fb1b45a1c",
+      "bytes": 2816
+    },
+    "FREEZE.json": {
+      "sha256": "72eb91192cbecc4a9b18cbdd68a7179b7989d7f4b22bbda4b7ceecc9f0106c5b",
+      "bytes": 1372
+    },
+    "MANIFEST_PUBLIC.json": {
+      "sha256": "2f956e99f8ad7026929959bffc7e0521b0432d89ab7844ba7b9cc8ae9b19f42a",
+      "bytes": 4399
+    },
+    "originais_privados/MANIFEST_INTEGRAL.json": {
+      "sha256": "ee97ac4085bdf6b3aef6c4142301d7e4073c9848ddf31bf6e5fa4748575f5dad",
+      "bytes": 4739
+    },
+    "originais_privados/PRIMARY_DOC_RETRIEVALS.json": {
+      "sha256": "bd514ed5072f31ba3fa3bc167e8cb025b4bc5a655ec9b3bff7a66e570fc395c5",
+      "bytes": 103593
+    }
+  },
+  "sqlite_reexecuted": false,
+  "scientific_data_changed": false,
+  "raw_cache_new_path": "gpt2031/consulta_web_nao_distribuida_R038.json",
+  "raw_cache_sha256_unchanged": true
+}

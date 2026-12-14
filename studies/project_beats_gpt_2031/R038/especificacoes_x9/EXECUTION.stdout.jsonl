@@ -1,0 +1,23 @@
+{"id": "S01_schema", "passed": true, "detail": {"actual": "R038.corpus.v1", "expected": "R038.corpus.v1"}, "error": null}
+{"id": "S02_foreign_keys", "passed": true, "detail": {"actual": 1, "expected": 1}, "error": null}
+{"id": "S03_idempotent_artifact", "passed": true, "detail": {"actual": ["87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248", 2], "expected": ["87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248", 2]}, "error": null}
+{"id": "S04_wrong_declared_hash", "passed": true, "detail": {"expected_exception": "ValueError", "message": "artifact digest mismatch"}, "error": null}
+{"id": "S05_distinct_origins_same_bytes", "passed": true, "detail": {"actual": [2, 1], "expected": [2, 1]}, "error": null}
+{"id": "S06_occurrences_not_content_count", "passed": true, "detail": {"actual": [2, 1], "expected": [2, 1]}, "error": null}
+{"id": "S07_bad_occurrence_span", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "occurrence byte span mismatch"}, "error": null}
+{"id": "S08_missing_chunk", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "FOREIGN KEY constraint failed"}, "error": null}
+{"id": "S09_revisions_retained", "passed": true, "detail": {"actual": [2, "a2"], "expected": [2, "a2"]}, "error": null}
+{"id": "S10_cross_source_active_pointer", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "FOREIGN KEY constraint failed"}, "error": null}
+{"id": "S11_cross_source_parent", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "revision parent mismatch"}, "error": null}
+{"id": "S12_same_dimension_different_profiles", "passed": true, "detail": {"actual": [2, 2], "expected": [2, 2]}, "error": null}
+{"id": "S13_profile_immutable", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "immutable embedding_profile"}, "error": null}
+{"id": "S14_dimension_mismatch", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "FOREIGN KEY constraint failed"}, "error": null}
+{"id": "S15_vector_byte_length", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "CHECK constraint failed: length(vector_f32_le)=4*dimensions"}, "error": null}
+{"id": "S16_nonfinite_embedding", "passed": true, "detail": {"expected_exception": "ValueError", "message": "embedding must contain finite numbers"}, "error": null}
+{"id": "S17_zero_and_absent", "passed": true, "detail": {"actual": [["missing", "absent", null], ["zero", "present", 0.0]], "expected": [["missing", "absent", null], ["zero", "present", 0.0]]}, "error": null}
+{"id": "S18_absent_with_value", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "CHECK constraint failed: (value_state IN('present','stale') AND value_real IS NOT NULL) OR (value_state IN('absent','invalid') AND value_real IS NULL)"}, "error": null}
+{"id": "S19_present_without_value", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "CHECK constraint failed: (value_state IN('present','stale') AND value_real IS NOT NULL) OR (value_state IN('absent','invalid') AND value_real IS NULL)"}, "error": null}
+{"id": "S20_infinite_measurement", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "CHECK constraint failed: value_real IS NULL OR value_real BETWEEN -1.7976931348623157e308 AND 1.7976931348623157e308"}, "error": null}
+{"id": "S21_revision_immutable", "passed": true, "detail": {"expected_exception": "IntegrityError", "message": "immutable revision"}, "error": null}
+{"id": "S22_atomic_batch_rollback", "passed": true, "detail": {"rows_after_rollback": {"actual": 0, "expected": 0}, "expected_exception": "FOREIGN KEY constraint failed"}, "error": null}
+{"id": "S23_integrity", "passed": true, "detail": {"actual": ["ok", []], "expected": ["ok", []]}, "error": null}

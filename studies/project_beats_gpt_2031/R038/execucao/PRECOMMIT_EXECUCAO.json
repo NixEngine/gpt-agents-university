@@ -1,0 +1,36 @@
+{
+  "recorded_at_utc": "2026-12-14T06:06:44.687201+00:00",
+  "before_validator_and_capture_execution": true,
+  "files": [
+    {
+      "path": "validator.py",
+      "bytes": 12434,
+      "sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9"
+    },
+    {
+      "path": "pipe_capture.py",
+      "bytes": 16073,
+      "sha256": "b0dc5a906752c74ce83628620a09f44946d432ce025f08af6c42e69e16b1c575"
+    },
+    {
+      "path": "build_offline_fixtures.py",
+      "bytes": 3439,
+      "sha256": "14e04ba01432436668988dfdab89ca2d5fb1cb7004a5c7c380810ff328fd4ba5"
+    },
+    {
+      "path": "run_offline.py",
+      "bytes": 2179,
+      "sha256": "e2d44adebc7f71b5d5c267fb38a0eb55a45e05127f280752bcf89d984b58bc06"
+    },
+    {
+      "path": "EXPECTED_OFFLINE.json",
+      "bytes": 2683,
+      "sha256": "5076d7ae7cc6a19735d6a7afc9c39226028ddc9e4d46aeba92e74c397c466ca3"
+    },
+    {
+      "path": "CONTRATO_R038.md",
+      "bytes": 6321,
+      "sha256": "50118ea898678916641e8f48cb35ad14029c4abaf3e2f36124b2da407230acd0"
+    }
+  ]
+}

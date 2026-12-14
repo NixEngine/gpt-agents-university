@@ -1,0 +1,8 @@
+{
+  "round": "R038",
+  "contract_read_at_utc": "2026-12-14T06:05:02.671579+00:00",
+  "contract_sha256": "50118ea898678916641e8f48cb35ad14029c4abaf3e2f36124b2da407230acd0",
+  "new_code_read": false,
+  "new_results_read": false,
+  "expectation_resolution": "Producer pre-registered retry_budget before call_budget_at_permit and expanded payload bound512blocks. Own 16-case suite adds budget, identity, terminal, cut and bounds controls; four historical comparisons distinguish intended deltas."
+}

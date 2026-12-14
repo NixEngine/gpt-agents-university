@@ -1,0 +1,283 @@
+PRAGMA foreign_keys=ON
+PRAGMA journal_mode=WAL
+-- GPT2031 corpus contract R038.corpus.v1. SQLite 3.37+; JSON1 required.
+-- Every connection must enable foreign_keys before starting a transaction.
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE schema_version(version TEXT PRIMARY KEY, scope TEXT NOT NULL) STRICT;
+
+INSERT INTO schema_version VALUES('R038.corpus.v1','portable metadata ledger; no semantic vector search implemented');
+
+CREATE TABLE artifact(
+ sha256 TEXT PRIMARY KEY CHECK(length(sha256)=64 AND sha256 NOT GLOB '*[^0-9a-f]*'),
+ byte_length INTEGER NOT NULL CHECK(byte_length>=0), media_type TEXT NOT NULL,
+ storage_uri TEXT NOT NULL, registered_at_utc TEXT NOT NULL
+) STRICT;
+
+CREATE TABLE source(
+ source_id TEXT PRIMARY KEY, locator TEXT NOT NULL, declared_author TEXT NOT NULL,
+ visibility TEXT NOT NULL CHECK(visibility IN('public','integral_only','unclassified'))
+) STRICT;
+
+CREATE TABLE revision(
+ revision_id TEXT PRIMARY KEY, source_id TEXT NOT NULL REFERENCES source(source_id),
+ revision_no INTEGER NOT NULL CHECK(revision_no>=1), raw_sha256 TEXT NOT NULL REFERENCES artifact(sha256),
+ supersedes_revision_id TEXT REFERENCES revision(revision_id), observed_at_utc TEXT NOT NULL,
+ UNIQUE(source_id,revision_no), UNIQUE(source_id,revision_id)
+) STRICT;
+
+CREATE TRIGGER revision_parent BEFORE INSERT ON revision WHEN NEW.supersedes_revision_id IS NOT NULL BEGIN
+ SELECT CASE WHEN NOT EXISTS(SELECT 1 FROM revision p WHERE p.revision_id=NEW.supersedes_revision_id AND p.source_id=NEW.source_id AND p.revision_no<NEW.revision_no) THEN RAISE(ABORT,'revision parent mismatch') END;
+END;
+
+CREATE TABLE active_revision(
+ source_id TEXT PRIMARY KEY REFERENCES source(source_id), revision_id TEXT NOT NULL,
+ FOREIGN KEY(source_id,revision_id) REFERENCES revision(source_id,revision_id)
+) STRICT;
+
+CREATE TABLE extraction(
+ extraction_id TEXT PRIMARY KEY, revision_id TEXT NOT NULL REFERENCES revision(revision_id),
+ extracted_sha256 TEXT REFERENCES artifact(sha256), extractor_profile_sha256 TEXT NOT NULL,
+ state TEXT NOT NULL CHECK(state IN('complete','partial','failed','opaque')),
+ pages_total INTEGER CHECK(pages_total>=0), pages_processed INTEGER CHECK(pages_processed>=0),
+ CHECK(pages_total IS NULL OR pages_processed IS NULL OR pages_processed<=pages_total),
+ CHECK(state NOT IN('complete','partial') OR extracted_sha256 IS NOT NULL)
+) STRICT;
+
+CREATE TABLE chunk(
+ chunk_sha256 TEXT PRIMARY KEY CHECK(length(chunk_sha256)=64 AND chunk_sha256 NOT GLOB '*[^0-9a-f]*'),
+ utf8_text TEXT NOT NULL, byte_length INTEGER NOT NULL CHECK(byte_length=length(CAST(utf8_text AS BLOB)))
+) STRICT;
+
+CREATE TABLE occurrence(
+ occurrence_id TEXT PRIMARY KEY, extraction_id TEXT NOT NULL REFERENCES extraction(extraction_id),
+ chunk_sha256 TEXT NOT NULL REFERENCES chunk(chunk_sha256), start_byte INTEGER NOT NULL CHECK(start_byte>=0),
+ end_byte INTEGER NOT NULL CHECK(end_byte>start_byte), page_index_1 INTEGER CHECK(page_index_1>=1),
+ locator_json TEXT NOT NULL CHECK(json_valid(locator_json)), UNIQUE(extraction_id,start_byte,end_byte,chunk_sha256)
+) STRICT;
+
+CREATE TRIGGER occurrence_length BEFORE INSERT ON occurrence BEGIN
+ SELECT CASE WHEN (NEW.end_byte-NEW.start_byte) != (SELECT byte_length FROM chunk WHERE chunk_sha256=NEW.chunk_sha256) THEN RAISE(ABORT,'occurrence byte span mismatch') END;
+END;
+
+CREATE TABLE embedding_profile(
+ profile_id TEXT PRIMARY KEY CHECK(length(profile_id)=64 AND profile_id NOT GLOB '*[^0-9a-f]*'),
+ model_id TEXT NOT NULL, model_revision TEXT NOT NULL, weights_sha256 TEXT NOT NULL,
+ preprocessing_sha256 TEXT NOT NULL, dimensions INTEGER NOT NULL CHECK(dimensions BETWEEN 1 AND 16000),
+ dtype TEXT NOT NULL CHECK(dtype='float32-le'), normalization TEXT NOT NULL CHECK(normalization IN('none','l2')),
+ distance TEXT NOT NULL CHECK(distance IN('cosine','l2','inner_product')),
+ purpose TEXT NOT NULL CHECK(purpose IN('test_fixture','production')),
+ configuration_json TEXT NOT NULL CHECK(json_valid(configuration_json)), UNIQUE(profile_id,dimensions)
+) STRICT;
+
+CREATE TABLE embedding(
+ profile_id TEXT NOT NULL, chunk_sha256 TEXT NOT NULL REFERENCES chunk(chunk_sha256), dimensions INTEGER NOT NULL,
+ vector_f32_le BLOB NOT NULL, vector_sha256 TEXT NOT NULL,
+ PRIMARY KEY(profile_id,chunk_sha256), FOREIGN KEY(profile_id,dimensions) REFERENCES embedding_profile(profile_id,dimensions),
+ CHECK(length(vector_f32_le)=4*dimensions), CHECK(length(vector_sha256)=64)
+) STRICT;
+
+CREATE TABLE observation(
+ observation_id TEXT PRIMARY KEY, run_id TEXT NOT NULL, epoch_id TEXT NOT NULL,
+ quantity TEXT NOT NULL, unit TEXT NOT NULL,
+ value_state TEXT NOT NULL CHECK(value_state IN('present','absent','invalid','stale')),
+ value_real REAL, evidence_kind TEXT NOT NULL CHECK(evidence_kind IN('direct','inferred','retrospective','none')),
+ raw_sha256 TEXT NOT NULL REFERENCES artifact(sha256),
+ CHECK((value_state IN('present','stale') AND value_real IS NOT NULL) OR (value_state IN('absent','invalid') AND value_real IS NULL)),
+ CHECK(value_real IS NULL OR value_real BETWEEN -1.7976931348623157e308 AND 1.7976931348623157e308)
+) STRICT;
+
+CREATE TABLE contract_document(
+ document_id TEXT PRIMARY KEY, contract_schema TEXT NOT NULL, raw_sha256 TEXT NOT NULL REFERENCES artifact(sha256),
+ validation_state TEXT NOT NULL CHECK(validation_state IN('unvalidated','accepted','rejected','partial')),
+ validator_sha256 TEXT, result_sha256 TEXT REFERENCES artifact(sha256),
+ CHECK(validation_state='unvalidated' OR (validator_sha256 IS NOT NULL AND result_sha256 IS NOT NULL))
+) STRICT;
+
+CREATE TABLE outbox(
+ operation_id TEXT PRIMARY KEY, operation_kind TEXT NOT NULL, payload_sha256 TEXT NOT NULL REFERENCES artifact(sha256),
+ created_at_utc TEXT NOT NULL
+) STRICT;
+
+CREATE TABLE delivery_receipt(
+ operation_id TEXT PRIMARY KEY REFERENCES outbox(operation_id), server_receipt_sha256 TEXT NOT NULL REFERENCES artifact(sha256),
+ acknowledged_at_utc TEXT NOT NULL
+) STRICT;
+
+CREATE INDEX occurrence_chunk ON occurrence(chunk_sha256);
+
+CREATE INDEX revision_source ON revision(source_id,revision_no);
+
+CREATE INDEX observation_run_epoch ON observation(run_id,epoch_id);
+
+CREATE VIEW current_occurrence AS
+ SELECT o.*,r.source_id,r.revision_id,s.visibility
+ FROM occurrence o JOIN extraction e USING(extraction_id) JOIN revision r USING(revision_id)
+ JOIN active_revision a ON a.source_id=r.source_id AND a.revision_id=r.revision_id
+ JOIN source s ON s.source_id=r.source_id;
+
+-- Immutable facts. active_revision is the sole mutable pointer in this DDL.
+CREATE TRIGGER artifact_no_update BEFORE UPDATE ON artifact BEGIN SELECT RAISE(ABORT,'immutable artifact'); END;
+
+CREATE TRIGGER artifact_no_delete BEFORE DELETE ON artifact BEGIN SELECT RAISE(ABORT,'immutable artifact'); END;
+
+CREATE TRIGGER source_no_update BEFORE UPDATE ON source BEGIN SELECT RAISE(ABORT,'immutable source'); END;
+
+CREATE TRIGGER source_no_delete BEFORE DELETE ON source BEGIN SELECT RAISE(ABORT,'immutable source'); END;
+
+CREATE TRIGGER revision_no_update BEFORE UPDATE ON revision BEGIN SELECT RAISE(ABORT,'immutable revision'); END;
+
+CREATE TRIGGER revision_no_delete BEFORE DELETE ON revision BEGIN SELECT RAISE(ABORT,'immutable revision'); END;
+
+CREATE TRIGGER extraction_no_update BEFORE UPDATE ON extraction BEGIN SELECT RAISE(ABORT,'immutable extraction'); END;
+
+CREATE TRIGGER extraction_no_delete BEFORE DELETE ON extraction BEGIN SELECT RAISE(ABORT,'immutable extraction'); END;
+
+CREATE TRIGGER chunk_no_update BEFORE UPDATE ON chunk BEGIN SELECT RAISE(ABORT,'immutable chunk'); END;
+
+CREATE TRIGGER chunk_no_delete BEFORE DELETE ON chunk BEGIN SELECT RAISE(ABORT,'immutable chunk'); END;
+
+CREATE TRIGGER occurrence_no_update BEFORE UPDATE ON occurrence BEGIN SELECT RAISE(ABORT,'immutable occurrence'); END;
+
+CREATE TRIGGER occurrence_no_delete BEFORE DELETE ON occurrence BEGIN SELECT RAISE(ABORT,'immutable occurrence'); END;
+
+CREATE TRIGGER embedding_profile_no_update BEFORE UPDATE ON embedding_profile BEGIN SELECT RAISE(ABORT,'immutable embedding_profile'); END;
+
+CREATE TRIGGER embedding_profile_no_delete BEFORE DELETE ON embedding_profile BEGIN SELECT RAISE(ABORT,'immutable embedding_profile'); END;
+
+CREATE TRIGGER embedding_no_update BEFORE UPDATE ON embedding BEGIN SELECT RAISE(ABORT,'immutable embedding'); END;
+
+CREATE TRIGGER embedding_no_delete BEFORE DELETE ON embedding BEGIN SELECT RAISE(ABORT,'immutable embedding'); END;
+
+CREATE TRIGGER observation_no_update BEFORE UPDATE ON observation BEGIN SELECT RAISE(ABORT,'immutable observation'); END;
+
+CREATE TRIGGER observation_no_delete BEFORE DELETE ON observation BEGIN SELECT RAISE(ABORT,'immutable observation'); END;
+
+CREATE TRIGGER contract_document_no_update BEFORE UPDATE ON contract_document BEGIN SELECT RAISE(ABORT,'immutable contract_document'); END;
+
+CREATE TRIGGER contract_document_no_delete BEFORE DELETE ON contract_document BEGIN SELECT RAISE(ABORT,'immutable contract_document'); END;
+
+CREATE TRIGGER outbox_no_update BEFORE UPDATE ON outbox BEGIN SELECT RAISE(ABORT,'immutable outbox'); END;
+
+CREATE TRIGGER outbox_no_delete BEFORE DELETE ON outbox BEGIN SELECT RAISE(ABORT,'immutable outbox'); END;
+
+CREATE TRIGGER delivery_receipt_no_update BEFORE UPDATE ON delivery_receipt BEGIN SELECT RAISE(ABORT,'immutable delivery_receipt'); END;
+
+CREATE TRIGGER delivery_receipt_no_delete BEFORE DELETE ON delivery_receipt BEGIN SELECT RAISE(ABORT,'immutable delivery_receipt'); END;
+SELECT byte_length,storage_uri FROM artifact WHERE sha256='87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248'
+BEGIN 
+INSERT INTO artifact VALUES('87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248',11,'application/octet-stream','objects/87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248.bin','2026-12-14T06:00:00Z')
+SELECT byte_length,storage_uri FROM artifact WHERE sha256='adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96'
+INSERT INTO artifact VALUES('adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96',17,'application/octet-stream','objects/adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96.bin','2026-12-14T06:00:00Z')
+INSERT INTO source VALUES('doc-a','fixture://a','GPT.2031','public')
+INSERT INTO source VALUES('doc-b','fixture://b','GPT.2031','integral_only')
+INSERT INTO revision VALUES('a1','doc-a',1,'87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248',NULL,'2026-12-14T06:00:00Z')
+INSERT INTO revision VALUES('a1','doc-a',1,'87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248',NULL,'2026-12-14T06:00:00Z')
+INSERT INTO revision VALUES('b1','doc-b',1,'87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248',NULL,'2026-12-14T06:00:00Z')
+INSERT INTO revision VALUES('b1','doc-b',1,'87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248',NULL,'2026-12-14T06:00:00Z')
+INSERT INTO active_revision VALUES('doc-a','a1')
+INSERT INTO extraction VALUES('ext-a1','a1','87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248','605e5ae65680253542c517aefa081ab44e976051e71bf9cfeefaa66e0bb733d5','complete',1,1)
+INSERT INTO extraction VALUES('ext-b1','b1','87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248','605e5ae65680253542c517aefa081ab44e976051e71bf9cfeefaa66e0bb733d5','complete',1,1)
+INSERT INTO chunk VALUES('8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8','alpha',5)
+INSERT INTO occurrence VALUES('occ-a','ext-a1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,5,1,'{}')
+INSERT INTO occurrence VALUES('occ-a','ext-a1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,5,1,'{}')
+INSERT INTO occurrence VALUES('occ-a','ext-a1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,5,1,'{}')
+INSERT INTO occurrence VALUES('occ-b','ext-b1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,5,1,'{}')
+INSERT INTO occurrence VALUES('occ-b','ext-b1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,5,1,'{}')
+INSERT INTO occurrence VALUES('occ-b','ext-b1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,5,1,'{}')
+INSERT INTO embedding_profile VALUES('7a22e4dcead47aa1605c0b2ed02e43cae289c0eae4f59fd024cc95f790e3a3d4','synthetic:test_only','fixture-v1','fc1c0e0c7ae8690bf702ade724d2543f81603a03b3956338f76ddef54ad713b9','b12e88061166cc46609bcbe97449d93f4d6c2cbeeec7e0ed7277c872a752f612',3,'float32-le','none','l2','test_fixture','{"dimensions":3,"distance":"l2","dtype":"float32-le","model_id":"synthetic:test_only","model_revision":"fixture-v1","normalization":"none","preprocessing_sha256":"b12e88061166cc46609bcbe97449d93f4d6c2cbeeec7e0ed7277c872a752f612","purpose":"test_fixture","weights_sha256":"fc1c0e0c7ae8690bf702ade724d2543f81603a03b3956338f76ddef54ad713b9"}')
+INSERT INTO embedding_profile VALUES('84469c056187927369487e247429a41b4a86e33cf3b3140e7c6785b5607bf932','synthetic:test_only','fixture-v2','11397486b51b31d1165d5bbea76aee8684c0ef62d3828616df5f9d91fc59cf9e','b12e88061166cc46609bcbe97449d93f4d6c2cbeeec7e0ed7277c872a752f612',3,'float32-le','none','l2','test_fixture','{"dimensions":3,"distance":"l2","dtype":"float32-le","model_id":"synthetic:test_only","model_revision":"fixture-v2","normalization":"none","preprocessing_sha256":"b12e88061166cc46609bcbe97449d93f4d6c2cbeeec7e0ed7277c872a752f612","purpose":"test_fixture","weights_sha256":"11397486b51b31d1165d5bbea76aee8684c0ef62d3828616df5f9d91fc59cf9e"}')
+INSERT INTO embedding VALUES('7a22e4dcead47aa1605c0b2ed02e43cae289c0eae4f59fd024cc95f790e3a3d4','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',3,x'000000000000803f00000040','75664b4da1c08de9e8fad52303cc458b3e420edde6591e58761e138cc5e3f163')
+INSERT INTO embedding VALUES('84469c056187927369487e247429a41b4a86e33cf3b3140e7c6785b5607bf932','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',3,x'000000000000803f00000040','75664b4da1c08de9e8fad52303cc458b3e420edde6591e58761e138cc5e3f163')
+COMMIT
+SELECT version FROM schema_version
+PRAGMA foreign_keys
+SELECT byte_length,storage_uri FROM artifact WHERE sha256='87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248'
+SELECT count(*) FROM artifact
+SAVEPOINT negative_case
+ROLLBACK TO negative_case
+RELEASE negative_case
+SELECT count(*),count(DISTINCT raw_sha256) FROM revision
+SELECT count(*) FROM occurrence
+SELECT count(*) FROM chunk
+SAVEPOINT negative_case
+INSERT INTO occurrence VALUES('bad-span','ext-a1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,4,1,'{}')
+INSERT INTO occurrence VALUES('bad-span','ext-a1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,4,1,'{}')
+INSERT INTO occurrence VALUES('bad-span','ext-a1','8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8',0,4,1,'{}')
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT negative_case
+INSERT INTO occurrence VALUES('missing','ext-a1','0000000000000000000000000000000000000000000000000000000000000000',0,5,1,'{}')
+INSERT INTO occurrence VALUES('missing','ext-a1','0000000000000000000000000000000000000000000000000000000000000000',0,5,1,'{}')
+INSERT INTO occurrence VALUES('missing','ext-a1','0000000000000000000000000000000000000000000000000000000000000000',0,5,1,'{}')
+ROLLBACK TO negative_case
+RELEASE negative_case
+BEGIN 
+INSERT INTO revision VALUES('a2','doc-a',2,'adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96','a1','2026-12-14T06:01:00Z')
+INSERT INTO revision VALUES('a2','doc-a',2,'adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96','a1','2026-12-14T06:01:00Z')
+INSERT INTO revision VALUES('a2','doc-a',2,'adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96','a1','2026-12-14T06:01:00Z')
+UPDATE active_revision SET revision_id='a2' WHERE source_id='doc-a'
+SELECT count(*) FROM revision WHERE source_id='doc-a'
+SELECT revision_id FROM active_revision WHERE source_id='doc-a'
+SAVEPOINT negative_case
+UPDATE active_revision SET revision_id='b1' WHERE source_id='doc-a'
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT negative_case
+INSERT INTO revision VALUES('a3','doc-a',3,'adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96','b1','2026-12-14T06:02:00Z')
+INSERT INTO revision VALUES('a3','doc-a',3,'adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96','b1','2026-12-14T06:02:00Z')
+INSERT INTO revision VALUES('a3','doc-a',3,'adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96','b1','2026-12-14T06:02:00Z')
+ROLLBACK TO negative_case
+RELEASE negative_case
+SELECT count(*),count(DISTINCT profile_id) FROM embedding WHERE chunk_sha256='8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8'
+SAVEPOINT negative_case
+UPDATE embedding_profile SET dimensions=4 WHERE profile_id='7a22e4dcead47aa1605c0b2ed02e43cae289c0eae4f59fd024cc95f790e3a3d4'
+UPDATE embedding_profile SET dimensions=4 WHERE profile_id='7a22e4dcead47aa1605c0b2ed02e43cae289c0eae4f59fd024cc95f790e3a3d4'
+UPDATE embedding_profile SET dimensions=4 WHERE profile_id='7a22e4dcead47aa1605c0b2ed02e43cae289c0eae4f59fd024cc95f790e3a3d4'
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT negative_case
+INSERT INTO chunk VALUES('d098ab5e44b9aabb755f76d806598f43573c662b35e4a2eab1e312ec9ad195e2','fresh',5)
+INSERT INTO embedding VALUES('7a22e4dcead47aa1605c0b2ed02e43cae289c0eae4f59fd024cc95f790e3a3d4','d098ab5e44b9aabb755f76d806598f43573c662b35e4a2eab1e312ec9ad195e2',4,x'00000000000000000000000000000000','374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb')
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT negative_case
+INSERT INTO chunk VALUES('d098ab5e44b9aabb755f76d806598f43573c662b35e4a2eab1e312ec9ad195e2','fresh',5)
+INSERT INTO embedding VALUES('7a22e4dcead47aa1605c0b2ed02e43cae289c0eae4f59fd024cc95f790e3a3d4','d098ab5e44b9aabb755f76d806598f43573c662b35e4a2eab1e312ec9ad195e2',3,x'0000000000000000','af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc')
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT negative_case
+ROLLBACK TO negative_case
+RELEASE negative_case
+INSERT INTO observation VALUES('zero','run-fixture','epoch-fixture','consumption','byte','present',0.0,'direct','87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248')
+INSERT INTO observation VALUES('missing','run-fixture','epoch-fixture','consumption','byte','absent',NULL,'none','87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248')
+SELECT observation_id,value_state,value_real FROM observation ORDER BY observation_id
+SAVEPOINT negative_case
+INSERT INTO observation VALUES('bad-absent','run-fixture','epoch-fixture','consumption','byte','absent',1.0,'none','87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248')
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT negative_case
+INSERT INTO observation VALUES('bad-present','run-fixture','epoch-fixture','consumption','byte','present',NULL,'direct','87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248')
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT negative_case
+INSERT INTO observation VALUES('bad-inf','run-fixture','epoch-fixture','consumption','byte','present',Inf,'direct','87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248')
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT negative_case
+UPDATE revision SET raw_sha256='adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96' WHERE revision_id='a1'
+UPDATE revision SET raw_sha256='adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96' WHERE revision_id='a1'
+UPDATE revision SET raw_sha256='adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96' WHERE revision_id='a1'
+ROLLBACK TO negative_case
+RELEASE negative_case
+SAVEPOINT atomic_batch
+INSERT INTO source VALUES('rollback-only','fixture://rollback','GPT.2031','public')
+INSERT INTO revision VALUES('invalid','no-source',1,'87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248',NULL,'2026-12-14T06:00:00Z')
+INSERT INTO revision VALUES('invalid','no-source',1,'87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248',NULL,'2026-12-14T06:00:00Z')
+ROLLBACK TO atomic_batch
+RELEASE atomic_batch
+SELECT count(*) FROM source WHERE source_id='rollback-only'
+COMMIT
+PRAGMA integrity_check
+PRAGMA foreign_key_check
+PRAGMA wal_checkpoint(TRUNCATE)

@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/vendor/validator_r038.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R038/revisao/fixtures/N04_both_budgets_exhausted.json"
+  ],
+  "returncode": 2,
+  "stdout_bytes": 5813,
+  "stderr_bytes": 0,
+  "stdout_sha256": "d5c9f82c33576a97b0d64b453a74f0af17b3964d467e64ed7f897363e24de828",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

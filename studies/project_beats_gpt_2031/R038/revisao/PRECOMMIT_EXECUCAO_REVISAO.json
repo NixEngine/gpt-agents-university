@@ -1,0 +1,11 @@
+{
+  "recorded_at_utc": "2026-12-14T06:07:44.768669+00:00",
+  "before_own_cli_execution": true,
+  "new_validator_read": "Full R037 baseline plus complete unified diff; changes exactlyschema+payloadbound+jointbudget guard",
+  "capture_code_read": "Full file, no import or execution",
+  "producer_summary_message_received": true,
+  "producer_raw_judgments_read": false,
+  "expected_sha256": "d2d001014f8670e224fcb9d80e7728506ade8b8990cd897453a4452d590be676",
+  "validator_sha256": "5aefdd04a002cc3f0cf45b4b8a5fdca554fba7b2b2fd062112bcc0da09f018a9",
+  "capture_source_sha256": "b0dc5a906752c74ce83628620a09f44946d432ce025f08af6c42e69e16b1c575"
+}

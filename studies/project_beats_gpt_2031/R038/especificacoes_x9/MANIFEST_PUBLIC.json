@@ -1,0 +1,146 @@
+{
+  "schema": "R038.manifest.v1",
+  "scope": "public",
+  "files": [
+    {
+      "path": "EXECUTION.exit.json",
+      "bytes": 410,
+      "sha256": "4688691472c58c108ed0359310be166e9c8c18067e395a7a65aa8928c22b7800"
+    },
+    {
+      "path": "EXECUTION.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "EXECUTION.stdout.jsonl",
+      "bytes": 3898,
+      "sha256": "772103bf0924ba8c01df627376a777f83ad0830d2e1a2c2f431f326fd442e88d"
+    },
+    {
+      "path": "FREEZE.json",
+      "bytes": 1488,
+      "sha256": "557664fcf1d5c358574629dd89c29bd4da8eeb0af0497ef3b9296d777c681b20"
+    },
+    {
+      "path": "JSON_SCHEMA_VALIDATION.json",
+      "bytes": 582,
+      "sha256": "8ad2a6e08122a55cd095f892e4c646f57e69cf8e0f79273f6d1766eaf56e7a02"
+    },
+    {
+      "path": "PRE_REGISTRO_SQLITE.json",
+      "bytes": 1003,
+      "sha256": "8fa45f93570880605ffafcd3896d6b5d9b54bd3f9ed63ea55ac1b0abd7e3891c"
+    },
+    {
+      "path": "PRIMARY_DOC_RETRIEVAL_RECEIPT.json",
+      "bytes": 3415,
+      "sha256": "52c9acfe6d3aa00287d954406bd56aef8dca130494b8f0c95e603804a2799839"
+    },
+    {
+      "path": "READINESS.json",
+      "bytes": 2393,
+      "sha256": "ab12613973705f84e914cd15bd85af0982d2d74cf0e565eb4e7a6d5b776d2ce3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2898,
+      "sha256": "596a5704e63af0c83f103d9e95bde382b718ea03f7681e38c896176086d596e3"
+    },
+    {
+      "path": "SOURCE_REGISTER.json",
+      "bytes": 2923,
+      "sha256": "e93f717715c834b7afff6b580952847e071f51790a687358d2b0c08be938b6d3"
+    },
+    {
+      "path": "SPEC_X9_RAG_SIMULADOR.md",
+      "bytes": 19147,
+      "sha256": "6f300336ddcc909826629a179ab9e1620eb39e806c2afb245f7b91b5053b94e0"
+    },
+    {
+      "path": "contracts/embedding_profile.schema.json",
+      "bytes": 2596,
+      "sha256": "dd6352044da80e57ca5aad0f966fff730e11c1714e90f5916fe0246f50991090"
+    },
+    {
+      "path": "contracts/knowledge_envelope.schema.json",
+      "bytes": 5241,
+      "sha256": "c3c9cd2ac82e665b51de07bb10da76a17041f514ed526cebccf432d91d595d18"
+    },
+    {
+      "path": "contracts/resource_proposal.json",
+      "bytes": 2911,
+      "sha256": "c4b7dca150c85d5762aaab39497d47ce6d12ad897b2805476de05c07dba0e9e1"
+    },
+    {
+      "path": "contracts/simulation_campaign.schema.json",
+      "bytes": 4926,
+      "sha256": "ed5025db06678d33406a291e3138f3bb2f8edfb1c29c5ae92ba7c44a4e118022"
+    },
+    {
+      "path": "contracts/x9_deployment_receipt.schema.json",
+      "bytes": 12062,
+      "sha256": "298b1143e437a6f5036949a95d3337901985d7b3578302033f8c102da73ccbed"
+    },
+    {
+      "path": "history/EDITORIAL_CORRECTIONS_20261214.json",
+      "bytes": 1592,
+      "sha256": "d749aecce6e5f6d6040a3ccd6d129665f48a3d5b854174ad8598a8e3b9574df7"
+    },
+    {
+      "path": "history/pre_execution_initial_PRE_REGISTRO_SQLITE.json",
+      "bytes": 728,
+      "sha256": "43de22e3958a55e5326a52771ce7c833708522632ae4a4a6da1fad60f90de2f5"
+    },
+    {
+      "path": "history/pre_execution_initial_test_sqlite.py",
+      "bytes": 9313,
+      "sha256": "f90f72927329b3c6c909c7cfc22bfcec2130f75bd04e58bfe8e735f2e0242a7b"
+    },
+    {
+      "path": "history/resource_proposal_before_prefix_space_fix.json",
+      "bytes": 2909,
+      "sha256": "f486dc4f30dc031b4d2ca9c4262c3c79bb09e01b33435eafbf06fbbf2ddc6ee4"
+    },
+    {
+      "path": "postgresql_pgvector.sql",
+      "bytes": 7789,
+      "sha256": "cad1e8218fcee8e565745f7446974f9b37d4d1c71351827b98d0baeb1df67d6a"
+    },
+    {
+      "path": "run_001/RESULTS.json",
+      "bytes": 6312,
+      "sha256": "718cd66b3edb35ea32d0a22ccccb8ee5ee90f379f0f16712c77fbae63f14cd29"
+    },
+    {
+      "path": "run_001/corpus.sqlite",
+      "bytes": 159744,
+      "sha256": "db46efd20630534fc390915f80e7dec8d00a05733a62d6499d6f8f4a8d33d6cb"
+    },
+    {
+      "path": "run_001/objects/87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248.bin",
+      "bytes": 11,
+      "sha256": "87de0dca21b2429312a4b9a9150097c67d3eb2dc2167e862e1055a531b52d248"
+    },
+    {
+      "path": "run_001/objects/adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96.bin",
+      "bytes": 17,
+      "sha256": "adf7157c8a5bbb4b099d39ba5ef34b73a3787f5e9326b3eb24ac8b86fd03ff96"
+    },
+    {
+      "path": "run_001/sql_trace.log",
+      "bytes": 20262,
+      "sha256": "cef489753900a319ad8541389fefc8e81fe5d6768ebf41e1b5aa2f4db6b9042a"
+    },
+    {
+      "path": "sqlite_schema.sql",
+      "bytes": 9279,
+      "sha256": "3ece0d86dff61e5e9ca80477de6b8cf57d86ae3af7b42ec02ba5cf13c555c7ce"
+    },
+    {
+      "path": "test_sqlite.py",
+      "bytes": 9411,
+      "sha256": "fc2a9cd69f35e0a9d7d1bc22366cac8f0eadb201c6feceffb40c3210f72039f9"
+    }
+  ]
+}

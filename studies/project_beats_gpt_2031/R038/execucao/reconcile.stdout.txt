@@ -1,0 +1,15 @@
+{
+  "round": "R038",
+  "created_at_utc": "2026-12-14T06:08:19.144724+00:00",
+  "analysis_authored_after_capture": true,
+  "case_expectations_predefined_in": "CONTRATO_R038.md",
+  "campaign_rerun": false,
+  "all_cases_passed": true,
+  "checks_passed": 76,
+  "checks_total": 76,
+  "raw_files": 58,
+  "raw_bytes": 158602,
+  "empty_raw_files": 10,
+  "physical_external_effect": null,
+  "adapter_to_offline_contract_executed": false
+}

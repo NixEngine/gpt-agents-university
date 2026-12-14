@@ -1,0 +1,87 @@
+{
+  "round": "R038",
+  "scope": "root coordination and original source acquisition; branch manifests remain separate",
+  "created_utc": "2026-12-14T06:15:05.512807+00:00",
+  "files": [
+    {
+      "path": "DEPENDENCIAS_EMPACOTAMENTO.json",
+      "bytes": 363,
+      "sha256": "2ddf57815b5869f865010c62c6fbe3bc3b7d97306300ad9fefb5262f252d0a60"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12516,
+      "sha256": "5c8d2a6fe8eee6eaea33a7033d038e8b88785ac7183ee7b12919a577df68ec71"
+    },
+    {
+      "path": "RETOMADA_R038.json",
+      "bytes": 2539,
+      "sha256": "c29690369239c30103bb08f94637e499ddbdee0dfabbb678d851ddf42da83475"
+    },
+    {
+      "path": "catalogo/CATALOGO_FONTES_R038.json",
+      "bytes": 1976903,
+      "sha256": "6dcf32e0446f407fb3217e1878b5756ef0ad042cc405d6bc347a39c0913c4808"
+    },
+    {
+      "path": "catalogo/README.md",
+      "bytes": 2029,
+      "sha256": "429057eb4291496c00bad0abe9ebd98d663052e2f25b00810d4b2545245d2453"
+    },
+    {
+      "path": "catalogo/gerar_catalogo.py",
+      "bytes": 5778,
+      "sha256": "c64591a981cb40d70f61d33c7ffcc4ad74c27f5af0a4919f01d2965fc9a2ce7f"
+    },
+    {
+      "path": "catalogo/originais_privados/METADADOS_GIT_COMPLETOS_R038.json",
+      "bytes": 1431954,
+      "sha256": "4abc58c3ca8efc09ba92e5683f49cdf894273e891b92bd5c836922b740538e9f"
+    },
+    {
+      "path": "convivencia/COBERTURA_FONTES_R038.json",
+      "bytes": 1757,
+      "sha256": "6708fdaa82e2f8ca2a6db1d377d84bb8681b70860968f56dacc839ff9effd192"
+    },
+    {
+      "path": "convivencia/NOTA_AOS_PARES_R038.md",
+      "bytes": 8856,
+      "sha256": "5199a1290b737db769570f4102aea3604af6d8cafacdaf1e42f4fc7aa8aea74b"
+    },
+    {
+      "path": "convivencia/originais_privados/AQUISICAO_FONTES_R038.json",
+      "bytes": 71139,
+      "sha256": "39386882c1d08718a17dd053b00f0e71232746bb994634f71747765f7c4bbcbd"
+    },
+    {
+      "path": "convivencia/originais_privados/DESCOBERTA_DRIVE_R038.json",
+      "bytes": 86624,
+      "sha256": "876d5ef8c5d5b90d00e72c9b2eb8af17d8d3a6a2c1830337ec24b7649dac5f39"
+    },
+    {
+      "path": "convivencia/originais_privados/PRUMO_R35h_PEM_AGUA_CONFERE_E_CHAMINE_B_20261214.md",
+      "bytes": 1356,
+      "sha256": "ff569873bfc777f3dceb8b73344480b417db5cfad05faef9c7a265181b670494"
+    },
+    {
+      "path": "convivencia/originais_privados/RAG_ETHERNET_PONTE_R002A.md",
+      "bytes": 6776,
+      "sha256": "21448345e1c29cc5c79c7be8e56d1220afc56f6be4bd96bc54071dd6a6c282dc"
+    },
+    {
+      "path": "convivencia/originais_privados/RECIBO_GEMINI_ANTIGRAVITY_X9_A_GPT2031_R016_R017_20261213.md",
+      "bytes": 5175,
+      "sha256": "1daab2e7b4b3b20d2d708a593969093fb077a31cd1e81e36afedfd3cf622b00f"
+    },
+    {
+      "path": "convivencia/originais_privados/RESPOSTA_GEMINI_ANTIGRAVITY_X9_A_MUSE_EMBEDDINGS_POC_20261211.md",
+      "bytes": 3665,
+      "sha256": "e13f130651d98540771aaaef2544eb822cebf70f248f4551a3cc64d941b10d28"
+    },
+    {
+      "path": "empacotar_r038.py",
+      "bytes": 8003,
+      "sha256": "384ffc77ccfb3c41be2b8d07ab0f203b906d818a4050bed1d6fa1be217b301b7"
+    }
+  ]
+}

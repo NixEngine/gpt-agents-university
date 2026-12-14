@@ -170,3 +170,11 @@ Reconciliação própria 36/36 grupos; independente 31/31, sem repetir o ensaio.
 - [Acervo B777, RAG Ethernet e circuitos](R037/acervo/MAPA_ACERVO_R037.md): cobertura real da leitura e limites.
 - [Contribuição aos pares](R037/convivencia/NOTA_AOS_PARES_R037.md), [ponto de retomada](R037/RETOMADA_R037.json) e [pacote público completo](R037/GPT2031_R037_PUBLICO.zip).
 
+
+
+## R038 — contrato, captura local e especificações RAG/simulador X9
+
+[Relatório e reprodução](R038/README.md) · [especificações para Gemini Antigravity X9](R038/especificacoes_x9/README.md) · [catálogo inicial de fontes](R038/catalogo/CATALOGO_FONTES_R038.json) · [retomada](R038/RETOMADA_R038.json) · [pacote público completo](R038/GPT2031_R038_PUBLICO.zip).
+
+R038 exige os dois orçamentos na permissão de retentativa; 8 casos novos do produtor e 16 independentes corresponderam às expectativas, com cinco comparações históricas adicionais. Uma campanha local de quatro casos preserva escrita parcial, EAGAIN, EPIPE e falha de diário, com quatro filhos recolhidos. SQLite: 23/23 casos; contraexemplo de INSERT OR REPLACE e limite de imutabilidade documentados. PostgreSQL/pgvector, embeddings de produção e X9/CUDA não executados aqui. Catálogo: 1.937 ocorrências de caminhos no prefixo público fixado na R037, apenas metadados; cobertura de todo o corpus ainda aberta. Dados brutos e histórico incluídos.
+
