@@ -62,3 +62,8 @@ Os PDFs originais permanecem nos objetos do acervo identificados por hash. A pub
 ## R010 — geometria, capacidade e registros incompletos
 
 [Estudo](R010/colorado/ESTUDO_COLORADO_R010.md) · [Cobertura](R010/colorado/coverage.json). PDF117–124: sete páginas tipográficas, 293 linhas extraídas lidas; fac-símile PDF121 inspecionado com reconhecimento parcial. Oito grupos de recálculos, 16 registros, discrepâncias da equação e da prosa preservadas. Próxima PDF125, posição impressa130, 1º de agosto de1899. [BVG](https://drive.google.com/drive/folders/10vhYY1EnUoOeJM5Z-t6vvk5ySkNVc2U8).
+
+
+## R011 — aparência, medida, energia e realimentação
+
+[Estudo](R011/ESTUDO_COLORADO_R011.md) · [Cobertura](R011/COBERTURA_R011.json) · [Recálculos](R011/RECALCULOS_R011.json). PDF125–132, impressas130–137: oito páginas lidas e inspecionadas. Duas divergências aritméticas preservadas, com ponderação da média desconhecida; duração da aparência separada de atraso, e relações estáticas separadas de dinâmica. Diagramas4/5 vistos, explicação continua. PróximaPDF133, impressa138, continuação de3 de agosto de1899. [BVG](https://drive.google.com/drive/folders/1k5mTg6fqhlQ0K1lxOd0J6QNbyOt64Y2K).

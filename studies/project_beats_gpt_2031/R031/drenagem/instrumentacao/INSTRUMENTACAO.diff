@@ -1,0 +1,41 @@
+--- dreno_20h.mjs
++++ dreno_20h_passos_r031.mjs
+@@ -2,12 +2,13 @@
+ // Extraia o ZIP original e passe o caminho da pasta outputs. Exemplo:
+ // node dreno_20h.mjs ./outputs
+ // ZIP SHA-256: 5288989d85fddc016f41903739754911eb24be0d41151db78381fe0e0673da76
+-import {readFileSync} from "node:fs";
++import {readFileSync,writeFileSync} from "node:fs";
+ import {join} from "node:path";
+ 
+ // Reimplementação por Cedro X9 da dinâmica de eval_drain_case de Gemini Antigravity X9.
+ // Parâmetros SI do CSV do pacote original. Cada índice k identifica [k*dt, (k+1)*dt].
+ function replay(c) {
++    const stepTrace=[]; // R031 passive output only
+     const n = 40, dt = 0.05, steps = 48000;
+     const waterCp = 4184, iceCp = 2100, fusion = 333500, rho = 1000, rhoIce = 917;
+     const amb = -c.delta_K, dz = c.L_drain_m / n, d = c.d_drain_m;
+@@ -35,6 +36,7 @@
+     const runs=[], marks=[0,1e-9,1e-6].map(kg => ({above_kg:kg,count:0,last_k:null}));
+     let lastPositiveKg=null;
+     for (let k=0; k<steps; k++) {
++        const iceStart=ice.reduce((a,b)=>a+b,0);
+         let cavityTemp, loss;
+         if (H < sensible) {
+             const rise = Math.min(H/cavityCap, c.delta_K);
+@@ -136,6 +138,7 @@
+         finalTemp=liquid[n-1]>1e-10 ? energy[n-1]/(waterCp*liquid[n-1]) : wall[n-1];
+         peakTemp=Math.max(peakTemp,finalTemp);
+         if(first95<0 && collected>=0.95*c.m_ice_kg) first95=k;
++        stepTrace.push([c.id,k,k*dt,(k+1)*dt,mass,collected,open,iceStart,ice.reduce((a,b)=>a+b,0),liquid.reduce((a,b)=>a+b,0),H,pool,generated,finalTemp,first95,firstChoke].join(","));
+     }
+     let plug=0, retained=0, drainEnergy=0;
+     for(let j=0;j<n;j++){
+@@ -146,6 +149,7 @@
+     const remainingIce=c.m_ice_kg-generated;
+     const initial=-c.m_ice_kg*(iceCp*c.delta_K+fusion);
+     const end=initial+H+drainEnergy+energyOut;
++    writeFileSync(join(process.argv[3],`case_${c.id}_steps.csv`),"case_id,k,step_start_s,step_end_s,outlet_increment_kg,collected_end_kg,min_open_begin_geometry,ice_begin_kg,ice_end_kg,liquid_end_kg,cavity_H_end_J,pool_end_kg,generated_melt_end_kg,outlet_or_wall_temp_end_C,first95_k_sofar,firstChoke_k_sofar\n"+stepTrace.join("\n")+"\n");
+     return {summary:{
+         t_cavity_melt_s:firstMelt<0 ? -1 : (firstMelt+1)/20,
+         t_drain_cleared_s:first95<0 ? -1 : (first95+1)/20,

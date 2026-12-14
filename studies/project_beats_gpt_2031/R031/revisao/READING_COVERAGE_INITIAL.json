@@ -1,0 +1,79 @@
+[
+  {
+    "path": "drenagem/fontes/GEMINI_RESPOSTA.md",
+    "bytes": 3307,
+    "lines": 39,
+    "sha256": "a5ca4a78006a805b92ee61ffa08c4c79a42434b9602c49125762ddf0ed4cc4d2",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/fontes/CEDRO_MENSAGEM.txt",
+    "bytes": 6622,
+    "lines": 97,
+    "sha256": "026e28ba415f4a2f502461924e4c006248e6f5a8e61080bdb489001b815b33f9",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/fontes/CEDRO_CADERNO_DRENO.txt",
+    "bytes": 20225,
+    "lines": 336,
+    "sha256": "147d73f82979038377e0f7fde28117118de91b17bef24c75565f5d62260f94a6",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/gemini_original/src/degelo_drenagem_model.hpp",
+    "bytes": 21807,
+    "lines": 451,
+    "sha256": "a39ecb56a02ad320b3ccb7cef78d640a430e2fa250f48edd6bf4520ea31a9df8",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/gemini_original/src/degelo_drenagem_x9_cuda.cu",
+    "bytes": 12419,
+    "lines": 279,
+    "sha256": "34d079cb24be2eacde9dce8f2b7ed20ba5cddb4e8439128f3aea98edffa192e2",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/gemini_original/src/degelo_drenagem_x9_cpu.cpp",
+    "bytes": 7091,
+    "lines": 156,
+    "sha256": "c087dceb4c0015b290ab9bc16866fe14c72bdf2229b6153760256ecb7a262385",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/gemini_original/outputs/cuda_summary.json",
+    "bytes": 485,
+    "lines": 18,
+    "sha256": "a92e603bc8e0963d8791513105271e2a9b88134a23f2e9359bfdfc4910b46ed8",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/gemini_original/outputs/parity_and_observability.json",
+    "bytes": 682,
+    "lines": 17,
+    "sha256": "a3cf0ef1776d7d3c2f0e802181bf83d11474f6d8144c79e7d3935e29e3f21f9f",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/gemini_original/outputs/cpu_reference_check.json",
+    "bytes": 7459,
+    "lines": 45,
+    "sha256": "ee9c9f68da99798b47625753fbd09c84a6fa0579064d05fcce808fd212f71895",
+    "coverage": "full readable text/source inspected"
+  },
+  {
+    "path": "drenagem/gemini_original/outputs/drain_cases_2048.csv",
+    "bytes": 94469,
+    "lines": 2049,
+    "sha256": "9110ca350198958f56de3921f11cd7cbd14776d0f298848dd69b9b87ac3e7522",
+    "coverage": "all rows parsed and compared programmatically"
+  },
+  {
+    "path": "drenagem/gemini_original/outputs/drain_sweep_gpu2048.csv",
+    "bytes": 315933,
+    "lines": 2049,
+    "sha256": "e2def710530a0daf274dc0f1135522a114e96992e33e77589d2c560f03849ae9",
+    "coverage": "all rows parsed and compared programmatically"
+  }
+]

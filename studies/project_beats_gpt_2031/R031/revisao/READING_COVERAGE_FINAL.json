@@ -1,0 +1,183 @@
+{
+  "round": "R031",
+  "reviewer": "r031_revisao",
+  "initial_source_coverage": [
+    {
+      "path": "drenagem/fontes/GEMINI_RESPOSTA.md",
+      "bytes": 3307,
+      "lines": 39,
+      "sha256": "a5ca4a78006a805b92ee61ffa08c4c79a42434b9602c49125762ddf0ed4cc4d2",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/fontes/CEDRO_MENSAGEM.txt",
+      "bytes": 6622,
+      "lines": 97,
+      "sha256": "026e28ba415f4a2f502461924e4c006248e6f5a8e61080bdb489001b815b33f9",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/fontes/CEDRO_CADERNO_DRENO.txt",
+      "bytes": 20225,
+      "lines": 336,
+      "sha256": "147d73f82979038377e0f7fde28117118de91b17bef24c75565f5d62260f94a6",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/gemini_original/src/degelo_drenagem_model.hpp",
+      "bytes": 21807,
+      "lines": 451,
+      "sha256": "a39ecb56a02ad320b3ccb7cef78d640a430e2fa250f48edd6bf4520ea31a9df8",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/gemini_original/src/degelo_drenagem_x9_cuda.cu",
+      "bytes": 12419,
+      "lines": 279,
+      "sha256": "34d079cb24be2eacde9dce8f2b7ed20ba5cddb4e8439128f3aea98edffa192e2",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/gemini_original/src/degelo_drenagem_x9_cpu.cpp",
+      "bytes": 7091,
+      "lines": 156,
+      "sha256": "c087dceb4c0015b290ab9bc16866fe14c72bdf2229b6153760256ecb7a262385",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/gemini_original/outputs/cuda_summary.json",
+      "bytes": 485,
+      "lines": 18,
+      "sha256": "a92e603bc8e0963d8791513105271e2a9b88134a23f2e9359bfdfc4910b46ed8",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/gemini_original/outputs/parity_and_observability.json",
+      "bytes": 682,
+      "lines": 17,
+      "sha256": "a3cf0ef1776d7d3c2f0e802181bf83d11474f6d8144c79e7d3935e29e3f21f9f",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/gemini_original/outputs/cpu_reference_check.json",
+      "bytes": 7459,
+      "lines": 45,
+      "sha256": "ee9c9f68da99798b47625753fbd09c84a6fa0579064d05fcce808fd212f71895",
+      "coverage": "full readable text/source inspected"
+    },
+    {
+      "path": "drenagem/gemini_original/outputs/drain_cases_2048.csv",
+      "bytes": 94469,
+      "lines": 2049,
+      "sha256": "9110ca350198958f56de3921f11cd7cbd14776d0f298848dd69b9b87ac3e7522",
+      "coverage": "all rows parsed and compared programmatically"
+    },
+    {
+      "path": "drenagem/gemini_original/outputs/drain_sweep_gpu2048.csv",
+      "bytes": 315933,
+      "lines": 2049,
+      "sha256": "e2def710530a0daf274dc0f1135522a114e96992e33e77589d2c560f03849ae9",
+      "coverage": "all rows parsed and compared programmatically"
+    }
+  ],
+  "additional_final_coverage": [
+    {
+      "path": "drenagem/RELATORIO_DRENAGEM_R031.md",
+      "bytes": 15025,
+      "sha256": "15398deb51bbaaf921bd817fe3fd1e9388a1fcc24b2ea78a2fbf9adb2030b809",
+      "coverage": "full text read",
+      "lines": 114
+    },
+    {
+      "path": "drenagem/REPRODUZIR.md",
+      "bytes": 3959,
+      "sha256": "13ca9b2310e475e8000f3b011f4ad6e8950fdf236d78a330b8d569cc9ba59b30",
+      "coverage": "full text read",
+      "lines": 44
+    },
+    {
+      "path": "drenagem/analisar_drenagem_r031.py",
+      "bytes": 8478,
+      "sha256": "138fdc384d5104b9a62ef83e6b548e5315ff7740b0eb758c3e781a97116d7545",
+      "coverage": "full text read",
+      "lines": 125
+    },
+    {
+      "path": "drenagem/PROVENIENCIA.json",
+      "bytes": 4700,
+      "sha256": "dff8703f86ca99782915ceb0e3bcbd1e6fb02986bd0cf278d4030dda8dce69f8",
+      "coverage": "full text read",
+      "lines": 107
+    },
+    {
+      "path": "drenagem/resultados/COBERTURA_PROTOCOLO.csv",
+      "bytes": 1551,
+      "sha256": "057a8733b382701b40b701586d87e2c630d3595b7c31864c2c37c38d8d97552e",
+      "coverage": "full text read",
+      "lines": 13
+    },
+    {
+      "path": "drenagem/instrumentacao/dreno_20h_passos_r031.mjs",
+      "bytes": 10599,
+      "sha256": "524c7bb04aef9aab903c297c844481221ac84d0c83188a320e2093ee44e03ae0",
+      "coverage": "full text read",
+      "lines": 203
+    },
+    {
+      "path": "drenagem/instrumentacao/INSTRUMENTACAO.diff",
+      "bytes": 2316,
+      "sha256": "9c5018106283a2372d570b4dfa99971afdd2dba60bbcef918657165e25df1f86",
+      "coverage": "full text read",
+      "lines": 41
+    },
+    {
+      "path": "drenagem/instrumentacao/verificar_passos.py",
+      "bytes": 2547,
+      "sha256": "3d579fc39f12d56d9aa7988054c6eac907f36a02933f5d86e8ac3a6ae828e01a",
+      "coverage": "full text read",
+      "lines": 43
+    },
+    {
+      "path": "drenagem/resultados/CASOS_NORMALIZADOS.csv",
+      "bytes": 632308,
+      "sha256": "22bae157c8880f8398887efeaca217f5e043bbbaaf433c2046ae231e1545d085",
+      "coverage": "every row programmatically parsed and checked in independent review",
+      "data_rows": 2048
+    },
+    {
+      "path": "drenagem/resultados/EVENTOS_POR_CASO.csv",
+      "bytes": 936750,
+      "sha256": "6b3cea1340fc3f33d3f90b4963381887f89534a8e84d32bd45bf500917e5aaa2",
+      "coverage": "every row programmatically parsed and checked in independent review",
+      "data_rows": 6144
+    },
+    {
+      "path": "drenagem/resultados/passos/case_1749_steps.csv",
+      "bytes": 9900578,
+      "sha256": "4c503afb8b59caf24e1d2b2dc9f3d2573059a38cda5c21cd71579cf5c59f8ab7",
+      "coverage": "every row programmatically parsed and checked in independent review",
+      "data_rows": 48000
+    },
+    {
+      "path": "drenagem/resultados/passos/case_32_steps.csv",
+      "bytes": 8797281,
+      "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+      "coverage": "every row programmatically parsed and checked in independent review",
+      "data_rows": 48000
+    },
+    {
+      "path": "drenagem/resultados/passos/case_1560_steps.csv",
+      "bytes": 10139414,
+      "sha256": "48f1a3a0eba74e0e12d91b67bf52b698254459768b91faf8835e6fed1026e1f1",
+      "coverage": "every row programmatically parsed and checked in independent review",
+      "data_rows": 48000
+    }
+  ],
+  "producer_manifest_validated_files": 44,
+  "limits": [
+    "Source R004 CSV preserved but not semantically reanalyzed",
+    "No new GPU execution",
+    "No physical telemetry or transport ledger validated",
+    "Record of text reading does not imply physical model certification"
+  ]
+}

@@ -1,0 +1,329 @@
+[
+  {
+    "id": 1749,
+    "checks": {
+      "t_cavity_melt_s": {
+        "reproduced": 1232.5,
+        "archived": 1232.5,
+        "tolerance_abs": 0
+      },
+      "t_drain_cleared_s": {
+        "reproduced": 1226.2,
+        "archived": 1226.2,
+        "tolerance_abs": 0
+      },
+      "t_drain_choked_s": {
+        "reproduced": 1230.2,
+        "archived": 1230.2,
+        "tolerance_abs": 0
+      },
+      "frac_cav_melted": {
+        "reproduced": 1,
+        "archived": 1,
+        "tolerance_abs": 1e-12
+      },
+      "m_collected_kg": {
+        "reproduced": 0.0953541298092742,
+        "archived": 0.0953541298093,
+        "tolerance_abs": 1e-12
+      },
+      "m_retained_cav_kg": {
+        "reproduced": 0.00020563216162970688,
+        "archived": 0.00020563216163,
+        "tolerance_abs": 1e-12
+      },
+      "m_plug_drain_kg": {
+        "reproduced": 0.004440238029102389,
+        "archived": 0.0044402380291,
+        "tolerance_abs": 1e-12
+      },
+      "min_open_frac": {
+        "reproduced": 0.030932711696445958,
+        "archived": 0.0309327116964,
+        "tolerance_abs": 1e-12
+      },
+      "max_dp_kPa": {
+        "reproduced": 0.491306900602235,
+        "archived": 0.491306900602,
+        "tolerance_abs": 1e-12
+      },
+      "t_out_final_C": {
+        "reproduced": -3.3333333333332154,
+        "archived": -3.33333333333,
+        "tolerance_abs": 1e-10
+      },
+      "t_out_peak_C": {
+        "reproduced": 0,
+        "archived": 0,
+        "tolerance_abs": 1e-10
+      },
+      "choked_refreeze": {
+        "reproduced": 1,
+        "archived": 1,
+        "tolerance_abs": 0
+      },
+      "false_clear_hazard": {
+        "reproduced": 0,
+        "archived": 0,
+        "tolerance_abs": 0
+      },
+      "mass_residual_kg": {
+        "reproduced": 6.286637876939949e-15,
+        "archived": 6.300515664748e-15,
+        "tolerance_abs": 1e-14
+      },
+      "energy_residual_rel": {
+        "reproduced": 1.3002378788466254e-11,
+        "archived": 1.300207562357e-11,
+        "tolerance_abs": 1e-13
+      }
+    },
+    "steps": 48000,
+    "dt_s": 0.05,
+    "consecutive_positive_k_inclusive": [
+      [
+        2816,
+        24603
+      ]
+    ],
+    "step_thresholds": [
+      {
+        "above_kg": 0,
+        "count": 21788,
+        "last_k": 24603
+      },
+      {
+        "above_kg": 1e-9,
+        "count": 21788,
+        "last_k": 24603
+      },
+      {
+        "above_kg": 0.000001,
+        "count": 21787,
+        "last_k": 24603
+      }
+    ],
+    "last_positive_kg": 0.00000437688445829842,
+    "first_choke_k": 24604,
+    "total_choked_steps": 23396,
+    "positive_steps_after_first_choke": 0
+  },
+  {
+    "id": 32,
+    "checks": {
+      "t_cavity_melt_s": {
+        "reproduced": 723.65,
+        "archived": 723.65,
+        "tolerance_abs": 0
+      },
+      "t_drain_cleared_s": {
+        "reproduced": 697,
+        "archived": 697,
+        "tolerance_abs": 0
+      },
+      "t_drain_choked_s": {
+        "reproduced": 746.6,
+        "archived": 746.6,
+        "tolerance_abs": 0
+      },
+      "frac_cav_melted": {
+        "reproduced": 1,
+        "archived": 1,
+        "tolerance_abs": 1e-12
+      },
+      "m_collected_kg": {
+        "reproduced": 0.09876990638188914,
+        "archived": 0.0987699063819,
+        "tolerance_abs": 1e-12
+      },
+      "m_retained_cav_kg": {
+        "reproduced": 0,
+        "archived": 0,
+        "tolerance_abs": 1e-12
+      },
+      "m_plug_drain_kg": {
+        "reproduced": 0.0012300936180847815,
+        "archived": 0.00123009361808,
+        "tolerance_abs": 1e-12
+      },
+      "min_open_frac": {
+        "reproduced": 0.04910297113931794,
+        "archived": 0.0491029711393,
+        "tolerance_abs": 1e-12
+      },
+      "max_dp_kPa": {
+        "reproduced": 0.4873435981875261,
+        "archived": 0.487343598188,
+        "tolerance_abs": 1e-12
+      },
+      "t_out_final_C": {
+        "reproduced": -4.999999999999644,
+        "archived": -5,
+        "tolerance_abs": 1e-10
+      },
+      "t_out_peak_C": {
+        "reproduced": 0,
+        "archived": 0,
+        "tolerance_abs": 1e-10
+      },
+      "choked_refreeze": {
+        "reproduced": 1,
+        "archived": 1,
+        "tolerance_abs": 0
+      },
+      "false_clear_hazard": {
+        "reproduced": 0,
+        "archived": 0,
+        "tolerance_abs": 0
+      },
+      "mass_residual_kg": {
+        "reproduced": 2.609024107869118e-14,
+        "archived": 2.609024107869e-14,
+        "tolerance_abs": 1e-14
+      },
+      "energy_residual_rel": {
+        "reproduced": 5.469094806661208e-14,
+        "archived": 5.456968210638e-14,
+        "tolerance_abs": 1e-13
+      }
+    },
+    "steps": 48000,
+    "dt_s": 0.05,
+    "consecutive_positive_k_inclusive": [
+      [
+        501,
+        14472
+      ]
+    ],
+    "step_thresholds": [
+      {
+        "above_kg": 0,
+        "count": 13972,
+        "last_k": 14472
+      },
+      {
+        "above_kg": 1e-9,
+        "count": 13972,
+        "last_k": 14472
+      },
+      {
+        "above_kg": 0.000001,
+        "count": 13972,
+        "last_k": 14472
+      }
+    ],
+    "last_positive_kg": 0.000006666239896375101,
+    "first_choke_k": 14932,
+    "total_choked_steps": 33068,
+    "positive_steps_after_first_choke": 0
+  },
+  {
+    "id": 1560,
+    "checks": {
+      "t_cavity_melt_s": {
+        "reproduced": 927.5,
+        "archived": 927.5,
+        "tolerance_abs": 0
+      },
+      "t_drain_cleared_s": {
+        "reproduced": -1,
+        "archived": -1,
+        "tolerance_abs": 0
+      },
+      "t_drain_choked_s": {
+        "reproduced": 134.75,
+        "archived": 134.75,
+        "tolerance_abs": 0
+      },
+      "frac_cav_melted": {
+        "reproduced": 1,
+        "archived": 1,
+        "tolerance_abs": 1e-12
+      },
+      "m_collected_kg": {
+        "reproduced": 0.004371459413909206,
+        "archived": 0.00437145941391,
+        "tolerance_abs": 1e-12
+      },
+      "m_retained_cav_kg": {
+        "reproduced": 0.09507822635495,
+        "archived": 0.095078226355,
+        "tolerance_abs": 1e-12
+      },
+      "m_plug_drain_kg": {
+        "reproduced": 0.0005503142311407983,
+        "archived": 0.000550314231141,
+        "tolerance_abs": 1e-12
+      },
+      "min_open_frac": {
+        "reproduced": 0.031510740545786176,
+        "archived": 0.0315107405458,
+        "tolerance_abs": 1e-12
+      },
+      "max_dp_kPa": {
+        "reproduced": 0.8635869602168239,
+        "archived": 0.863586960217,
+        "tolerance_abs": 1e-12
+      },
+      "t_out_final_C": {
+        "reproduced": -19.99999999999988,
+        "archived": -20,
+        "tolerance_abs": 1e-10
+      },
+      "t_out_peak_C": {
+        "reproduced": 0,
+        "archived": 0,
+        "tolerance_abs": 1e-10
+      },
+      "choked_refreeze": {
+        "reproduced": 1,
+        "archived": 1,
+        "tolerance_abs": 0
+      },
+      "false_clear_hazard": {
+        "reproduced": 1,
+        "archived": 1,
+        "tolerance_abs": 0
+      },
+      "mass_residual_kg": {
+        "reproduced": 0,
+        "archived": 0,
+        "tolerance_abs": 1e-14
+      },
+      "energy_residual_rel": {
+        "reproduced": 2.4253192047278088e-16,
+        "archived": 2.425319204728e-16,
+        "tolerance_abs": 1e-13
+      }
+    },
+    "steps": 48000,
+    "dt_s": 0.05,
+    "consecutive_positive_k_inclusive": [
+      [
+        1912,
+        2694
+      ]
+    ],
+    "step_thresholds": [
+      {
+        "above_kg": 0,
+        "count": 783,
+        "last_k": 2694
+      },
+      {
+        "above_kg": 1e-9,
+        "count": 783,
+        "last_k": 2694
+      },
+      {
+        "above_kg": 0.000001,
+        "count": 783,
+        "last_k": 2694
+      }
+    ],
+    "last_positive_kg": 0.00000559021528252323,
+    "first_choke_k": 2695,
+    "total_choked_steps": 45305,
+    "positive_steps_after_first_choke": 0
+  }
+]

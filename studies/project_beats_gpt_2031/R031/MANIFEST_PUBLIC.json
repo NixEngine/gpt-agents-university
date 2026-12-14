@@ -1,0 +1,236 @@
+{
+  "round": "R031",
+  "edition": "public",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4263,
+      "sha256": "c526715639633ae7b7e6917254b41037700ba9e8891f3941e0ab93a66f393140"
+    },
+    {
+      "path": "drenagem/PROVENIENCIA_PUBLICA.json",
+      "bytes": 2114,
+      "sha256": "b6b5ed5101ecd13715f2867972f755003f2979bc0c8ea79611715233a7d022bd"
+    },
+    {
+      "path": "drenagem/RELATORIO_DRENAGEM_R031.md",
+      "bytes": 15299,
+      "sha256": "c1f69b1c61eeb454dcd77a5f9ea8a44e959c133aa6bb202075a58713838d7408"
+    },
+    {
+      "path": "drenagem/REPRODUZIR.md",
+      "bytes": 3959,
+      "sha256": "13ca9b2310e475e8000f3b011f4ad6e8950fdf236d78a330b8d569cc9ba59b30"
+    },
+    {
+      "path": "drenagem/analisar_drenagem_r031.py",
+      "bytes": 8478,
+      "sha256": "138fdc384d5104b9a62ef83e6b548e5315ff7740b0eb758c3e781a97116d7545"
+    },
+    {
+      "path": "drenagem/instrumentacao/INSTRUMENTACAO.diff",
+      "bytes": 2316,
+      "sha256": "9c5018106283a2372d570b4dfa99971afdd2dba60bbcef918657165e25df1f86"
+    },
+    {
+      "path": "drenagem/instrumentacao/aplicar_instrumentacao.py",
+      "bytes": 1642,
+      "sha256": "75121ea53cd35bea543bf613d245cd9140792e2bc83230f4c3938a4b22ac1876"
+    },
+    {
+      "path": "drenagem/instrumentacao/verificar_passos.py",
+      "bytes": 2547,
+      "sha256": "3d579fc39f12d56d9aa7988054c6eac907f36a02933f5d86e8ac3a6ae828e01a"
+    },
+    {
+      "path": "drenagem/resultados/CASOS_NORMALIZADOS.csv",
+      "bytes": 632308,
+      "sha256": "22bae157c8880f8398887efeaca217f5e043bbbaaf433c2046ae231e1545d085"
+    },
+    {
+      "path": "drenagem/resultados/COBERTURA_PROTOCOLO.csv",
+      "bytes": 1551,
+      "sha256": "057a8733b382701b40b701586d87e2c630d3595b7c31864c2c37c38d8d97552e"
+    },
+    {
+      "path": "drenagem/resultados/DEZ_PARES_COLETA_E_ESTREITAMENTO.csv",
+      "bytes": 305,
+      "sha256": "bcade9eae7edd8f34265c33d05d356a3d82770489761fc2300051e70213f714b"
+    },
+    {
+      "path": "drenagem/resultados/EVENTOS_POR_CASO.csv",
+      "bytes": 936750,
+      "sha256": "6b3cea1340fc3f33d3f90b4963381887f89534a8e84d32bd45bf500917e5aaa2"
+    },
+    {
+      "path": "drenagem/resultados/INSTRUMENTACAO_EXECUCAO.json",
+      "bytes": 283,
+      "sha256": "7f61fd39749d9ef4f94c13d3eff8b83abc6471d72d0f29ef8c08950b2e6407dc"
+    },
+    {
+      "path": "drenagem/resultados/REPRODUCAO_CEDRO_INSTRUMENTADA.json",
+      "bytes": 7786,
+      "sha256": "901cbede1c6272fb8587d5544c74ce379860a88ae52b9834ce234f1b42e6caa2"
+    },
+    {
+      "path": "drenagem/resultados/REPRODUCAO_CEDRO_INSTRUMENTADA.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "drenagem/resultados/REPRODUCAO_CEDRO_JS.json",
+      "bytes": 7786,
+      "sha256": "901cbede1c6272fb8587d5544c74ce379860a88ae52b9834ce234f1b42e6caa2"
+    },
+    {
+      "path": "drenagem/resultados/REPRODUCAO_CEDRO_JS.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "drenagem/resultados/REPRODUCAO_CEDRO_JS_execucao.json",
+      "bytes": 486,
+      "sha256": "ad6d6a651b2a403a35830b2b1fc5fdc5a71f53057822ad8e2b213650c35cbbcf"
+    },
+    {
+      "path": "drenagem/resultados/VERIFICACAO_PASSOS.json",
+      "bytes": 1751,
+      "sha256": "2b8bc131a33a08a00ee642e92339e952b6936bd908ded13f41aa5d9a0722318c"
+    },
+    {
+      "path": "drenagem/resultados/VERIFICACAO_R031.json",
+      "bytes": 4722,
+      "sha256": "6cab81856edcd4c61ca4db2cda762633a71202acb4b9886c9efa56ff2c449f88"
+    },
+    {
+      "path": "drenagem/resultados/passos/case_1560_steps.csv",
+      "bytes": 10139414,
+      "sha256": "48f1a3a0eba74e0e12d91b67bf52b698254459768b91faf8835e6fed1026e1f1"
+    },
+    {
+      "path": "drenagem/resultados/passos/case_1749_steps.csv",
+      "bytes": 9900578,
+      "sha256": "4c503afb8b59caf24e1d2b2dc9f3d2573059a38cda5c21cd71579cf5c59f8ab7"
+    },
+    {
+      "path": "drenagem/resultados/passos/case_32_steps.csv",
+      "bytes": 8797281,
+      "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1"
+    },
+    {
+      "path": "revisao/AUDIT_DATASET_R031.json",
+      "bytes": 6441,
+      "sha256": "173255da9aab2df843db9b60ccf3ad243b893a4a474f14e423e55260f9a17295"
+    },
+    {
+      "path": "revisao/AUDIT_NORMALIZATION_FIRST_ATTEMPT.json",
+      "bytes": 2450,
+      "sha256": "2488775977f376e6f1d73196bc91cfd005075538b2d52e00579d805c1577a11b"
+    },
+    {
+      "path": "revisao/AUDIT_NORMALIZATION_R031.json",
+      "bytes": 3458,
+      "sha256": "0c4a72158eb5ac31f1555c96323a0e1646428ca8f1627ab8b24414ac3de52d0d"
+    },
+    {
+      "path": "revisao/AUDIT_TRACES_R031.json",
+      "bytes": 5800,
+      "sha256": "7b777ef8e8bf6996d73e7b9694b52f612d4f931ee33f78f3417389d73ec19d7a"
+    },
+    {
+      "path": "revisao/BOTH_EVENTS_RECOUNT.csv",
+      "bytes": 274,
+      "sha256": "292f1ac3bb603a73e5820a7d794076116a58538f7e6a1a9f2015f2ce8a013592"
+    },
+    {
+      "path": "revisao/CPP_COMPARISON.json",
+      "bytes": 10660,
+      "sha256": "ecf89da2ed544b87800697032060dea4bf4c312d61af63e0e888c26b37310730"
+    },
+    {
+      "path": "revisao/CPP_REPLAY.csv",
+      "bytes": 922,
+      "sha256": "ac272572ae6eb733c23ff41b7643e694e013db13d1199f37f7b7242a06e28240"
+    },
+    {
+      "path": "revisao/CPP_STDERR.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "revisao/CRITERIOS.md",
+      "bytes": 2711,
+      "sha256": "c9c14ba9549f35b5b47119ad9885c03bf452908d77ff4c3192ec2ad5c9eac451"
+    },
+    {
+      "path": "revisao/MANIFEST_REVISAO.json",
+      "bytes": 3304,
+      "sha256": "496d56d2bd84b6958ca8b12e67ef5904e5f0a758a18ecc941960ddee5c0b4d2a"
+    },
+    {
+      "path": "revisao/PRECOMMIT_CRITERIOS.json",
+      "bytes": 311,
+      "sha256": "4e90b8348273b580106f043cc0f5289f02728d0c0b0be64f98963f5a7db272c2"
+    },
+    {
+      "path": "revisao/READING_COVERAGE_FINAL.json",
+      "bytes": 6614,
+      "sha256": "5da1fb0bb742bedc51b59118f8b555297d196c1721908cac337ad6e526528114"
+    },
+    {
+      "path": "revisao/READING_COVERAGE_INITIAL.json",
+      "bytes": 2751,
+      "sha256": "9144c8155d8958c3b86e9ed7c3cd317b80fbbb8a121da36ac1260b200bcdf033"
+    },
+    {
+      "path": "revisao/REPRODUZIR_REVISAO.md",
+      "bytes": 1111,
+      "sha256": "f601eacf9998d5f93bc4649bafdefd7e523d7bfe90aa289a54becd10c401edfc"
+    },
+    {
+      "path": "revisao/REVIEWER_CORRECTIONS.md",
+      "bytes": 1073,
+      "sha256": "3f0c961c1455d1e77049bf853f78ff4ff3ff41368f61d2b696e07d41c972f5fb"
+    },
+    {
+      "path": "revisao/REVISAO_R031.md",
+      "bytes": 9254,
+      "sha256": "fc13a61d43b66162f932ad13447c1383f6a67c3b003dfd44de8bd7ccba89102f"
+    },
+    {
+      "path": "revisao/cpp_harness.cpp",
+      "bytes": 1842,
+      "sha256": "5962d45e27d5cfc213f656670325f6c1670543a8d43ddacb32cc8d8e9ea23c50"
+    },
+    {
+      "path": "revisao/review_dataset.py",
+      "bytes": 7294,
+      "sha256": "46574682bdf99ea9fc07786389c69e12bd4d2cbf159d295ea0e7dbd8a2ec3a1d"
+    },
+    {
+      "path": "revisao/review_normalization.py",
+      "bytes": 6117,
+      "sha256": "0a3c41ff827369990ee173cbea3285612928709a2f92e5a231e2a1aaf415a800"
+    },
+    {
+      "path": "revisao/review_traces.py",
+      "bytes": 4899,
+      "sha256": "bd399bcddfa44b0d68f2ceb422d3cfb4e4b3806044712ef5ed0432c9d0104f6d"
+    }
+  ],
+  "file_count_excluding_self": 43,
+  "total_bytes_excluding_self": 30548905,
+  "self_excluded": true,
+  "external_source_bytes_distributed": false,
+  "all_new_case_rows": 2048,
+  "all_new_event_rows": 6144,
+  "all_new_step_rows": 144000,
+  "review_copied_without_modification": true,
+  "exclusions": [
+    "external complete ZIP and sources",
+    "private documents and transfer metadata",
+    "compiled reviewer binary",
+    "Tesla PDFs"
+  ],
+  "finite_scan": "No signed URL/token/download_url; no external source directories or PDF/ZIP/MJS file included"
+}

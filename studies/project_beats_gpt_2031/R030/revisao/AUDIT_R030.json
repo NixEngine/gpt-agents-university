@@ -1,0 +1,83 @@
+{
+  "scope": "Independent exact enumeration against producer outputs plus source read and clean reexecution; same model family of agents; not physical validation",
+  "reviewer_source_sha256": "a5551f42afcbc3775ebbd6132e7f4bbfb7171e4bf6105d38f535122c5383872a",
+  "producer_source_sha256": "e642626979b87f76c378f7228c01ef099744e2a906bbde7db3241cffe90639d7",
+  "checks": [
+    {
+      "group": "all_policy_losses",
+      "passed": true,
+      "detail": {
+        "rows": 950,
+        "mismatches": []
+      }
+    },
+    {
+      "group": "all_posteriors_and_masses",
+      "passed": true,
+      "detail": {
+        "rows": 285,
+        "mismatches": []
+      }
+    },
+    {
+      "group": "all_global_optima",
+      "passed": true,
+      "detail": {
+        "worlds": 95,
+        "mismatches": []
+      }
+    },
+    {
+      "group": "robustness_two_sets",
+      "passed": true,
+      "detail": {
+        "policy_set_rows": 20,
+        "mismatches": [],
+        "continuous_argument": "Affine policy loss; convex piecewise affine regret; endpoint maxima."
+      }
+    },
+    {
+      "group": "analytical_boundaries",
+      "passed": true,
+      "detail": {
+        "family_interval": [
+          "9/20",
+          "9/10"
+        ],
+        "timeout_threshold": "9/16",
+        "global_threshold": "43/80"
+      }
+    },
+    {
+      "group": "producer_manifest",
+      "passed": true,
+      "detail": {
+        "files": 8,
+        "mismatches": []
+      }
+    },
+    {
+      "group": "producer_reexecution",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "files_compared": 9,
+        "differences": []
+      }
+    },
+    {
+      "group": "coverage_counts",
+      "passed": true,
+      "detail": {
+        "total_evaluated_worlds": 95,
+        "joint_cells": 760,
+        "posteriors": 285,
+        "policy_evaluations": 950,
+        "risk_terms": 7600
+      }
+    }
+  ],
+  "groups_passed": 8,
+  "groups_total": 8,
+  "passed": true
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "complete local simulation replay export validation",
+  "total_rows": 144000,
+  "cases": [
+    {
+      "case_id": 1749,
+      "rows": 48000,
+      "positive_steps": 21788,
+      "last_positive_k": 24603,
+      "last_positive_end_s": "1230.2",
+      "first_choke_k": 24604,
+      "first_choke_begin_s": "1230.2",
+      "choked_steps": 23396,
+      "all_choked_steps_zero_outlet": true,
+      "sum_output_increment_kg": "0.0953541298092678957864",
+      "collected_final_kg": "0.0953541298092742",
+      "max_cumulative_delta_error_kg": "8.496E-18",
+      "aggregation_error_kg": "6.3042136E-15",
+      "checks_passed": true
+    },
+    {
+      "case_id": 32,
+      "rows": 48000,
+      "positive_steps": 13972,
+      "last_positive_k": 14472,
+      "last_positive_end_s": "723.65",
+      "first_choke_k": 14932,
+      "first_choke_begin_s": "746.6",
+      "choked_steps": 33068,
+      "all_choked_steps_zero_outlet": true,
+      "sum_output_increment_kg": "0.0987699063819152212450",
+      "collected_final_kg": "0.09876990638188914",
+      "max_cumulative_delta_error_kg": "1.4721E-17",
+      "aggregation_error_kg": "2.60812450E-14",
+      "checks_passed": true
+    },
+    {
+      "case_id": 1560,
+      "rows": 48000,
+      "positive_steps": 783,
+      "last_positive_k": 2694,
+      "last_positive_end_s": "134.75",
+      "first_choke_k": 2695,
+      "first_choke_begin_s": "134.75",
+      "choked_steps": 45305,
+      "all_choked_steps_zero_outlet": true,
+      "sum_output_increment_kg": "0.0043714594139092053328",
+      "collected_final_kg": "0.004371459413909206",
+      "max_cumulative_delta_error_kg": "1.0225E-18",
+      "aggregation_error_kg": "6.672E-19",
+      "checks_passed": true
+    }
+  ],
+  "physical_telemetry": false
+}

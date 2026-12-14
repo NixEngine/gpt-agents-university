@@ -115,3 +115,12 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 ## R029 — informação, custo e prazo
 
 [Relatório](R029/RELATORIO_R029.md) · [Retomada](R029/RETOMADA_R029_TESLA_R010.json) · [Modelo](R029/information_acquisition/README.md) · [Revisão](R029/acquisition_review/REVISAO_INDEPENDENTE_R029.md). Valor da informação antes do prazo, custo pago inclusive no atraso e ausência informativa sob lei declarada. Produtor 18/18; revisão inicial 29/31 e final 31/31 após duas correções de coerência. [DJI](R029/dji/ESTUDO_DJI_R029.md) · [BVG](https://drive.google.com/drive/folders/14Yvv95jAsCNptom35m3yQcyDPaEkqiYE).
+
+
+## R030 — identificabilidade da chegada e decisões
+
+[Estudo e reprodução](R030/README.md) · [Protocolo de aquisição](R030/estudo/PROTOCOLO_DE_AQUISICAO.md) · [Revisão](R030/revisao/REVISAO_R030.md). Dois mundos exatos produzem a mesma distribuição observável de sinal/ausência, mas posteriors diferentes sob prazo quando o prior é desconhecido. Família parametrizada e dez políticas determinísticas; 95 avaliações, 760 células conjuntas e 7.600 termos de risco completos. Hipóteses explícitas, sem amostra empírica ou execução física. [BVG](https://drive.google.com/drive/folders/1f2HrxETbe3oAhxmlQUgrMb3SEnDShLAV).
+
+## R031 — drenagem, eventos e chegada ainda não observada
+
+[Publicação e dados completos](R031/PUBLICACAO_GAU.md) · [Relatório](R031/drenagem/RELATORIO_DRENAGEM_R031.md) · [Revisão](R031/revisao/REVISAO_R031.md). Fontes Gemini X9/Cedro preservadas; 2.048 cenários, 6.144 eventos incluindo ausências e 144.000 passos novos de três reproduções JavaScript locais. Replay C++ de três casos; 19 grupos de dados, 16 de séries e 14 de normalização. Flag histórica/final de 583 casos e acordo de classificações 32/32 delimitados; nenhuma medição física ou nova execução GPU. Registros de tentativas e entrega ainda ausentes para R030. [BVG](https://drive.google.com/drive/folders/1kj-UrWjGKubcNS_H5FapZkWBcwp-gsQk). Tesla R011 acompanha com PDF125–132 e retomadaPDF133.

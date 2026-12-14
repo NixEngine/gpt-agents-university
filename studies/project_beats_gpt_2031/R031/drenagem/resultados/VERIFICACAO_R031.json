@@ -1,0 +1,171 @@
+{
+  "scope": "archived numerical model, not physical telemetry",
+  "simulation_cases": 2048,
+  "unique_inputs": 2048,
+  "excluded_cases": 0,
+  "normalized_rows": 2048,
+  "event_rows_including_absences": 6144,
+  "cavity_melt_observed": 2048,
+  "collection95_observed": 1082,
+  "collection95_not_observed_by_horizon": 966,
+  "historical_choke_plus_final_ice_flag": 583,
+  "joint_collection95_choke_flag": [
+    {
+      "collection95": false,
+      "choke_flag": false,
+      "count": 393
+    },
+    {
+      "collection95": false,
+      "choke_flag": true,
+      "count": 573
+    },
+    {
+      "collection95": true,
+      "choke_flag": false,
+      "count": 1072
+    },
+    {
+      "collection95": true,
+      "choke_flag": true,
+      "count": 10
+    }
+  ],
+  "positive_final_collection_cases": 2048,
+  "minimum_collection": {
+    "case_id": "1560",
+    "kg": "0.00437145941391"
+  },
+  "both_event_pairs": [
+    {
+      "case_id": "1749",
+      "t_collection95_s": "1226.2",
+      "t_first_choke_s": "1230.2",
+      "difference_stamps_s": "4.0"
+    },
+    {
+      "case_id": "120",
+      "t_collection95_s": "723.25",
+      "t_first_choke_s": "736.5",
+      "difference_stamps_s": "13.25"
+    },
+    {
+      "case_id": "700",
+      "t_collection95_s": "931.85",
+      "t_first_choke_s": "947.95",
+      "difference_stamps_s": "16.10"
+    },
+    {
+      "case_id": "1139",
+      "t_collection95_s": "991.65",
+      "t_first_choke_s": "1008.1",
+      "difference_stamps_s": "16.45"
+    },
+    {
+      "case_id": "304",
+      "t_collection95_s": "722.95",
+      "t_first_choke_s": "746.95",
+      "difference_stamps_s": "24.00"
+    },
+    {
+      "case_id": "168",
+      "t_collection95_s": "705.55",
+      "t_first_choke_s": "746.75",
+      "difference_stamps_s": "41.20"
+    },
+    {
+      "case_id": "1601",
+      "t_collection95_s": "950.85",
+      "t_first_choke_s": "995.5",
+      "difference_stamps_s": "44.65"
+    },
+    {
+      "case_id": "145",
+      "t_collection95_s": "726.7",
+      "t_first_choke_s": "775.8",
+      "difference_stamps_s": "49.1"
+    },
+    {
+      "case_id": "32",
+      "t_collection95_s": "697",
+      "t_first_choke_s": "746.6",
+      "difference_stamps_s": "49.6"
+    },
+    {
+      "case_id": "1076",
+      "t_collection95_s": "1012.65",
+      "t_first_choke_s": "1075.55",
+      "difference_stamps_s": "62.90"
+    }
+  ],
+  "zip_sha256": "5288989d85fddc016f41903739754911eb24be0d41151db78381fe0e0673da76",
+  "zip_crc_valid": true,
+  "archive_entries": [
+    {
+      "path": "outputs/cpu_reference_check.json",
+      "bytes": 7459,
+      "sha256": "ee9c9f68da99798b47625753fbd09c84a6fa0579064d05fcce808fd212f71895"
+    },
+    {
+      "path": "outputs/cuda_summary.json",
+      "bytes": 485,
+      "sha256": "a92e603bc8e0963d8791513105271e2a9b88134a23f2e9359bfdfc4910b46ed8"
+    },
+    {
+      "path": "outputs/drain_cases_2048.csv",
+      "bytes": 94469,
+      "sha256": "9110ca350198958f56de3921f11cd7cbd14776d0f298848dd69b9b87ac3e7522"
+    },
+    {
+      "path": "outputs/drain_sweep_gpu2048.csv",
+      "bytes": 315933,
+      "sha256": "e2def710530a0daf274dc0f1135522a114e96992e33e77589d2c560f03849ae9"
+    },
+    {
+      "path": "outputs/parity_and_observability.json",
+      "bytes": 682,
+      "sha256": "a3cf0ef1776d7d3c2f0e802181bf83d11474f6d8144c79e7d3935e29e3f21f9f"
+    },
+    {
+      "path": "outputs/r004_cuda_gpu025.csv",
+      "bytes": 380185,
+      "sha256": "58fd55b0e22950bff0cf41e7264b14429472819083592add3980bc67249c24ad"
+    },
+    {
+      "path": "src/degelo_drenagem_model.hpp",
+      "bytes": 21807,
+      "sha256": "a39ecb56a02ad320b3ccb7cef78d640a430e2fa250f48edd6bf4520ea31a9df8"
+    },
+    {
+      "path": "src/degelo_drenagem_x9_cpu.cpp",
+      "bytes": 7091,
+      "sha256": "c087dceb4c0015b290ab9bc16866fe14c72bdf2229b6153760256ecb7a262385"
+    },
+    {
+      "path": "src/degelo_drenagem_x9_cuda.cu",
+      "bytes": 12419,
+      "sha256": "34d079cb24be2eacde9dce8f2b7ed20ba5cddb4e8439128f3aea98edffa192e2"
+    }
+  ],
+  "cedro_local_replay_cases": [
+    1749,
+    32,
+    1560
+  ],
+  "cedro_local_field_checks": 45,
+  "parameters_estimable_for_R030_arrival_law": [],
+  "not_identified": [
+    "N0,N1 over physical attempts",
+    "K0,K1 by consumer deadline",
+    "arrival or transport distribution",
+    "physical prior",
+    "age at use",
+    "clock drift or epoch offset",
+    "packet loss/duplication",
+    "cancellation rate"
+  ],
+  "gpu_runtime_archived_ms": "18630.4",
+  "gpu_runtime_scope": "host steady_clock before kernel launch through cudaDeviceSynchronize; excludes subsequent DeviceToHost copy and output writing; no per-consumer receipt timestamps",
+  "physical_validation_performed_in_R031": false,
+  "cuda_execution_performed_in_R031": false
+}

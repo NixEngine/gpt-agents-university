@@ -1,0 +1,14 @@
+{
+  "command": [
+    "node",
+    "fontes/dreno_20h.mjs",
+    "gemini_original/outputs"
+  ],
+  "node_version": "v24.24.0",
+  "execution_utc": "2026-12-14T02:28:57.830051+00:00",
+  "exit_code": 0,
+  "wall_elapsed_s": 0.3993380489991978,
+  "script_sha256": "924c15b44941e31dafbde503d0a714c2b29b7078441062cce9a8febeb8fa42a5",
+  "claim": "Local replay of numerical model; no CUDA or physical sensor acquisition",
+  "public_edition": "Portable command; original receipt retained privately"
+}

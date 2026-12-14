@@ -1,0 +1,40 @@
+{
+  "bench": "Tesla",
+  "round_completed": "R011",
+  "parent_round": "GPT.2031 R031",
+  "recorded_at": "2026-12-13T23:31:39.909027-03:00",
+  "source_id": "1wqP2SqtoLBHogg-NghtPKkeT8UoPx_MY",
+  "source_sha256": "b052ab109cf66420b4d5730f4b9ff97618dd23769ea58db51ff436e6e16b70e5",
+  "source_local": "originais/Colorado_Springs_Notes_1978.pdf",
+  "tesla_parent_drive_folder_id": "1dwU9BlROSQsgOZivQtBqZcx1_YGwsDtL",
+  "previous_round_folder_id": "10vhYY1EnUoOeJM5Z-t6vvk5ySkNVc2U8",
+  "completed_pdf_pages": [
+    125,
+    132
+  ],
+  "completed_printed_pages": [
+    130,
+    137
+  ],
+  "read_and_visually_inspected_pages": 8,
+  "next_pdf_page_1_based": 133,
+  "next_printed_page": 138,
+  "next_entry": "1899-08-03 (continuação)",
+  "next_action": "Completar a frase iniciada em PDF132 e a explicação dos diagramas4 e5 já vistos, sem presumir ajuste, retorno ao estado inicial ou estabilidade.",
+  "open_issues": [
+    {
+      "page_pdf": 129,
+      "issue": "32 camadas ×180 espiras=5760; total impresso5670. Divergência preservada."
+    },
+    {
+      "page_pdf": 129,
+      "issue": "Média simples dos fatores extremos1,25 e3,5 é2,375; fator médio impresso2,125. Ponderação real desconhecida."
+    },
+    {
+      "page_pdf": 130,
+      "issue": "Balanço restrito à energia capacitiva não determina trajetória/tempo; condições de chaveamento e outras energias não especificadas para inferência dinâmica."
+    }
+  ],
+  "prior_limitations_unchanged": "Reconhecimento parcial do manuscrito PDF121 de R010 não foi revisitado; sem nova alegação de leitura integral.",
+  "publication": "Este agente não publicou. Originais, renderizações e texto integral destinados apenas ao conjunto privado BVG; estudo próprio com referências pode compor edição pública."
+}

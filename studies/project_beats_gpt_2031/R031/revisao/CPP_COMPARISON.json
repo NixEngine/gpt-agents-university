@@ -1,0 +1,424 @@
+{
+  "scope": "Local CPU execution of original shared C++ model, three scenarios only; not CUDA/X9/physical validation",
+  "command": [
+    "/workspace/scratch/55d54173ee99/gpt2031/R031/revisao/cpp_harness",
+    "/workspace/scratch/55d54173ee99/gpt2031/R031/drenagem/gemini_original/outputs/drain_cases_2048.csv"
+  ],
+  "exit_code": 0,
+  "cases": [
+    32,
+    1560,
+    1749
+  ],
+  "model_sha256": "a39ecb56a02ad320b3ccb7cef78d640a430e2fa250f48edd6bf4520ea31a9df8",
+  "harness_sha256": "5962d45e27d5cfc213f656670325f6c1670543a8d43ddacb32cc8d8e9ea23c50",
+  "comparisons": [
+    {
+      "id": 32,
+      "field": "t_cavity_melt_s",
+      "original_csv": "723.65",
+      "cpu_replay": "723.64999999999998",
+      "absolute_difference": "2E-14",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "t_drain_cleared_s",
+      "original_csv": "697",
+      "cpu_replay": "697",
+      "absolute_difference": "0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "t_drain_choked_s",
+      "original_csv": "746.6",
+      "cpu_replay": "746.60000000000002",
+      "absolute_difference": "2E-14",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "frac_cav_melted",
+      "original_csv": "1",
+      "cpu_replay": "1",
+      "absolute_difference": "0",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "m_collected_kg",
+      "original_csv": "0.0987699063819",
+      "cpu_replay": "0.098769906381889136",
+      "absolute_difference": "1.0864E-14",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "m_retained_cav_kg",
+      "original_csv": "0",
+      "cpu_replay": "0",
+      "absolute_difference": "0",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "m_plug_drain_kg",
+      "original_csv": "0.00123009361808",
+      "cpu_replay": "0.0012300936180847815",
+      "absolute_difference": "4.7815E-15",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "min_open_frac",
+      "original_csv": "0.0491029711393",
+      "cpu_replay": "0.049102971139317941",
+      "absolute_difference": "1.7941E-14",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "max_dp_kPa",
+      "original_csv": "0.487343598188",
+      "cpu_replay": "0.48734359818752609",
+      "absolute_difference": "4.7391E-13",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "t_out_final_C",
+      "original_csv": "-5",
+      "cpu_replay": "-4.9999999999996438",
+      "absolute_difference": "3.562E-13",
+      "tolerance": "5E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "t_out_peak_C",
+      "original_csv": "0",
+      "cpu_replay": "0",
+      "absolute_difference": "0",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "mass_residual_kg",
+      "original_csv": "2.609024107869E-14",
+      "cpu_replay": "2.6090241078691179E-14",
+      "absolute_difference": "1.179E-27",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "energy_residual_rel",
+      "original_csv": "5.456968210638E-14",
+      "cpu_replay": "5.4690948066612082E-14",
+      "absolute_difference": "1.21265960232082E-16",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "choked_refreeze",
+      "original_csv": "1",
+      "cpu_replay": "1",
+      "absolute_difference": "0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 32,
+      "field": "false_clear_hazard",
+      "original_csv": "0",
+      "cpu_replay": "0",
+      "absolute_difference": "0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "t_cavity_melt_s",
+      "original_csv": "927.5",
+      "cpu_replay": "927.5",
+      "absolute_difference": "0.0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "t_drain_cleared_s",
+      "original_csv": "-1",
+      "cpu_replay": "-1",
+      "absolute_difference": "0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "t_drain_choked_s",
+      "original_csv": "134.75",
+      "cpu_replay": "134.75",
+      "absolute_difference": "0.00",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "frac_cav_melted",
+      "original_csv": "1",
+      "cpu_replay": "1",
+      "absolute_difference": "0",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "m_collected_kg",
+      "original_csv": "0.00437145941391",
+      "cpu_replay": "0.0043714594139092058",
+      "absolute_difference": "7.942E-16",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "m_retained_cav_kg",
+      "original_csv": "0.095078226355",
+      "cpu_replay": "0.095078226354950002",
+      "absolute_difference": "4.9998E-14",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "m_plug_drain_kg",
+      "original_csv": "0.000550314231141",
+      "cpu_replay": "0.00055031423114079833",
+      "absolute_difference": "2.0167E-16",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "min_open_frac",
+      "original_csv": "0.0315107405458",
+      "cpu_replay": "0.031510740545786176",
+      "absolute_difference": "1.3824E-14",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "max_dp_kPa",
+      "original_csv": "0.863586960217",
+      "cpu_replay": "0.86358696021682391",
+      "absolute_difference": "1.7609E-13",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "t_out_final_C",
+      "original_csv": "-20",
+      "cpu_replay": "-19.999999999999879",
+      "absolute_difference": "1.21E-13",
+      "tolerance": "2.0E-9",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "t_out_peak_C",
+      "original_csv": "0",
+      "cpu_replay": "0",
+      "absolute_difference": "0",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "mass_residual_kg",
+      "original_csv": "0E-12",
+      "cpu_replay": "0",
+      "absolute_difference": "0E-12",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "energy_residual_rel",
+      "original_csv": "2.425319204728E-16",
+      "cpu_replay": "2.4253192047278088E-16",
+      "absolute_difference": "1.912E-29",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "choked_refreeze",
+      "original_csv": "1",
+      "cpu_replay": "1",
+      "absolute_difference": "0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1560,
+      "field": "false_clear_hazard",
+      "original_csv": "1",
+      "cpu_replay": "1",
+      "absolute_difference": "0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "t_cavity_melt_s",
+      "original_csv": "1232.5",
+      "cpu_replay": "1232.5",
+      "absolute_difference": "0.0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "t_drain_cleared_s",
+      "original_csv": "1226.2",
+      "cpu_replay": "1226.2",
+      "absolute_difference": "0.0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "t_drain_choked_s",
+      "original_csv": "1230.2",
+      "cpu_replay": "1230.2",
+      "absolute_difference": "0.0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "frac_cav_melted",
+      "original_csv": "1",
+      "cpu_replay": "1",
+      "absolute_difference": "0",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "m_collected_kg",
+      "original_csv": "0.0953541298093",
+      "cpu_replay": "0.095354129809274199",
+      "absolute_difference": "2.5801E-14",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "m_retained_cav_kg",
+      "original_csv": "0.00020563216163",
+      "cpu_replay": "0.00020563216162970688",
+      "absolute_difference": "2.9312E-16",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "m_plug_drain_kg",
+      "original_csv": "0.0044402380291",
+      "cpu_replay": "0.0044402380291023889",
+      "absolute_difference": "2.3889E-15",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "min_open_frac",
+      "original_csv": "0.0309327116964",
+      "cpu_replay": "0.030932711696445958",
+      "absolute_difference": "4.5958E-14",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "max_dp_kPa",
+      "original_csv": "0.491306900602",
+      "cpu_replay": "0.49130690060223497",
+      "absolute_difference": "2.3497E-13",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "t_out_final_C",
+      "original_csv": "-3.33333333333",
+      "cpu_replay": "-3.3333333333332154",
+      "absolute_difference": "3.2154E-12",
+      "tolerance": "3.33333333333E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "t_out_peak_C",
+      "original_csv": "0",
+      "cpu_replay": "0",
+      "absolute_difference": "0",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "mass_residual_kg",
+      "original_csv": "6.300515664748E-15",
+      "cpu_replay": "6.2866378769399489E-15",
+      "absolute_difference": "1.38777878080511E-17",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "energy_residual_rel",
+      "original_csv": "1.300207562357E-11",
+      "cpu_replay": "1.3002378788466254E-11",
+      "absolute_difference": "3.03164896254E-16",
+      "tolerance": "1E-10",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "choked_refreeze",
+      "original_csv": "1",
+      "cpu_replay": "1",
+      "absolute_difference": "0",
+      "tolerance": "1E-9",
+      "passed": true
+    },
+    {
+      "id": 1749,
+      "field": "false_clear_hazard",
+      "original_csv": "0",
+      "cpu_replay": "0",
+      "absolute_difference": "0",
+      "tolerance": "1E-9",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "comparison_count": 45
+}

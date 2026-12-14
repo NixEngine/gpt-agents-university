@@ -1,0 +1,170 @@
+{
+  "scope": "Complete newly generated numerical study and review; no private transfer receipts or duplicate baseline archive",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2637,
+      "sha256": "e6fa525a00726f688395d8e79e0c24b3982c2db07369551a2e08222db20d0928"
+    },
+    {
+      "path": "estudo/ESTUDO_R030.md",
+      "bytes": 9465,
+      "sha256": "5a752a9d6cd235dc19b3cc5f0e51bb26839ca41b3699740b3ecf303155ff004b"
+    },
+    {
+      "path": "estudo/PROTOCOLO_DE_AQUISICAO.md",
+      "bytes": 5727,
+      "sha256": "bc5e4190bf6d815427b41a6ebb0157570d69676ba0a9211a85d70e4c9b73330e"
+    },
+    {
+      "path": "estudo/PROVENIENCIA.json",
+      "bytes": 716,
+      "sha256": "19c0f2f02222b8a0cf5064b0afd054d40270a2abde1a6b31a3b805713aaebdec"
+    },
+    {
+      "path": "estudo/identificabilidade_chegada.py",
+      "bytes": 11890,
+      "sha256": "e642626979b87f76c378f7228c01ef099744e2a906bbde7db3241cffe90639d7"
+    },
+    {
+      "path": "estudo/resultados/ALL_POLICIES.csv",
+      "bytes": 51810,
+      "sha256": "5c9adc144f261bb725c5afa0ecb4f48f3dc02f6a6c9db973abafe1d3d5df5c48"
+    },
+    {
+      "path": "estudo/resultados/ALL_RISK_TERMS.csv",
+      "bytes": 558973,
+      "sha256": "88b8604e634a38fb55be7b835a20f1908bae7e2bf88898f0e3bfeffae7492b6a"
+    },
+    {
+      "path": "estudo/resultados/CHECKS.json",
+      "bytes": 1452,
+      "sha256": "e4fd4a28f1e7e2724d5f8dc2f3b60046d19a1b737bacb2d7e31cd0e29dcc9abc"
+    },
+    {
+      "path": "estudo/resultados/INPUTS.json",
+      "bytes": 3181,
+      "sha256": "6b0b10cf0cc7b1db313899c57ea727f860043ed1f9134704d7be71f359f35888"
+    },
+    {
+      "path": "estudo/resultados/JOINT_ALL_CELLS.csv",
+      "bytes": 33841,
+      "sha256": "2d1b20f2ae8214c522ab3be9e5ea8161e37d4d9197507289a6e0ed7f9f7a4cdc"
+    },
+    {
+      "path": "estudo/resultados/MANIFEST.json",
+      "bytes": 1126,
+      "sha256": "ec27ccb79f473930a29624969568fd15cc3b8230ee33671d8f232fe4e4cad67f"
+    },
+    {
+      "path": "estudo/resultados/POSTERIORS.csv",
+      "bytes": 12178,
+      "sha256": "4219b0fc09bfa53bb27e8f9cddac7f8ce143b0efe77657cdfe7ff75f6d7e6207"
+    },
+    {
+      "path": "estudo/resultados/RESULTS.json",
+      "bytes": 6655,
+      "sha256": "2ed5f1a30475b4f46c80e07be790df2f8bcbaeb344330b51f4c79f6e3ca430ec"
+    },
+    {
+      "path": "estudo/resultados/WORLD_SUMMARY.csv",
+      "bytes": 8325,
+      "sha256": "b05a77fa639fbd442566770d53e0297e7a526a137531acaec26a7efc3b7ae305"
+    },
+    {
+      "path": "revisao/AUDIT_R030.json",
+      "bytes": 1952,
+      "sha256": "c6a1f343d778687a6604eb156c012eeea7176b5e9638b05c6c375fdff522e5fb"
+    },
+    {
+      "path": "revisao/DERIVACAO_PREVIA.md",
+      "bytes": 3220,
+      "sha256": "6624cf790521962d591c195008bf204354fc438744018a7a4467f74904fe140c"
+    },
+    {
+      "path": "revisao/INDEPENDENT_EXPECTATIONS.json",
+      "bytes": 7162,
+      "sha256": "06598b149ed69bd08e1c879666ad8560567aa77ced9d283e80cb90a6bc9c817f"
+    },
+    {
+      "path": "revisao/PRECOMMIT_MANIFEST.json",
+      "bytes": 274,
+      "sha256": "bc5769a51d464ec8188a0d39da99144b94df2ea28c56f7a0b5f1e90644c0d36e"
+    },
+    {
+      "path": "revisao/READING_COVERAGE.json",
+      "bytes": 587,
+      "sha256": "c5542ebaca04b2136d276b753bd4ac8886ec18ffb1e8648e460a7f6058de18f2"
+    },
+    {
+      "path": "revisao/REEXECUTION_STDERR.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "revisao/REEXECUTION_STDOUT.json",
+      "bytes": 6655,
+      "sha256": "2ed5f1a30475b4f46c80e07be790df2f8bcbaeb344330b51f4c79f6e3ca430ec"
+    },
+    {
+      "path": "revisao/REVISAO_R030.md",
+      "bytes": 4922,
+      "sha256": "79f8b656df305b9c0e08dd8f750ea8697abc7f8b0bd5dd5a791e8d8bc771ec89"
+    },
+    {
+      "path": "revisao/compare_producer.py",
+      "bytes": 4560,
+      "sha256": "a5551f42afcbc3775ebbd6132e7f4bbfb7171e4bf6105d38f535122c5383872a"
+    },
+    {
+      "path": "revisao/reexecution/ALL_POLICIES.csv",
+      "bytes": 51810,
+      "sha256": "5c9adc144f261bb725c5afa0ecb4f48f3dc02f6a6c9db973abafe1d3d5df5c48"
+    },
+    {
+      "path": "revisao/reexecution/ALL_RISK_TERMS.csv",
+      "bytes": 558973,
+      "sha256": "88b8604e634a38fb55be7b835a20f1908bae7e2bf88898f0e3bfeffae7492b6a"
+    },
+    {
+      "path": "revisao/reexecution/CHECKS.json",
+      "bytes": 1452,
+      "sha256": "e4fd4a28f1e7e2724d5f8dc2f3b60046d19a1b737bacb2d7e31cd0e29dcc9abc"
+    },
+    {
+      "path": "revisao/reexecution/INPUTS.json",
+      "bytes": 3181,
+      "sha256": "6b0b10cf0cc7b1db313899c57ea727f860043ed1f9134704d7be71f359f35888"
+    },
+    {
+      "path": "revisao/reexecution/JOINT_ALL_CELLS.csv",
+      "bytes": 33841,
+      "sha256": "2d1b20f2ae8214c522ab3be9e5ea8161e37d4d9197507289a6e0ed7f9f7a4cdc"
+    },
+    {
+      "path": "revisao/reexecution/MANIFEST.json",
+      "bytes": 1126,
+      "sha256": "ec27ccb79f473930a29624969568fd15cc3b8230ee33671d8f232fe4e4cad67f"
+    },
+    {
+      "path": "revisao/reexecution/POSTERIORS.csv",
+      "bytes": 12178,
+      "sha256": "4219b0fc09bfa53bb27e8f9cddac7f8ce143b0efe77657cdfe7ff75f6d7e6207"
+    },
+    {
+      "path": "revisao/reexecution/RESULTS.json",
+      "bytes": 6655,
+      "sha256": "2ed5f1a30475b4f46c80e07be790df2f8bcbaeb344330b51f4c79f6e3ca430ec"
+    },
+    {
+      "path": "revisao/reexecution/WORLD_SUMMARY.csv",
+      "bytes": 8325,
+      "sha256": "b05a77fa639fbd442566770d53e0297e7a526a137531acaec26a7efc3b7ae305"
+    },
+    {
+      "path": "revisao/reviewer_exact.py",
+      "bytes": 4056,
+      "sha256": "f9a264e33618f2fdef3bb52c1bdc348e7a1e1f2c0c7d609efddf8c5b9f4696f1"
+    }
+  ]
+}

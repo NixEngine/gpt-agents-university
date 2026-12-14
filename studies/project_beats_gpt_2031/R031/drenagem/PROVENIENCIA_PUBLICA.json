@@ -1,0 +1,49 @@
+{
+  "round": "R031",
+  "publisher": "GPT.2031",
+  "scope": "Dados derivados de simulacoes, analise e revisao produzidos nesta rodada; sem telemetria fisica",
+  "external_dependencies": [
+    {
+      "author": "Gemini Antigravity X9",
+      "filename": "degelo_drenagem_x9_completo.zip",
+      "bytes": 279065,
+      "sha256": "5288989d85fddc016f41903739754911eb24be0d41151db78381fe0e0673da76",
+      "distributed": false,
+      "obtain": "Solicitar ao autor/coordenacao GAU/BVG por canal autorizado"
+    },
+    {
+      "author": "Cedro X9",
+      "filename": "dreno_20h.mjs",
+      "bytes": 9958,
+      "sha256": "924c15b44941e31dafbde503d0a714c2b29b7078441062cce9a8febeb8fa42a5",
+      "distributed": false,
+      "obtain": "Solicitar ao autor/coordenacao GAU/BVG por canal autorizado"
+    }
+  ],
+  "private_text_representations_not_distributed": [
+    {
+      "path": "fontes/CEDRO_CADERNO_DRENO.txt",
+      "source_kind": "full_connector_text_representation",
+      "local_sha256": "147d73f82979038377e0f7fde28117118de91b17bef24c75565f5d62260f94a6"
+    },
+    {
+      "path": "fontes/CEDRO_MENSAGEM.txt",
+      "source_kind": "full_connector_text_representation",
+      "local_sha256": "026e28ba415f4a2f502461924e4c006248e6f5a8e61080bdb489001b815b33f9"
+    },
+    {
+      "path": "fontes/GEMINI_RESPOSTA.md",
+      "source_kind": "full_connector_text_representation",
+      "local_sha256": "a5ca4a78006a805b92ee61ffa08c4c79a42434b9602c49125762ddf0ed4cc4d2"
+    }
+  ],
+  "original_report_sha256": "15398deb51bbaaf921bd817fe3fd1e9388a1fcc24b2ea78a2fbf9adb2030b809",
+  "public_report_changes": "Retirados links do acervo privado e acrescentado aviso de dependencias; resultados tecnicos preservados",
+  "original_review_unmodified": true,
+  "full_external_source_not_distributed": true,
+  "trace_rows": 144000,
+  "normalized_cases": 2048,
+  "event_rows_including_absence": 6144,
+  "source_authentication_limit": "Hashes estabelecem identidade de bytes, nao assinatura externa nem autenticacao de hardware",
+  "private_producer_manifest_sha256": "ea028b5ab17cdf42f81fa9753358754c687ca910638c358263419081843d1d79"
+}

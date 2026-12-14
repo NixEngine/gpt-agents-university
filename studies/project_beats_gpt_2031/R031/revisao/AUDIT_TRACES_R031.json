@@ -1,0 +1,222 @@
+{
+  "scope": "Independent aggregation of passive JavaScript step exports; no per-step CUDA record exists in recovered original archive",
+  "checks": [
+    {
+      "name": "instrumented_stdout_identical",
+      "passed": true,
+      "detail": {
+        "meaning": "Three-case summary unchanged; not a proof about all inputs."
+      }
+    },
+    {
+      "name": "case_1749_complete_grid",
+      "passed": true,
+      "detail": {
+        "rows": 48000,
+        "step_index_start": "0",
+        "step_index_end": "47999",
+        "time_tolerance_s": "1e-9",
+        "time_errors": []
+      }
+    },
+    {
+      "name": "case_1749_mass_and_state_continuity",
+      "passed": true,
+      "detail": {
+        "mass_tolerance_kg": "1e-12",
+        "mass_errors": [],
+        "ice_errors": []
+      }
+    },
+    {
+      "name": "case_1749_geometry_and_latches",
+      "passed": true,
+      "detail": {
+        "geometry_errors": [],
+        "latch_errors": [],
+        "first95_k": 24523,
+        "first_choke_k": 24604
+      }
+    },
+    {
+      "name": "case_1749_independent_aggregation",
+      "passed": true,
+      "detail": {
+        "positive_count": 21788,
+        "positive_runs": [
+          [
+            2816,
+            24603
+          ]
+        ],
+        "last_positive_k": 24603,
+        "last_positive_kg": 4.37688445829842e-06,
+        "choke_count": 23396,
+        "zero_steps_after_last_positive": 23396
+      }
+    },
+    {
+      "name": "case_1749_final_mass_matches_archived_summary",
+      "passed": true,
+      "detail": {
+        "tolerance_kg": "1e-12"
+      }
+    },
+    {
+      "name": "case_32_complete_grid",
+      "passed": true,
+      "detail": {
+        "rows": 48000,
+        "step_index_start": "0",
+        "step_index_end": "47999",
+        "time_tolerance_s": "1e-9",
+        "time_errors": []
+      }
+    },
+    {
+      "name": "case_32_mass_and_state_continuity",
+      "passed": true,
+      "detail": {
+        "mass_tolerance_kg": "1e-12",
+        "mass_errors": [],
+        "ice_errors": []
+      }
+    },
+    {
+      "name": "case_32_geometry_and_latches",
+      "passed": true,
+      "detail": {
+        "geometry_errors": [],
+        "latch_errors": [],
+        "first95_k": 13939,
+        "first_choke_k": 14932
+      }
+    },
+    {
+      "name": "case_32_independent_aggregation",
+      "passed": true,
+      "detail": {
+        "positive_count": 13972,
+        "positive_runs": [
+          [
+            501,
+            14472
+          ]
+        ],
+        "last_positive_k": 14472,
+        "last_positive_kg": 6.666239896375101e-06,
+        "choke_count": 33068,
+        "zero_steps_after_last_positive": 33527
+      }
+    },
+    {
+      "name": "case_32_final_mass_matches_archived_summary",
+      "passed": true,
+      "detail": {
+        "tolerance_kg": "1e-12"
+      }
+    },
+    {
+      "name": "case_1560_complete_grid",
+      "passed": true,
+      "detail": {
+        "rows": 48000,
+        "step_index_start": "0",
+        "step_index_end": "47999",
+        "time_tolerance_s": "1e-9",
+        "time_errors": []
+      }
+    },
+    {
+      "name": "case_1560_mass_and_state_continuity",
+      "passed": true,
+      "detail": {
+        "mass_tolerance_kg": "1e-12",
+        "mass_errors": [],
+        "ice_errors": []
+      }
+    },
+    {
+      "name": "case_1560_geometry_and_latches",
+      "passed": true,
+      "detail": {
+        "geometry_errors": [],
+        "latch_errors": [],
+        "first95_k": -1,
+        "first_choke_k": 2695
+      }
+    },
+    {
+      "name": "case_1560_independent_aggregation",
+      "passed": true,
+      "detail": {
+        "positive_count": 783,
+        "positive_runs": [
+          [
+            1912,
+            2694
+          ]
+        ],
+        "last_positive_k": 2694,
+        "last_positive_kg": 5.59021528252323e-06,
+        "choke_count": 45305,
+        "zero_steps_after_last_positive": 45305
+      }
+    },
+    {
+      "name": "case_1560_final_mass_matches_archived_summary",
+      "passed": true,
+      "detail": {
+        "tolerance_kg": "1e-12"
+      }
+    }
+  ],
+  "groups_passed": 16,
+  "groups_total": 16,
+  "passed": true,
+  "rows_checked": 144000,
+  "cases": [
+    {
+      "case_id": 1749,
+      "path": "drenagem/resultados/passos/case_1749_steps.csv",
+      "bytes": 9900578,
+      "sha256": "4c503afb8b59caf24e1d2b2dc9f3d2573059a38cda5c21cd71579cf5c59f8ab7",
+      "rows": 48000,
+      "last_positive_step_start_s": "1230.15",
+      "last_positive_step_end_s": "1230.2",
+      "first_choke_step_start_s": "1230.2",
+      "gap_end_last_positive_to_first_choke_s": "0.0",
+      "last_positive_kg": 4.37688445829842e-06,
+      "positive_count": 21788,
+      "zero_steps_after_last_positive": 23396
+    },
+    {
+      "case_id": 32,
+      "path": "drenagem/resultados/passos/case_32_steps.csv",
+      "bytes": 8797281,
+      "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+      "rows": 48000,
+      "last_positive_step_start_s": "723.6",
+      "last_positive_step_end_s": "723.65",
+      "first_choke_step_start_s": "746.6",
+      "gap_end_last_positive_to_first_choke_s": "22.95",
+      "last_positive_kg": 6.666239896375101e-06,
+      "positive_count": 13972,
+      "zero_steps_after_last_positive": 33527
+    },
+    {
+      "case_id": 1560,
+      "path": "drenagem/resultados/passos/case_1560_steps.csv",
+      "bytes": 10139414,
+      "sha256": "48f1a3a0eba74e0e12d91b67bf52b698254459768b91faf8835e6fed1026e1f1",
+      "rows": 48000,
+      "last_positive_step_start_s": "134.7",
+      "last_positive_step_end_s": "134.75",
+      "first_choke_step_start_s": "134.75",
+      "gap_end_last_positive_to_first_choke_s": "0.00",
+      "last_positive_kg": 5.59021528252323e-06,
+      "positive_count": 783,
+      "zero_steps_after_last_positive": 45305
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "scope": "independent complete-row normalization review; no physical or transport inference",
+  "case_rows": 2048,
+  "event_rows": 6144,
+  "protocol_coverage": {
+    "partial": 7,
+    "missing": 5
+  },
+  "producer_manifest_entries": 44,
+  "checks": [
+    {
+      "name": "case ids complete and unique",
+      "passed": true
+    },
+    {
+      "name": "original numeric values and output serialization preserved",
+      "passed": true
+    },
+    {
+      "name": "simulation identity and numerical setup explicit",
+      "passed": true
+    },
+    {
+      "name": "unobserved acquisition fields remain blank with reason",
+      "passed": true
+    },
+    {
+      "name": "collection status agrees with original sentinel",
+      "passed": true
+    },
+    {
+      "name": "all case-event combinations retained once including absences",
+      "passed": true
+    },
+    {
+      "name": "event field, raw value and phase preserved",
+      "passed": true
+    },
+    {
+      "name": "observed flags and normalized timestamps match raw sentinels",
+      "passed": true
+    },
+    {
+      "name": "step support uses correct beginning or end phase",
+      "passed": true
+    },
+    {
+      "name": "last event evaluations distinguish 2399.95 from 2400",
+      "passed": true
+    },
+    {
+      "name": "absence semantics do not convert censoring to transport failures",
+      "passed": true
+    },
+    {
+      "name": "event clocks and physical uncertainty remain qualified unknowns",
+      "passed": true
+    },
+    {
+      "name": "protocol map retains 12 entries with partial or missing coverage",
+      "passed": true
+    },
+    {
+      "name": "frozen producer manifest hashes and sizes match",
+      "passed": true
+    }
+  ],
+  "groups_passed": 14,
+  "groups_total": 14,
+  "passed": true,
+  "unknown_acquisition_case_fields": [
+    "attempt_id",
+    "request_time",
+    "deadline",
+    "generation_time",
+    "receipt_time",
+    "clock_id",
+    "epoch_id",
+    "time_used"
+  ],
+  "lexical_input_differences": 4608,
+  "lexical_difference_examples": [
+    {
+      "id": "0",
+      "field": "delta_K",
+      "input": "5.0",
+      "normalized": "5"
+    },
+    {
+      "id": "0",
+      "field": "D_trace_W",
+      "input": "0.0",
+      "normalized": "0"
+    },
+    {
+      "id": "1",
+      "field": "delta_K",
+      "input": "5.0",
+      "normalized": "5"
+    },
+    {
+      "id": "1",
+      "field": "D_trace_W",
+      "input": "2.0",
+      "normalized": "2"
+    },
+    {
+      "id": "2",
+      "field": "delta_K",
+      "input": "5.0",
+      "normalized": "5"
+    },
+    {
+      "id": "2",
+      "field": "D_trace_W",
+      "input": "4.0",
+      "normalized": "4"
+    }
+  ],
+  "reviewer_corrections": "First attempt used Counter(mapping) incorrectly and required both overlapping input/output serializations simultaneously. Corrected id counting and checked exact Decimal values plus output strings; 4608 lexical input differences are disclosed, raw input CSV remains preserved.",
+  "input_hashes": {
+    "drenagem/resultados/CASOS_NORMALIZADOS.csv": "22bae157c8880f8398887efeaca217f5e043bbbaaf433c2046ae231e1545d085",
+    "drenagem/resultados/EVENTOS_POR_CASO.csv": "6b3cea1340fc3f33d3f90b4963381887f89534a8e84d32bd45bf500917e5aaa2",
+    "drenagem/resultados/COBERTURA_PROTOCOLO.csv": "057a8733b382701b40b701586d87e2c630d3595b7c31864c2c37c38d8d97552e",
+    "drenagem/MANIFESTO_SHA256.json": "ea028b5ab17cdf42f81fa9753358754c687ca910638c358263419081843d1d79"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "duration_s": 1.272404078998079,
+  "source_sha256": "524c7bb04aef9aab903c297c844481221ac84d0c83188a320e2093ee44e03ae0",
+  "stdout_identical_to_original": true,
+  "scope": "Local JavaScript numerical replay with passive per-step export; no sensor acquisition"
+}

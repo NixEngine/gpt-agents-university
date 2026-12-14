@@ -1,0 +1,208 @@
+{
+  "fonte": "Colorado Springs Notes, edição 1978; PDF125–132 / impressas130–137",
+  "unidades": "Conversões de comprimento usam 1 polegada = 2,54 cm; exemplos capacitivos são normalizados.",
+  "duracao_aparencia_dourada": {
+    "pagina_pdf": 125,
+    "minutos": [
+      5,
+      10
+    ],
+    "segundos": [
+      300,
+      600
+    ],
+    "bordas_maximo_minutos_relatado": 30,
+    "bordas_segundos": 1800,
+    "nao_e": "latência medida, distribuição amostral ou tempo físico do mecanismo"
+  },
+  "espiras_secundario": {
+    "pagina_pdf": 129,
+    "camadas_impressas": 32,
+    "espiras_por_camada_impressas": 180,
+    "total_impresso": 5670,
+    "produto": 5760,
+    "diferenca_produto_menos_impresso": 90,
+    "igualdade_confere": false,
+    "status": "Divergência preservada; não se escolheu qual número corrigir."
+  },
+  "perimetro_medio_secundario": {
+    "pagina_pdf": 129,
+    "fatores_extremos": [
+      1.25,
+      3.5
+    ],
+    "media_aritmetica_extremos": 2.375,
+    "fator_medio_impresso": 2.125,
+    "igualdade_media_simples_confere": false,
+    "perimetro_do_fator_impresso_polegadas": 6.675884388878311,
+    "perimetro_do_fator_impresso_cm": 16.956746347750908,
+    "perimetro_impresso_polegadas": 6.675,
+    "perimetro_impresso_cm_aproximado": 17,
+    "limite": "Sequência real e ponderação das espiras não discriminadas; média simples é hipótese de comparação."
+  },
+  "primario": {
+    "pagina_pdf": 129,
+    "espiras": 50,
+    "media_polegadas": 10.6,
+    "total_polegadas": {
+      "exato": "530",
+      "decimal": 530.0
+    },
+    "total_cm": {
+      "exato": "6731/5",
+      "decimal": 1346.2
+    },
+    "media_cm_convertida": {
+      "exato": "6731/250",
+      "decimal": 26.924
+    },
+    "media_cm_impressa": 26.93,
+    "diferenca_cm_impressa_menos_convertida": {
+      "exato": "3/500",
+      "decimal": 0.006
+    },
+    "comprimento_disponivel_polegadas": {
+      "exato": "15/4",
+      "decimal": 3.75
+    }
+  },
+  "garrafas": {
+    "pagina_pdf": 129,
+    "potencial_aproximado_V": 356,
+    "deflexoes_medias_graus": [
+      13,
+      9.5
+    ],
+    "numero_leituras_reportado": 4,
+    "leituras_individuais": null,
+    "razao_capacidades": {
+      "exato": "26/19",
+      "decimal": 1.368421052631579
+    },
+    "razao_pesos": {
+      "exato": "23/36",
+      "decimal": 0.6388888888888888
+    },
+    "limite": "Geometria e áreas não iguais; nenhuma constante dielétrica ou incerteza foi estimada."
+  },
+  "serie_ideal": [
+    {
+      "exemplo_matematico_nao_medicao": true,
+      "C1": {
+        "exato": "1",
+        "decimal": 1.0
+      },
+      "C2": {
+        "exato": "1",
+        "decimal": 1.0
+      },
+      "P": {
+        "exato": "1",
+        "decimal": 1.0
+      },
+      "Cs": {
+        "exato": "1/2",
+        "decimal": 0.5
+      },
+      "p1": {
+        "exato": "1/2",
+        "decimal": 0.5
+      },
+      "p2": {
+        "exato": "1/2",
+        "decimal": 0.5
+      },
+      "energia": {
+        "exato": "1/4",
+        "decimal": 0.25
+      },
+      "soma_tensoes_confere": true,
+      "igualdade_cargas_confere": true,
+      "energia_confere": true
+    },
+    {
+      "exemplo_matematico_nao_medicao": true,
+      "C1": {
+        "exato": "1",
+        "decimal": 1.0
+      },
+      "C2": {
+        "exato": "2",
+        "decimal": 2.0
+      },
+      "P": {
+        "exato": "1",
+        "decimal": 1.0
+      },
+      "Cs": {
+        "exato": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "p1": {
+        "exato": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "p2": {
+        "exato": "1/3",
+        "decimal": 0.3333333333333333
+      },
+      "energia": {
+        "exato": "1/3",
+        "decimal": 0.3333333333333333
+      },
+      "soma_tensoes_confere": true,
+      "igualdade_cargas_confere": true,
+      "energia_confere": true
+    },
+    {
+      "exemplo_matematico_nao_medicao": true,
+      "C1": {
+        "exato": "2",
+        "decimal": 2.0
+      },
+      "C2": {
+        "exato": "1",
+        "decimal": 1.0
+      },
+      "P": {
+        "exato": "1",
+        "decimal": 1.0
+      },
+      "Cs": {
+        "exato": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "p1": {
+        "exato": "1/3",
+        "decimal": 0.3333333333333333
+      },
+      "p2": {
+        "exato": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "energia": {
+        "exato": "1/3",
+        "decimal": 0.3333333333333333
+      },
+      "soma_tensoes_confere": true,
+      "igualdade_cargas_confere": true,
+      "energia_confere": true
+    }
+  ],
+  "redistribuicao": {
+    "pagina_pdf": 130,
+    "equacao": "C1*P**2 = C1*p1**2 + C2*p2**2",
+    "incognitas": [
+      "p1",
+      "p2"
+    ],
+    "latencia_calculada": false,
+    "limite_condicional": "|p2| <= |P|*sqrt(C1/C2), se isolado sem energia adicional e demais energias não negativas",
+    "igualdade_condicional": "p1=0 e nenhuma energia retida em outro elemento ou dissipada",
+    "exemplo_normalizado_C1_1_C2_2_P_1_p1_0": {
+      "p2": 0.7071067811865476,
+      "estado_atingido_demonstrado": false
+    },
+    "limite_interpretacao": "Não é dinâmica completa; indutância, perdas, chaveamento, fonte e instante precisam ser especificados."
+  }
+}

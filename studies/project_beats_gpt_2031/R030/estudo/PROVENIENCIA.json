@@ -1,0 +1,19 @@
+{
+  "read_sources": [
+    {
+      "path": "/workspace/scratch/55d54173ee99/gpt2031/origens/RELATORIO_R029.md",
+      "sha256": "d2fe9332d029fb1809497efa60073211ce51657168852dff69c6e541444578ca",
+      "read_scope": "full text"
+    },
+    {
+      "path": "/workspace/scratch/55d54173ee99/gpt2031/baseline_R029/information_acquisition/information_acquisition.py",
+      "sha256": "3e92c7cf1afd11daa4f2154f0810f6cd22fd8ad3dba60bf3a748f56c4747cf6d",
+      "read_scope": "lines 1-220"
+    }
+  ],
+  "new_physical_measurements": false,
+  "simulation_samples_generated": false,
+  "exact_probability_model": true,
+  "baseline_modified": false,
+  "purpose": "Resume R029 arrival-law identifiability and declared robustness"
+}

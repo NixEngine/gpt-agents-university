@@ -1,0 +1,291 @@
+{
+  "scope": "Independent data recount and source-semantics review; no CUDA run or physical measurement",
+  "checks": [
+    {
+      "name": "archive_identity",
+      "passed": true,
+      "detail": {
+        "bytes": 279065
+      }
+    },
+    {
+      "name": "archive_crc",
+      "passed": true,
+      "detail": {
+        "entries": 9
+      }
+    },
+    {
+      "name": "extraction_matches_archive",
+      "passed": true,
+      "detail": {
+        "files": 9
+      }
+    },
+    {
+      "name": "unique_identity_join",
+      "passed": true,
+      "detail": {
+        "inputs": 2048,
+        "outcomes": 2048,
+        "input_unique": 2048,
+        "output_unique": 2048
+      }
+    },
+    {
+      "name": "configuration_join",
+      "passed": true,
+      "detail": {
+        "fields_per_case": 5,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "event_grid",
+      "passed": true,
+      "detail": {
+        "dt_s": "0.05",
+        "horizon_s": "2400",
+        "violations": []
+      }
+    },
+    {
+      "name": "collection_threshold",
+      "passed": true,
+      "detail": {
+        "violations": [],
+        "threshold": "0.95 * initial mass"
+      }
+    },
+    {
+      "name": "compound_choke_flag",
+      "passed": true,
+      "detail": {
+        "violations": [],
+        "rule": "historical min_open_frac <0.05 AND final plug mass >1e-6 kg"
+      }
+    },
+    {
+      "name": "event_cross_table",
+      "passed": true,
+      "detail": {
+        "(False, True)": 573,
+        "(True, False)": 1072,
+        "(True, True)": 10,
+        "(False, False)": 393
+      }
+    },
+    {
+      "name": "event_order_and_gaps",
+      "passed": true,
+      "detail": [
+        {
+          "id": 1749,
+          "collection_s": "1226.2",
+          "choke_s": "1230.2",
+          "gap_s": "4.0"
+        },
+        {
+          "id": 120,
+          "collection_s": "723.25",
+          "choke_s": "736.5",
+          "gap_s": "13.25"
+        },
+        {
+          "id": 700,
+          "collection_s": "931.85",
+          "choke_s": "947.95",
+          "gap_s": "16.10"
+        },
+        {
+          "id": 1139,
+          "collection_s": "991.65",
+          "choke_s": "1008.1",
+          "gap_s": "16.45"
+        },
+        {
+          "id": 304,
+          "collection_s": "722.95",
+          "choke_s": "746.95",
+          "gap_s": "24.00"
+        },
+        {
+          "id": 168,
+          "collection_s": "705.55",
+          "choke_s": "746.75",
+          "gap_s": "41.20"
+        },
+        {
+          "id": 1601,
+          "collection_s": "950.85",
+          "choke_s": "995.5",
+          "gap_s": "44.65"
+        },
+        {
+          "id": 145,
+          "collection_s": "726.7",
+          "choke_s": "775.8",
+          "gap_s": "49.1"
+        },
+        {
+          "id": 32,
+          "collection_s": "697",
+          "choke_s": "746.6",
+          "gap_s": "49.6"
+        },
+        {
+          "id": 1076,
+          "collection_s": "1012.65",
+          "choke_s": "1075.55",
+          "gap_s": "62.90"
+        }
+      ]
+    },
+    {
+      "name": "clock_error_examples",
+      "passed": true,
+      "detail": {
+        "strict_order_counts_B2_B4_B6": [
+          10,
+          9,
+          9
+        ],
+        "nature": "hypothetical error intervals on simulation times"
+      }
+    },
+    {
+      "name": "all_collectors_received_mass",
+      "passed": true,
+      "detail": {
+        "minimum_g": "4.37145941391000",
+        "id": 1560
+      }
+    },
+    {
+      "name": "final_geometry_classes",
+      "passed": true,
+      "detail": {
+        "some_below_5pct": 399,
+        "none_below_5pct": 1184,
+        "unknown_from_sum": 465
+      }
+    },
+    {
+      "name": "final_geometry_both_events",
+      "passed": true,
+      "detail": {
+        "unknown_from_sum": 4,
+        "some_below_5pct": 6
+      }
+    },
+    {
+      "name": "published_summary_counts",
+      "passed": true,
+      "detail": {
+        "cav_melted_count": 2048,
+        "drain_cleared_count": 1082,
+        "choked_refreeze_count": 583,
+        "false_clear_hazard_count": 966
+      }
+    },
+    {
+      "name": "trace_level_counts",
+      "passed": true,
+      "detail": {
+        "0": {
+          "cases": 256,
+          "cleared": 26,
+          "false_clear": 230,
+          "flag_choked": 179
+        },
+        "2": {
+          "cases": 256,
+          "cleared": 84,
+          "false_clear": 172,
+          "flag_choked": 123
+        },
+        "4": {
+          "cases": 256,
+          "cleared": 120,
+          "false_clear": 136,
+          "flag_choked": 88
+        },
+        "6": {
+          "cases": 256,
+          "cleared": 145,
+          "false_clear": 111,
+          "flag_choked": 65
+        },
+        "8": {
+          "cases": 256,
+          "cleared": 158,
+          "false_clear": 98,
+          "flag_choked": 51
+        },
+        "10": {
+          "cases": 256,
+          "cleared": 171,
+          "false_clear": 85,
+          "flag_choked": 38
+        },
+        "12": {
+          "cases": 256,
+          "cleared": 183,
+          "false_clear": 73,
+          "flag_choked": 25
+        },
+        "15": {
+          "cases": 256,
+          "cleared": 195,
+          "false_clear": 61,
+          "flag_choked": 14
+        }
+      }
+    },
+    {
+      "name": "not_message_delivery_dataset",
+      "passed": true,
+      "detail": {
+        "fields_not_present": [
+          "request_time",
+          "receipt_time",
+          "deadline",
+          "clock_id",
+          "epoch_id",
+          "state_reference_time",
+          "attempt_id"
+        ],
+        "note": "Rows enumerate simulated physical configurations, not communication attempts."
+      }
+    },
+    {
+      "name": "source_timestamp_semantics",
+      "passed": true,
+      "detail": {
+        "choke": "start of current numerical step",
+        "collection": "end of accumulated-mass update",
+        "step_interval_1749": [
+          "1230.20",
+          "1230.25"
+        ]
+      }
+    },
+    {
+      "name": "runtime_scope",
+      "passed": true,
+      "detail": {
+        "duration_ms_reported": 18630.4,
+        "scope": "host steady_clock around kernel launch and synchronize, excludes result copy and later delivery"
+      }
+    }
+  ],
+  "passed": true,
+  "groups_passed": 19,
+  "groups_total": 19,
+  "all_cases": 2048,
+  "dt_s": "0.05",
+  "horizon_s": "2400",
+  "states_are_simulated": true,
+  "message_arrival_rho_estimated": false,
+  "pi_estimated": false
+}

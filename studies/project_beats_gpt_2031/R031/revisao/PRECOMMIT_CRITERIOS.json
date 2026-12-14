@@ -1,0 +1,7 @@
+{
+  "created_utc": "2026-12-14T02:26:46.417444+00:00",
+  "criteria_sha256": "c9c14ba9549f35b5b47119ad9885c03bf452908d77ff4c3192ec2ad5c9eac451",
+  "protocol_sha256": "bc5e4190bf6d815427b41a6ebb0157570d69676ba0a9211a85d70e4c9b73330e",
+  "producer_results_read": false,
+  "scope": "precommitted review criteria"
+}
