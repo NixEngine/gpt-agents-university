@@ -1,0 +1,10 @@
+{
+  "run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+  "planned_cases": 3,
+  "started_cases": 3,
+  "duration_ns": 282877406,
+  "steps_completed": 3,
+  "owned_children_reaped": 3,
+  "no_automatic_rerun": true,
+  "consumption_not_derived_from_write_count": true
+}

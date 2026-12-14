@@ -1,0 +1,362 @@
+{
+  "schema": "R036.retrospective-reconciliation.v1",
+  "analysis_started_monotonic_ns": 42754338161391,
+  "read_only_analysis": true,
+  "passed": 36,
+  "total": 36,
+  "accepted_for_finite_contract": true,
+  "observer_events": 65,
+  "cases": [
+    {
+      "case_id": "C01",
+      "capacity_bytes": 65536,
+      "pipe_buf": 4096,
+      "intended_bytes": 262144,
+      "write_calls": 3,
+      "accepted_bytes": 131072,
+      "consumed_bytes_retrospectively_verified": 131072,
+      "not_accepted_bytes": 131072,
+      "consumption_ack_count": 2,
+      "all_ack_count": 3,
+      "read_calls": 2,
+      "stderr_bytes": 0
+    },
+    {
+      "case_id": "C02",
+      "capacity_bytes": 65536,
+      "pipe_buf": 4096,
+      "intended_bytes": 4096,
+      "write_calls": 1,
+      "accepted_bytes": 0,
+      "consumed_bytes_retrospectively_verified": 0,
+      "not_accepted_bytes": 4096,
+      "consumption_ack_count": 0,
+      "all_ack_count": 2,
+      "read_calls": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "case_id": "C03",
+      "capacity_bytes": 65536,
+      "pipe_buf": 4096,
+      "intended_bytes": 4096,
+      "write_calls": 1,
+      "accepted_bytes": 4096,
+      "consumed_bytes_retrospectively_verified": 4096,
+      "not_accepted_bytes": 0,
+      "consumption_ack_count": 0,
+      "all_ack_count": 1,
+      "read_calls": 1,
+      "stderr_bytes": 0
+    }
+  ],
+  "checks": [
+    {
+      "name": "observer_chain_sequence_and_nondecreasing_recorded_time",
+      "passed": true,
+      "evidence": {
+        "events": 65,
+        "sha256": "8ab95d7839ab46c0fbfe6e6fb66f45b8398f70f53ad0d0a29dba32ef359096b4"
+      }
+    },
+    {
+      "name": "finite_plan_all_three_started_once",
+      "passed": true,
+      "evidence": [
+        "C01",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "name": "receipt_budget_and_counts",
+      "passed": true,
+      "evidence": {
+        "run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+        "planned_cases": 3,
+        "started_cases": 3,
+        "duration_ns": 282877406,
+        "steps_completed": 3,
+        "owned_children_reaped": 3,
+        "no_automatic_rerun": true,
+        "consumption_not_derived_from_write_count": true
+      }
+    },
+    {
+      "name": "C01_payload_exact",
+      "passed": true,
+      "evidence": {
+        "bytes": 262144,
+        "sha256": "ee70d2747e40fa980bc772444cf45b0b8ebe8e10331ee46d624c1b2583c8d582"
+      }
+    },
+    {
+      "name": "C01_child_chain_and_identity",
+      "passed": true,
+      "evidence": {
+        "events": 17,
+        "sha256": "2c42e692e5e4de97f92b3c5209a6548204b1e549e6416004be8e3e55148d89c9"
+      }
+    },
+    {
+      "name": "C01_write_segments_offsets_and_preserved_errors",
+      "passed": true,
+      "evidence": {
+        "calls": 3,
+        "confirmed_accepted_bytes": 131072,
+        "remaining_not_accepted": 131072
+      }
+    },
+    {
+      "name": "C01_fsync_return_precedes_every_data_call",
+      "passed": true,
+      "evidence": {
+        "calls": 3
+      }
+    },
+    {
+      "name": "C01_independent_child_read_bytes_match_accepted_prefix",
+      "passed": true,
+      "evidence": {
+        "read_calls": 2,
+        "consumed_bytes": 131072,
+        "sha256": "40db7aa48e176190af66a8c5af177d5d9916d05941f4dd1a952c98a9c0b71ad4"
+      }
+    },
+    {
+      "name": "C01_command_bytes_delivered_exactly",
+      "passed": true,
+      "evidence": {
+        "bytes": 137,
+        "sha256": "cf1e20e8666805dff212cf5f54ebae1d35cb313e2bb070184552e9261396155d"
+      }
+    },
+    {
+      "name": "C01_ack_bytes_identity_and_content",
+      "passed": true,
+      "evidence": {
+        "all_acks": 3,
+        "consumption_acks": 2
+      }
+    },
+    {
+      "name": "C01_start_fsync_and_single_reader_preconditions",
+      "passed": true,
+      "evidence": {
+        "pid": 7
+      }
+    },
+    {
+      "name": "C01_nonblocking_capacity_observed",
+      "passed": true,
+      "evidence": {
+        "capacity_bytes": 65536,
+        "capacity_modified": false,
+        "pipe_buf": 4096,
+        "write_flags": 2049,
+        "write_nonblocking": true
+      }
+    },
+    {
+      "name": "C01_cleanup_and_snapshot_before_retrospective_analysis",
+      "passed": true,
+      "evidence": {
+        "child_returncode": 0,
+        "snapshot_sha256": "bd281d431fbc2b1f4529e8c35ebe8f881b5b7723e2e587f47389b7ad7193a389"
+      }
+    },
+    {
+      "name": "C02_payload_exact",
+      "passed": true,
+      "evidence": {
+        "bytes": 4096,
+        "sha256": "8797fceae026caf6299f09a9e5d93e9a6908793a26c539da3608309a2032376a"
+      }
+    },
+    {
+      "name": "C02_child_chain_and_identity",
+      "passed": true,
+      "evidence": {
+        "events": 10,
+        "sha256": "418503eeea4f64e2754087c66019e33b655f987d92fc05e1219a539e1049f38d"
+      }
+    },
+    {
+      "name": "C02_write_segments_offsets_and_preserved_errors",
+      "passed": true,
+      "evidence": {
+        "calls": 1,
+        "confirmed_accepted_bytes": 0,
+        "remaining_not_accepted": 4096
+      }
+    },
+    {
+      "name": "C02_fsync_return_precedes_every_data_call",
+      "passed": true,
+      "evidence": {
+        "calls": 1
+      }
+    },
+    {
+      "name": "C02_independent_child_read_bytes_match_accepted_prefix",
+      "passed": true,
+      "evidence": {
+        "read_calls": 0,
+        "consumed_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "C02_command_bytes_delivered_exactly",
+      "passed": true,
+      "evidence": {
+        "bytes": 66,
+        "sha256": "cb84e40da616f20faecfe6a6d7fc2cd7f09bb897c244ee144267945764e1e798"
+      }
+    },
+    {
+      "name": "C02_ack_bytes_identity_and_content",
+      "passed": true,
+      "evidence": {
+        "all_acks": 2,
+        "consumption_acks": 0
+      }
+    },
+    {
+      "name": "C02_start_fsync_and_single_reader_preconditions",
+      "passed": true,
+      "evidence": {
+        "pid": 8
+      }
+    },
+    {
+      "name": "C02_nonblocking_capacity_observed",
+      "passed": true,
+      "evidence": {
+        "capacity_bytes": 65536,
+        "capacity_modified": false,
+        "pipe_buf": 4096,
+        "write_flags": 2049,
+        "write_nonblocking": true
+      }
+    },
+    {
+      "name": "C02_cleanup_and_snapshot_before_retrospective_analysis",
+      "passed": true,
+      "evidence": {
+        "child_returncode": 0,
+        "snapshot_sha256": "1763ce215f4ddd5fffdec04d22ad3e4c0f12fabe04f4b98b0b2edda633f0df82"
+      }
+    },
+    {
+      "name": "C03_payload_exact",
+      "passed": true,
+      "evidence": {
+        "bytes": 4096,
+        "sha256": "2cbff154449a323be0d046a2cfa32e08f921abd2d582b12be1fde5fe5659653c"
+      }
+    },
+    {
+      "name": "C03_child_chain_and_identity",
+      "passed": true,
+      "evidence": {
+        "events": 9,
+        "sha256": "14a178bce38b53afbb2358d9798530efc72dc88f2997f0675cfacea497538f06"
+      }
+    },
+    {
+      "name": "C03_write_segments_offsets_and_preserved_errors",
+      "passed": true,
+      "evidence": {
+        "calls": 1,
+        "confirmed_accepted_bytes": 4096,
+        "remaining_not_accepted": 0
+      }
+    },
+    {
+      "name": "C03_fsync_return_precedes_every_data_call",
+      "passed": true,
+      "evidence": {
+        "calls": 1
+      }
+    },
+    {
+      "name": "C03_independent_child_read_bytes_match_accepted_prefix",
+      "passed": true,
+      "evidence": {
+        "read_calls": 1,
+        "consumed_bytes": 4096,
+        "sha256": "2cbff154449a323be0d046a2cfa32e08f921abd2d582b12be1fde5fe5659653c"
+      }
+    },
+    {
+      "name": "C03_command_bytes_delivered_exactly",
+      "passed": true,
+      "evidence": {
+        "bytes": 83,
+        "sha256": "ee4dca6120bf1805fd3808d1766a2b6f2d13f6086d4b768d8168184c9e6b88ff"
+      }
+    },
+    {
+      "name": "C03_ack_bytes_identity_and_content",
+      "passed": true,
+      "evidence": {
+        "all_acks": 1,
+        "consumption_acks": 0
+      }
+    },
+    {
+      "name": "C03_start_fsync_and_single_reader_preconditions",
+      "passed": true,
+      "evidence": {
+        "pid": 9
+      }
+    },
+    {
+      "name": "C03_nonblocking_capacity_observed",
+      "passed": true,
+      "evidence": {
+        "capacity_bytes": 65536,
+        "capacity_modified": false,
+        "pipe_buf": 4096,
+        "write_flags": 2049,
+        "write_nonblocking": true
+      }
+    },
+    {
+      "name": "C03_cleanup_and_snapshot_before_retrospective_analysis",
+      "passed": true,
+      "evidence": {
+        "child_returncode": 0,
+        "snapshot_sha256": "e7f784bbeba37706ded758d23eb308881b61334d6cf283f509d417804934b2d0"
+      }
+    },
+    {
+      "name": "C01_partial_eagain_then_command_ack_then_progress",
+      "passed": true,
+      "evidence": {
+        "first_return": 65536,
+        "eagain_errno": 11,
+        "resumed_return": 65536
+      }
+    },
+    {
+      "name": "C02_epipe_after_closed_reader_ack",
+      "passed": true,
+      "evidence": {
+        "errno": 32
+      }
+    },
+    {
+      "name": "C03_consumed_bytes_without_specific_consumption_ack",
+      "passed": true,
+      "evidence": {
+        "consumed_bytes_retrospectively_verified": 4096,
+        "indirect_evidence": "Ordered EXIT and returncode=0 were already visible; no claim of complete controller ignorance."
+      }
+    }
+  ],
+  "integrity_is_not_authentication": true,
+  "physical_external_state": null,
+  "new_producer_executions_by_analysis": 0
+}

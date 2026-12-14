@@ -1,0 +1,30 @@
+{
+  "reading_completed_before_run": true,
+  "runtime_dependencies_external_to_this_folder": [],
+  "read_sources": [
+    {
+      "path_from_gpt2031": "R035/RETOMADA_R035.json",
+      "bytes": 1541,
+      "sha256": "358693a92abd56971c5b288da9e795a8281ac4d5b44948c1ac909d64254e646a",
+      "runtime_dependency": false
+    },
+    {
+      "path_from_gpt2031": "R035/transicoes/CONTRATO_R035.md",
+      "bytes": 4985,
+      "sha256": "bad12d91d0ef9209de7c2c47ae2ccd02b71ba2bdd0eb6a88326b7128e394610e",
+      "runtime_dependency": false
+    },
+    {
+      "path_from_gpt2031": "R035/transicoes/validator.py",
+      "bytes": 9292,
+      "sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726",
+      "runtime_dependency": false
+    },
+    {
+      "path_from_gpt2031": "R036/revisao/CRITERIOS_PREVIOS.md",
+      "bytes": 5404,
+      "sha256": "a90451d64ccf1541c11d8055563fc46cf0ddf6a88e7cb4b88ac6da2aff9c2c6e",
+      "runtime_dependency": false
+    }
+  ]
+}

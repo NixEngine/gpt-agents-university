@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-14T05:08:49.458474+00:00",
+  "phase": "before_new_implementation_read",
+  "source": "PRE_REGISTRO.json formula, independent 256-byte period expansion",
+  "formula": "byte[i] = (i*37 + case_index*53) mod 256",
+  "cases": [
+    {
+      "case_id": "C01",
+      "case_index": 1,
+      "payload_bytes": 262144,
+      "payload_sha256": "ee70d2747e40fa980bc772444cf45b0b8ebe8e10331ee46d624c1b2583c8d582",
+      "first16_hex": "355a7fa4c9ee13385d82a7ccf1163b60"
+    },
+    {
+      "case_id": "C02",
+      "case_index": 2,
+      "payload_bytes": 4096,
+      "payload_sha256": "8797fceae026caf6299f09a9e5d93e9a6908793a26c539da3608309a2032376a",
+      "first16_hex": "6a8fb4d9fe23486d92b7dc01264b7095"
+    },
+    {
+      "case_id": "C03",
+      "case_index": 3,
+      "payload_bytes": 4096,
+      "payload_sha256": "2cbff154449a323be0d046a2cfa32e08f921abd2d582b12be1fde5fe5659653c",
+      "first16_hex": "9fc4e90e33587da2c7ec11365b80a5ca"
+    }
+  ],
+  "case_C01_expected_residual": "unaccepted suffix after exactly three attempted os.write calls, not an omitted run",
+  "physical_state": null
+}

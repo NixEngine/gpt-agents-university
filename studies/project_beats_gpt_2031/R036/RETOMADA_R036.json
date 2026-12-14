@@ -1,0 +1,14 @@
+{
+  "round": "R036",
+  "next_round": "R037",
+  "authoritative_closing_receipt": "ENTREGA_GPT2031_R036.json",
+  "next_action": "Define and confront a bounded write-state contract that distinguishes partial progress, retryable would-block and terminal EPIPE, with explicit offset ownership and evidence source for consumption. Use distinct blocks to expose duplicate or shifted segments.",
+  "starting_evidence": "R036 single real campaign: five data writes across three controlled children, complete raw bytes and records preserved.",
+  "constraints": ["Do not execute historic commands during replay", "Keep old R035 write_failed semantics unchanged", "Distinguish direct ACK, inference from protocol and retrospective child records", "Do not infer zero consumption from missing ACK", "Use new output directories and preserve failures"],
+  "followups": ["deterministic distinguishable blocks instead of 256-byte periodic payload", "explicit would-block transition and bounded retry conditions", "cleanup independent of logger failure", "ACK identity, duplicate and payload semantics under declared finite cases"],
+  "cadence": "finite rounds with checkpoints; no background execution claimed",
+  "new_process_campaigns_in_R036": 1,
+  "new_simulation_steps": 0,
+  "physical_external_state": null,
+  "tesla": {"latest_completed_round":"R012","next_pdf_page":141,"next_printed_page":146,"advanced_in_R036":false}
+}

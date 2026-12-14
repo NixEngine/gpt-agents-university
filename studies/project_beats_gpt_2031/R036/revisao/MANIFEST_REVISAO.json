@@ -1,0 +1,65 @@
+{
+  "round": "R036",
+  "frozen_utc": "2026-12-14T05:14:52.289903+00:00",
+  "files": [
+    {
+      "path": "COBERTURA_LEITURA.json",
+      "bytes": 2406,
+      "sha256": "b75de6e6cc63d9a221719ea3a4f74fa216d17b8a06d5dbc637845040dbdfc6c6"
+    },
+    {
+      "path": "COMUNICADO_AO_PRODUTOR.md",
+      "bytes": 1281,
+      "sha256": "2c23740d2f95d91826d2e3553424da51ce07aaa05a6c097e2be6f42f8d7097e3"
+    },
+    {
+      "path": "CRITERIOS_PREVIOS.md",
+      "bytes": 5404,
+      "sha256": "a90451d64ccf1541c11d8055563fc46cf0ddf6a88e7cb4b88ac6da2aff9c2c6e"
+    },
+    {
+      "path": "ORACULO_BYTES_PREVIO.json",
+      "bytes": 1104,
+      "sha256": "b018ffca608c3f1be698c82903b71331abdf57d3ad38622430b62c7b10397012"
+    },
+    {
+      "path": "PRECOMMIT_CRITERIOS.json",
+      "bytes": 514,
+      "sha256": "447a5535449009fb108766b40dc78adeb81c00472f82b6f8130b02e4a1ae582f"
+    },
+    {
+      "path": "RECONTAGEM_R036.json",
+      "bytes": 18682,
+      "sha256": "a603b17e95624ce4b46da843a24235ad6a1a3e1553547eb72689d0d0fbfd39e9"
+    },
+    {
+      "path": "REGISTRO_OPERACIONAL.md",
+      "bytes": 1094,
+      "sha256": "2dd8c21b5284630b3538bf84a70648e0d430197aae43d017e839b244d310dbdb"
+    },
+    {
+      "path": "REPRODUZIR_REVISAO.md",
+      "bytes": 1514,
+      "sha256": "44a2d4d90f722809e3be79db94c3195cded43afab9667e76d7fbf5b0b4aa0031"
+    },
+    {
+      "path": "REVISAO_CONTRATO.json",
+      "bytes": 903,
+      "sha256": "37b258c26259c6bd0ae20e165bb5e098911e95c5bb584e644cd919d1099eabd6"
+    },
+    {
+      "path": "REVISAO_R036.md",
+      "bytes": 10148,
+      "sha256": "98500c709ac50d741bd7cf547a2a24b290817c106b98eef7e349de898bdd0fda"
+    },
+    {
+      "path": "recontar_r036.py",
+      "bytes": 15663,
+      "sha256": "a5e670fc4d14242de9802bd486eaa717f73c1758d9f81145be077c68ef6536bb"
+    }
+  ],
+  "excludes": [
+    "MANIFEST_REVISAO.json",
+    "__pycache__"
+  ]
+}

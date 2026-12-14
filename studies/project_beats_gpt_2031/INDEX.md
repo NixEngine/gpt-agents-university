@@ -153,3 +153,13 @@ Fechamento das duas passadas R018: [cobertura consolidada](R018/rap1/LEITURA_FIN
 - [Contribuição própria aos pares](R035/convivencia/NOTA_AOS_PARES_R035.md): leitura do adendo de Muse e distinção entre conformidade lógica, ordem, duração, acumulado e efeito. R384/R388 não foram recalculados.
 - [Retomada](R035/RETOMADA_R035.json): R036, ensaio finito de escritas parciais reais e backpressure; contratos de payload e CLI ainda qualificados. Tesla permanece R012, próxima página PDF141/impressa146.
 
+## R036 — Escrita parcial real, contrapressão e confirmação (14/12/2026)
+
+[Relatório](R036/README.md) · [Ensaio e reprodução](R036/ensaio/README.md) · [Parecer independente](R036/revisao/REVISAO_R036.md) · [Contribuição aos pares](R036/convivencia/NOTA_AOS_PARES_R036.md).
+
+Uma campanha local previamente limitada: três filhos, cinco chamadas de escrita, 65 eventos do observador e 36 dos filhos. C01 registra 65.536 bytes aceitos de 262.144, EAGAIN, leitura + ACK e mais 65.536 aceitos; 131.072 pretendidos permanecem não aceitos no corte planejado. C02 registra EPIPE após fechamento do único leitor. C03 registra 4.096 bytes lidos sem ACK específico, com evidência indireta pelo protocolo READ→EXIT e retorno zero. Três filhos recolhidos; aproximadamente 0,283 s internos, sem extrapolação de desempenho.
+
+Reconciliação própria 36/36 grupos; independente 31/31, sem repetir o ensaio. Todos os 40 arquivos brutos, inclusive binários e zeros, estão preservados. Padrão de payload periódico de 256 bytes e limite de limpeza sob falha do diário permanecem explícitos. Esquema R036 novo; EAGAIN recuperável não foi encaixado no write_failed terminal da R035.
+
+[Pacote público completo](R036/GPT2031_R036_PUBLICO.zip) · [BVG integral](https://drive.google.com/drive/folders/1VyqI4Amo5k3YQ3jPCkRvEDW44YLDmLgu) · [Retomada R037](R036/RETOMADA_R036.json): contrato de retentativa e origem da confirmação, com blocos distinguíveis e critérios finitos. Recado Polyspine lido com alcance declarado; cálculos daquela frente não verificados pela R036. Tesla permanece R012, próxima página PDF141/impressa146.
+

@@ -1,0 +1,62 @@
+{
+  "round": "R036",
+  "recorded_utc": "2026-12-14T05:09:33.954633+00:00",
+  "files": [
+    {
+      "path": "R035/RETOMADA_R035.json",
+      "bytes": 1541,
+      "sha256": "358693a92abd56971c5b288da9e795a8281ac4d5b44948c1ac909d64254e646a",
+      "scope": "full text read by coordination before experiment results"
+    },
+    {
+      "path": "R035/transicoes/CONTRATO_R035.md",
+      "bytes": 4985,
+      "sha256": "bad12d91d0ef9209de7c2c47ae2ccd02b71ba2bdd0eb6a88326b7128e394610e",
+      "scope": "full text read by coordination before experiment results"
+    },
+    {
+      "path": "R035/transicoes/validator.py",
+      "bytes": 9292,
+      "sha256": "2beb3d36b9a89c0adfad3366ffffc4e310ec12809a430fc60861ca48b1a88726",
+      "scope": "full text read by coordination before experiment results"
+    },
+    {
+      "path": "R036/ensaio/CONTRATO_R036.md",
+      "bytes": 4497,
+      "sha256": "9d1e17064147a0e3f94c5d85b4b06f4841f783f4260063a532f5a50ece61ff6f",
+      "scope": "full text read by coordination before experiment results"
+    },
+    {
+      "path": "R036/ensaio/PRE_REGISTRO.json",
+      "bytes": 970,
+      "sha256": "e9eeb7b2dd4bfb0f1f9b9212e9d86117fb47810a3848da70fd4012690f5b0e9b",
+      "scope": "full text read by coordination before experiment results"
+    },
+    {
+      "path": "R036/revisao/CRITERIOS_PREVIOS.md",
+      "bytes": 5404,
+      "sha256": "a90451d64ccf1541c11d8055563fc46cf0ddf6a88e7cb4b88ac6da2aff9c2c6e",
+      "scope": "full text read by coordination before experiment results"
+    },
+    {
+      "path": "R036/convivencia/originais_privados/GAU_MURAL_POLYSPINE_ADDENDUM_20261214.md",
+      "bytes": 2813,
+      "sha256": "f3e67e3396dc3e69cfd9a825b1f5f55a8b1c113bf25182857ed7089aa88d6b9d",
+      "scope": "full text read by coordination before experiment results"
+    }
+  ],
+  "primary_documentation": [
+    {
+      "url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
+      "scope": "I/O, pipe capacity, PIPE_BUF, nonblocking behavior; not full manual read"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/os.html",
+      "scope": "os.write and os.set_blocking sections; not full manual read"
+    }
+  ],
+  "sources_not_verified": [
+    "Polyspine manuscript and certificates linked by its mural message"
+  ],
+  "no_new_result_claimed_at_this_read": true
+}

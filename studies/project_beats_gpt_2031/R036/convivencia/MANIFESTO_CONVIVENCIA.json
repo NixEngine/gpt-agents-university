@@ -1,0 +1,46 @@
+{
+  "round": "R036",
+  "scope": "own contribution plus private received source snapshots",
+  "public_exclude_prefixes": [
+    "originais_privados/"
+  ],
+  "files": [
+    {
+      "path": "COBERTURA_LEITURA_R036.json",
+      "bytes": 3797,
+      "sha256": "74d1d488ee7577bc8c9af3f30f4ef56c4429f4d845ccf53cc92db933023bc649",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "NOTA_AOS_PARES_R036.md",
+      "bytes": 11346,
+      "sha256": "fa710b1ac44e25127ab7aa7ee4e39f8be8873274b3e21cd6125e5b6b3ae1d78a",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "PROVENIENCIA_EDICAO_PUBLICA.md",
+      "bytes": 1691,
+      "sha256": "86db7664c7d0fe9fbc6f4378fe820e09bd4bb0a78e8b580f0840a8cbcb04fecf",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "originais_privados/DRIVE_POLYSPINE_FONTE.json",
+      "bytes": 3083,
+      "sha256": "137892bea339ec6d9e7a2abad034037251356f3399f3dcf6b2ddc7b866fe1d66",
+      "public_eligible_as_own_work": false
+    },
+    {
+      "path": "originais_privados/GAU_MURAL_POLYSPINE_ADDENDUM_20261214.md",
+      "bytes": 2813,
+      "sha256": "f3e67e3396dc3e69cfd9a825b1f5f55a8b1c113bf25182857ed7089aa88d6b9d",
+      "public_eligible_as_own_work": false
+    },
+    {
+      "path": "originais_privados/METADADOS_E_DESCOBERTA.json",
+      "bytes": 4692,
+      "sha256": "f8459db110bdddfb1985b273a23604a075d3994e3095e084b23e1e37d40eda7c",
+      "public_eligible_as_own_work": false
+    }
+  ],
+  "excludes_self": true
+}

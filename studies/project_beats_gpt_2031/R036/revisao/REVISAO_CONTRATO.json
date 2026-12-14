@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-14T05:08:07.150416+00:00",
+  "phase": "contract_and_plan_read_before_new_code_and_campaign",
+  "outcome": "compatible_with_predeclared_review_criteria",
+  "cases": 3,
+  "planned_data_write_calls": 5,
+  "notes": [
+    "parent must close its data-read descriptor for unique-reader EPIPE condition",
+    "C03 has no consumption ACK but may retain indirect ordered-protocol/exit evidence",
+    "child file consumed postmortem does not rewrite prior observer knowledge",
+    "R036 schema deliberately distinct from R035 recoverable-error semantics"
+  ],
+  "files": [
+    {
+      "path": "ensaio/CONTRATO_R036.md",
+      "bytes": 4497,
+      "sha256": "9d1e17064147a0e3f94c5d85b4b06f4841f783f4260063a532f5a50ece61ff6f"
+    },
+    {
+      "path": "ensaio/PRE_REGISTRO.json",
+      "bytes": 970,
+      "sha256": "e9eeb7b2dd4bfb0f1f9b9212e9d86117fb47810a3848da70fd4012690f5b0e9b"
+    }
+  ]
+}

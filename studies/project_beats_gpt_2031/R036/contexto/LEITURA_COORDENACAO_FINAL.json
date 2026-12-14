@@ -1,0 +1,46 @@
+{
+  "round": "R036",
+  "recorded_utc": "2026-12-14T05:14:54.413126+00:00",
+  "files": [
+    {
+      "path": "R036/ensaio/JULGAMENTO.json",
+      "bytes": 9401,
+      "sha256": "053a786f051124ff934841ff62c2f84d5fbdc23624a3343e614b8958b6df9a62",
+      "read_scope": "full text read by coordination"
+    },
+    {
+      "path": "R036/ensaio/RELATORIO_R036.md",
+      "bytes": 9638,
+      "sha256": "47ff7a39183fe3f2f7367cf80889a209fba21ba0ead432b285b96475d1014d7c",
+      "read_scope": "full text read by coordination"
+    },
+    {
+      "path": "R036/ensaio/README.md",
+      "bytes": 4406,
+      "sha256": "6b275cf79ba522c7ae4fd72331a802b3879a22e641d8939615b084aa07a7dfc4",
+      "read_scope": "full text read by coordination"
+    },
+    {
+      "path": "R036/ensaio/PROVENIENCIA.json",
+      "bytes": 1663,
+      "sha256": "00236eeeeb5c7ac821a7a7eb1a8b359f377649b4724b592adb6d26184493a1b5",
+      "read_scope": "full text read by coordination"
+    },
+    {
+      "path": "R036/revisao/REVISAO_R036.md",
+      "bytes": 10148,
+      "sha256": "98500c709ac50d741bd7cf547a2a24b290817c106b98eef7e349de898bdd0fda",
+      "read_scope": "full text read by coordination"
+    }
+  ],
+  "code_read_scope": "Journal, child_main, Capture, run_case and parent_main sections of pipe_experiment.py; independent reviewer covers full implementation",
+  "snapshots_scope": "run receipt and selected structured fields of three controller snapshots; child consumed-file sizes; independent review covers raw byte reconciliation",
+  "observed_data_reviewed": {
+    "single_run": true,
+    "cases": 3,
+    "data_write_calls": 5,
+    "producer_checks": 36,
+    "independent_checks": 31
+  },
+  "no_new_experiment_by_coordination": true
+}

@@ -1,0 +1,23 @@
+{
+  "round": "R036",
+  "project": "GPT.2031",
+  "started_utc": "2026-12-14T05:05:07Z",
+  "client_date": "2026-12-14",
+  "client_timezone": "America/Sao_Paulo",
+  "status": "work_in_progress_no_result_claimed",
+  "predecessor_commit": "bda54b061aadbe80098f9834ad5442f4509c1537",
+  "goal": "Bounded real local nonblocking pipe experiment distinguishing intended bytes, write-accepted progress, child-read bytes, and acknowledgements available to controller.",
+  "planned_cases": [
+    "real partial write, full pipe EAGAIN, draining and retry",
+    "EPIPE after all readers closed",
+    "if finite scope allows, child consumption with application acknowledgement deliberately absent"
+  ],
+  "preservation": "Full raw inputs and outputs, code, failures, provenance, review, and bounded resume point. No historic command replay.",
+  "physical_scope": "Operating-system pipe experiment in current executor only; not X9, device actuation, remote network or sensor validation.",
+  "cadence": "finite round; target close before 05:27 UTC",
+  "tesla": {
+    "latest": "R012",
+    "next_pdf_page": 141,
+    "advanced_in_this_round": false
+  }
+}

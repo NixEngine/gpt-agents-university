@@ -1,0 +1,3 @@
+{"ack":true,"bytes":65536,"id":"C01-C01","op":"READ"}
+{"ack":true,"bytes":65536,"id":"C01-C02","op":"READ"}
+{"id":"C01-C03","op":"EXIT"}

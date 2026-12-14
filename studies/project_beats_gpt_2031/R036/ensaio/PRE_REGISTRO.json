@@ -1,0 +1,20 @@
+{
+  "round": "R036",
+  "schema": "R036.pipe-observation.v1",
+  "runs_planned": 1,
+  "cases": [
+    {"id": "C01", "mode": "partial_eagain_drain_progress", "payload_bytes": 262144, "data_write_calls_planned": 3},
+    {"id": "C02", "mode": "closed_reader_epipe", "payload_bytes": 4096, "data_write_calls_planned": 1},
+    {"id": "C03", "mode": "consumed_without_consumption_ack", "payload_bytes": 4096, "data_write_calls_planned": 1}
+  ],
+  "payload_formula": "byte[i] = (i*37 + case_index*53) mod 256; case_index=1,2,3",
+  "campaign_budget_seconds": 20,
+  "target_total_with_cleanup_seconds": 30,
+  "per_wait_timeout_seconds": 3,
+  "no_sleep_for_causality": true,
+  "set_pipe_capacity": false,
+  "automatic_rerun": false,
+  "external_dependencies": [],
+  "clock_scope": "declared same local host and session; no physical calibration or authentication",
+  "r035_compatibility": "new instrumentation schema required; recoverable EAGAIN is not R035 write_failed semantics"
+}

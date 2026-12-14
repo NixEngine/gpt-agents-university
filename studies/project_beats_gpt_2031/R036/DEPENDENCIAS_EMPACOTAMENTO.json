@@ -1,0 +1,17 @@
+{
+  "round": "R036",
+  "status": "frozen",
+  "scope": "dependency declaration only; packaging waits for overall round freeze from coordination",
+  "declared_utc": "2026-12-14T05:10:35.648107+00:00",
+  "dependencies": [],
+  "included_complete_dependencies": [],
+  "reason_no_external_dependencies": "Producer confirms that the finite pipe experiment requires only Linux/Python standard library at runtime; all source, intended bytes and observed raw files are inside R036. No CSV or R035 file is required.",
+  "runtime_requirements": [
+    "Linux with the pipe/fcntl facilities used by the preserved source",
+    "Python standard library"
+  ],
+  "producer_confirmation": "/root/r031_drenagem: one run completed, runtime stdlib Linux/Python only, no CSV or prior-round file needed; no new run",
+  "source_root_for_archive": "studies/project_beats_gpt_2031",
+  "new_simulation_steps": 0,
+  "binary_payload_policy": "Preserve every file as opaque bytes; do not require UTF-8 or drop binary .bin files."
+}

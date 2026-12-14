@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-12-14T05:09:50Z",
+  "before_run": true,
+  "sources": [
+    {
+      "path": "pipe_experiment.py",
+      "bytes": 21342,
+      "sha256": "8dbb7708711af318f71dca9337786f49e01149ca569fe80873e07b9cb2354569"
+    },
+    {
+      "path": "CONTRATO_R036.md",
+      "bytes": 4497,
+      "sha256": "9d1e17064147a0e3f94c5d85b4b06f4841f783f4260063a532f5a50ece61ff6f"
+    },
+    {
+      "path": "PRE_REGISTRO.json",
+      "bytes": 970,
+      "sha256": "e9eeb7b2dd4bfb0f1f9b9212e9d86117fb47810a3848da70fd4012690f5b0e9b"
+    }
+  ]
+}

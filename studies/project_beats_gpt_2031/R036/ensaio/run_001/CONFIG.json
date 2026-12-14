@@ -1,0 +1,64 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "uname": [
+    "Linux",
+    "c7879fb9c10f",
+    "6.18.64",
+    "#1 SMP Fri Nov 20 00:21:14 UTC 2026",
+    "x86_64",
+    ""
+  ],
+  "pid": 5,
+  "run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+  "clock_id": "declared_local_host:CLOCK_MONOTONIC",
+  "epoch": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+  "monotonic_clock": {
+    "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-09
+  },
+  "sigpipe_handler": "1",
+  "script_sha256": "8dbb7708711af318f71dca9337786f49e01149ca569fe80873e07b9cb2354569",
+  "contract_sha256": "9d1e17064147a0e3f94c5d85b4b06f4841f783f4260063a532f5a50ece61ff6f",
+  "pre_registration_sha256": "e9eeb7b2dd4bfb0f1f9b9212e9d86117fb47810a3848da70fd4012690f5b0e9b",
+  "started_utc": "2026-12-14T05:09:57Z",
+  "plan": {
+    "round": "R036",
+    "schema": "R036.pipe-observation.v1",
+    "runs_planned": 1,
+    "cases": [
+      {
+        "id": "C01",
+        "mode": "partial_eagain_drain_progress",
+        "payload_bytes": 262144,
+        "data_write_calls_planned": 3
+      },
+      {
+        "id": "C02",
+        "mode": "closed_reader_epipe",
+        "payload_bytes": 4096,
+        "data_write_calls_planned": 1
+      },
+      {
+        "id": "C03",
+        "mode": "consumed_without_consumption_ack",
+        "payload_bytes": 4096,
+        "data_write_calls_planned": 1
+      }
+    ],
+    "payload_formula": "byte[i] = (i*37 + case_index*53) mod 256; case_index=1,2,3",
+    "campaign_budget_seconds": 20,
+    "target_total_with_cleanup_seconds": 30,
+    "per_wait_timeout_seconds": 3,
+    "no_sleep_for_causality": true,
+    "set_pipe_capacity": false,
+    "automatic_rerun": false,
+    "external_dependencies": [],
+    "clock_scope": "declared same local host and session; no physical calibration or authentication",
+    "r035_compatibility": "new instrumentation schema required; recoverable EAGAIN is not R035 write_failed semantics"
+  },
+  "physical_external_state": null
+}

@@ -1,0 +1,47 @@
+{
+  "round": "R036",
+  "schema": "R036.pipe-observation.v1",
+  "frozen_utc": "2026-12-14T05:13:57Z",
+  "single_run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+  "runs_executed": 1,
+  "planned_cases": 3,
+  "started_cases": 3,
+  "data_write_calls": 5,
+  "owned_children_reaped": 3,
+  "observer_events": 65,
+  "child_events": 36,
+  "executed_source_sha256": "8dbb7708711af318f71dca9337786f49e01149ca569fe80873e07b9cb2354569",
+  "analysis_source_sha256": "0d5556569073ea8997a33eeb4df527edf2639ccec2f396cc4fd54ea1264f0b50",
+  "observer_raw_sha256": "8ab95d7839ab46c0fbfe6e6fb66f45b8398f70f53ad0d0a29dba32ef359096b4",
+  "precommit_sha256": "7b3d8835584fc2409063854ee21c19ced05c4aae4268d8e4d67a50bc067d2c46",
+  "own_reconciliation": {
+    "passed": 36,
+    "total": 36
+  },
+  "independent_review_reported": {
+    "passed": 31,
+    "total": 31,
+    "directory": "../revisao"
+  },
+  "real_expected_os_errors": [
+    "BlockingIOError errno=11 EAGAIN",
+    "BrokenPipeError errno=32 EPIPE"
+  ],
+  "error_injection": false,
+  "runtime_requirements": [
+    "Linux with F_GETPIPE_SZ",
+    "Python 3 standard library"
+  ],
+  "external_runtime_dependencies": [],
+  "all_intended_and_read_bytes_preserved": true,
+  "new_model_or_sensor_runs": 0,
+  "external_network_effects_by_this_front": 0,
+  "physical_external_state": null,
+  "hashes_are_not_authentication": true,
+  "no_general_cleanup_guarantee": "logger failure before terminate and host faults not exercised",
+  "payload_period_bytes": 256,
+  "R035_unchanged": true,
+  "R035_compatibility_claimed": false,
+  "controller_snapshot_before_consumed_file_analysis": true,
+  "C03_has_indirect_completion_evidence": true
+}

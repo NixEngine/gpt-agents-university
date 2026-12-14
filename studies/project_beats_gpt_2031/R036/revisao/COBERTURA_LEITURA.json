@@ -1,0 +1,70 @@
+{
+  "utc": "2026-12-14T05:14:52.288626+00:00",
+  "source_reads": [
+    {
+      "path": "R035/RETOMADA_R035.json",
+      "bytes": 1541,
+      "sha256": "358693a92abd56971c5b288da9e795a8281ac4d5b44948c1ac909d64254e646a",
+      "coverage": "full text"
+    },
+    {
+      "path": "R035/README.md",
+      "bytes": 8558,
+      "sha256": "7eb34cbb384ce0c764c91e1dab1635be4e34b117c7d83e60153f5290fab6109f",
+      "coverage": "full text"
+    },
+    {
+      "path": "R036/contexto/FRONTEIRA_ESCRITA_E_CONHECIMENTO.md",
+      "bytes": 3099,
+      "sha256": "6db40741a475e6341a3fc5bc114dd6c48aa4e0cf6f78914db5c6ff5c487727ff",
+      "coverage": "full text"
+    },
+    {
+      "path": "R036/ensaio/CONTRATO_R036.md",
+      "bytes": 4497,
+      "sha256": "9d1e17064147a0e3f94c5d85b4b06f4841f783f4260063a532f5a50ece61ff6f",
+      "coverage": "full text"
+    },
+    {
+      "path": "R036/ensaio/PRE_REGISTRO.json",
+      "bytes": 970,
+      "sha256": "e9eeb7b2dd4bfb0f1f9b9212e9d86117fb47810a3848da70fd4012690f5b0e9b",
+      "coverage": "full text"
+    },
+    {
+      "path": "R036/ensaio/PRECOMMIT_CODE.json",
+      "bytes": 541,
+      "sha256": "7b3d8835584fc2409063854ee21c19ced05c4aae4268d8e4d67a50bc067d2c46",
+      "coverage": "full text"
+    },
+    {
+      "path": "R036/ensaio/pipe_experiment.py",
+      "bytes": 21342,
+      "sha256": "8dbb7708711af318f71dca9337786f49e01149ca569fe80873e07b9cb2354569",
+      "coverage": "full implementation read before final alarm addition; final alarm/cleanup blocks read and final execution hash confirmed"
+    },
+    {
+      "path": "R036/ensaio/JULGAMENTO.json",
+      "bytes": 9401,
+      "sha256": "053a786f051124ff934841ff62c2f84d5fbdc23624a3343e614b8958b6df9a62",
+      "coverage": "full text"
+    },
+    {
+      "path": "R036/ensaio/RELATORIO_R036.md",
+      "bytes": 9638,
+      "sha256": "47ff7a39183fe3f2f7367cf80889a209fba21ba0ead432b285b96475d1014d7c",
+      "coverage": "full text"
+    },
+    {
+      "path": "R036/ensaio/DICIONARIO.md",
+      "bytes": 3690,
+      "sha256": "188f73ab298cffc7903e0b347a90d047cb1070f9fc4d5cab3a5caf8bc7f90729",
+      "coverage": "full text"
+    }
+  ],
+  "raw_coverage": "all 40 files inventoried and read in RECONTAGEM_R036.json; 65 observer and 36 child events",
+  "new_reviewer_process_campaigns": 0,
+  "new_directed_probes": 0,
+  "new_physical_or_simulation_trials": 0,
+  "producer_report_read_after_independent_recount": true
+}

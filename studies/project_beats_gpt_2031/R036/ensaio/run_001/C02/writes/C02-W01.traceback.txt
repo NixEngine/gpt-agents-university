@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/55d54173ee99/gpt2031/R036/ensaio/pipe_experiment.py", line 282, in data_write
+    n = os.write(write_fd, raw)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe

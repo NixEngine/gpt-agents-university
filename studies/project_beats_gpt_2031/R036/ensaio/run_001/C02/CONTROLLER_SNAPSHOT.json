@@ -1,0 +1,52 @@
+{
+  "case_id": "C02",
+  "script_steps_completed": true,
+  "failure": null,
+  "payload_bytes": 4096,
+  "accepted_bytes": 0,
+  "not_accepted_bytes": 4096,
+  "write_results": [
+    {
+      "write_id": "C02-W01",
+      "offset": 0,
+      "requested": 4096,
+      "returned": null,
+      "errno": 32,
+      "exception_type": "BrokenPipeError",
+      "message": "[Errno 32] Broken pipe",
+      "status": "os_error",
+      "call_begin_ns": 42665208089194,
+      "call_end_ns": 42665208102834,
+      "intent_fsync_returned_ns": 42665208087661
+    }
+  ],
+  "child_pid": 8,
+  "child_returncode": 0,
+  "owned_child_reaped": true,
+  "acks_observed": [
+    {
+      "case_id": "C02",
+      "child_message_created_ns": 42665195192399,
+      "clock_id": "declared_local_host:CLOCK_MONOTONIC",
+      "command_id": null,
+      "data_read_bytes": 0,
+      "epoch": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "type": "ready"
+    },
+    {
+      "case_id": "C02",
+      "child_message_created_ns": 42665203435713,
+      "clock_id": "declared_local_host:CLOCK_MONOTONIC",
+      "command_id": "C02-C01",
+      "epoch": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "type": "reader_closed"
+    }
+  ],
+  "stdout_eof_observed": true,
+  "consumed_file_examined_by_controller": false,
+  "specific_consumption_ack_absent": true,
+  "indirect_evidence_note": "Ordered EXIT and successful process completion can support consumption indirectly; absence of drained ACK is not absence of all evidence.",
+  "physical_external_state": null
+}

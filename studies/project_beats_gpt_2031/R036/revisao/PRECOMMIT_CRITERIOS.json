@@ -1,0 +1,16 @@
+{
+  "round": "R036",
+  "utc": "2026-12-14T05:07:00.765127+00:00",
+  "phase": "after_R035_handoff_before_R036_contract_or_implementation",
+  "criteria_sha256": "a90451d64ccf1541c11d8055563fc46cf0ddf6a88e7cb4b88ac6da2aff9c2c6e",
+  "read_full": [
+    {
+      "path": "R035/RETOMADA_R035.json",
+      "sha256": "358693a92abd56971c5b288da9e795a8281ac4d5b44948c1ac909d64254e646a"
+    },
+    {
+      "path": "R035/README.md",
+      "sha256": "7eb34cbb384ce0c764c91e1dab1635be4e34b117c7d83e60153f5290fab6109f"
+    }
+  ]
+}

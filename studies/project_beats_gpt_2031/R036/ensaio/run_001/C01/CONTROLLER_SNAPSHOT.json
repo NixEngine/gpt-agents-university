@@ -1,0 +1,89 @@
+{
+  "case_id": "C01",
+  "script_steps_completed": true,
+  "failure": null,
+  "payload_bytes": 262144,
+  "accepted_bytes": 131072,
+  "not_accepted_bytes": 131072,
+  "write_results": [
+    {
+      "write_id": "C01-W01",
+      "offset": 0,
+      "requested": 262144,
+      "returned": 65536,
+      "errno": null,
+      "status": "accepted",
+      "call_begin_ns": 42665098733846,
+      "call_end_ns": 42665098751602,
+      "intent_fsync_returned_ns": 42665098731753
+    },
+    {
+      "write_id": "C01-W02",
+      "offset": 65536,
+      "requested": 196608,
+      "returned": null,
+      "errno": 11,
+      "exception_type": "BlockingIOError",
+      "message": "[Errno 11] Resource temporarily unavailable",
+      "status": "os_error",
+      "call_begin_ns": 42665106318474,
+      "call_end_ns": 42665106338955,
+      "intent_fsync_returned_ns": 42665106316742
+    },
+    {
+      "write_id": "C01-W03",
+      "offset": 65536,
+      "requested": 196608,
+      "returned": 65536,
+      "errno": null,
+      "status": "accepted",
+      "call_begin_ns": 42665125012004,
+      "call_end_ns": 42665125026645,
+      "intent_fsync_returned_ns": 42665125010611
+    }
+  ],
+  "child_pid": 7,
+  "child_returncode": 0,
+  "owned_child_reaped": true,
+  "acks_observed": [
+    {
+      "case_id": "C01",
+      "child_message_created_ns": 42665092374858,
+      "clock_id": "declared_local_host:CLOCK_MONOTONIC",
+      "command_id": null,
+      "data_read_bytes": 0,
+      "epoch": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "type": "ready"
+    },
+    {
+      "case_id": "C01",
+      "child_message_created_ns": 42665119993042,
+      "clock_id": "declared_local_host:CLOCK_MONOTONIC",
+      "command_id": "C01-C01",
+      "cumulative_bytes": 65536,
+      "cumulative_sha256": "3940ac0ce1230bbf3321a19812026e458a83110aef138baa1b556b91bee209a4",
+      "epoch": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "read_bytes": 65536,
+      "run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "type": "drained"
+    },
+    {
+      "case_id": "C01",
+      "child_message_created_ns": 42665133175154,
+      "clock_id": "declared_local_host:CLOCK_MONOTONIC",
+      "command_id": "C01-C02",
+      "cumulative_bytes": 131072,
+      "cumulative_sha256": "40db7aa48e176190af66a8c5af177d5d9916d05941f4dd1a952c98a9c0b71ad4",
+      "epoch": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "read_bytes": 65536,
+      "run_id": "R036-b3fa3f65-e9ac-428f-a639-fc5787f87663",
+      "type": "drained"
+    }
+  ],
+  "stdout_eof_observed": true,
+  "consumed_file_examined_by_controller": false,
+  "specific_consumption_ack_absent": false,
+  "indirect_evidence_note": "Ordered EXIT and successful process completion can support consumption indirectly; absence of drained ACK is not absence of all evidence.",
+  "physical_external_state": null
+}

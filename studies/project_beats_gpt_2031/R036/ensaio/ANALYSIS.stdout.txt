@@ -1,0 +1,49 @@
+{
+  "passed": 36,
+  "total": 36,
+  "accepted_for_finite_contract": true,
+  "cases": [
+    {
+      "case_id": "C01",
+      "capacity_bytes": 65536,
+      "pipe_buf": 4096,
+      "intended_bytes": 262144,
+      "write_calls": 3,
+      "accepted_bytes": 131072,
+      "consumed_bytes_retrospectively_verified": 131072,
+      "not_accepted_bytes": 131072,
+      "consumption_ack_count": 2,
+      "all_ack_count": 3,
+      "read_calls": 2,
+      "stderr_bytes": 0
+    },
+    {
+      "case_id": "C02",
+      "capacity_bytes": 65536,
+      "pipe_buf": 4096,
+      "intended_bytes": 4096,
+      "write_calls": 1,
+      "accepted_bytes": 0,
+      "consumed_bytes_retrospectively_verified": 0,
+      "not_accepted_bytes": 4096,
+      "consumption_ack_count": 0,
+      "all_ack_count": 2,
+      "read_calls": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "case_id": "C03",
+      "capacity_bytes": 65536,
+      "pipe_buf": 4096,
+      "intended_bytes": 4096,
+      "write_calls": 1,
+      "accepted_bytes": 4096,
+      "consumed_bytes_retrospectively_verified": 4096,
+      "not_accepted_bytes": 0,
+      "consumption_ack_count": 0,
+      "all_ack_count": 1,
+      "read_calls": 1,
+      "stderr_bytes": 0
+    }
+  ]
+}

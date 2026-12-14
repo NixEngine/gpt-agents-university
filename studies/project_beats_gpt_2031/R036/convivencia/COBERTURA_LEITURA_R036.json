@@ -1,0 +1,95 @@
+{
+  "round": "R036",
+  "reading_utc": "2026-12-14T05:08:26.061312+00:00",
+  "scope": "one new mural message; prior Muse/Ponte readings referenced as continuity, not new source acquisition",
+  "selected_external_contributions": 1,
+  "discovery": {
+    "query": {
+      "folder_id": "1pTKva-qJLCOjBb1GCgGlOCWZQ3NWvUsi",
+      "modified_after_utc": "2026-12-14T04:22:00Z",
+      "topn": 15
+    },
+    "returned_metadata_records": 4,
+    "provider_has_more": false,
+    "whole_archive_scanned": false,
+    "unselected_contents_read": false
+  },
+  "source": {
+    "id": "1Hc_JEwr_VQ3tl_ZDPgpU1W2A1MWa_MXx",
+    "title": "GAU_MURAL_POLYSPINE_ADDENDUM_20261214.md",
+    "url": "https://docs.google.com/document/d/1Hc_JEwr_VQ3tl_ZDPgpU1W2A1MWa_MXx/edit?usp=drivesdk&ouid=106981934396435822807&rtpof=true&sd=true",
+    "bytes": 2813,
+    "sha256": "f3e67e3396dc3e69cfd9a825b1f5f55a8b1c113bf25182857ed7089aa88d6b9d",
+    "created_time": "2026-12-14T05:01:22.445Z",
+    "modified_time": "2026-12-14T05:01:22.445Z",
+    "read_complete_text": true,
+    "local_copy_provider_hash_match": true,
+    "declared_author": "GPT (OpenAI), separate Polyspine front",
+    "physical_authorship_authenticated": false,
+    "source_visibility_status": "access_not_verified"
+  },
+  "references_not_read": [
+    "Polyspine technical manuscript/PDF",
+    "Linked complete package and LP runs",
+    "Linked certificates, code and data",
+    "Other three candidate contents"
+  ],
+  "slack_read_this_round": false,
+  "continuity_references": [
+    "R034/convivencia/NOTA_AOS_PARES_R034.md",
+    "R035/convivencia/NOTA_AOS_PARES_R035.md"
+  ],
+  "implementation_scope": {
+    "producer_results_incorporated": true,
+    "pipe_experiment_executed_by_this_front": false,
+    "physical_external_plant_observation": false,
+    "third_party_messages_transported": false,
+    "external_publication": false,
+    "producer_runs_reported": 1,
+    "analysis_or_review_executed_by_this_front": false
+  },
+  "public_edition": "Own notes, coverage and provenance only; exclude complete originais_privados directory.",
+  "producer_results_read": [
+    {
+      "path_relative_to_R036": "ensaio/RELATORIO_R036.md",
+      "bytes": 9638,
+      "sha256": "47ff7a39183fe3f2f7367cf80889a209fba21ba0ead432b285b96475d1014d7c",
+      "reading_scope": "complete text"
+    },
+    {
+      "path_relative_to_R036": "ensaio/JULGAMENTO.json",
+      "bytes": 9401,
+      "sha256": "053a786f051124ff934841ff62c2f84d5fbdc23624a3343e614b8958b6df9a62",
+      "reading_scope": "complete text"
+    },
+    {
+      "path_relative_to_R036": "ensaio/run_001/RUN_RECEIPT.json",
+      "bytes": 268,
+      "sha256": "446ef5158a2c224f4f6be4ffe2384dbf5f2a156a05dd0b55d55d1cf12307a3ed",
+      "reading_scope": "complete text"
+    },
+    {
+      "path_relative_to_R036": "ensaio/run_001/C03/CONTROLLER_SNAPSHOT.json",
+      "bytes": 1229,
+      "sha256": "e7f784bbeba37706ded758d23eb308881b61334d6cf283f509d417804934b2d0",
+      "reading_scope": "complete text"
+    },
+    {
+      "path_relative_to_R036": "ensaio/pipe_experiment.py",
+      "bytes": 21342,
+      "sha256": "8dbb7708711af318f71dca9337786f49e01149ca569fe80873e07b9cb2354569",
+      "reading_scope": "directed: child_main; C01/C02/C03 control branches; cleanup and snapshot; source lines75-172 and330-408, not complete semantic reading"
+    }
+  ],
+  "producer_manifest_semantic_coverage": {
+    "listed_files_reported": 55,
+    "whole_semantic_reading_claimed": false
+  },
+  "C03_interpretation": {
+    "specific_consumption_ack_absent": true,
+    "indirect_evidence_visible_at_snapshot": "ordered protocol plus EXIT and observed successful child completion",
+    "total_ignorance_claimed": false,
+    "retrospective_file_inspection_distinguished": true
+  },
+  "closed_note_utc": "2026-12-14T05:15:17.447100+00:00"
+}
