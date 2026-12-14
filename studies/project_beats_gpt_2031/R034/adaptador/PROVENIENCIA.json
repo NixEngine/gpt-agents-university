@@ -1,0 +1,45 @@
+{
+  "round": "R034",
+  "campaign": "single run_001",
+  "run_id": "R034-92034d82-fcd9-4506-afd0-7cc1a2cef713",
+  "precommit_sha256": "1821ccd9fa11060a60c04103c203bb79e2545a3947e2cc15b39718dbc8df508c",
+  "executed_precommit_sources_unchanged": true,
+  "source_ledger_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+  "vendor_origins": [
+    {
+      "origin": "R033/adaptador/adapter_ledger.py",
+      "path": "vendor/r033_adapter_ledger.py",
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+      "unmodified": true
+    },
+    {
+      "origin": "R033/adaptador/producer_child.py",
+      "path": "vendor/r033_producer_child.py",
+      "sha256": "9b1002b0b3db8f5dc62f623a40d063c4348a51752009340755320036b774d5d3",
+      "unmodified": true
+    },
+    {
+      "origin": "R032/aquisicao/ledger.py",
+      "path": "vendor/r032_ledger.py",
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+      "unmodified": true
+    }
+  ],
+  "executed_effects": "8 controlled scenarios; 7 owned child handles; no campaign repeat",
+  "journal_stop_injections": [
+    "S07",
+    "S08"
+  ],
+  "recovery_final": "recuperar_v2.py and recovery_*_v2",
+  "recovery_versions_preserved": [
+    "recuperar.py and recovery_* v1",
+    "historico/recuperar_v2_initial.py and initial v2 reports"
+  ],
+  "recovery_does_not_use_controller_oracle": true,
+  "recovery_producer_invocations": 0,
+  "recovery_write_retries": 0,
+  "clock_epoch_comparison_across_sessions": false,
+  "physical_measurements": 0,
+  "publication_performed": false,
+  "frozen_utc": "2026-12-14T04:13:06.857349+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "recovery_id": "recovery-7ca5273f-1f4d-4a2d-a0dc-a03ea0717983",
+  "created_utc_documentary": "2026-12-14T04:08:05.593981+00:00",
+  "source_sha256": "b15bb365e369a685891fa3e036d756db42747ada5aed573d64f0b4b234e4c765",
+  "source_bytes": 4195,
+  "verified_prefix_events": 5,
+  "verified_prefix_bytes": 3710,
+  "tail_bytes": 485,
+  "tail_sha256": "f69bc056020bef012cefa6ff0eb5e1fb0729c51a592eeaf9365225a348b7a81a",
+  "stop_reason": "ValueError: sequence/hash",
+  "source_unchanged": true,
+  "new_clock_compared_to_original": false,
+  "producer_invocations": 0,
+  "write_retries": 0,
+  "pid_cleanup_actions": 0,
+  "confirmed_started": 1,
+  "total_denominator_beyond_prefix_unknown": true,
+  "attempts": [
+    {
+      "attempt_id": "review-attempt",
+      "run_id": "synthetic-old-run",
+      "source_clock_id": "synthetic-old-clock",
+      "source_epoch_id": "synthetic-old-epoch",
+      "verified_started_seq": 1,
+      "process_creation_confirmation_recorded": true,
+      "spawn_failure_recorded": false,
+      "write_result_confirmed_bytes": 0,
+      "write_pending_effect_unknown": [
+        "W01"
+      ],
+      "absence_of_spawn_confirmation_proves_no_child": false,
+      "absence_of_write_result_proves_no_bytes": false,
+      "child_ack_recorded": false,
+      "write_success_proves_read": false,
+      "recorded_decision": null,
+      "recorded_horizon": null,
+      "finalization_recorded": false,
+      "recovery_action": "report_only_no_effect_repeated",
+      "physical_current_state": null
+    }
+  ]
+}

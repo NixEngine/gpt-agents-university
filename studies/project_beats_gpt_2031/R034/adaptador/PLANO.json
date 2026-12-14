@@ -1,0 +1,84 @@
+{
+  "configuration_id": "R034-process-lifecycle-v1",
+  "deadline_ns": 600000000,
+  "horizon_ns": 1200000000,
+  "cleanup_grace_s": 0.15,
+  "cases": [
+    {
+      "attempt_id": "S01",
+      "mode": "normal"
+    },
+    {
+      "attempt_id": "S02",
+      "mode": "missing_executable"
+    },
+    {
+      "attempt_id": "S03",
+      "mode": "closed_stdin"
+    },
+    {
+      "attempt_id": "S04",
+      "mode": "prefix_then_closed"
+    },
+    {
+      "attempt_id": "S05",
+      "mode": "write_without_read"
+    },
+    {
+      "attempt_id": "S06",
+      "mode": "ignore_term"
+    },
+    {
+      "attempt_id": "S07",
+      "mode": "interrupt_before_write"
+    },
+    {
+      "attempt_id": "S08",
+      "mode": "interrupt_after_write"
+    }
+  ],
+  "source": {
+    "relative_path": "R031/drenagem/resultados/passos/case_32_steps.csv",
+    "sha256": "456c648f776d9fef8f4dddbb7a37a36683a125ed3d9df4b6ecbda045a027dae1",
+    "bytes": 8797281,
+    "rows": 48000
+  },
+  "record_reference": {
+    "scope": "immutable_simulation_record",
+    "state": 0,
+    "missing_reason": null,
+    "predicate": "min_open_begin_geometry < 0.05",
+    "model_event_time": {
+      "k": 14931,
+      "step_start_s": "746.5500000000001",
+      "step_end_s": "746.6",
+      "unit": "simulation_seconds",
+      "clock_domain": "R031_numerical_model_only"
+    },
+    "row_sha256": "ed7fcb2feec5b10acb92eae9978441d6b73ff67f1eef17aa0af2036bd6b98caf",
+    "row_bytes": 177,
+    "record": {
+      "case_id": "32",
+      "k": "14931",
+      "step_start_s": "746.5500000000001",
+      "step_end_s": "746.6",
+      "outlet_increment_kg": "0",
+      "collected_end_kg": "0.09876990638188914",
+      "min_open_begin_geometry": "0.05005123030942149",
+      "ice_begin_kg": "0.0012272417423129674",
+      "ice_end_kg": "0.001227324671589802",
+      "liquid_end_kg": "0.000002768946494979775",
+      "cavity_H_end_J": "35011.74279863572",
+      "pool_end_kg": "0",
+      "generated_melt_end_kg": "0.1",
+      "outlet_or_wall_temp_end_C": "0",
+      "first95_k_sofar": "13939",
+      "firstChoke_k_sofar": "-1"
+    },
+    "physical_current_state": null,
+    "fresh_physical_observation": "not_demonstrated"
+  },
+  "physical_current_state": null,
+  "fresh_physical_observation": "not_demonstrated",
+  "run_once": true
+}

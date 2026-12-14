@@ -1,0 +1,58 @@
+{
+  "phase": "before single campaign",
+  "created_utc": "2026-12-14T04:08:00.673993+00:00",
+  "contract_independently_reviewed": true,
+  "fixed_scenarios": 8,
+  "files": [
+    {
+      "path": "CONTRATO_R034.md",
+      "bytes": 4206,
+      "sha256": "45bc1ea85fa86dacdfe7408dc6583962fd8cd6d8fae867dac418ed659c4baa2e"
+    },
+    {
+      "path": "PLANO.json",
+      "bytes": 2265,
+      "sha256": "0347f40d70e235faf6470f19e42a7600f1ad695eb90f368c728e7e19f0253339"
+    },
+    {
+      "path": "driver.py",
+      "bytes": 10360,
+      "sha256": "ad99917c996f0f58898135f301ee98d8ecf1ee2cb18f22143e6966aabd541614"
+    },
+    {
+      "path": "lifecycle.py",
+      "bytes": 5451,
+      "sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281"
+    },
+    {
+      "path": "child_control.py",
+      "bytes": 737,
+      "sha256": "04b47b8c5cf1743d51f90217d3a4c670c03e539756787e0dcd5cb81c4ad4b1af"
+    },
+    {
+      "path": "recuperar.py",
+      "bytes": 3495,
+      "sha256": "eee6f3e51d041e2e742f3b6d6218723ff6c4cd3ec3fa6cc2f10757e8ed97e522"
+    },
+    {
+      "path": "vendor/ORIGEM.json",
+      "bytes": 614,
+      "sha256": "ad02c930f78e9fa23080805d21578148f156cb460b12f0146e49ad4c425ae632"
+    },
+    {
+      "path": "vendor/r032_ledger.py",
+      "bytes": 9927,
+      "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d"
+    },
+    {
+      "path": "vendor/r033_adapter_ledger.py",
+      "bytes": 10987,
+      "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde"
+    },
+    {
+      "path": "vendor/r033_producer_child.py",
+      "bytes": 2308,
+      "sha256": "9b1002b0b3db8f5dc62f623a40d063c4348a51752009340755320036b774d5d3"
+    }
+  ]
+}

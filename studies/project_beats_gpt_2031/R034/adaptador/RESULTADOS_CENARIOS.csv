@@ -1,0 +1,9 @@
+attempt_id,mode,child_handle_obtained,owned_child_reaped,creation_failure,write_return_confirmed_bytes,child_prefix_ack_bytes,write_exception_types,write_exception_errno,cleanup_methods,returncode,journal_deliberately_incomplete,physical_current_state
+S01,normal,True,True,False,281,0,,,,0,False,unknown
+S02,missing_executable,False,False,True,0,0,,,,,False,unknown
+S03,closed_stdin,True,True,False,0,0,BrokenPipeError,32,terminate,-15,False,unknown
+S04,prefix_then_closed,True,True,False,64,64,BrokenPipeError,32,terminate,-15,False,unknown
+S05,write_without_read,True,True,False,281,0,,,terminate,-15,False,unknown
+S06,ignore_term,True,True,False,281,0,,,"terminate,kill",-9,False,unknown
+S07,interrupt_before_write,True,True,False,0,0,,,,-15,True,unknown
+S08,interrupt_after_write,True,True,False,0,0,,,,-15,True,unknown

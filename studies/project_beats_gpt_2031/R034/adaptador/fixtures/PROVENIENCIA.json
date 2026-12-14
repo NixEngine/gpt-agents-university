@@ -1,0 +1,16 @@
+{
+  "fixture_only_not_additional_campaign": true,
+  "source_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+  "derivations": [
+    {
+      "file": "LEDGER_TRUNCATED.jsonl",
+      "operation": "remove final 17 bytes in a copy only",
+      "sha256": "8ba14fef3cc4c104e79f4a4a795b7eeab32ebe41e011b9fb4ca19efc4dd2f6f5"
+    },
+    {
+      "file": "PREFIX_STARTED_ONLY.jsonl",
+      "operation": "retain first two complete lines in a copy only",
+      "sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab"
+    }
+  ]
+}

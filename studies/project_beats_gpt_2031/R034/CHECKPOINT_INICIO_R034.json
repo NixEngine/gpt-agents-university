@@ -1,0 +1,31 @@
+{
+  "round": "R034",
+  "start_utc": "2026-12-14T04:01:23Z",
+  "date_local": "2026-12-14",
+  "timezone": "America/Sao_Paulo",
+  "phase": "in_progress",
+  "previous_commit": "9fb463b9aead378173e2802a57a3d4b471dbb6e3",
+  "scope": [
+    "startup/write failure recording",
+    "immutable-prefix recovery without repeated ambiguous effects",
+    "run identity",
+    "directed reading and contribution to GAU peers"
+  ],
+  "physical_execution": false,
+  "new_model_simulation": false,
+  "deadline_target_utc": "2026-12-14T04:23:00Z",
+  "bvg": {
+    "success": true,
+    "id": "1O_3akbQXVvCmamBIUloKDUxUfnoqQf2y",
+    "url": "https://drive.google.com/drive/folders/1O_3akbQXVvCmamBIUloKDUxUfnoqQf2y",
+    "title": "R034_Roupagem_Falhas_Iniciais_Recuperacao_20261214",
+    "parent_id": "1m49dqHPaa4GXJKxEwa1huu2PG4j5i5Lu"
+  },
+  "roles": {
+    "producer": "r031_drenagem",
+    "independent_review": "r031_revisao",
+    "peer_reading": "tesla_r011",
+    "integration_publication": "root"
+  }
+}
+

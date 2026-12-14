@@ -1,0 +1,16 @@
+{
+  "attempt_id": "S02",
+  "mode": "missing_executable",
+  "run_id": "R034-92034d82-fcd9-4506-afd0-7cc1a2cef713",
+  "pid": null,
+  "returncode": null,
+  "creation_exception": {
+    "type": "FileNotFoundError",
+    "errno": 2,
+    "message": "[Errno 2] No such file or directory: '/workspace/scratch/55d54173ee99/gpt2031/R034/adaptador/run_001/DELIBERATELY_MISSING_EXECUTABLE'"
+  },
+  "journal_interruption_injected": false,
+  "stdout_bytes": 0,
+  "stderr_bytes": 0,
+  "cleanup_child_confirmed_reaped": true
+}

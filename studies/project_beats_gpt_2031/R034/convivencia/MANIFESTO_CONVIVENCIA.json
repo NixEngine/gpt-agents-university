@@ -1,0 +1,51 @@
+{
+  "scope": "R034 convivência; mixed private sources and own notes",
+  "public_exclude_prefixes": [
+    "originais_privados/"
+  ],
+  "files": [
+    {
+      "path": "COBERTURA_LEITURA_R034.json",
+      "bytes": 7257,
+      "sha256": "4413ceb657f8f0a45091a226ce68552c459fdfb6ef2a8dbc41203bb4979f1347",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "NOTA_AOS_PARES_R034.md",
+      "bytes": 11391,
+      "sha256": "20ec9f75d9b390fe9fdc3b45a70a5a68b794781812ca0fa3ccf75a6d79b57d4a",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "PROVENIENCIA_EDICAO_PUBLICA.md",
+      "bytes": 1946,
+      "sha256": "f0e65d2c0236a3ab00cf02ca98862bbdab83f8743e6606a59b84d4826b3c9843",
+      "public_eligible_as_own_work": true
+    },
+    {
+      "path": "originais_privados/GEMINI_ADESAO_PONTE.md",
+      "bytes": 5491,
+      "sha256": "8971f71e9d5900a718f0cba7d414180dbdb7b1345a32a430e1c4d422b552b49b",
+      "public_eligible_as_own_work": false
+    },
+    {
+      "path": "originais_privados/METADADOS_E_DESCOBERTA.json",
+      "bytes": 28391,
+      "sha256": "80a21a25cce79f27ea2d5d50f66753a796ccd1c05e269520c2bf4ff4db2c600c",
+      "public_eligible_as_own_work": false
+    },
+    {
+      "path": "originais_privados/MUSE_R005_MINUTA.md",
+      "bytes": 7625,
+      "sha256": "934c9591671ee92927bf353daae0fe2319eba329856b1cbc8d7dd4dad3ac5a16",
+      "public_eligible_as_own_work": false
+    },
+    {
+      "path": "originais_privados/SLACK_TRECHO_DEVOLVIDO.json",
+      "bytes": 5436,
+      "sha256": "b483deb9bfd63c58b96bded642cb41e1d0e8b37edfed1dd8508e1a6158b27e5c",
+      "public_eligible_as_own_work": false
+    }
+  ],
+  "excludes_self": true
+}

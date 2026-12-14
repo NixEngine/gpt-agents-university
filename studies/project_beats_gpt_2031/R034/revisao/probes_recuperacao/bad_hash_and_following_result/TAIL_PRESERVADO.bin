@@ -1,0 +1,2 @@
+{"attempt_id":"review-attempt","data":{"accepted_bytes":63,"observation_time":{"clock_id":"synthetic-old-clock","epoch_id":"synthetic-old-epoch","ns":50},"write_id":"W01"},"hash":"44c3ed95acfbfd9cacf6fd5df3cfcd1f2766ba058c825d60d4a25147e7a5591d","kind":"write_progress","prev_hash":"7e72550e83100781615715c338d48757f1b14ea733e39189484da3f56189c773","recorded_time":{"clock_id":"synthetic-old-clock","epoch_id":"synthetic-old-epoch","ns":50},"seq":5}
+{"synthetic_extra_untrusted":true}

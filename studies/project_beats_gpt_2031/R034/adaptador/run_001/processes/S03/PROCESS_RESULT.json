@@ -1,0 +1,12 @@
+{
+  "attempt_id": "S03",
+  "mode": "closed_stdin",
+  "run_id": "R034-92034d82-fcd9-4506-afd0-7cc1a2cef713",
+  "pid": 9,
+  "returncode": -15,
+  "creation_exception": null,
+  "journal_interruption_injected": false,
+  "stdout_bytes": 0,
+  "stderr_bytes": 13,
+  "cleanup_child_confirmed_reaped": true
+}

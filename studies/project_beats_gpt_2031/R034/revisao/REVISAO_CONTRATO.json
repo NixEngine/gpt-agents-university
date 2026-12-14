@@ -1,0 +1,21 @@
+{
+  "read_utc": "2026-12-14T04:05:50.435914+00:00",
+  "before_run": true,
+  "before_R034_driver_or_recovery_code_read": true,
+  "material_blockers": [],
+  "qualification": "Recovery must not use scenario mode/ID as an oracle for ambiguous write effects. os.write acceptance is not proof of child consumption.",
+  "files": [
+    {
+      "path": "adaptador/CONTRATO_R034.md",
+      "sha256": "45bc1ea85fa86dacdfe7408dc6583962fd8cd6d8fae867dac418ed659c4baa2e"
+    },
+    {
+      "path": "adaptador/PLANO.json",
+      "sha256": "0347f40d70e235faf6470f19e42a7600f1ad695eb90f368c728e7e19f0253339"
+    },
+    {
+      "path": "adaptador/vendor/ORIGEM.json",
+      "sha256": "ad02c930f78e9fa23080805d21578148f156cb460b12f0146e49ad4c425ae632"
+    }
+  ]
+}

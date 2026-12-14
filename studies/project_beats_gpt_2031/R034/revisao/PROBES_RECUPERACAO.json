@@ -1,0 +1,290 @@
+{
+  "scope": "synthetic prefix fixtures and directed recovery tests only; no live child or model",
+  "recuperar_sha256": "eee6f3e51d041e2e742f3b6d6218723ff6c4cd3ec3fa6cc2f10757e8ed97e522",
+  "lifecycle_sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281",
+  "checks": [
+    {
+      "name": "started_only original bytes unchanged",
+      "passed": true
+    },
+    {
+      "name": "started_only no producer retry cleanup or clock comparison",
+      "passed": true
+    },
+    {
+      "name": "pending_write original bytes unchanged",
+      "passed": true
+    },
+    {
+      "name": "pending_write no producer retry cleanup or clock comparison",
+      "passed": true
+    },
+    {
+      "name": "confirmed_write_without_ack original bytes unchanged",
+      "passed": true
+    },
+    {
+      "name": "confirmed_write_without_ack no producer retry cleanup or clock comparison",
+      "passed": true
+    },
+    {
+      "name": "truncated_suffix original bytes unchanged",
+      "passed": true
+    },
+    {
+      "name": "truncated_suffix no producer retry cleanup or clock comparison",
+      "passed": true
+    },
+    {
+      "name": "bad_hash_and_following original bytes unchanged",
+      "passed": true
+    },
+    {
+      "name": "bad_hash_and_following no producer retry cleanup or clock comparison",
+      "passed": true
+    },
+    {
+      "name": "started-only does not prove no child or no bytes",
+      "passed": true
+    },
+    {
+      "name": "started-only cannot fabricate decisions or finalization",
+      "passed": true
+    },
+    {
+      "name": "intent without result retains unknown effect",
+      "passed": true
+    },
+    {
+      "name": "64 accepted bytes do not become proof of child reading",
+      "passed": true
+    },
+    {
+      "name": "truncation retains exact verified prefix and raw suffix",
+      "passed": true
+    },
+    {
+      "name": "bad hash stops parser without later resynchronization",
+      "passed": true
+    },
+    {
+      "name": "same prefix leads to same conservative effect account",
+      "passed": true
+    },
+    {
+      "name": "recovery has new identity and retains source epoch",
+      "passed": true
+    }
+  ],
+  "passed": 18,
+  "total": 18,
+  "all_passed": true,
+  "fixture_reports": {
+    "started_only": {
+      "recovery_id": "recovery-abdf75a1-168a-46fc-9aa1-8f57d75e2d88",
+      "created_utc_documentary": "2026-12-14T04:08:05.591894+00:00",
+      "source_sha256": "ce6446bd6afdc90ba8159676037b42b8ad66c386bf33dc5f411e36d4d3899e80",
+      "source_bytes": 2235,
+      "verified_prefix_events": 2,
+      "verified_prefix_bytes": 2235,
+      "tail_bytes": 0,
+      "tail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stop_reason": null,
+      "source_unchanged": true,
+      "new_clock_compared_to_original": false,
+      "producer_invocations": 0,
+      "write_retries": 0,
+      "pid_cleanup_actions": 0,
+      "confirmed_started": 1,
+      "total_denominator_beyond_prefix_unknown": false,
+      "attempts": [
+        {
+          "attempt_id": "review-attempt",
+          "run_id": "synthetic-old-run",
+          "source_clock_id": "synthetic-old-clock",
+          "source_epoch_id": "synthetic-old-epoch",
+          "verified_started_seq": 1,
+          "process_creation_confirmation_recorded": false,
+          "spawn_failure_recorded": false,
+          "write_result_confirmed_bytes": 0,
+          "write_pending_effect_unknown": [],
+          "absence_of_spawn_confirmation_proves_no_child": false,
+          "absence_of_write_result_proves_no_bytes": false,
+          "child_ack_recorded": false,
+          "write_success_proves_read": false,
+          "recorded_decision": null,
+          "recorded_horizon": null,
+          "finalization_recorded": false,
+          "recovery_action": "report_only_no_effect_repeated",
+          "physical_current_state": null
+        }
+      ]
+    },
+    "pending_write": {
+      "recovery_id": "recovery-f150b886-692e-4652-8914-d823399b59b3",
+      "created_utc_documentary": "2026-12-14T04:08:05.592499+00:00",
+      "source_sha256": "5246b94b9b85ecb38fbb47ff0017fb49e9ab0a8c532bacc193030e2637b2c2ac",
+      "source_bytes": 3710,
+      "verified_prefix_events": 5,
+      "verified_prefix_bytes": 3710,
+      "tail_bytes": 0,
+      "tail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stop_reason": null,
+      "source_unchanged": true,
+      "new_clock_compared_to_original": false,
+      "producer_invocations": 0,
+      "write_retries": 0,
+      "pid_cleanup_actions": 0,
+      "confirmed_started": 1,
+      "total_denominator_beyond_prefix_unknown": false,
+      "attempts": [
+        {
+          "attempt_id": "review-attempt",
+          "run_id": "synthetic-old-run",
+          "source_clock_id": "synthetic-old-clock",
+          "source_epoch_id": "synthetic-old-epoch",
+          "verified_started_seq": 1,
+          "process_creation_confirmation_recorded": true,
+          "spawn_failure_recorded": false,
+          "write_result_confirmed_bytes": 0,
+          "write_pending_effect_unknown": [
+            "W01"
+          ],
+          "absence_of_spawn_confirmation_proves_no_child": false,
+          "absence_of_write_result_proves_no_bytes": false,
+          "child_ack_recorded": false,
+          "write_success_proves_read": false,
+          "recorded_decision": null,
+          "recorded_horizon": null,
+          "finalization_recorded": false,
+          "recovery_action": "report_only_no_effect_repeated",
+          "physical_current_state": null
+        }
+      ]
+    },
+    "confirmed_write_without_ack": {
+      "recovery_id": "recovery-006d5e07-304f-417d-890f-b2c2c066dfc6",
+      "created_utc_documentary": "2026-12-14T04:08:05.592985+00:00",
+      "source_sha256": "55315f5ddb905a74cac007416cb6aa60c9b611db9d58753fd6973f2d188f5cbe",
+      "source_bytes": 4160,
+      "verified_prefix_events": 6,
+      "verified_prefix_bytes": 4160,
+      "tail_bytes": 0,
+      "tail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stop_reason": null,
+      "source_unchanged": true,
+      "new_clock_compared_to_original": false,
+      "producer_invocations": 0,
+      "write_retries": 0,
+      "pid_cleanup_actions": 0,
+      "confirmed_started": 1,
+      "total_denominator_beyond_prefix_unknown": false,
+      "attempts": [
+        {
+          "attempt_id": "review-attempt",
+          "run_id": "synthetic-old-run",
+          "source_clock_id": "synthetic-old-clock",
+          "source_epoch_id": "synthetic-old-epoch",
+          "verified_started_seq": 1,
+          "process_creation_confirmation_recorded": true,
+          "spawn_failure_recorded": false,
+          "write_result_confirmed_bytes": 64,
+          "write_pending_effect_unknown": [],
+          "absence_of_spawn_confirmation_proves_no_child": false,
+          "absence_of_write_result_proves_no_bytes": false,
+          "child_ack_recorded": false,
+          "write_success_proves_read": false,
+          "recorded_decision": null,
+          "recorded_horizon": null,
+          "finalization_recorded": false,
+          "recovery_action": "report_only_no_effect_repeated",
+          "physical_current_state": null
+        }
+      ]
+    },
+    "truncated_suffix": {
+      "recovery_id": "recovery-b5b1681d-f7a0-433a-8c2d-5e44cf9a1a56",
+      "created_utc_documentary": "2026-12-14T04:08:05.593430+00:00",
+      "source_sha256": "1c7580a456a2e021c59f303bed164eef939113feaab353aae6eab2bc7f922545",
+      "source_bytes": 3733,
+      "verified_prefix_events": 5,
+      "verified_prefix_bytes": 3710,
+      "tail_bytes": 23,
+      "tail_sha256": "bc95cce26f8beb1b19b0e13bc5f503982181c4bd5dfd4eb29694f8eea8225e78",
+      "stop_reason": "truncated_line",
+      "source_unchanged": true,
+      "new_clock_compared_to_original": false,
+      "producer_invocations": 0,
+      "write_retries": 0,
+      "pid_cleanup_actions": 0,
+      "confirmed_started": 1,
+      "total_denominator_beyond_prefix_unknown": true,
+      "attempts": [
+        {
+          "attempt_id": "review-attempt",
+          "run_id": "synthetic-old-run",
+          "source_clock_id": "synthetic-old-clock",
+          "source_epoch_id": "synthetic-old-epoch",
+          "verified_started_seq": 1,
+          "process_creation_confirmation_recorded": true,
+          "spawn_failure_recorded": false,
+          "write_result_confirmed_bytes": 0,
+          "write_pending_effect_unknown": [
+            "W01"
+          ],
+          "absence_of_spawn_confirmation_proves_no_child": false,
+          "absence_of_write_result_proves_no_bytes": false,
+          "child_ack_recorded": false,
+          "write_success_proves_read": false,
+          "recorded_decision": null,
+          "recorded_horizon": null,
+          "finalization_recorded": false,
+          "recovery_action": "report_only_no_effect_repeated",
+          "physical_current_state": null
+        }
+      ]
+    },
+    "bad_hash_and_following": {
+      "recovery_id": "recovery-7ca5273f-1f4d-4a2d-a0dc-a03ea0717983",
+      "created_utc_documentary": "2026-12-14T04:08:05.593981+00:00",
+      "source_sha256": "b15bb365e369a685891fa3e036d756db42747ada5aed573d64f0b4b234e4c765",
+      "source_bytes": 4195,
+      "verified_prefix_events": 5,
+      "verified_prefix_bytes": 3710,
+      "tail_bytes": 485,
+      "tail_sha256": "f69bc056020bef012cefa6ff0eb5e1fb0729c51a592eeaf9365225a348b7a81a",
+      "stop_reason": "ValueError: sequence/hash",
+      "source_unchanged": true,
+      "new_clock_compared_to_original": false,
+      "producer_invocations": 0,
+      "write_retries": 0,
+      "pid_cleanup_actions": 0,
+      "confirmed_started": 1,
+      "total_denominator_beyond_prefix_unknown": true,
+      "attempts": [
+        {
+          "attempt_id": "review-attempt",
+          "run_id": "synthetic-old-run",
+          "source_clock_id": "synthetic-old-clock",
+          "source_epoch_id": "synthetic-old-epoch",
+          "verified_started_seq": 1,
+          "process_creation_confirmation_recorded": true,
+          "spawn_failure_recorded": false,
+          "write_result_confirmed_bytes": 0,
+          "write_pending_effect_unknown": [
+            "W01"
+          ],
+          "absence_of_spawn_confirmation_proves_no_child": false,
+          "absence_of_write_result_proves_no_bytes": false,
+          "child_ack_recorded": false,
+          "write_success_proves_read": false,
+          "recorded_decision": null,
+          "recorded_horizon": null,
+          "finalization_recorded": false,
+          "recovery_action": "report_only_no_effect_repeated",
+          "physical_current_state": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "attempt_id": "S08",
+  "mode": "interrupt_after_write",
+  "run_id": "R034-92034d82-fcd9-4506-afd0-7cc1a2cef713",
+  "pid": 14,
+  "returncode": -15,
+  "creation_exception": null,
+  "journal_interruption_injected": true,
+  "stdout_bytes": 0,
+  "stderr_bytes": 20,
+  "cleanup_child_confirmed_reaped": true
+}

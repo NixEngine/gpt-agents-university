@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R034/adaptador/driver.py",
+    "--source-root",
+    "/workspace/scratch/55d54173ee99/gpt2031",
+    "--output-dir",
+    "/workspace/scratch/55d54173ee99/gpt2031/R034/adaptador/run_001"
+  ],
+  "started_utc_documentary": "2026-12-14T04:08:00.754978+00:00",
+  "finished_utc_documentary": "2026-12-14T04:08:08.364943+00:00",
+  "returncode": 0,
+  "wrapper_elapsed_s": 7.609972092002863,
+  "campaign_repeated": false
+}

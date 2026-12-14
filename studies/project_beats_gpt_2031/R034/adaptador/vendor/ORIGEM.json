@@ -1,0 +1,20 @@
+[
+  {
+    "origin": "R033/adaptador/adapter_ledger.py",
+    "path": "vendor/r033_adapter_ledger.py",
+    "sha256": "ee6ac64dea2c1ebc7e56b52151f4a6f30367da2ec0ab2805040598687be3cdde",
+    "unmodified": true
+  },
+  {
+    "origin": "R033/adaptador/producer_child.py",
+    "path": "vendor/r033_producer_child.py",
+    "sha256": "9b1002b0b3db8f5dc62f623a40d063c4348a51752009340755320036b774d5d3",
+    "unmodified": true
+  },
+  {
+    "origin": "R032/aquisicao/ledger.py",
+    "path": "vendor/r032_ledger.py",
+    "sha256": "851fab2f00ea3108b9d031d0320289b80a4f007674a36ba418aee4f4e35d940d",
+    "unmodified": true
+  }
+]

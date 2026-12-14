@@ -1,0 +1,69 @@
+{
+  "round": "R034",
+  "sources": [
+    {
+      "path": "adaptador/CONTRATO_R034.md",
+      "bytes": 4206,
+      "sha256": "45bc1ea85fa86dacdfe7408dc6583962fd8cd6d8fae867dac418ed659c4baa2e",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/PLANO.json",
+      "bytes": 2265,
+      "sha256": "0347f40d70e235faf6470f19e42a7600f1ad695eb90f368c728e7e19f0253339",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/lifecycle.py",
+      "bytes": 5451,
+      "sha256": "194cbeaae612a99ca4e268e9cc9644173c7d6186ed04d61c0e979d148905f281",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/recuperar.py",
+      "bytes": 3495,
+      "sha256": "eee6f3e51d041e2e742f3b6d6218723ff6c4cd3ec3fa6cc2f10757e8ed97e522",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/recuperar_v2.py",
+      "bytes": 1587,
+      "sha256": "0efe5a588dd7a97185337a7630c2dd82eb34634a4bf6ce70aa87693522997be0",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/driver.py",
+      "bytes": 10360,
+      "sha256": "ad99917c996f0f58898135f301ee98d8ecf1ee2cb18f22143e6966aabd541614",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/child_control.py",
+      "bytes": 737,
+      "sha256": "04b47b8c5cf1743d51f90217d3a4c670c03e539756787e0dcd5cb81c4ad4b1af",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/run_001/ledger.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/run_001/APPEND_RETURNS.jsonl",
+      "bytes": 20738,
+      "sha256": "182d1f7147eec4b8430cab172daf7aad8752282ec64a0b81b59c971ecd0c2390",
+      "coverage": "full source/text or all structured rows read"
+    },
+    {
+      "path": "adaptador/run_001/CONTROLLER_ORACLE.jsonl",
+      "bytes": 1816,
+      "sha256": "d0d9dad7a41d01e7c7541f1021b2ca74ae0f108ab2fd344c60d67212fa48e437",
+      "coverage": "full source/text or all structured rows read"
+    }
+  ],
+  "raw_events": 84,
+  "process_directories_checked": 8,
+  "source_campaigns_executed_by_reviewer": 0,
+  "review_scope": "new lifecycle/recovery boundaries only"
+}

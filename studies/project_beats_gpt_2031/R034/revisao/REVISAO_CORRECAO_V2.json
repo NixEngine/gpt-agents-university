@@ -1,0 +1,156 @@
+{
+  "scope": "directed inspection of final v2 derived recovery; no campaign repeated",
+  "v2_sha256": "0efe5a588dd7a97185337a7630c2dd82eb34634a4bf6ce70aa87693522997be0",
+  "checks": [
+    {
+      "name": "original denominator remains lower bound",
+      "passed": true
+    },
+    {
+      "name": "original no effects or cross-epoch duration",
+      "passed": true
+    },
+    {
+      "name": "incomplete write effects remain unknown",
+      "passed": true
+    },
+    {
+      "name": "original exact original partition preserved",
+      "passed": true
+    },
+    {
+      "name": "truncated denominator remains lower bound",
+      "passed": true
+    },
+    {
+      "name": "truncated no effects or cross-epoch duration",
+      "passed": true
+    },
+    {
+      "name": "truncated exact original partition preserved",
+      "passed": true
+    },
+    {
+      "name": "started_only denominator remains lower bound",
+      "passed": true
+    },
+    {
+      "name": "started_only no effects or cross-epoch duration",
+      "passed": true
+    },
+    {
+      "name": "started_only exact original partition preserved",
+      "passed": true
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "reports": {
+    "original": {
+      "recovery_id": "recovery-6666d316-2bc5-417f-8b35-9b7895bb815a",
+      "created_utc_documentary": "2026-12-14T04:11:19.857965+00:00",
+      "source_sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "source_bytes": 84890,
+      "verified_prefix_events": 84,
+      "verified_prefix_bytes": 84890,
+      "tail_bytes": 0,
+      "tail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stop_reason": null,
+      "source_unchanged": true,
+      "new_clock_compared_to_original": false,
+      "producer_invocations": 0,
+      "write_retries": 0,
+      "pid_cleanup_actions": 0,
+      "confirmed_started": 8,
+      "total_denominator_beyond_prefix_unknown": true,
+      "recovery_schema": "R034.recovery.v2",
+      "planned_attempts_if_recorded": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "all_planned_starts_confirmed_in_prefix": true,
+      "confirmed_starts_are_lower_bound_only": true,
+      "recorded_finalized_count": 6,
+      "campaign_closure_recorded": false,
+      "campaign_completion_not_inferred_from_clean_EOF": true,
+      "v1_correction": "Neither clean EOF nor equality with planned count establishes complete real denominator; this schema records no campaign closure"
+    },
+    "truncated": {
+      "recovery_id": "recovery-958bbce5-1328-4033-809d-b185aaac5082",
+      "created_utc_documentary": "2026-12-14T04:11:19.862592+00:00",
+      "source_sha256": "8ba14fef3cc4c104e79f4a4a795b7eeab32ebe41e011b9fb4ca19efc4dd2f6f5",
+      "source_bytes": 84873,
+      "verified_prefix_events": 83,
+      "verified_prefix_bytes": 83888,
+      "tail_bytes": 985,
+      "tail_sha256": "643e79a5627c5fd62bb9d9b7df29864b891beb9a576982333285e13aa8b66360",
+      "stop_reason": "truncated_line",
+      "source_unchanged": true,
+      "new_clock_compared_to_original": false,
+      "producer_invocations": 0,
+      "write_retries": 0,
+      "pid_cleanup_actions": 0,
+      "confirmed_started": 8,
+      "total_denominator_beyond_prefix_unknown": true,
+      "recovery_schema": "R034.recovery.v2",
+      "planned_attempts_if_recorded": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "all_planned_starts_confirmed_in_prefix": true,
+      "confirmed_starts_are_lower_bound_only": true,
+      "recorded_finalized_count": 6,
+      "campaign_closure_recorded": false,
+      "campaign_completion_not_inferred_from_clean_EOF": true,
+      "v1_correction": "Neither clean EOF nor equality with planned count establishes complete real denominator; this schema records no campaign closure"
+    },
+    "started_only": {
+      "recovery_id": "recovery-5791fbd2-ac0b-445f-af5b-e405fdfba625",
+      "created_utc_documentary": "2026-12-14T04:11:19.864141+00:00",
+      "source_sha256": "da1051adad1f15b71df8ef2366de8cf236db9444a12ca2f3490c6d1b9848fdab",
+      "source_bytes": 2987,
+      "verified_prefix_events": 2,
+      "verified_prefix_bytes": 2987,
+      "tail_bytes": 0,
+      "tail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stop_reason": null,
+      "source_unchanged": true,
+      "new_clock_compared_to_original": false,
+      "producer_invocations": 0,
+      "write_retries": 0,
+      "pid_cleanup_actions": 0,
+      "confirmed_started": 1,
+      "total_denominator_beyond_prefix_unknown": true,
+      "recovery_schema": "R034.recovery.v2",
+      "planned_attempts_if_recorded": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "all_planned_starts_confirmed_in_prefix": false,
+      "confirmed_starts_are_lower_bound_only": true,
+      "recorded_finalized_count": 0,
+      "campaign_closure_recorded": false,
+      "campaign_completion_not_inferred_from_clean_EOF": true,
+      "v1_correction": "Neither clean EOF nor equality with planned count establishes complete real denominator; this schema records no campaign closure"
+    }
+  },
+  "v1_review_coverage_gap": "Initial review verified conservative effects and byte preservation but did not assert conservative denominator flag. Producer/root identified this and v1/intermediate v2 are preserved."
+}

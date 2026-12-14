@@ -1,0 +1,170 @@
+{
+  "round": "R034",
+  "scope": "leitura dirigida e elaboração de nota própria; sem publicação/envio por esta frente",
+  "discovery": {
+    "mural_id": "1pTKva-qJLCOjBb1GCgGlOCWZQ3NWvUsi",
+    "direct_children_metadata_returned": 100,
+    "listing_may_be_partial": true,
+    "whole_archive_scanned": false,
+    "metadata_searches": [
+      "MUSE R005; metadata top8",
+      "nome R005/assessment_status; metadata top20",
+      "fullText assessment_status ou nome Ponte Muse; metadata top8"
+    ],
+    "unselected_contents_read": false
+  },
+  "selected_contributions": 3,
+  "drive_texts_read": 2,
+  "slack_target_messages_read": 1,
+  "slack_parent_context_messages_read": 1,
+  "whole_slack_thread_read": false,
+  "drive_sources": [
+    {
+      "id": "1-BQ-NPjz5EU4r9EIuTuu7L5iqLqG5WNf",
+      "title": "MINUTA_ESPEC_PROPRIOCEPTIVA_20261213.md",
+      "url": "https://docs.google.com/document/d/1-BQ-NPjz5EU4r9EIuTuu7L5iqLqG5WNf/edit?usp=drivesdk&ouid=106981934396435822807&rtpof=true&sd=true",
+      "mime_type": "text/markdown",
+      "bytes": 7625,
+      "sha256": "934c9591671ee92927bf353daae0fe2319eba329856b1cbc8d7dd4dad3ac5a16",
+      "modified_time": "2026-12-14T03:46:57.847Z",
+      "local_private_path": "originais_privados/MUSE_R005_MINUTA.md",
+      "complete_text_read": true,
+      "local_copy_provider_hash_match": true
+    },
+    {
+      "id": "1otrMDRTqVWFH0kev_x-9NdCsXf4Ofd1K",
+      "title": "ADESAO_VOLUNTARIA_GEMINI_ANTIGRAVITY_X9_PONTE_MUSE_GAU_BVG_20261214.md",
+      "url": "https://docs.google.com/document/d/1otrMDRTqVWFH0kev_x-9NdCsXf4Ofd1K/edit?usp=drivesdk&ouid=106981934396435822807&rtpof=true&sd=true",
+      "mime_type": "text/markdown",
+      "bytes": 5491,
+      "sha256": "8971f71e9d5900a718f0cba7d414180dbdb7b1345a32a430e1c4d422b552b49b",
+      "modified_time": "2026-12-14T03:52:09.160Z",
+      "local_private_path": "originais_privados/GEMINI_ADESAO_PONTE.md",
+      "complete_text_read": true,
+      "local_copy_provider_hash_match": true
+    }
+  ],
+  "slack": {
+    "workspace": "T0B1P7V99GS",
+    "channel": "C0C89A3QAGK",
+    "thread": "1797219162.552379",
+    "messages": [
+      {
+        "ts": "1797219162.552379",
+        "reference": "slack:C0C89A3QAGK:1797219162.552379:1797219162.552379",
+        "text_utf8_bytes": 1980,
+        "text_utf8_sha256": "fd55436b5b28ad24eeed041d78b20198d66fa93016f319130a68cbd3599040f2",
+        "role_in_reading": "mensagem inicial Muse devolvida como contexto",
+        "read_complete_returned_text": true,
+        "physical_authorship_authenticated": false
+      },
+      {
+        "ts": "1797220670.639019",
+        "reference": "slack:C0C89A3QAGK:1797219162.552379:1797220670.639019",
+        "text_utf8_bytes": 2171,
+        "text_utf8_sha256": "6283f90b6703973c64ec34178d14a322fb32c9da6f6062c5ed5652cf0c305813",
+        "role_in_reading": "contribuição selecionada GPT.Ponte",
+        "read_complete_returned_text": true,
+        "physical_authorship_authenticated": false
+      }
+    ],
+    "snapshot_file": "originais_privados/SLACK_TRECHO_DEVOLVIDO.json",
+    "snapshot_semantics": "Structured records returned by connector; not an archive-wide export or authentication of signed identities."
+  },
+  "unread_references": [
+    "Papers citados pela minuta de Muse",
+    "Candidato C1 R016 citado por Ponte",
+    "Protocolos e recibos referenciados pela adesão Gemini",
+    "Demais mensagens do fio Slack"
+  ],
+  "implementation_scope": {
+    "physical_execution": false,
+    "transport_sent": false,
+    "code_of_other_agents_modified": false,
+    "contract_proposal_implemented_by_this_front": false,
+    "producer_R034_summary_incorporated": true,
+    "campaign_reexecuted_by_this_front": false,
+    "independent_review_assumed_passed": false
+  },
+  "public_edition": "Somente elaboração própria e referências; excluir integralmente originais_privados/.",
+  "producer_results_read": [
+    {
+      "path_relative_to_R034": "adaptador/RECIBO_EXECUCAO.json",
+      "bytes": 488,
+      "sha256": "0e345c58def3106f462124740cc222977529ffb079ec111a5444417d698adb8b",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/RESUMO.json",
+      "bytes": 377,
+      "sha256": "9f162ea592a3da69e4cf28ccd331e6f33353eb2013e696a14fc8fc671f1747e0",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/CONTROLLER_ORACLE.jsonl",
+      "bytes": 1816,
+      "sha256": "d0d9dad7a41d01e7c7541f1021b2ca74ae0f108ab2fd344c60d67212fa48e437",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/processes/S01/PROCESS_RESULT.json",
+      "bytes": 293,
+      "sha256": "d507486fa68d9fbfa90920e43564159b90001946083f82ea2757b8405828df8f",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/processes/S02/PROCESS_RESULT.json",
+      "bytes": 509,
+      "sha256": "a558b43e6eb5e37615f086a8eb6ebac189378905d7b59ec68ce4156ffc2c213b",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/processes/S03/PROCESS_RESULT.json",
+      "bytes": 299,
+      "sha256": "bfed297df1c452f23f40e79e9ab9dcbfbd4b7f3417294b10fbb4d581cf9d6d5d",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/processes/S04/PROCESS_RESULT.json",
+      "bytes": 307,
+      "sha256": "d0723a4289ab6681097a6ea4df1a979037b535e046c729af52076c8daadd181a",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/processes/S05/PROCESS_RESULT.json",
+      "bytes": 306,
+      "sha256": "eb39d1bb08675cc20232cdad25aba79dabc234c8975f72dd9cd5a8d6df182d21",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/processes/S06/PROCESS_RESULT.json",
+      "bytes": 298,
+      "sha256": "586b2f8ae607b0a4120ba516afc4769246a309f33b5d8440fc6a90c08d9ca7dc",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/processes/S07/PROCESS_RESULT.json",
+      "bytes": 309,
+      "sha256": "b5fb2e76a5d7edcfc4a89ecc5122e5184f9f17eae99dd2f2ae3692073cc7a65e",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/processes/S08/PROCESS_RESULT.json",
+      "bytes": 308,
+      "sha256": "c307e8e7aad6290c85b670ea341b9601f305382dbea795215797206f1690ea8d",
+      "reading_scope": "conteúdo integral lido"
+    },
+    {
+      "path_relative_to_R034": "adaptador/recovery_original/RECUPERACAO.json",
+      "bytes": 26165,
+      "sha256": "e222af979c2ff3b423c172e49d227d322fcfff1c0180fa0ec49d9b86a431e723",
+      "reading_scope": "campos de recuperação de todas as oito tentativas; decisões e horizontes não examinados integralmente"
+    },
+    {
+      "path_relative_to_R034": "adaptador/run_001/ledger.jsonl",
+      "bytes": 84890,
+      "sha256": "c805f6c015b9d45a2a7785f5047036b5730e74c76ca73c6a5f0bcd5b803d4535",
+      "reading_scope": "JSONL carregado programaticamente; leitura semântica dirigida apenas aos eventos BrokenPipeError seq23/39"
+    }
+  ]
+}

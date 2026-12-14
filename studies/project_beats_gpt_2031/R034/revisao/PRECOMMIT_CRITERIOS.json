@@ -1,0 +1,8 @@
+{
+  "written_utc": "2026-12-14T04:03:04.602832+00:00",
+  "criteria_sha256": "354ffc9345303a6101733195d7b11e54b27df1b225b99205fad267a05e35787f",
+  "before_R034_contract_code_or_run": true,
+  "prior_review_path": "R033/revisao/REVISAO_R033.md",
+  "prior_review_sha256": "74eee00eacd511798aeb9f9902977a3a84c865998961ef2f8ad6f8870781f1c9",
+  "scope": "new creation/write/recovery boundaries only"
+}

@@ -1,0 +1,160 @@
+{
+  "checks": [
+    {
+      "name": "append_return_receipts_match_all_events",
+      "passed": true
+    },
+    {
+      "name": "eight_confirmed_starts",
+      "passed": true
+    },
+    {
+      "name": "six_recorded_finalizations",
+      "passed": true
+    },
+    {
+      "name": "twelve_deadline_horizon_snapshots",
+      "passed": true
+    },
+    {
+      "name": "S01_stdout_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S01_stderr_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S02_stdout_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S02_stderr_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S03_stdout_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S03_stderr_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S04_stdout_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S04_stderr_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S04_prefix_ack_matches_exact_intended_bytes",
+      "passed": true
+    },
+    {
+      "name": "S05_stdout_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S05_stderr_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S06_stdout_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S06_stderr_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S07_stdout_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S07_stderr_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S08_stdout_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "S08_stderr_recorded_bytes_match_captured",
+      "passed": true
+    },
+    {
+      "name": "seven_owned_children_reaped",
+      "passed": true
+    },
+    {
+      "name": "missing_executable_real_exception",
+      "passed": true
+    },
+    {
+      "name": "brokenpipe_two_directed_cases",
+      "passed": true
+    },
+    {
+      "name": "two_call_prefix_progress_is_64",
+      "passed": true
+    },
+    {
+      "name": "write_success_does_not_create_ack",
+      "passed": true
+    },
+    {
+      "name": "ignored_term_escalates_to_kill",
+      "passed": true
+    },
+    {
+      "name": "original_source_immutable_and_all_bytes_preserved",
+      "passed": true
+    },
+    {
+      "name": "original_no_effect_or_clock_comparison",
+      "passed": true
+    },
+    {
+      "name": "original_denominator_not_closed_by_eof",
+      "passed": true
+    },
+    {
+      "name": "truncated_source_immutable_and_all_bytes_preserved",
+      "passed": true
+    },
+    {
+      "name": "truncated_no_effect_or_clock_comparison",
+      "passed": true
+    },
+    {
+      "name": "truncated_denominator_not_closed_by_eof",
+      "passed": true
+    },
+    {
+      "name": "started_only_source_immutable_and_all_bytes_preserved",
+      "passed": true
+    },
+    {
+      "name": "started_only_no_effect_or_clock_comparison",
+      "passed": true
+    },
+    {
+      "name": "started_only_denominator_not_closed_by_eof",
+      "passed": true
+    },
+    {
+      "name": "both_interrupted_writes_unknown",
+      "passed": true
+    },
+    {
+      "name": "controller_proves_distinct_fixture_sides",
+      "passed": true
+    }
+  ],
+  "passed": 38,
+  "total": 38,
+  "campaign_repeated": false,
+  "recovery_effects_repeated": 0
+}
