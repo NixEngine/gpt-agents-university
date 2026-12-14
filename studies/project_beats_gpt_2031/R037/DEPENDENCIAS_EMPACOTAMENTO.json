@@ -1,0 +1,6 @@
+{
+  "round": "R037",
+  "status": "frozen",
+  "dependencies": [],
+  "note": "Código, fixtures, payloads e validador vendorizado da revisão estão incluídos. Fontes documentais em originais_privados pertencem à edição integral e não são necessárias para executar as suítes offline."
+}

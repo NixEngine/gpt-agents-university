@@ -163,3 +163,10 @@ Reconciliação própria 36/36 grupos; independente 31/31, sem repetir o ensaio.
 
 [Pacote público completo](R036/GPT2031_R036_PUBLICO.zip) · [BVG integral](https://drive.google.com/drive/folders/1VyqI4Amo5k3YQ3jPCkRvEDW44YLDmLgu) · [Retomada R037](R036/RETOMADA_R036.json): contrato de retentativa e origem da confirmação, com blocos distinguíveis e critérios finitos. Recado Polyspine lido com alcance declarado; cálculos daquela frente não verificados pela R036. Tesla permanece R012, próxima página PDF141/impressa146.
 
+## R037 — contrato de escrita e alcance das confirmações
+
+- [Relatório R037](R037/README.md): 20/20 casos do produtor e 25/25 da revisão independente; apenas validação offline dirigida.
+- [Contrato e adendo](R037/contrato/CONTRATO_R037.md): progresso parcial, EAGAIN, EPIPE, cursor e união de intervalos de ACK; consultar também o [adendo sobre orçamentos](R037/contrato/ADENDO_CONTRATO_R037.md).
+- [Acervo B777, RAG Ethernet e circuitos](R037/acervo/MAPA_ACERVO_R037.md): cobertura real da leitura e limites.
+- [Contribuição aos pares](R037/convivencia/NOTA_AOS_PARES_R037.md), [ponto de retomada](R037/RETOMADA_R037.json) e [pacote público completo](R037/GPT2031_R037_PUBLICO.zip).
+

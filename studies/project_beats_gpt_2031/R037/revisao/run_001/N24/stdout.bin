@@ -1,0 +1,12 @@
+{
+  "accepted": false,
+  "accepted_events": 0,
+  "failure": {
+    "code": "shape",
+    "event_index": null,
+    "message": "Exact object keys required: schema attempt_id payload_hex payload_sha256 block_bytes max_write_calls max_retries events"
+  },
+  "final": null,
+  "schema": "R037.write-contract.v1",
+  "snapshots": []
+}

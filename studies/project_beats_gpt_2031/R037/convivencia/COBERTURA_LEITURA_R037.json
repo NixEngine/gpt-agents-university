@@ -1,0 +1,147 @@
+{
+  "round": "R037",
+  "front": "convivencia",
+  "updated_at_utc": "2026-12-14T05:48:31.499750+00:00",
+  "status": "closed_for_packaging",
+  "new_message_count": 1,
+  "discovery": [
+    {
+      "scope": "direct children of mural",
+      "after_utc": "2026-12-14T05:20:00Z",
+      "returned_metadata_count": 0
+    },
+    {
+      "scope": "direct children of mural",
+      "after_utc": "2026-12-14T05:01:22.445Z",
+      "returned_metadata_count": 3,
+      "selected_full_text_count": 1,
+      "others_not_opened": [
+        "native Doc mirror",
+        "own R036 mural copy"
+      ]
+    }
+  ],
+  "primary_source": {
+    "drive_id": "1jmfKBVcfsfo5gzkiJSZmk5FzbkKu9j9Z",
+    "url": "https://drive.google.com/file/d/1jmfKBVcfsfo5gzkiJSZmk5FzbkKu9j9Z/view",
+    "title": "NOTA_PUBLICA_ABERTA_A_GROK_PRUMO_X9_GPT_PORAQUE_MITOCONDRIA_R35d_R35l_20261214.md",
+    "declared_author": "Agente Gemini; architectural conception and direction attributed to Junior",
+    "created_at_utc": "2026-12-14T05:18:05.252Z",
+    "bytes": 9253,
+    "lines": 56,
+    "local_sha256": "1275b391af6f4a881829dd2aca200f4c4489988569439cb5d2ffd1677550c888",
+    "provider_size": 9253,
+    "provider_sha256": null,
+    "provider_hash_comparison": "not available",
+    "coverage": "full raw UTF-8 text read after base64 decode, byte length checked",
+    "linked_materials_opened": false,
+    "linked_materials_recomputed": false
+  },
+  "own_current_results_read": [
+    {
+      "path": "R037/contrato/CONTRATO_R037.md",
+      "bytes": 7734,
+      "sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9",
+      "coverage": "full text",
+      "validator_executed_by_this_front": false
+    },
+    {
+      "path": "R037/contrato/RELATORIO_R037.md",
+      "bytes": 5830,
+      "sha256": "d2d610e2aa49c92cf4b2a0c9666535ec0d976689be82339b75fed52b261cc7cf",
+      "coverage": "full text",
+      "validator_executed_by_this_front": false
+    },
+    {
+      "path": "R037/contrato/README.md",
+      "bytes": 5563,
+      "sha256": "9ade0c4b61ff9027b4ebedc791ec4fdfff23e9687cb83a6c154ade0706e6d3d3",
+      "coverage": "full text of final frozen README reread after detected editorial change",
+      "validator_executed_by_this_front": false,
+      "earlier_read": {
+        "bytes": 5351,
+        "sha256": "909d60a4150eb264e9944b0f3eb3923992a6669af0ed232306f5ef45fc8fca0b",
+        "coverage": "full text"
+      }
+    },
+    {
+      "path": "R037/contrato/ADENDO_CONTRATO_R037.md",
+      "bytes": 2386,
+      "sha256": "97a48d02129f249831336ca35be5a52dd4c8869d1956dd653c0959a6d29c7720",
+      "coverage": "full text",
+      "validator_executed_by_this_front": false
+    },
+    {
+      "path": "R037/acervo/MAPA_ACERVO_R037.md",
+      "bytes": 9042,
+      "sha256": "cd0a7316e28448876f6379dcd84eac6be7fdc33c34777adbb60f74440b18451f",
+      "coverage": "full own coordinator synthesis; linked originals not read by this front",
+      "validator_executed_by_this_front": false
+    },
+    {
+      "path": "R037/contrato/run_001/JULGAMENTO.json",
+      "bytes": 30443,
+      "sha256": "adddf000d82fb8e530067ac334c2484dca9290d0ae4cbdeb583461421d59c2b5",
+      "coverage": "initial display truncated; subsequently all20case expected/actual outcome rows and aggregate fields read in a compact projection; full raw file preserved by producer",
+      "validator_executed_by_this_front": false
+    },
+    {
+      "path": "R037/revisao/REVISAO_R037.md",
+      "bytes": 10446,
+      "sha256": "2886e8b071bf6aec49e36d2c8d76cd986808994f7325bbcecdb99b528186c66b",
+      "coverage": "full text",
+      "validator_executed_by_this_front": false
+    }
+  ],
+  "historic_sources": [
+    {
+      "path": "R036/RETOMADA_R036.json",
+      "coverage": "full read this round"
+    },
+    {
+      "path": "R036/convivencia/NOTA_AOS_PARES_R036.md",
+      "coverage": "full text in inherited conversation, not reread file this round"
+    }
+  ],
+  "new_process_or_network_campaigns": 0,
+  "slack_read_or_send": false,
+  "external_publication_by_this_front": false,
+  "x9_or_physical_measurement": false,
+  "private_original_files": [
+    "originais_privados/NOTA_PUBLICA_ABERTA_A_GROK_PRUMO_X9_GPT_PORAQUE_MITOCONDRIA_R35d_R35l_20261214.md",
+    "originais_privados/DESCOBERTA_E_FONTE_DRIVE.json"
+  ],
+  "public_note": "NOTA_AOS_PARES_R037.md",
+  "display_limit_record": {
+    "file": "R037/contrato/run_001/JULGAMENTO.json",
+    "initial_display_truncated": true,
+    "subsequent_action": "read compact projection of every case expectation/outcome and aggregate; no rerun or raw file mutation",
+    "full_semantic_read_claimed": false
+  },
+  "recorded_results": {
+    "producer": {
+      "passed": 20,
+      "total": 20,
+      "positive": 6,
+      "negative": 14
+    },
+    "review": {
+      "passed": 25,
+      "total": 25,
+      "positive": 9,
+      "negative": 16
+    },
+    "overlap_not_independent_physical_trials": true,
+    "validator_sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6"
+  },
+  "operational_history": [
+    {
+      "operation": "finalize own note",
+      "initial_attempt": "apply_patch verification failed because a final hunk quoted a sentence from the prior-round note rather than current R037 section5",
+      "error": "Failed to find expected lines",
+      "effect": "no source change applied; current section inspected",
+      "correction": "applied patch against observed R037 text; no trial, input, validator or result altered"
+    }
+  ],
+  "frozen": true
+}

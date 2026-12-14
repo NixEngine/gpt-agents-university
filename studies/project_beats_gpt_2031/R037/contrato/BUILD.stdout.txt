@@ -1,0 +1,11 @@
+{
+  "cases": 20,
+  "positive": 6,
+  "payload_bytes": 768,
+  "payload_sha256": "7edd7e3c069b204fc81a724b3ce057b60d525659801720fb7c7480c7ea81f1f3",
+  "block_sha256": [
+    "f75defd7abe5a716668f3223c896190e86ce3f411e16150cd0f5dc0d1e924adf",
+    "861494cb387b2f5d7be5f658bf2b6fbfb485edf2c0ea755a130c1e6ecdc87e72",
+    "15840e79b58eb68c84b6018c5bc2eb8c4b31b889939da7d09a8df24cd8627c58"
+  ]
+}

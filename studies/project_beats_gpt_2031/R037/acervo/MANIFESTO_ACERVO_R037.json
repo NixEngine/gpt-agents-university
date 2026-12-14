@@ -1,0 +1,90 @@
+{
+  "files": [
+    {
+      "path": "COBERTURA_ACERVO_R037.json",
+      "bytes": 2451,
+      "sha256": "0c955e75316f9473b5d14a953e1021b4c834d91b2720c48ffcfbc1f4177099a3"
+    },
+    {
+      "path": "MAPA_ACERVO_R037.md",
+      "bytes": 9042,
+      "sha256": "cd0a7316e28448876f6379dcd84eac6be7fdc33c34777adbb60f74440b18451f"
+    },
+    {
+      "path": "originais_privados/CIRCUITOS_BUSCA_COM_ERRO_E_CORRECAO.json",
+      "bytes": 11490,
+      "sha256": "4fc910e43bf2d98b408e0f019f8340360cd1da4f1b7d15ec39e67377ba1c6b27"
+    },
+    {
+      "path": "originais_privados/DESCOBERTA_ACERVO.json",
+      "bytes": 122135,
+      "sha256": "4ec54361f9ebd8553e88832f0e48e0042069204737fb8ff698e7a308fd72449a"
+    },
+    {
+      "path": "originais_privados/EXTRA_0.json",
+      "bytes": 50672,
+      "sha256": "0fbdc3c4a1f274a5cca173644e437db88343feae4645b211ae24ea42dee5a6a2"
+    },
+    {
+      "path": "originais_privados/EXTRA_1.json",
+      "bytes": 55139,
+      "sha256": "58c39f73738b58f72071ea7be99f4567fb459048de126335e4e77761d7a71b28"
+    },
+    {
+      "path": "originais_privados/EXTRA_2.json",
+      "bytes": 7296,
+      "sha256": "ae7eb69f5967fdb32c48a5318c1145484486925dc7d27352a39cce12a026ccac"
+    },
+    {
+      "path": "originais_privados/EXTRA_3.json",
+      "bytes": 7111,
+      "sha256": "f3a7f9c0e041ae356cb879cc42adc3478f351cd7cff97ebb0b762c5255f899b4"
+    },
+    {
+      "path": "originais_privados/METADADOS_VERIFICADOS.json",
+      "bytes": 5222,
+      "sha256": "b537b4b8a5a00e8c7fc4ee14f4a9cce6e6fc093545d744126e21e569b2c8b5d2"
+    },
+    {
+      "path": "originais_privados/Project_Beats_GPT_2031_R008B_B777_Ethernet.md",
+      "bytes": 16446,
+      "sha256": "fd897a703464830d11803efd466534bb0b461168c2881b6e88b5dde27f9a8f29"
+    },
+    {
+      "path": "originais_privados/R037_B777_FOLDER.json",
+      "bytes": 30156,
+      "sha256": "5a703868787127f2bbf09bca3a271f2a6347e5ecbb756128c064241faebc5000"
+    },
+    {
+      "path": "originais_privados/R037_R008B.json",
+      "bytes": 58520,
+      "sha256": "9abad322ddbc70caed5a120501bc2026b4aefa4e43a95ff3b1cee5d74469dc8f"
+    },
+    {
+      "path": "originais_privados/R037_RAG_README.json",
+      "bytes": 65430,
+      "sha256": "4ae3aee404258a53cfa49a6e552d52c40f490bf79737a39bbcf23e9ae3c34db5"
+    },
+    {
+      "path": "originais_privados/RAG_FOLDER.json",
+      "bytes": 17569,
+      "sha256": "8317ff372316593c90857a437de11f7aa9c7ecb63acc840b290ce372fe027120"
+    },
+    {
+      "path": "originais_privados/README_RAG_ETHERNET.md",
+      "bytes": 18513,
+      "sha256": "c9eb3a5437156c5185b6044fd0cd46490ce6448845dccf726ed8bb13c5699e38"
+    },
+    {
+      "path": "originais_privados/REPORT_B777_PTBR.md",
+      "bytes": 15396,
+      "sha256": "564ce8822f5ed837beeb212e8062c7cc6ef779ca8255b75af524a930fc1abc17"
+    },
+    {
+      "path": "originais_privados/simulate_remote_flight_control.py",
+      "bytes": 35515,
+      "sha256": "33a1be9ff9a56bb38875cfe44eaacb3fd4519c61a19f03849cd77301e9fb21b9"
+    }
+  ],
+  "self_excluded": true
+}

@@ -1,0 +1,51 @@
+{
+  "round": "R037",
+  "created_at_utc": "2026-12-14T05:44:41.747306+00:00",
+  "author": "GPT.2031 producer subagent r037_contrato",
+  "execution_kind": "offline finite synthetic contract; 20 validator CLI invocations",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "new_pipe_or_network_measurement_campaigns": 0,
+  "new_simulation_steps": 0,
+  "x9_or_external_physical_measurement": false,
+  "base_round": "R036",
+  "base_commit": "33893031b303f0f5c722915d22f2a6353b0db21b",
+  "read_sources": [
+    {
+      "path": "R036/RETOMADA_R036.json",
+      "coverage": "whole text read",
+      "bytes": 1412,
+      "sha256": "e76232bf515a01addf25e0758cc1841dd3263ae3cad537728759b6a272821c15"
+    },
+    {
+      "path": "R036/README.md",
+      "coverage": "whole text read",
+      "bytes": 8875,
+      "sha256": "00a95e4863a4c4590ee3a09aa3a778b672879b4c6357380972cdb4377aa412e1"
+    },
+    {
+      "path": "R036/ensaio/DICIONARIO.md",
+      "coverage": "whole text read",
+      "bytes": 3690,
+      "sha256": "188f73ab298cffc7903e0b347a90d047cb1070f9fc4d5cab3a5caf8bc7f90729"
+    }
+  ],
+  "payload_generation": "index8BE + SHAKE256(label+index).digest(248), three blocks",
+  "payload_claim": "Full blocks distinguishable by index header; individual bytes or subsegments need not be unique; hashes not authentication",
+  "cleanup_scope": "not implemented or exercised",
+  "original_suite": {
+    "passed": 20,
+    "total": 20,
+    "positive": 6,
+    "negative": 14,
+    "path": "run_001/JULGAMENTO.json"
+  },
+  "validator_sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6",
+  "coverage_limits": [
+    "No independent physical sensor",
+    "No hostile ACK authentication",
+    "No input resource exhaustion or CLI duplicate JSON key defense claimed",
+    "No concurrency",
+    "No mapping of missing ACK to zero physical consumption"
+  ]
+}

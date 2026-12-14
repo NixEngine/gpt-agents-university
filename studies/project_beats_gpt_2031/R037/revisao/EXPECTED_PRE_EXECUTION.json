@@ -1,0 +1,259 @@
+{
+  "recorded_at_utc": "2026-12-14T05:43:24.019203+00:00",
+  "producer_implementation_read": false,
+  "producer_results_read": false,
+  "expected_from": "CRITERIOS_PREVIOS.md plus CONTRATO_R037.md read before execution",
+  "payload_construction": "Four 256-byte blocks. Header i.to_bytes(8,big), remainder repeated byte13+61*i. Independent of producer fixture generator. Exact byte identity is the oracle.",
+  "payload_sha256": "c5e9d409cc81423540280287bda907a4a6291e5f24acfe7bf85ac7eb8297c506",
+  "payload_bytes": 1024,
+  "cases": [
+    {
+      "id": "P01",
+      "description": "empty prefix: absence stays unknown",
+      "path": "fixtures/P01.json",
+      "accepted": true,
+      "expected_state": {
+        "accepted_prefix_bytes": 0,
+        "direct_ack_coverage_bytes": 0,
+        "direct_ack_count_unique": 0,
+        "physical_consumed_bytes": null
+      },
+      "reason": ""
+    },
+    {
+      "id": "P02",
+      "description": "partial progress and unresolved would-block",
+      "path": "fixtures/P02.json",
+      "accepted": true,
+      "expected_state": {
+        "accepted_prefix_bytes": 256,
+        "calls": 2,
+        "retries_consumed": 0,
+        "direct_ack_coverage_bytes": 0
+      },
+      "reason": ""
+    },
+    {
+      "id": "P03",
+      "description": "authorized retry preserves offset",
+      "path": "fixtures/P03.json",
+      "accepted": true,
+      "expected_state": {
+        "accepted_prefix_bytes": 512,
+        "calls": 3,
+        "retries_consumed": 1,
+        "direct_ack_coverage_bytes": 256
+      },
+      "reason": ""
+    },
+    {
+      "id": "N04",
+      "description": "write while blocked without permit",
+      "path": "fixtures/N04.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N05",
+      "description": "call budget exceeded",
+      "path": "fixtures/N05.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N06",
+      "description": "write after EPIPE",
+      "path": "fixtures/N06.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N07",
+      "description": "cursor displacement",
+      "path": "fixtures/N07.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N08",
+      "description": "return above offered count",
+      "path": "fixtures/N08.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "P09",
+      "description": "late ACK after EPIPE preserves earlier progress",
+      "path": "fixtures/P09.json",
+      "accepted": true,
+      "expected_state": {
+        "accepted_prefix_bytes": 256,
+        "terminal_write": true,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_count_unique": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "N10",
+      "description": "call identity reused",
+      "path": "fixtures/N10.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "P11",
+      "description": "direct ACK of accepted prefix",
+      "path": "fixtures/P11.json",
+      "accepted": true,
+      "expected_state": {
+        "accepted_prefix_bytes": 256,
+        "direct_ack_coverage_bytes": 256,
+        "direct_ack_count_unique": 1
+      },
+      "reason": ""
+    },
+    {
+      "id": "N12",
+      "description": "ACK belongs to different attempt",
+      "path": "fixtures/N12.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N13",
+      "description": "ACK extends beyond accepted prefix",
+      "path": "fixtures/N13.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N14",
+      "description": "ACK hash mismatch",
+      "path": "fixtures/N14.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N15",
+      "description": "equal length shifted accepted block",
+      "path": "fixtures/N15.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N16",
+      "description": "equal length repeated offered block",
+      "path": "fixtures/N16.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "P17",
+      "description": "identical ACK duplicate is idempotent",
+      "path": "fixtures/P17.json",
+      "accepted": true,
+      "expected_state": {
+        "direct_ack_count_unique": 1,
+        "direct_ack_duplicates": 1,
+        "direct_ack_coverage_bytes": 256
+      },
+      "reason": ""
+    },
+    {
+      "id": "N18",
+      "description": "conflicting ACK under same identity",
+      "path": "fixtures/N18.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "P19",
+      "description": "different ACK identities, same and overlapping intervals",
+      "path": "fixtures/P19.json",
+      "accepted": true,
+      "expected_state": {
+        "direct_ack_count_unique": 3,
+        "direct_ack_duplicates": 0,
+        "direct_ack_coverage_bytes": 384
+      },
+      "reason": ""
+    },
+    {
+      "id": "N20",
+      "description": "fresh identity without new coverage cannot permit retry",
+      "path": "fixtures/N20.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "P21",
+      "description": "inference requires declared ordered protocol and exit",
+      "path": "fixtures/P21.json",
+      "accepted": true,
+      "expected_state": {
+        "direct_ack_coverage_bytes": 0,
+        "inferred_coverage_bytes": 256,
+        "retrospective_coverage_bytes": 0,
+        "physical_consumed_bytes": null
+      },
+      "reason": ""
+    },
+    {
+      "id": "P22",
+      "description": "retrospective evidence leaves earlier snapshots intact",
+      "path": "fixtures/P22.json",
+      "accepted": true,
+      "expected_state": {
+        "direct_ack_coverage_bytes": 0,
+        "inferred_coverage_bytes": 0,
+        "retrospective_coverage_bytes": 256,
+        "physical_consumed_bytes": null
+      },
+      "reason": ""
+    },
+    {
+      "id": "N23",
+      "description": "boolean used as returned count",
+      "path": "fixtures/N23.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N24",
+      "description": "top-level type is not object",
+      "path": "fixtures/N24.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    },
+    {
+      "id": "N25",
+      "description": "unknown nested claim",
+      "path": "fixtures/N25.json",
+      "accepted": false,
+      "expected_state": {},
+      "reason": ""
+    }
+  ],
+  "grammar_resolutions": {
+    "atomic_write": "N09 result without call cannot be encoded; P09 late ACK after terminal substituted before execution.",
+    "coverage": "P19 three different ACK ids, lengths256+256+256, set union0..383=384.",
+    "zero_physical": "No positive known-zero encoding in this grammar; physical_consumed_bytes always null, read intervals nonempty. S20 replaced by N20 no-new-coverage permit. This does not test a physical zero observer.",
+    "evidence": "Inference and retrospective counts stay in separate channels, snapshots prefix-specific."
+  }
+}

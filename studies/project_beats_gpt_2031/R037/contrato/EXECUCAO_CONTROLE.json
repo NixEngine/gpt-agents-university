@@ -1,0 +1,17 @@
+{
+  "command": "python gpt2031/R037/contrato/run_suite.py --output run_001",
+  "tool_observed_exit_code": 0,
+  "original_summary": {
+    "passed": 20,
+    "total": 20,
+    "failures": []
+  },
+  "source": "Observed initial execution; no repeat for this record",
+  "started_at_utc": "2026-12-14T05:43:01.936712+00:00",
+  "finished_at_utc": "2026-12-14T05:43:02.403681+00:00",
+  "stdout_per_case_saved": true,
+  "stderr_per_case_saved": true,
+  "exit_per_case_saved": true,
+  "validator_cli_invocations": 20,
+  "new_pipe_or_network_campaigns": 0
+}

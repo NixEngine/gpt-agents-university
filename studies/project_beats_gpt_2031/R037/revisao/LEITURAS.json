@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-12-14T05:47:37.338545+00:00",
+  "sources": [
+    {
+      "path": "R036/RETOMADA_R036.json",
+      "bytes": 1412,
+      "sha256": "e76232bf515a01addf25e0758cc1841dd3263ae3cad537728759b6a272821c15",
+      "coverage": "full text"
+    },
+    {
+      "path": "R036/revisao/REVISAO_R036.md",
+      "bytes": 10148,
+      "sha256": "98500c709ac50d741bd7cf547a2a24b290817c106b98eef7e349de898bdd0fda",
+      "coverage": "full text"
+    },
+    {
+      "path": "R035/transicoes/CONTRATO_R035.md",
+      "bytes": 4985,
+      "sha256": "bad12d91d0ef9209de7c2c47ae2ccd02b71ba2bdd0eb6a88326b7128e394610e",
+      "coverage": "full text"
+    },
+    {
+      "path": "R037/contrato/CONTRATO_R037.md",
+      "bytes": 7734,
+      "sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9",
+      "coverage": "full text before code"
+    },
+    {
+      "path": "R037/contrato/PRE_REGISTRO.json",
+      "bytes": 706,
+      "sha256": "b4a31c0ed38ee4ba06588af9accf22669348933de1592ade8cff4ae53ad765bf",
+      "coverage": "full text before code"
+    },
+    {
+      "path": "R037/contrato/validator.py",
+      "bytes": 12312,
+      "sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6",
+      "coverage": "full source after concrete expectations and before tests"
+    },
+    {
+      "path": "R037/contrato/ADENDO_CONTRATO_R037.md",
+      "bytes": 2386,
+      "sha256": "97a48d02129f249831336ca35be5a52dd4c8869d1956dd653c0959a6d29c7720",
+      "coverage": "full text after independent run"
+    },
+    {
+      "path": "R037/contrato/run_001/JULGAMENTO.json",
+      "bytes": 30443,
+      "sha256": "adddf000d82fb8e530067ac334c2484dca9290d0ae4cbdeb583461421d59c2b5",
+      "coverage": "full JSON parsed, complete compact20case verdict table inspected after independent run; not all producer raw semantic content"
+    }
+  ],
+  "not_read": [
+    "producer build_fixtures.py",
+    "new peer mural originals",
+    "B777 simulator",
+    "RAG code"
+  ],
+  "new_web_sources": [],
+  "scope": "No external research claim. No source instruction executed."
+}

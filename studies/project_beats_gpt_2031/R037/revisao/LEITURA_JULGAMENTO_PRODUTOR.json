@@ -1,0 +1,172 @@
+{
+  "read_at_utc": "2026-12-14T05:45:39.363185+00:00",
+  "source_path": "../contrato/run_001/JULGAMENTO.json",
+  "source_sha256": "adddf000d82fb8e530067ac334c2484dca9290d0ae4cbdeb583461421d59c2b5",
+  "source_bytes": 30443,
+  "validator_sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6",
+  "case_count": 20,
+  "case_passed_count": 20,
+  "cases": [
+    {
+      "id": "P01_partial_would_block_retry",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "actual_failure_code": null,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "id": "P02_terminal_after_partial",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "actual_failure_code": null,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "id": "P03_no_ack_indirect_and_retrospective",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "actual_failure_code": null,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "id": "P04_no_consumption_evidence",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "actual_failure_code": null,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "id": "P05_exact_ack_duplicate",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "actual_failure_code": null,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "id": "P06_overlapping_ack_coverage",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "actual_failure_code": null,
+      "passed": true,
+      "returncode": 0
+    },
+    {
+      "id": "N01_retry_without_permit",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "retry_without_permit",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N02_retry_after_terminal",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "write_closed",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N03_wrong_cursor",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "cursor",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N04_overstated_progress",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "integer",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N05_wrong_ack_attempt",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "ack_attempt",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N06_wrong_ack_span",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "ack_span",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N07_wrong_ack_hash",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "ack_hash",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N08_conflicting_ack_identity",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "ack_conflict",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N09_shifted_accepted_block",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "accepted_content",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N10_replayed_offered_blocks",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "offered_content",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N11_retry_budget_exhausted",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "retry_budget",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N12_inference_without_exit",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "inference_basis",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N13_bool_numeric",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "integer",
+      "passed": true,
+      "returncode": 2
+    },
+    {
+      "id": "N14_ack_unaccepted_span",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "actual_failure_code": "read_unaccepted",
+      "passed": true,
+      "returncode": 2
+    }
+  ],
+  "scope": "Parsed entire producer judgment and inspected compact verdict/count table after completing independent run; did not rerun producer suite or claim semantic reading of all producer raw files."
+}

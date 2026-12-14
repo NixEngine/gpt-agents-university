@@ -1,0 +1,8 @@
+{
+  "created_at_utc": "2026-12-14T05:45:56.578466+00:00",
+  "change": "documentation qualification only; no code/fixtures/results changed",
+  "original_contract_sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9",
+  "validator_sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6",
+  "adendo_sha256": "97a48d02129f249831336ca35be5a52dd4c8869d1956dd653c0959a6d29c7720",
+  "new_execution": false
+}

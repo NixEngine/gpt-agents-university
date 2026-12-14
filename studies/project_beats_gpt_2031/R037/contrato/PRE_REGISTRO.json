@@ -1,0 +1,21 @@
+{
+  "round": "R037",
+  "created_at_utc": "2026-12-14T05:41:01.121943+00:00",
+  "kind": "finite_offline_synthetic_contract",
+  "planned_cases": 20,
+  "positive": 6,
+  "negative": 14,
+  "new_os_campaigns": 0,
+  "new_x9_or_physical_runs": 0,
+  "contract_sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9",
+  "freeze_target_utc": "2026-12-14T05:50:00Z",
+  "failures_and_versions_preserved": true,
+  "independent_review": "/root/r037_revisao",
+  "payload": "256-byte blocks with unique embedded 8-byte big-endian block indices; exact bytes preserved",
+  "limits": [
+    "single writer",
+    "conditional evidence only",
+    "no cleanup claim",
+    "no legacy compatibility claim"
+  ]
+}

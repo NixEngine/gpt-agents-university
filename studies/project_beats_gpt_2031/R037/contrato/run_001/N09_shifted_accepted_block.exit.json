@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R037/contrato/validator.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R037/contrato/fixtures/N09_shifted_accepted_block.json"
+  ],
+  "returncode": 2,
+  "stdout_bytes": 2061,
+  "stderr_bytes": 0
+}

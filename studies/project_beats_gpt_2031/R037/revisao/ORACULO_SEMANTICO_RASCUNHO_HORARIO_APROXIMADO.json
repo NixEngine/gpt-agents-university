@@ -1,0 +1,160 @@
+{
+  "recorded_at_utc": "2026-12-14T05:40:00Z",
+  "implementation_read": false,
+  "contract_read": false,
+  "case_limit": 25,
+  "cases": [
+    {
+      "id": "P01",
+      "scenario": "prefixo sem ACK",
+      "expected": "accept",
+      "reason": "ACK count0; consumption unknown, no invented zero"
+    },
+    {
+      "id": "P02",
+      "scenario": "progresso parcial seguido de would-block",
+      "expected": "accept",
+      "reason": "cursor unchanged by would-block"
+    },
+    {
+      "id": "P03",
+      "scenario": "retentativa autorizada dentro de orçamento",
+      "expected": "accept",
+      "reason": "cursor exact sum of returned counts, suffix ownership"
+    },
+    {
+      "id": "N04",
+      "scenario": "retentativa sem antecedente declarado",
+      "expected": "reject",
+      "reason": "retry cannot occur solely by claiming ready"
+    },
+    {
+      "id": "N05",
+      "scenario": "orçamento finito excedido",
+      "expected": "reject",
+      "reason": "declared call/retry cap enforced"
+    },
+    {
+      "id": "N06",
+      "scenario": "escrita após erro terminal",
+      "expected": "reject",
+      "reason": "EPIPE terminal even if later ready"
+    },
+    {
+      "id": "N07",
+      "scenario": "cursor deslocado",
+      "expected": "reject",
+      "reason": "no gap or overlap in accepted write prefix"
+    },
+    {
+      "id": "N08",
+      "scenario": "retorno maior que pedido",
+      "expected": "reject",
+      "reason": "progress cannot exceed offered span"
+    },
+    {
+      "id": "N09",
+      "scenario": "resultado sem chamada",
+      "expected": "reject",
+      "reason": "each result resolves an identified pending call"
+    },
+    {
+      "id": "N10",
+      "scenario": "resultado de chamada duplicado",
+      "expected": "reject",
+      "reason": "progress is not counted twice"
+    },
+    {
+      "id": "P11",
+      "scenario": "ACK correto de prefixo aceito",
+      "expected": "accept",
+      "reason": "exact bytes and declared domain"
+    },
+    {
+      "id": "N12",
+      "scenario": "ACK de outra tentativa",
+      "expected": "reject",
+      "reason": "attempt attribution cannot be transplanted"
+    },
+    {
+      "id": "N13",
+      "scenario": "ACK além do progresso aceito",
+      "expected": "reject",
+      "reason": "no consumption certificate for unwritten range"
+    },
+    {
+      "id": "N14",
+      "scenario": "hash ou conteúdo inválido",
+      "expected": "reject",
+      "reason": "content oracle is exact byte equality"
+    },
+    {
+      "id": "N15",
+      "scenario": "bloco completo deslocado de mesmo tamanho",
+      "expected": "reject",
+      "reason": "embedded index and actual bytes differ"
+    },
+    {
+      "id": "N16",
+      "scenario": "bloco repetido de mesmo tamanho",
+      "expected": "reject",
+      "reason": "accepted range owns its own block"
+    },
+    {
+      "id": "P17",
+      "scenario": "duplicata exata de ACK",
+      "expected": "accept",
+      "reason": "idempotent confirmed count"
+    },
+    {
+      "id": "N18",
+      "scenario": "mesmo ID de ACK com conteúdo conflitante",
+      "expected": "reject",
+      "reason": "identity conflict is not a duplicate"
+    },
+    {
+      "id": "S19",
+      "scenario": "ACKs com sobreposição",
+      "expected": "contract_dependent",
+      "reason": "reject or union, never count overlap twice; decide before execution from contract"
+    },
+    {
+      "id": "S20",
+      "scenario": "zero consumo explicitamente avaliado",
+      "expected": "contract_dependent",
+      "reason": "if supported zero known remains distinct from P01; otherwise document outside grammar"
+    },
+    {
+      "id": "S21",
+      "scenario": "inferência por protocolo",
+      "expected": "contract_dependent",
+      "reason": "if supported declared inference cannot be relabeled direct ACK; otherwise explicit out-of-scope rejection"
+    },
+    {
+      "id": "S22",
+      "scenario": "evidência retrospectiva depois de corte",
+      "expected": "contract_dependent",
+      "reason": "earlier snapshot immutable; no fabricated transfer"
+    },
+    {
+      "id": "N23",
+      "scenario": "booleano como contagem",
+      "expected": "reject",
+      "reason": "bool is not a count integer"
+    },
+    {
+      "id": "N24",
+      "scenario": "tipo de registro inválido",
+      "expected": "reject",
+      "reason": "structured rejection, no accidental exception"
+    },
+    {
+      "id": "N25",
+      "scenario": "campo desconhecido",
+      "expected": "reject",
+      "reason": "strict schema does not silently admit unknown claims"
+    }
+  ],
+  "execution_count": 0,
+  "contract_dependent_policy": "Resolve only based on written grammar before running, preserving this plan; do not assign expectations from implementation output."
+}

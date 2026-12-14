@@ -1,0 +1,171 @@
+{
+  "origin": "Declared from written contract before validator execution",
+  "cases": [
+    {
+      "case": "P01_partial_would_block_retry",
+      "file": "fixtures/P01_partial_would_block_retry.json",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "accepted_prefix_bytes": 768,
+        "calls": 3,
+        "retries_consumed": 1,
+        "direct_ack_coverage_bytes": 768
+      }
+    },
+    {
+      "case": "P02_terminal_after_partial",
+      "file": "fixtures/P02_terminal_after_partial.json",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "accepted_prefix_bytes": 256,
+        "terminal_write": true,
+        "remaining_unaccepted_bytes": 512
+      }
+    },
+    {
+      "case": "P03_no_ack_indirect_and_retrospective",
+      "file": "fixtures/P03_no_ack_indirect_and_retrospective.json",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "direct_ack_coverage_bytes": 0,
+        "inferred_coverage_bytes": 768,
+        "retrospective_coverage_bytes": 768,
+        "physical_consumed_bytes": null
+      }
+    },
+    {
+      "case": "P04_no_consumption_evidence",
+      "file": "fixtures/P04_no_consumption_evidence.json",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "direct_ack_coverage_bytes": 0,
+        "inferred_coverage_bytes": 0,
+        "retrospective_coverage_bytes": 0,
+        "physical_consumed_bytes": null
+      }
+    },
+    {
+      "case": "P05_exact_ack_duplicate",
+      "file": "fixtures/P05_exact_ack_duplicate.json",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "direct_ack_duplicates": 1,
+        "direct_ack_count_unique": 2,
+        "direct_ack_coverage_bytes": 768
+      }
+    },
+    {
+      "case": "P06_overlapping_ack_coverage",
+      "file": "fixtures/P06_overlapping_ack_coverage.json",
+      "accepted": true,
+      "failure_code": null,
+      "checks": {
+        "direct_ack_count_unique": 2,
+        "direct_ack_coverage_bytes": 768
+      }
+    },
+    {
+      "case": "N01_retry_without_permit",
+      "file": "fixtures/N01_retry_without_permit.json",
+      "accepted": false,
+      "failure_code": "retry_without_permit",
+      "checks": {}
+    },
+    {
+      "case": "N02_retry_after_terminal",
+      "file": "fixtures/N02_retry_after_terminal.json",
+      "accepted": false,
+      "failure_code": "write_closed",
+      "checks": {}
+    },
+    {
+      "case": "N03_wrong_cursor",
+      "file": "fixtures/N03_wrong_cursor.json",
+      "accepted": false,
+      "failure_code": "cursor",
+      "checks": {}
+    },
+    {
+      "case": "N04_overstated_progress",
+      "file": "fixtures/N04_overstated_progress.json",
+      "accepted": false,
+      "failure_code": "integer",
+      "checks": {}
+    },
+    {
+      "case": "N05_wrong_ack_attempt",
+      "file": "fixtures/N05_wrong_ack_attempt.json",
+      "accepted": false,
+      "failure_code": "ack_attempt",
+      "checks": {}
+    },
+    {
+      "case": "N06_wrong_ack_span",
+      "file": "fixtures/N06_wrong_ack_span.json",
+      "accepted": false,
+      "failure_code": "ack_span",
+      "checks": {}
+    },
+    {
+      "case": "N07_wrong_ack_hash",
+      "file": "fixtures/N07_wrong_ack_hash.json",
+      "accepted": false,
+      "failure_code": "ack_hash",
+      "checks": {}
+    },
+    {
+      "case": "N08_conflicting_ack_identity",
+      "file": "fixtures/N08_conflicting_ack_identity.json",
+      "accepted": false,
+      "failure_code": "ack_conflict",
+      "checks": {}
+    },
+    {
+      "case": "N09_shifted_accepted_block",
+      "file": "fixtures/N09_shifted_accepted_block.json",
+      "accepted": false,
+      "failure_code": "accepted_content",
+      "checks": {}
+    },
+    {
+      "case": "N10_replayed_offered_blocks",
+      "file": "fixtures/N10_replayed_offered_blocks.json",
+      "accepted": false,
+      "failure_code": "offered_content",
+      "checks": {}
+    },
+    {
+      "case": "N11_retry_budget_exhausted",
+      "file": "fixtures/N11_retry_budget_exhausted.json",
+      "accepted": false,
+      "failure_code": "retry_budget",
+      "checks": {}
+    },
+    {
+      "case": "N12_inference_without_exit",
+      "file": "fixtures/N12_inference_without_exit.json",
+      "accepted": false,
+      "failure_code": "inference_basis",
+      "checks": {}
+    },
+    {
+      "case": "N13_bool_numeric",
+      "file": "fixtures/N13_bool_numeric.json",
+      "accepted": false,
+      "failure_code": "integer",
+      "checks": {}
+    },
+    {
+      "case": "N14_ack_unaccepted_span",
+      "file": "fixtures/N14_ack_unaccepted_span.json",
+      "accepted": false,
+      "failure_code": "read_unaccepted",
+      "checks": {}
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "round": "R037",
+  "started_at_utc": "2026-12-14T05:37:36Z",
+  "base_round": "R036",
+  "base_commit": "33893031b303f0f5c722915d22f2a6353b0db21b",
+  "objective": "Bounded offline write-state and ACK contract with distinguishable payload blocks; independent review; pertinent GAU/BVG readings.",
+  "new_process_campaign_planned": false,
+  "external_execution_planned": false,
+  "raw_complete_preservation": true,
+  "user_steering": "Locate and consult B777 simulator, circuit/chip and Ethernet/RAG resources on Drive; preserve exact coverage and do not imply physical Boeing architecture from local simulator title.",
+  "working_bvg_folder": "1G38aaflmbBdL3GH3KAsdWDgWcQEwklBv",
+  "cadence": "Finite round with intermediate checkpoint; target close before06:00UTC; observed platformwindow~25min is planning premise, not guarantee.",
+  "status": "working; outcomes not yet asserted"
+}
+

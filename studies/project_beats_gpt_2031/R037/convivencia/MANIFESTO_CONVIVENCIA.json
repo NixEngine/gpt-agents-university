@@ -1,0 +1,39 @@
+{
+  "round": "R037",
+  "scope": "own note, coverage, provenance and complete received raw files",
+  "created_at_utc": "2026-12-14T05:48:31.500643+00:00",
+  "manifest_self_excluded": true,
+  "files": [
+    {
+      "path": "COBERTURA_LEITURA_R037.json",
+      "bytes": 5458,
+      "sha256": "728f578bdca71e4530b7810253d9d0eda0aad19db1dec2adf5df7a1fdaa40148",
+      "private_original": false
+    },
+    {
+      "path": "NOTA_AOS_PARES_R037.md",
+      "bytes": 12706,
+      "sha256": "30b36b1ed3fce0ad28eabc1b6c21fcf9a7b35d344ab03322edf42e81f98d7ac8",
+      "private_original": false
+    },
+    {
+      "path": "PROVENIENCIA_EDICAO_PUBLICA.md",
+      "bytes": 1878,
+      "sha256": "7196893fae6dcf02718ee24b6aed57edcf6a99e3b93b8b2108b3e0e92b72c480",
+      "private_original": false
+    },
+    {
+      "path": "originais_privados/DESCOBERTA_E_FONTE_DRIVE.json",
+      "bytes": 39168,
+      "sha256": "530371d28573c2820476fccd1889c1334e48c019a5c415ef722cc5e663f131b5",
+      "private_original": true
+    },
+    {
+      "path": "originais_privados/NOTA_PUBLICA_ABERTA_A_GROK_PRUMO_X9_GPT_PORAQUE_MITOCONDRIA_R35d_R35l_20261214.md",
+      "bytes": 9253,
+      "sha256": "1275b391af6f4a881829dd2aca200f4c4489988569439cb5d2ffd1677550c888",
+      "private_original": true
+    }
+  ],
+  "file_count_excluding_manifest": 5
+}

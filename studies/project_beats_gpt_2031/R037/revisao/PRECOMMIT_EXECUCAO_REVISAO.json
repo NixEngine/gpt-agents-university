@@ -1,0 +1,158 @@
+{
+  "created_at_utc": "2026-12-14T05:44:12.881121+00:00",
+  "implementation_read": true,
+  "producer_judgment_read": false,
+  "producer_count_message_received": "20/20 claimed by producer, not used as oracle",
+  "files": [
+    {
+      "path": "EXPECTED_PRE_EXECUTION.json",
+      "bytes": 7347,
+      "sha256": "370743494be80530d5fab77a17580171feab428504ec208748d6b21895e21fc3"
+    },
+    {
+      "path": "run_review.py",
+      "bytes": 3899,
+      "sha256": "f4a4ff6272a2211d08074c23784ec67d53643c043a2aeb2e233e152aea837fb1"
+    },
+    {
+      "path": "vendor/validator.py",
+      "bytes": 12312,
+      "sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6"
+    },
+    {
+      "path": "vendor/CONTRATO_R037.md",
+      "bytes": 7734,
+      "sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9"
+    },
+    {
+      "path": "payload_independente.bin",
+      "bytes": 1024,
+      "sha256": "c5e9d409cc81423540280287bda907a4a6291e5f24acfe7bf85ac7eb8297c506"
+    },
+    {
+      "path": "fixtures/N04.json",
+      "bytes": 7604,
+      "sha256": "ed5d82cffea9b19015ff25ef9b3caf434c902752193891a1cdf477d62d0e430a"
+    },
+    {
+      "path": "fixtures/N05.json",
+      "bytes": 5840,
+      "sha256": "77b4075dd04f18ca334bbe4f85e1bbc65d528c3c568433652ef3e1c96e35f39a"
+    },
+    {
+      "path": "fixtures/N06.json",
+      "bytes": 7089,
+      "sha256": "ce9986c84e43a48719e0e50b3a8de4d939f2be5d90c571dbf62aed867f13f308"
+    },
+    {
+      "path": "fixtures/N07.json",
+      "bytes": 5840,
+      "sha256": "64c8e6ba15c644863edab76762c5cabf9dc5557a1604b6838ab997e26c427d47"
+    },
+    {
+      "path": "fixtures/N08.json",
+      "bytes": 3568,
+      "sha256": "5ab4e2c34638cc2f3b20d19b36bb0e927be3f0af54f0985d0e8f43652d121902"
+    },
+    {
+      "path": "fixtures/N10.json",
+      "bytes": 5840,
+      "sha256": "e3b9e2e8f9c4a9498681161420d98d0812c33b4ce60632a4d8a6cff7736ddac5"
+    },
+    {
+      "path": "fixtures/N12.json",
+      "bytes": 5484,
+      "sha256": "4faca725588b76fd27186506239746ccb2f9b369f3b1d45493ea5530076d14a2"
+    },
+    {
+      "path": "fixtures/N13.json",
+      "bytes": 6007,
+      "sha256": "802b5810726173041f288fb095bf889467b38912b176e0a1640febbbce963de9"
+    },
+    {
+      "path": "fixtures/N14.json",
+      "bytes": 5495,
+      "sha256": "98a800823c3a5ccbe3ab5b7c5908a7d1694ae5bc6f57825a2c6e9760ad802635"
+    },
+    {
+      "path": "fixtures/N15.json",
+      "bytes": 4590,
+      "sha256": "8102ccd55df1961346b7dfbdf46bff7290e1aa000572a4000764f1395e79aa5d"
+    },
+    {
+      "path": "fixtures/N16.json",
+      "bytes": 4590,
+      "sha256": "ad0b6fd9da2b49c27c4aec565447b2f0769f9a22fc04137a459cc3143a717e58"
+    },
+    {
+      "path": "fixtures/N18.json",
+      "bytes": 6404,
+      "sha256": "8811606874490edb285314aa172e87463e3dedcf70bf424c9ac5daf92d1270f8"
+    },
+    {
+      "path": "fixtures/N20.json",
+      "bytes": 7748,
+      "sha256": "3ca15baab55824f6cc750c7ee0d9fe735dbe7b342ec8b05310fc8d60d654de23"
+    },
+    {
+      "path": "fixtures/N23.json",
+      "bytes": 3057,
+      "sha256": "08bb0b590ad9f1d84f95dd9e06e8d4089521380bf20fd2698dcaa128a3139135"
+    },
+    {
+      "path": "fixtures/N24.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "fixtures/N25.json",
+      "bytes": 4628,
+      "sha256": "9e708fcc27f69078d82add3f662a718b0baff609335b47d15c048bf0591234ab"
+    },
+    {
+      "path": "fixtures/P01.json",
+      "bytes": 2316,
+      "sha256": "04cd01db2b6841cbcab79e0a68774cdebe239de8febd79578abd02cce7716881"
+    },
+    {
+      "path": "fixtures/P02.json",
+      "bytes": 5842,
+      "sha256": "0a474ce7470465cc4942ec07b4581c53ee1b5d2708de5aa5f222566eaebb94f0"
+    },
+    {
+      "path": "fixtures/P03.json",
+      "bytes": 8605,
+      "sha256": "caf2168a2b4e36d89b3162ed2b9ea2e61b2533de33aca2d4b8b2cf83fac9939c"
+    },
+    {
+      "path": "fixtures/P09.json",
+      "bytes": 6744,
+      "sha256": "59d962c386f45e19288695ff80e3802df350e24ec515d6501ff2814c2771e9ae"
+    },
+    {
+      "path": "fixtures/P11.json",
+      "bytes": 5495,
+      "sha256": "af7ba74a7a6e85e3f8058201f7761108d8ac86abd12bec4d1d2e217eeefb92ca"
+    },
+    {
+      "path": "fixtures/P17.json",
+      "bytes": 6269,
+      "sha256": "5426f8295490071e4bc916c710c14d0eea785ad34e928ba5ea23501cae1ad092"
+    },
+    {
+      "path": "fixtures/P19.json",
+      "bytes": 7309,
+      "sha256": "e8a6e0984f439f1c222d2a760b0d9832aa00466aae3bc29f5f0d5130232532cf"
+    },
+    {
+      "path": "fixtures/P21.json",
+      "bytes": 4929,
+      "sha256": "a276fd167f93617fabefa0c23439251016e7d068a59418238a932a68fafe18a1"
+    },
+    {
+      "path": "fixtures/P22.json",
+      "bytes": 5552,
+      "sha256": "8ea568d4e009a358dfd6da79e9f72991fe2592726b0d0e497359a4a93facc650"
+    }
+  ]
+}

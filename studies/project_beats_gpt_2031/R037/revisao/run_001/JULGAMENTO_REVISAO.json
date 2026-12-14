@@ -1,0 +1,775 @@
+{
+  "started_at_utc": "2026-12-14T05:44:12.913682+00:00",
+  "validator_sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6",
+  "expected_sha256": "370743494be80530d5fab77a17580171feab428504ec208748d6b21895e21fc3",
+  "new_pipe_campaigns": 0,
+  "cases": [
+    {
+      "id": "P01",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true,
+        "no_ack_absent_not_zero": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P01.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 2067,
+        "stderr_bytes": 0,
+        "stdout_sha256": "2327a9d39aa929473384c902f55569f899726798436c8f394bffe23a05de0c43",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P02",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P02.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 3950,
+        "stderr_bytes": 0,
+        "stdout_sha256": "ce6124f69d99a0251db2d0a73923ec7069df7698359c3961dab99113c20152f2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P03",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P03.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 7729,
+        "stderr_bytes": 0,
+        "stdout_sha256": "284e891dfa186cf0bc4fb2ccbc47157096e2be377f2e67d3f06a356ad7421bb1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N04",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "retry_without_permit",
+        "event_index": 2,
+        "message": "Would-block requires permission"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N04.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 3940,
+        "stderr_bytes": 0,
+        "stdout_sha256": "dd9026fd5273995312ffb0b23d1509123f21795327b57a4f915db213949da1a2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N05",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "call_budget",
+        "event_index": 1,
+        "message": "Write budget exhausted"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N05.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 2981,
+        "stderr_bytes": 0,
+        "stdout_sha256": "567b7d32f7f81b0745e8ae6e203c571596ba876f85040a0cb635cb6d1eaa9995",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N06",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "write_closed",
+        "event_index": 2,
+        "message": "Write after terminal or child exit"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N06.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 3933,
+        "stderr_bytes": 0,
+        "stdout_sha256": "e2671d6641a4e603fee669fd29ab7e372b255c7b353084d17090413b38bb74eb",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N07",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "cursor",
+        "event_index": 1,
+        "message": "Write offset must equal accepted prefix"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N07.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 2993,
+        "stderr_bytes": 0,
+        "stdout_sha256": "34bc3d92608cebd815e1b6b74f8ea4b27326537710fa17d0f330a208d653423d",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N08",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "integer",
+        "event_index": 0,
+        "message": "returned outside declared integer range"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N08.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 2052,
+        "stderr_bytes": 0,
+        "stdout_sha256": "af5d813481238719475c50d3b5a6ffa5f9da00e9f3ab4ef0b3ee69205038c8bd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P09",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P09.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 5837,
+        "stderr_bytes": 0,
+        "stdout_sha256": "0b1aab73cf4e53a4be02e6f777302ef3f07e72fb63e7f70b8d942f5734467d53",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N10",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "call_identity",
+        "event_index": 1,
+        "message": "Call identity reused"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N10.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 2981,
+        "stderr_bytes": 0,
+        "stdout_sha256": "a87f1dac418657308c8d7d8265a27b0235f1c2cf9e559644b8a841cdc8086ace",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P11",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P11.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 4899,
+        "stderr_bytes": 0,
+        "stdout_sha256": "56ca0bf56dbecf2fc01c778a183b2c7316bfe3439ef95a23e49033c296ebd5aa",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N12",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "ack_attempt",
+        "event_index": 2,
+        "message": "ACK belongs to another attempt"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N12.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 3930,
+        "stderr_bytes": 0,
+        "stdout_sha256": "9d388b74f2a044d5e88a138fd0a625a041fe5f5e2caebc87550b00de8171dbb6",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N13",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "ack_span",
+        "event_index": 2,
+        "message": "ACK span differs from identified read"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N13.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 3934,
+        "stderr_bytes": 0,
+        "stdout_sha256": "4e886cf842037e37db30bbde701f726db19317f61fb27f705bbe8a4dae99328b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N14",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "ack_hash",
+        "event_index": 2,
+        "message": "ACK hash mismatch"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N14.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 3914,
+        "stderr_bytes": 0,
+        "stdout_sha256": "5607c730c41fba00fac56acc60928ed397b31ce43c0bca28fe9c1780bd696023",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N15",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "accepted_content",
+        "event_index": 0,
+        "message": "Accepted bytes differ from offered prefix"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N15.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 2063,
+        "stderr_bytes": 0,
+        "stdout_sha256": "3150430bab1bb69470667ad39ed5ac1bf92005ba4cf880af9159ba9aad1811e3",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N16",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "offered_content",
+        "event_index": 0,
+        "message": "Offered segment differs from declared offset"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N16.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 2065,
+        "stderr_bytes": 0,
+        "stdout_sha256": "382b41d3586ee95786f91ec0969fe0cc6cabccf4b1612b751174c711c0493e33",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P17",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P17.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 5844,
+        "stderr_bytes": 0,
+        "stdout_sha256": "85c832dc1b360b726cda73a59b0ada02d7d93391367da0df6f205164a0172981",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N18",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "ack_conflict",
+        "event_index": 4,
+        "message": "ACK identity reused with different content"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N18.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 5837,
+        "stderr_bytes": 0,
+        "stdout_sha256": "bc4bb29f26fee763c924e63f349337dd4e3d33749a25a7eb4241e770019a2530",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P19",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true,
+        "union_oracle": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P19.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 8679,
+        "stderr_bytes": 0,
+        "stdout_sha256": "908da51c6bd475fe87105beba6dba6f85e50ad13de88c8876b8a5394ff725782",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N20",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "permit_freshness",
+        "event_index": 6,
+        "message": "ACK must follow current block and add direct coverage"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N20.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 7742,
+        "stderr_bytes": 0,
+        "stdout_sha256": "baa222b0425eddc6a7516781ef1d576244f270c6eaf65481051ef215c3517813",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P21",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true,
+        "prefix_immutable": true,
+        "not_direct_ack": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P21.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 6183,
+        "stderr_bytes": 0,
+        "stdout_sha256": "31b1e22f023a29644b09a383322098162c6fbed190863cb11518a128bc54c4c8",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "P22",
+      "expected_accepted": true,
+      "actual_accepted": true,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "expected_state": true,
+        "snapshot_count": true,
+        "physical_unknown_all_prefixes": true,
+        "prefix_immutable": true,
+        "not_direct_ack": true
+      },
+      "failure": null,
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P22.json"
+        ],
+        "returncode": 0,
+        "stdout_bytes": 6183,
+        "stderr_bytes": 0,
+        "stdout_sha256": "59d9aee48ecf37a63b308c2c31202366810abecfd214e62f04aaa76690fd5b73",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N23",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "integer",
+        "event_index": 0,
+        "message": "returned outside declared integer range"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N23.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 2052,
+        "stderr_bytes": 0,
+        "stdout_sha256": "af5d813481238719475c50d3b5a6ffa5f9da00e9f3ab4ef0b3ee69205038c8bd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N24",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "shape",
+        "event_index": null,
+        "message": "Exact object keys required: schema attempt_id payload_hex payload_sha256 block_bytes max_write_calls max_retries events"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N24.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 325,
+        "stderr_bytes": 0,
+        "stdout_sha256": "0bcceda303423482fe4927816dc113f37df22bd96cd714c9810151fc866ecc3b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "N25",
+      "expected_accepted": false,
+      "actual_accepted": false,
+      "passed": true,
+      "checks": {
+        "json_object": true,
+        "no_stderr": true,
+        "cli_exit": true,
+        "verdict": true,
+        "failure_consistency": true,
+        "prefix_reported": true
+      },
+      "failure": {
+        "code": "shape",
+        "event_index": 0,
+        "message": "Exact object keys required: kind call_id offset requested offered_hex status returned errno accepted_hex"
+      },
+      "command": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+          "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/N25.json"
+        ],
+        "returncode": 2,
+        "stdout_bytes": 2115,
+        "stderr_bytes": 0,
+        "stdout_sha256": "82b064a44dbf0b2698ffc1cc5212a509d6d172c5d458380595659d4065ab9e63",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "finished_at_utc": "2026-12-14T05:44:13.440395+00:00",
+  "passed": 25,
+  "total": 25,
+  "all_passed": true
+}

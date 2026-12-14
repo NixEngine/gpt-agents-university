@@ -1,0 +1,31 @@
+{
+  "recorded_at_utc": "2026-12-14T05:42:33.967523+00:00",
+  "before_any_validator_execution": true,
+  "files": [
+    {
+      "path": "CONTRATO_R037.md",
+      "bytes": 7734,
+      "sha256": "b02fe41c1679cc673da188ec51ca3b3cddfff439159b2b1fd0a211800599f8d9"
+    },
+    {
+      "path": "PRE_REGISTRO.json",
+      "bytes": 706,
+      "sha256": "b4a31c0ed38ee4ba06588af9accf22669348933de1592ade8cff4ae53ad765bf"
+    },
+    {
+      "path": "validator.py",
+      "bytes": 12312,
+      "sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6"
+    },
+    {
+      "path": "build_fixtures.py",
+      "bytes": 5772,
+      "sha256": "8d036cd35b876b4c78f99142202208c51ca7463eeb4ca7220b9535b70129bcfa"
+    },
+    {
+      "path": "EXPECTED.json",
+      "bytes": 4699,
+      "sha256": "57d5dcc3b0624adc401b861660a8e4038205d12a5132fc2518e59321b423f033"
+    }
+  ]
+}

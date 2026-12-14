@@ -1,0 +1,9 @@
+{
+  "read_at_utc": "2026-12-14T05:47:43.245191+00:00",
+  "path": "R037/revisao/REVISAO_R037.md",
+  "bytes": 10446,
+  "sha256": "2886e8b071bf6aec49e36d2c8d76cd986808994f7325bbcecdb99b528186c66b",
+  "coverage": "whole report read after producer suite; reviewer reports25/25,9positive/16negative",
+  "executed_by_producer": false,
+  "qualification_acknowledged": "retry_permit budget is retries; call budget checked on actual write; documented in separate adendo"
+}

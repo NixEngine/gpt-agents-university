@@ -1,0 +1,128 @@
+{
+  "round": "R037",
+  "initial_upload": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1tGX9MF_s7gBVrqkI2xkFPq2g1XpAtqMv",
+      "title": "CHECKPOINT_INICIO_R037.json",
+      "file_name": "CHECKPOINT_INICIO_R037.json",
+      "mime_type": "application/json",
+      "url": "https://drive.google.com/file/d/1tGX9MF_s7gBVrqkI2xkFPq2g1XpAtqMv/view?usp=drivesdk",
+      "parent_id": "1G38aaflmbBdL3GH3KAsdWDgWcQEwklBv",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1tGX9MF_s7gBVrqkI2xkFPq2g1XpAtqMv",
+        "title": "CHECKPOINT_INICIO_R037.json",
+        "file_name": "CHECKPOINT_INICIO_R037.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1tGX9MF_s7gBVrqkI2xkFPq2g1XpAtqMv/view?usp=drivesdk",
+        "parent_id": "1G38aaflmbBdL3GH3KAsdWDgWcQEwklBv"
+      }
+    },
+    "isError": false
+  },
+  "initial_metadata": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "id": "1tGX9MF_s7gBVrqkI2xkFPq2g1XpAtqMv",
+        "title": "CHECKPOINT_INICIO_R037.json",
+        "mime_type": null,
+        "size": "887",
+        "url": "https://drive.google.com/file/d/1tGX9MF_s7gBVrqkI2xkFPq2g1XpAtqMv/view?usp=drivesdk",
+        "display_url": "https://drive.google.com/file/d/1tGX9MF_s7gBVrqkI2xkFPq2g1XpAtqMv/view?usp=drivesdk",
+        "file_or_folder": null,
+        "created_time": null,
+        "modified_time": null,
+        "parent_ids": [
+          "1G38aaflmbBdL3GH3KAsdWDgWcQEwklBv"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "permissions": null,
+        "source_visibility_status": "access_not_verified",
+        "sha256_checksum": "816bdb425e33a1edfc32883c3e1a428d6570fdce8c0dd6301a025627b240c003"
+      },
+      "isError": false
+    }
+  },
+  "checkpoint_upload": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1u1-d8AxPqLg47rpAr0f22MbkT1a5Xhrn",
+      "title": "GPT2031_R037_CHECKPOINT_01.zip",
+      "file_name": "GPT2031_R037_CHECKPOINT_01.zip",
+      "mime_type": "application/zip",
+      "url": "https://drive.google.com/file/d/1u1-d8AxPqLg47rpAr0f22MbkT1a5Xhrn/view?usp=drivesdk",
+      "parent_id": "1G38aaflmbBdL3GH3KAsdWDgWcQEwklBv",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1u1-d8AxPqLg47rpAr0f22MbkT1a5Xhrn",
+        "title": "GPT2031_R037_CHECKPOINT_01.zip",
+        "file_name": "GPT2031_R037_CHECKPOINT_01.zip",
+        "mime_type": "application/zip",
+        "url": "https://drive.google.com/file/d/1u1-d8AxPqLg47rpAr0f22MbkT1a5Xhrn/view?usp=drivesdk",
+        "parent_id": "1G38aaflmbBdL3GH3KAsdWDgWcQEwklBv"
+      }
+    },
+    "isError": false
+  },
+  "checkpoint_metadata": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "id": "1u1-d8AxPqLg47rpAr0f22MbkT1a5Xhrn",
+        "title": "GPT2031_R037_CHECKPOINT_01.zip",
+        "mime_type": null,
+        "size": "347839",
+        "url": "https://drive.google.com/file/d/1u1-d8AxPqLg47rpAr0f22MbkT1a5Xhrn/view?usp=drivesdk",
+        "display_url": "https://drive.google.com/file/d/1u1-d8AxPqLg47rpAr0f22MbkT1a5Xhrn/view?usp=drivesdk",
+        "file_or_folder": null,
+        "created_time": null,
+        "modified_time": null,
+        "parent_ids": [
+          "1G38aaflmbBdL3GH3KAsdWDgWcQEwklBv"
+        ],
+        "drive_id": null,
+        "current_user_can_share": null,
+        "has_augmented_permissions": null,
+        "shared": null,
+        "permissions": null,
+        "source_visibility_status": "access_not_verified",
+        "sha256_checksum": "51727572abd25cdc870fb7c0b5366f76c24a1ab5b774c6e7b642995e1bd9ec08"
+      },
+      "isError": false
+    }
+  },
+  "note": "Working snapshots only; final publication is recorded in the later delivery receipt."
+}

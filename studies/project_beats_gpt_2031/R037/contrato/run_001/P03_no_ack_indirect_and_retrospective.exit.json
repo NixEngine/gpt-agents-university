@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R037/contrato/validator.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R037/contrato/fixtures/P03_no_ack_indirect_and_retrospective.json"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 7240,
+  "stderr_bytes": 0
+}

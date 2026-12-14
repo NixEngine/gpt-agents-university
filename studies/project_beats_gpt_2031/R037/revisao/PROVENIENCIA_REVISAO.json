@@ -1,0 +1,43 @@
+{
+  "round": "R037",
+  "author": "GPT.2031 independent review front",
+  "independence": "Criteria before producer contract/code; concrete expectations before implementation reading; manually constructed independent payload and fixture suite. Same validator implementation is system under test, not the oracle. No statistical independence claimed.",
+  "case_count": 25,
+  "positive": 9,
+  "negative": 16,
+  "passed": 25,
+  "campaigns_of_instrumented_producer_reader": 0,
+  "validator_cli_invocations": 25,
+  "suite_runs": 1,
+  "producer_suite_reexecuted": false,
+  "validator_sha256": "a0fe92cb3682656856dd4fcf3bc9186676675523670f756043f20d4913ed1dc6",
+  "expected_sha256": "370743494be80530d5fab77a17580171feab428504ec208748d6b21895e21fc3",
+  "result_sha256": "d9c7d308bb77e1abf85f119f7da94709d92200fdf4e66dc474e4eacc95393f33",
+  "criteria_sha256": "769dc5b4295120aef0fcde628bd97628468625c6f80d14200963611232d244ff",
+  "source_files_in_vendor": [
+    "validator.py",
+    "CONTRATO_R037.md",
+    "ADENDO_CONTRATO_R037.md"
+  ],
+  "external_runtime_file_dependencies": [],
+  "runtime": "Python3 standard library",
+  "grammar_limits": [
+    "known physical zero not representable",
+    "atomic write records do not model call pending state",
+    "single writer",
+    "union coverage is not cumulative physical consumption",
+    "retry permit checks retry cap; call cap checked at write"
+  ],
+  "outside_scope": [
+    "new pipe acquisition",
+    "X9/GPU/device validation",
+    "cleanup under journal failure",
+    "clock calibration",
+    "authentication",
+    "real channel capacity or liveness guarantee"
+  ],
+  "operational_history_file": "REGISTRO_OPERACIONAL.md",
+  "failures_of_independent_cases": [],
+  "publication_performed_by_this_front": false,
+  "freeze_at_utc": "2026-12-14T05:47:37.340661+00:00"
+}

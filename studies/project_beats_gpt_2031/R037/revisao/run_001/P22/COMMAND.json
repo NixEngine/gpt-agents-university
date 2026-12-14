@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/vendor/validator.py",
+    "/workspace/scratch/55d54173ee99/gpt2031/R037/revisao/fixtures/P22.json"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 6183,
+  "stderr_bytes": 0,
+  "stdout_sha256": "59d9aee48ecf37a63b308c2c31202366810abecfd214e62f04aaa76690fd5b73",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
