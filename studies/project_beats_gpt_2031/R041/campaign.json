@@ -1,0 +1,17 @@
+{
+ "project":"GPT.2031","round":"R041","version":"1.0.0","case_seed":0,
+ "principle":"Todos devem chegar bem",
+ "roles":["terrain","companion","self_preservation"],
+ "modules":["care","sense","power","body","learn","impact"],
+ "supervisor_rows":69984,
+ "peer_states":["clear","support_needed","unresolved"],
+ "actions":["hold","proceed","support","seek_help","verify","rest","request_refuge","arrived_well","protect"],
+ "request":["autonomous","manual_stop","manual_proceed","protected_pause"],
+ "update_sources":["none","local","remote","hardware_change"],
+ "update_states":["idle","reject","defer","rollback","commit_and_requalify"],
+ "alert":["clear","provisional","protective","degraded"],
+ "computation":["standby","normal","intensive"],
+ "clock_policy":"A new envelope cannot refresh an acquisition. Keep each experiment clock distinct.",
+ "budget":{"max_cases":100000,"max_steps_per_case":1000000,"max_wall_ns":300000000000,"max_output_bytes":150000000,"max_host_allocation_bytes":2147483648,"max_device_allocation_bytes":33554432},
+ "physical_validation_claim":false
+}

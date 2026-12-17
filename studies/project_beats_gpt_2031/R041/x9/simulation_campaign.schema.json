@@ -1,0 +1,228 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "R038.simulation-campaign.v1"
+    },
+    "campaign_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "scenario_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "implementation_commit": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "model_revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "input_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "accepted_input_contracts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reference_backend": {
+      "const": "cpu"
+    },
+    "candidate_backend": {
+      "enum": [
+        "cpu",
+        "cuda"
+      ]
+    },
+    "device_uuids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      },
+      "uniqueItems": true
+    },
+    "dtype": {
+      "enum": [
+        "float64",
+        "float32",
+        "mixed_explicit"
+      ]
+    },
+    "fast_math": {
+      "type": "boolean"
+    },
+    "clock_domain": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "clock_epoch": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "time_unit": {
+      "const": "ns"
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_cases": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_steps_per_case": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_wall_ns": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_output_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_host_allocation_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_device_allocation_bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "max_cases",
+        "max_steps_per_case",
+        "max_wall_ns",
+        "max_output_bytes",
+        "max_host_allocation_bytes",
+        "max_device_allocation_bytes"
+      ]
+    },
+    "numeric_tolerances": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "quantity": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "absolute": {
+            "type": "number",
+            "minimum": 0
+          },
+          "relative": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "quantity",
+          "unit",
+          "absolute",
+          "relative"
+        ]
+      }
+    },
+    "discrete_states_require_exact_match": {
+      "const": true
+    },
+    "retain_all_raw_inputs_outputs": {
+      "const": true
+    },
+    "physical_validation_claim": {
+      "const": false
+    },
+    "stop_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      },
+      "minItems": 1
+    },
+    "restart_checkpoint_uri": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "campaign_id",
+    "run_id",
+    "scenario_id",
+    "implementation_commit",
+    "model_id",
+    "model_revision",
+    "config_sha256",
+    "input_manifest_sha256",
+    "accepted_input_contracts",
+    "seed",
+    "reference_backend",
+    "candidate_backend",
+    "device_uuids",
+    "dtype",
+    "fast_math",
+    "clock_domain",
+    "clock_epoch",
+    "time_unit",
+    "budget",
+    "numeric_tolerances",
+    "discrete_states_require_exact_match",
+    "retain_all_raw_inputs_outputs",
+    "physical_validation_claim",
+    "stop_conditions",
+    "restart_checkpoint_uri"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gpt2031:R038:simulation-campaign:v1",
+  "description": "Pre-execution campaign contract; this schema does not implement kernels, clock transformations or physical models. Runtime must enforce budgets and record whether they were enforced."
+}

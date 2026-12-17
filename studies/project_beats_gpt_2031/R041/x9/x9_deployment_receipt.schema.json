@@ -1,0 +1,517 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "R038.x9-deployment-receipt.v1"
+    },
+    "deployment_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "producer_agent": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "created_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "prepared",
+        "executed_failed",
+        "executed_passed"
+      ]
+    },
+    "implementation_commit": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "specification_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "host": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "host_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "origin": {
+          "enum": [
+            "reported",
+            "observed"
+          ]
+        },
+        "ram_total_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ram_available_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ram_ecc_state": {
+          "enum": [
+            "reported_enabled",
+            "observed_enabled",
+            "observed_disabled",
+            "unknown"
+          ]
+        },
+        "gpus": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "uuid": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              },
+              "total_vram_bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "free_vram_bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "driver_version": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              },
+              "observed_at_utc": {
+                "type": "string",
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "uuid",
+              "name",
+              "total_vram_bytes",
+              "free_vram_bytes",
+              "driver_version",
+              "observed_at_utc"
+            ]
+          }
+        },
+        "raw_artifacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "uri": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media_type": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "sha256",
+              "bytes",
+              "uri",
+              "media_type"
+            ]
+          }
+        }
+      },
+      "required": [
+        "host_id",
+        "origin",
+        "ram_total_bytes",
+        "ram_available_bytes",
+        "ram_ecc_state",
+        "gpus",
+        "raw_artifacts"
+      ]
+    },
+    "software": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "version": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "build_sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "name",
+          "version",
+          "build_sha256"
+        ]
+      }
+    },
+    "corpus_coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "catalog_manifest_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "discovered_artifacts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fetched_verified_artifacts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "failed_artifacts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pending_artifacts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "opaque_or_unsupported_artifacts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "revisions_indexed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_chunks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "occurrences": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "embedding_profiles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "uniqueItems": true
+        },
+        "all_discovered_bytes_preserved": {
+          "type": "boolean"
+        },
+        "global_corpus_complete_claim": {
+          "const": false
+        }
+      },
+      "required": [
+        "catalog_manifest_sha256",
+        "discovered_artifacts",
+        "fetched_verified_artifacts",
+        "failed_artifacts",
+        "pending_artifacts",
+        "opaque_or_unsupported_artifacts",
+        "revisions_indexed",
+        "unique_chunks",
+        "occurrences",
+        "embedding_profiles",
+        "all_discovered_bytes_preserved",
+        "global_corpus_complete_claim"
+      ]
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "plan_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "cpu_cases": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gpu_cases": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matched": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mismatched": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "case_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          }
+        },
+        "raw_artifacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "uri": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media_type": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "sha256",
+              "bytes",
+              "uri",
+              "media_type"
+            ]
+          }
+        }
+      },
+      "required": [
+        "plan_sha256",
+        "cpu_cases",
+        "gpu_cases",
+        "matched",
+        "mismatched",
+        "case_ids",
+        "raw_artifacts"
+      ]
+    },
+    "performance_raw_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uri": {
+            "type": "string",
+            "minLength": 1
+          },
+          "media_type": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "sha256",
+          "bytes",
+          "uri",
+          "media_type"
+        ]
+      }
+    },
+    "current_errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "stage": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "message": {
+            "type": "string"
+          },
+          "raw_artifact": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "uri": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media_type": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "sha256",
+              "bytes",
+              "uri",
+              "media_type"
+            ]
+          }
+        },
+        "required": [
+          "code",
+          "stage",
+          "message",
+          "raw_artifact"
+        ]
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uri": {
+            "type": "string",
+            "minLength": 1
+          },
+          "media_type": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "sha256",
+          "bytes",
+          "uri",
+          "media_type"
+        ]
+      }
+    },
+    "remaining_work": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "acceptance_stage": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    }
+  },
+  "required": [
+    "schema",
+    "deployment_id",
+    "producer_agent",
+    "created_at_utc",
+    "status",
+    "implementation_commit",
+    "specification_manifest_sha256",
+    "host",
+    "software",
+    "corpus_coverage",
+    "validation",
+    "performance_raw_artifacts",
+    "current_errors",
+    "artifacts",
+    "remaining_work",
+    "acceptance_stage"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "executed_failed",
+              "executed_passed"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "host": {
+            "properties": {
+              "origin": {
+                "const": "observed"
+              },
+              "raw_artifacts": {
+                "minItems": 1
+              }
+            }
+          },
+          "validation": {
+            "properties": {
+              "raw_artifacts": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gpt2031:R038:x9-deployment-receipt:v1",
+  "description": "A structural receipt, not independent attestation. Successful status must name the exact acceptance stage; global corpus completeness is never inferred from a finite catalog."
+}

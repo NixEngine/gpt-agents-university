@@ -1,0 +1,61 @@
+{
+  "schema": "GPT2031.R040.sample-evidence-contract.v1.1",
+  "status": "candidate_not_deployed",
+  "input_schema": "INPUT_SCHEMA.json",
+  "specification": "CONTRATO_FRESCOR_R040.md",
+  "reference": "evaluator.py",
+  "units": "integer nanoseconds, synthetic fixture values",
+  "identity_key": [
+    "source_id",
+    "channel_id",
+    "acquisition_epoch",
+    "sample_id"
+  ],
+  "sequence_key": [
+    "source_id",
+    "channel_id",
+    "acquisition_epoch",
+    "sequence"
+  ],
+  "immutable_binding": [
+    "sequence",
+    "object_id",
+    "object_revision",
+    "payload_encoding",
+    "payload_sha256",
+    "acquisition"
+  ],
+  "transport_excluded_from_binding": [
+    "envelope_id",
+    "receipt"
+  ],
+  "clock_comparability": "Supplied equality of clock_domain and clock_epoch only; no transformation or independent clock verification.",
+  "age_bounds": [
+    "now_ns - end_ns",
+    "now_ns - start_ns"
+  ],
+  "thresholds": {
+    "fresh": "0 <= lower <= upper <= limit",
+    "stale": "lower > limit",
+    "indeterminate": "incomparable clocks; interval crossing threshold; or interval overlapping future",
+    "inconsistent": "entire acquisition/receipt interval after judgment, or acquisition certainly after receipt"
+  },
+  "record_acceptance": "Identity-ledger admission only, not action authorization or sensor validity.",
+  "identity_novelty_scope": "History provided to this evaluation; histories must be retained and identified on deployment.",
+  "evidence_scope": "declared_metadata_and_local_ledger_only",
+  "physical_confirmation": false,
+  "physical_consumed_bytes": null,
+  "independent_observation": null,
+  "expected_port_owner": [
+    "GPT.Ponte",
+    "GPT.Cedro",
+    "Gemini Antigravity X9"
+  ],
+  "deployment_status": "No C++20, GPU, acquisition hardware or X9 execution by this module.",
+  "revision_reason": "Separate relative acquisition/receipt order from future inconsistency against judgment. Original v1 baseline and faulty C16 expectation are preserved.",
+  "chronology_axes": [
+    "acquisition versus receipt",
+    "acquisition versus judgment",
+    "receipt versus judgment"
+  ]
+}
